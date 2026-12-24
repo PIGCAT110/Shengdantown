@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>来和我们一起玩雪 · 雪松镇</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f4e8;color:#173e36;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:#0b322e;color:#f8edcf;border-bottom:3px solid #bc9349}main,header>div,footer{max-width:1160px;margin:auto;padding:0 4%}
+header>div,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header>div{padding-block:15px}header b{letter-spacing:.2em}header small{color:#f8c984}a{color:inherit;text-underline-offset:5px}
+h1,h2{font-family:"STZhongsong","Songti SC","SimSun",serif;margin:0;line-height:1.4}h1{font-size:clamp(29px,4.2vw,46px)}h2{font-size:27px}
+.line{padding:30px 0 17px}.play{background:#982f29;color:#fff6e6;text-decoration:none;font-weight:bold;padding:9px 19px;border-radius:28px}
+video{display:block;width:100%;max-height:71vh;aspect-ratio:16/9;object-fit:contain;background:#10293d;border-radius:16px;box-shadow:0 9px 26px #26392921}
+nav{display:grid;grid-template-columns:repeat(4,1fr);margin:15px 0;gap:8px}button{cursor:pointer;font:inherit;line-height:1.5;border:1px solid #cfbb96;background:#fffbf1;
+color:inherit;padding:9px 6px;border-radius:12px}button:hover{border-color:#245b49}button[aria-pressed=true]{color:#fff7e3;background:#164f42;border-color:#164f42}
+button small{display:block;font-variant-numeric:tabular-nums;color:#9c4436}button[aria-pressed=true] small{color:#ffe2ae}
+p{margin:8px 0 19px;color:#47594e}section{margin:35px 0;border-top:1px solid #d4c6ab;padding-top:27px}
+aside{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}aside button{padding:7px 16px}article{display:grid;gap:16px;grid-template-columns:3.85fr 1fr}
+figure{margin:0}figure img{display:block;width:100%;border-radius:12px}figcaption{margin-top:8px;color:#6f5848;font-size:14px}
+footer{padding-block:20px 44px;border-top:1px solid #d4c6ab;font-size:14px}
+@media(max-width:700px){nav{grid-template-columns:repeat(3,1fr)}article{display:block}article figure+figure{max-width:76%;margin:18px auto}button{font-size:14px}aside button{padding:7px 12px}.line{padding-top:21px}.play{font-size:14px}p{font-size:15px}}
+</style></head>
+<body><header><div><b>雪松镇 <small>✦</small> 两个人的水晶球</b><small>平安夜 · 游戏实录</small></div></header>
+<main>
+<div class="line"><h1>来和我们一起玩雪</h1><a class="play" href="http://127.0.0.1:4197/">去广场玩雪 →</a></div>
+<video id="film" controls playsinline preload="metadata" poster="after/snowday.jpg" aria-label="雪松镇第一人称实录，带游戏原声"><source src="after/snowday.webm" type="video/webm"><source src="after/snowday.mp4" type="video/mp4"></video>
+<nav aria-label="跳到一段实录">
+<button data-at="0" aria-pressed="true"><small>00:00</small>一起堆雪人</button>
+<button data-at="13.347" aria-pressed="false"><small>00:13</small>雪球飞回来</button>
+<button data-at="18.496" aria-pressed="false"><small>00:18</small>小狗捡球</button>
+<button data-at="27.261" aria-pressed="false"><small>00:27</small>姜饼店问好</button>
+</nav>
+<p>录像从小满的视角拍摄，保留游戏原声。点上面的章节跳转。也可以单独打开 <a href="after/snowday.mp4">MP4 视频</a> 或 <a href="after/snowday.webm">原始 WebM 录像</a>。</p>
+<section>
+<h2>同一场雪仗，两个人的视角</h2>
+<p>甲座先到，乙座晚一点进来。选一个瞬间，对照同一间房里的两幅画面。乙座使用浏览器模拟竖屏，开启精简画质和减少动态。</p>
+<aside aria-label="双席对照"><button data-scene="made" aria-pressed="true">一起戴红帽</button><button data-scene="join" aria-pressed="false">两人加力</button><button data-scene="lift" aria-pressed="false">抬起雪球</button><button data-scene="cross" aria-pressed="false">同时出手</button><button data-scene="return" aria-pressed="false">孩子回击</button><button data-scene="offer" aria-pressed="false">接下一棒</button><button data-scene="second" aria-pressed="false">小霜送回</button><button data-scene="greet" aria-pressed="false">打招呼</button><button data-scene="reply" aria-pressed="false">聊聊姜饼</button><button data-scene="follow" aria-pressed="false">重连接话</button></aside>
+<article><figure><a href="after/made-0.jpg"><img src="after/made-0.jpg" alt="甲座看到的雪人"></a><figcaption>甲座 · 桌面横屏</figcaption></figure>
+<figure><a href="after/made-1.jpg"><img src="after/made-1.jpg" alt="乙座看到的雪人"></a><figcaption>乙座 · 模拟竖屏</figcaption></figure></article>
+</section>
+<section><h2>和朋友一起玩</h2>
+<p>在本机打开<a href="http://127.0.0.1:4197/">临时车票</a>，先选「一起玩雪 · 小满」，再从原页另开乙座。一人点「堆雪人」，另一人点「一起加力」。点车票去找小狗，点名字可以换一只，另一人可以「接下一棒」。和街坊聊天时，试试接着朋友的问题往下问。若本机试玩已停，双击项目输出目录里的「试玩星光广场-T17.cmd」即可重开。</p></section>
+</main><footer><span>雪松镇 · T17　2026.12.17</span><a href="http://127.0.0.1:4187/">从车站开始</a><a href="README.md">本机验证记录</a></footer>
+<script>
+const player=document.querySelector('video'),chapters=[...document.querySelectorAll('nav button')];
+function press(group,current){for(const b of group)b.setAttribute('aria-pressed',String(b===current))}
+player.ontimeupdate=()=>press(chapters,chapters.findLast(b=>player.currentTime>=+b.dataset.at));
+for(const b of chapters)b.onclick=()=>{player.currentTime=+b.dataset.at;player.play().catch(()=>{});press(chapters,b)};
+const scenes=document.querySelectorAll('aside button');
+for(const b of scenes)b.onclick=()=>{
+  press(scenes,b);
+  document.querySelectorAll('figure img').forEach((image,i)=>{
+    image.src='after/'+b.dataset.scene+'-'+i+'.jpg';image.parentNode.href=image.src;
+    image.alt=(i?'乙':'甲')+'座 · '+b.textContent;
+  });
+};
+</script></body></html>

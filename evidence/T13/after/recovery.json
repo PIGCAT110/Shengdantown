@@ -1,0 +1,1378 @@
+{
+  "scenario": "recovery",
+  "sha256": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+  "delay": 85,
+  "at": "2026-12-16T19:24:19.785Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "dpr": 2,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        844,
+        390
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 1,
+      "type": "act",
+      "ms": 187.9
+    },
+    {
+      "seat": 1,
+      "type": "act",
+      "ms": 192.9
+    },
+    {
+      "seat": 1,
+      "type": "act",
+      "ms": 195.2
+    },
+    {
+      "seat": 0,
+      "type": "act",
+      "ms": 200
+    },
+    {
+      "seat": 0,
+      "type": "act",
+      "ms": 182.1
+    },
+    {
+      "seat": 0,
+      "type": "act",
+      "ms": 196.8
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 88
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 88.1
+    },
+    {
+      "seat": 1,
+      "type": "yard",
+      "ms": 95.3
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 119.6
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 102.6
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 192.3
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 200.5
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 223.8
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 209.3
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 166.8
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 103.6
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 175.8
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 103.8
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 91.9
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 91.9
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 192.6
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 96
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 202
+    },
+    {
+      "seat": 0,
+      "type": "yard",
+      "ms": 100.8
+    },
+    {
+      "seat": 0,
+      "type": "yard",
+      "ms": 95.9
+    },
+    {
+      "seat": 1,
+      "type": "yard",
+      "ms": 207.7
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 94.8
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 191.1
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 255.9
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 200.4
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 258.9
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 203.5
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 288.8
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 243.7
+    },
+    {
+      "seat": 0,
+      "type": "festival",
+      "ms": 297.4
+    },
+    {
+      "seat": 1,
+      "type": "festival",
+      "ms": 288.5
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 104.6
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 109.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 89.5
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 97.1
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 204.2
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 190.6
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 89.5
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 106.9
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 95.9
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 165.4
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 100.2
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 101.5
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 91.4
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 90.6
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 97.9
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 88.7
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 106.6
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 121.5
+    },
+    {
+      "seat": 1,
+      "type": "reveal",
+      "ms": 87.8
+    },
+    {
+      "seat": 0,
+      "type": "reveal",
+      "ms": 90.7
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 94.3
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 94.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 87.9
+    },
+    {
+      "seat": 0,
+      "type": "reveal",
+      "ms": 109
+    },
+    {
+      "seat": 1,
+      "type": "reveal",
+      "ms": 108.8
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 192.8
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 191.8
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 89.7
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 99.7
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "faults": [
+    {
+      "name": "合奏",
+      "kind": "offline",
+      "before": [
+        {
+          "rev": 3,
+          "seat": 0,
+          "notes": [
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 3,
+          "seat": 1,
+          "notes": [
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 3,
+          "seat": 0,
+          "notes": [
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 3,
+          "seat": 1,
+          "notes": [
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "detectionMs": 35,
+      "recoverMs": 196,
+      "elapsedMs": 910,
+      "balance": []
+    },
+    {
+      "name": "占用",
+      "kind": "offline",
+      "before": [
+        {
+          "rev": 8,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            true
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 8,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            true
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 8,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 8,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "detectionMs": 33,
+      "recoverMs": 199,
+      "elapsedMs": 907,
+      "balance": []
+    },
+    {
+      "name": "用卡",
+      "kind": "offline",
+      "before": [
+        {
+          "rev": 14,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 14,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 14,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 14,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 0,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "detectionMs": 27,
+      "recoverMs": 197,
+      "elapsedMs": 900,
+      "balance": [
+        1
+      ]
+    },
+    {
+      "name": "拉绳",
+      "kind": "offline",
+      "before": [
+        {
+          "rev": 29,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            true,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 29,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            true,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 29,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 29,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "detectionMs": 117,
+      "recoverMs": 205,
+      "elapsedMs": 1003,
+      "balance": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "检票",
+      "kind": "offline",
+      "before": [
+        {
+          "rev": 34,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            true,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 34,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            true,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 34,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 34,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": -1,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "detectionMs": 127,
+      "recoverMs": 223,
+      "elapsedMs": 1026,
+      "balance": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "林间夜行",
+      "kind": "socket",
+      "before": [
+        {
+          "rev": 39,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            true,
+            true
+          ],
+          "ride": 4,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 39,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            true,
+            true
+          ],
+          "ride": 4,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 39,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 4,
+          "scene": -1,
+          "saved": false
+        },
+        {
+          "rev": 39,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 4,
+          "scene": -1,
+          "saved": false
+        }
+      ],
+      "detectionMs": 5,
+      "recoverMs": 659,
+      "elapsedMs": 664,
+      "balance": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "揭晓",
+      "kind": "offline",
+      "before": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 3,
+          "saved": false
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 3,
+          "saved": false
+        }
+      ],
+      "after": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 3,
+          "saved": false
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 3,
+          "saved": false
+        }
+      ],
+      "detectionMs": 62,
+      "recoverMs": 254,
+      "elapsedMs": 988,
+      "balance": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "保存",
+      "kind": "socket",
+      "before": [
+        {
+          "rev": 54,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 5,
+          "saved": true
+        },
+        {
+          "rev": 54,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 5,
+          "saved": true
+        }
+      ],
+      "after": [
+        {
+          "rev": 54,
+          "seat": 0,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 5,
+          "saved": true
+        },
+        {
+          "rev": 54,
+          "seat": 1,
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "version": 2,
+          "held": [
+            false,
+            false
+          ],
+          "ropes": [
+            false,
+            false
+          ],
+          "checked": [
+            false,
+            false
+          ],
+          "ride": 12,
+          "scene": 5,
+          "saved": true
+        }
+      ],
+      "detectionMs": 10,
+      "recoverMs": 680,
+      "elapsedMs": 690,
+      "balance": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "saved": {
+    "same": true,
+    "receipts": 1,
+    "notes": [
+      0,
+      2,
+      3,
+      2,
+      1,
+      0
+    ]
+  }
+}

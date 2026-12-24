@@ -1,0 +1,264 @@
+{
+  "scenario": "audio",
+  "sha256": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+  "delay": 0,
+  "at": "2026-12-16T19:32:19.532Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 12.9
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 12
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "song": [
+    0,
+    2,
+    3,
+    2,
+    1,
+    0
+  ],
+  "replay": {
+    "blocks": [
+      {
+        "begin": 2.272,
+        "end": 2.8213333333333335,
+        "t": 2.3360000000059564
+      },
+      {
+        "begin": 4.370666666666667,
+        "end": 4.930666666666666,
+        "t": 4.446000000005959
+      }
+    ],
+    "notes": [
+      {
+        "bell": 0,
+        "seat": 0,
+        "enabled": true,
+        "ms": 2288,
+        "scheduled": true
+      },
+      {
+        "bell": 2,
+        "seat": 0,
+        "enabled": true,
+        "ms": 2288,
+        "scheduled": true
+      },
+      {
+        "bell": 3,
+        "seat": 0,
+        "enabled": true,
+        "ms": 2503,
+        "scheduled": true
+      },
+      {
+        "bell": 2,
+        "seat": 1,
+        "enabled": true,
+        "ms": 3177,
+        "scheduled": true
+      },
+      {
+        "bell": 1,
+        "seat": 1,
+        "enabled": true,
+        "ms": 3531,
+        "scheduled": true
+      },
+      {
+        "bell": 0,
+        "seat": 1,
+        "enabled": true,
+        "ms": 4392,
+        "scheduled": true
+      }
+    ],
+    "score": [
+      {
+        "seq": 1,
+        "bell": 0,
+        "seat": 0,
+        "at": 24900
+      },
+      {
+        "seq": 2,
+        "bell": 2,
+        "seat": 0,
+        "at": 25260
+      },
+      {
+        "seq": 3,
+        "bell": 3,
+        "seat": 0,
+        "at": 25620
+      },
+      {
+        "seq": 4,
+        "bell": 2,
+        "seat": 1,
+        "at": 26290
+      },
+      {
+        "seq": 5,
+        "bell": 1,
+        "seat": 1,
+        "at": 26650
+      },
+      {
+        "seq": 6,
+        "bell": 0,
+        "seat": 1,
+        "at": 27010
+      }
+    ],
+    "muted": [
+      {
+        "bell": 0,
+        "seat": 0,
+        "enabled": false,
+        "ms": 1783,
+        "scheduled": false
+      },
+      {
+        "bell": 2,
+        "seat": 0,
+        "enabled": false,
+        "ms": 2144,
+        "scheduled": false
+      },
+      {
+        "bell": 3,
+        "seat": 0,
+        "enabled": false,
+        "ms": 2505,
+        "scheduled": false
+      },
+      {
+        "bell": 2,
+        "seat": 1,
+        "enabled": false,
+        "ms": 3172,
+        "scheduled": false
+      },
+      {
+        "bell": 1,
+        "seat": 1,
+        "enabled": false,
+        "ms": 3533,
+        "scheduled": false
+      },
+      {
+        "bell": 0,
+        "seat": 1,
+        "enabled": false,
+        "ms": 3894,
+        "scheduled": false
+      }
+    ],
+    "sound": {
+      "rate": 48000,
+      "seconds": 5.34,
+      "windows": [
+        {
+          "t": 2.3360000000059564,
+          "levels": [
+            0.07609,
+            0.00303,
+            0.001413,
+            0.000684
+          ],
+          "peakHz": 523.25
+        },
+        {
+          "t": 2.6960000000059594,
+          "levels": [
+            0.01121,
+            0.002639,
+            0.08361,
+            0.001197
+          ],
+          "peakHz": 659.25
+        },
+        {
+          "t": 3.056000000005959,
+          "levels": [
+            0.001871,
+            0.001398,
+            0.018874,
+            0.078463
+          ],
+          "peakHz": 783.99
+        },
+        {
+          "t": 3.726000000005957,
+          "levels": [
+            0.001475,
+            0.002179,
+            0.084181,
+            0.004247
+          ],
+          "peakHz": 659.25
+        },
+        {
+          "t": 4.086000000005956,
+          "levels": [
+            0.002889,
+            0.083137,
+            0.01688,
+            0.001828
+          ],
+          "peakHz": 587.33
+        },
+        {
+          "t": 4.446000000005959,
+          "levels": [
+            0.075583,
+            0.015539,
+            0.001402,
+            0.000955
+          ],
+          "peakHz": 523.25
+        }
+      ]
+    }
+  }
+}

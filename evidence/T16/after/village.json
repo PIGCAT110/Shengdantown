@@ -1,0 +1,67 @@
+{
+  "scenario": "village",
+  "sha256": "d095b6d0a53e74d00622bdde71427c18bbc7c1c8f87305809b215d01abfa6d47",
+  "delay": 0,
+  "at": "2026-12-17T06:01:40.311Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 31
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 66120,
+    "offset": 3874,
+    "frames": 1809,
+    "gap": 52,
+    "sha256": "a4810f3954ac152e15b8e5cfe4e5d6bd056a99ec6afc9195feb0b154ebafc9a7",
+    "file": "village.webm",
+    "cheer": 12110,
+    "clips": [
+      {
+        "place": 21,
+        "ms": 6
+      },
+      {
+        "place": 24,
+        "ms": 27283
+      },
+      {
+        "place": 22,
+        "ms": 39390
+      },
+      {
+        "place": 23,
+        "ms": 53008
+      }
+    ],
+    "lines": [
+      "冬青，鼻尖都红啦！",
+      "阿澈的比我还红呢。",
+      "快叫他来烤烤火！",
+      "阿澈，看那只小鸟！",
+      "它一路跟着我呢。",
+      "也许饿啦，等我！"
+    ]
+  },
+  "mute": true
+}

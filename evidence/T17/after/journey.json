@@ -1,0 +1,1193 @@
+{
+  "scenario": "journey",
+  "sha256": "40ec93641ce1bdd8ff15a2e12f260c259e614379a5cf39973927fc5b18977daf",
+  "delay": 18,
+  "at": "2026-12-17T06:40:18.442Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 193.9
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 21.7
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 30.6
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 41.2
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 36.4
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 119.7
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 42.1
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 127.1
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 36.3
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 36.8
+    },
+    {
+      "seat": 1,
+      "type": "reveal",
+      "ms": 30.2
+    },
+    {
+      "seat": 0,
+      "type": "reveal",
+      "ms": 40.8
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 42.9
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 43.5
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 137.4
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 151.8
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 37.2
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 28.2
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 42.9
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 19.2
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 37.2
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 37.3
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 42
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 41.1
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 34.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 24.5
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 42.3
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 25.7
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 37.5
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 30.2
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 31.4
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 31.9
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 37.5
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 24.9
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 39.6
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 23.8
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 37.9
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 37.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 38.5
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 21.7
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 43.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 23.5
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 39.7
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 25.1
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "kinds": [
+    "stage",
+    "cocoa",
+    "lamp",
+    "hearth",
+    "lounger"
+  ],
+  "song": [
+    0,
+    2,
+    3,
+    2,
+    1,
+    0
+  ],
+  "shots": [
+    "cocoa",
+    "stage",
+    "ice"
+  ],
+  "seats": [
+    {
+      "spikes": [
+        {
+          "at": 18677,
+          "ms": 143.5,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 959,
+            "textures": 63,
+            "programs": 122
+          },
+          "render": {
+            "frame": 2547,
+            "calls": 958,
+            "triangles": 12336344,
+            "points": 0,
+            "lines": 4600
+          }
+        },
+        {
+          "at": 18940,
+          "ms": 98.8,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 959,
+            "textures": 63,
+            "programs": 122
+          },
+          "render": {
+            "frame": 2631,
+            "calls": 959,
+            "triangles": 12338712,
+            "points": 0,
+            "lines": 4600
+          }
+        },
+        {
+          "at": 20296,
+          "ms": 51.3,
+          "phase": "tower",
+          "s": -0.7633000000238426,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 959,
+            "textures": 63,
+            "programs": 122
+          },
+          "render": {
+            "frame": 3405,
+            "calls": 708,
+            "triangles": 7725044,
+            "points": 0,
+            "lines": 4600
+          }
+        },
+        {
+          "at": 36256,
+          "ms": 77.8,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1165,
+            "textures": 71,
+            "programs": 122
+          },
+          "render": {
+            "frame": 16155,
+            "calls": 762,
+            "triangles": 11142160,
+            "points": 733,
+            "lines": 4600
+          }
+        },
+        {
+          "at": 37461,
+          "ms": 126,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1166,
+            "textures": 71,
+            "programs": 122
+          },
+          "render": {
+            "frame": 16905,
+            "calls": 886,
+            "triangles": 12289184,
+            "points": 34,
+            "lines": 2300
+          }
+        },
+        {
+          "at": 37777,
+          "ms": 177.3,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1166,
+            "textures": 71,
+            "programs": 122
+          },
+          "render": {
+            "frame": 16989,
+            "calls": 876,
+            "triangles": 12267200,
+            "points": 34,
+            "lines": 2300
+          }
+        }
+      ],
+      "longTasks": [
+        [
+          18576,
+          102
+        ],
+        [
+          36180,
+          78
+        ]
+      ],
+      "peak": {
+        "town": {
+          "geometries": 1166,
+          "textures": 71,
+          "programs": 122,
+          "triangles": 12289184,
+          "calls": 886,
+          "audio": 2,
+          "heap": 524546000
+        },
+        "tower": {
+          "geometries": 1133,
+          "textures": 64,
+          "programs": 122,
+          "triangles": 12348184,
+          "calls": 959,
+          "audio": 30,
+          "heap": 524719187
+        },
+        "train": {
+          "geometries": 1347,
+          "textures": 72,
+          "programs": 122,
+          "triangles": 14495474,
+          "calls": 1254,
+          "audio": 26,
+          "heap": 534115861
+        },
+        "glass": {
+          "geometries": 1373,
+          "textures": 72,
+          "programs": 123,
+          "triangles": 13786528,
+          "calls": 1494,
+          "audio": 87,
+          "heap": 537273075
+        }
+      },
+      "rope": [
+        0.03600000000000482,
+        0.03600000000000859
+      ],
+      "contacts": [
+        231,
+        98
+      ],
+      "winter": {
+        "cab": 47,
+        "cinema": 1629,
+        "prematureStar": 0,
+        "stray": 0,
+        "leaks": 0
+      },
+      "done": true,
+      "song": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "grip": [
+        0.0360000000000411,
+        0.03600000000004051
+      ],
+      "low": false,
+      "stats": {
+        "version": 15,
+        "firstFrameMs": 8674,
+        "quality": "标准",
+        "size": [
+          1280,
+          720
+        ],
+        "sampling": {
+          "width": 1280,
+          "height": 720,
+          "scale": 1,
+          "msaa": 4,
+          "indirect": [
+            640,
+            360
+          ]
+        },
+        "shadowSize": 3072,
+        "low": false,
+        "touch": true,
+        "dpr": 1,
+        "changes": [
+          {
+            "ms": 4565,
+            "width": 1280,
+            "height": 720,
+            "quality": "精简"
+          },
+          {
+            "ms": 17953,
+            "width": 1280,
+            "height": 720,
+            "quality": "标准"
+          }
+        ],
+        "hidden": 0,
+        "scenes": 4,
+        "memory": {
+          "geometries": 1373,
+          "textures": 72,
+          "programs": 123,
+          "voices": 0
+        },
+        "peak": {
+          "calls": 1495,
+          "triangles": 15028674,
+          "geometries": 1373,
+          "textures": 72,
+          "programs": 123
+        },
+        "samples": {
+          "街区 · 精简": {
+            "frames": 1134,
+            "seconds": 9.27,
+            "p50": 7.1,
+            "p95": 11,
+            "max": 169.4,
+            "over100": 4
+          },
+          "街区 · 标准": {
+            "frames": 196,
+            "seconds": 2.19,
+            "p50": 8.3,
+            "p95": 14.5,
+            "max": 177.3,
+            "over100": 2
+          },
+          "钟楼 · 标准": {
+            "frames": 2268,
+            "seconds": 17.64,
+            "p50": 7.3,
+            "p95": 10.8,
+            "max": 143.4,
+            "over100": 1
+          },
+          "夜车 · 标准": {
+            "frames": 10835,
+            "seconds": 84.13,
+            "p50": 7.4,
+            "p95": 11.5,
+            "max": 48.8,
+            "over100": 0
+          },
+          "林间夜行 · 标准": {
+            "frames": 1138,
+            "seconds": 8.04,
+            "p50": 6.9,
+            "p95": 9.2,
+            "max": 14.1,
+            "over100": 0
+          },
+          "揭晓 · 标准": {
+            "frames": 2656,
+            "seconds": 35.89,
+            "p50": 13.4,
+            "p95": 19.8,
+            "max": 49.8,
+            "over100": 0
+          },
+          "首夜 · 标准": {
+            "frames": 1,
+            "seconds": 0.02,
+            "p50": 24.6,
+            "p95": 24.6,
+            "max": 24.6,
+            "over100": 0
+          }
+        }
+      },
+      "tolls": 3,
+      "intervals": {
+        "tower": {
+          "n": 2268,
+          "seconds": 17.645,
+          "p50": 7.3,
+          "p95": 10.8,
+          "max": 143.5,
+          "over100": 1
+        },
+        "train": {
+          "n": 11973,
+          "seconds": 92.177,
+          "p50": 7.3,
+          "p95": 11.2,
+          "max": 48.8,
+          "over100": 0
+        },
+        "forest": {
+          "n": 1131,
+          "seconds": 7.993,
+          "p50": 6.9,
+          "p95": 9.2,
+          "max": 14.1,
+          "over100": 0
+        },
+        "glass": {
+          "n": 2657,
+          "seconds": 35.914,
+          "p50": 13.4,
+          "p95": 19.8,
+          "max": 49.8,
+          "over100": 0
+        }
+      }
+    },
+    {
+      "spikes": [
+        {
+          "at": 9142,
+          "ms": 68.1,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 973,
+            "textures": 57,
+            "programs": 119
+          },
+          "render": {
+            "frame": 251,
+            "calls": 837,
+            "triangles": 8887112,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 9306,
+          "ms": 142.1,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 975,
+            "textures": 57,
+            "programs": 119
+          },
+          "render": {
+            "frame": 257,
+            "calls": 867,
+            "triangles": 9389650,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 26805,
+          "ms": 60.7,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1090,
+            "textures": 64,
+            "programs": 119
+          },
+          "render": {
+            "frame": 5221,
+            "calls": 710,
+            "triangles": 8469430,
+            "points": 733,
+            "lines": 0
+          }
+        },
+        {
+          "at": 27928,
+          "ms": 101.3,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1092,
+            "textures": 64,
+            "programs": 119
+          },
+          "render": {
+            "frame": 5493,
+            "calls": 1157,
+            "triangles": 10864168,
+            "points": 733,
+            "lines": 0
+          }
+        },
+        {
+          "at": 28425,
+          "ms": 75.5,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1092,
+            "textures": 64,
+            "programs": 119
+          },
+          "render": {
+            "frame": 5581,
+            "calls": 1157,
+            "triangles": 10864168,
+            "points": 733,
+            "lines": 0
+          }
+        }
+      ],
+      "longTasks": [
+        [
+          26746,
+          61
+        ]
+      ],
+      "peak": {
+        "town": {
+          "geometries": 1092,
+          "textures": 64,
+          "programs": 119,
+          "triangles": 10864168,
+          "calls": 1157,
+          "audio": 0,
+          "heap": 525552881
+        },
+        "tower": {
+          "geometries": 1057,
+          "textures": 57,
+          "programs": 119,
+          "triangles": 9422290,
+          "calls": 877,
+          "audio": 0,
+          "heap": 520142575
+        },
+        "train": {
+          "geometries": 1216,
+          "textures": 64,
+          "programs": 119,
+          "triangles": 10865880,
+          "calls": 1193,
+          "audio": 0,
+          "heap": 531763024
+        },
+        "glass": {
+          "geometries": 1235,
+          "textures": 64,
+          "programs": 120,
+          "triangles": 11833170,
+          "calls": 1485,
+          "audio": 0,
+          "heap": 529504732
+        }
+      },
+      "rope": [
+        0.03600000000000926,
+        0.03600000000000482
+      ],
+      "contacts": [
+        133,
+        315
+      ],
+      "winter": {
+        "cab": 75,
+        "cinema": 1792,
+        "prematureStar": 0,
+        "stray": 0,
+        "leaks": 0
+      },
+      "done": true,
+      "song": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "grip": [
+        0.03600000000004051,
+        0.036000000000027677
+      ],
+      "low": true,
+      "stats": {
+        "version": 15,
+        "firstFrameMs": 7989,
+        "quality": "精简",
+        "size": [
+          1264,
+          711
+        ],
+        "sampling": {
+          "width": 1264,
+          "height": 711,
+          "scale": 1,
+          "msaa": 0,
+          "indirect": [
+            632,
+            356
+          ]
+        },
+        "shadowSize": 1536,
+        "low": true,
+        "touch": true,
+        "dpr": 1,
+        "changes": [
+          {
+            "ms": 3887,
+            "width": 1280,
+            "height": 720,
+            "quality": "精简"
+          }
+        ],
+        "hidden": 0,
+        "scenes": 4,
+        "memory": {
+          "geometries": 1235,
+          "textures": 64,
+          "programs": 120,
+          "voices": 0
+        },
+        "peak": {
+          "calls": 1487,
+          "triangles": 11997604,
+          "geometries": 1235,
+          "textures": 64,
+          "programs": 120
+        },
+        "samples": {
+          "街区 · 精简": {
+            "frames": 299,
+            "seconds": 2.83,
+            "p50": 7.4,
+            "p95": 15.2,
+            "max": 101.3,
+            "over100": 1
+          },
+          "钟楼 · 精简": {
+            "frames": 2485,
+            "seconds": 17.67,
+            "p50": 6.9,
+            "p95": 8.3,
+            "max": 142.1,
+            "over100": 1
+          },
+          "夜车 · 精简": {
+            "frames": 12054,
+            "seconds": 84.13,
+            "p50": 6.9,
+            "p95": 8.2,
+            "max": 43.7,
+            "over100": 0
+          },
+          "林间夜行 · 精简": {
+            "frames": 1157,
+            "seconds": 8.04,
+            "p50": 6.9,
+            "p95": 8.1,
+            "max": 12.1,
+            "over100": 0
+          },
+          "揭晓 · 精简": {
+            "frames": 3797,
+            "seconds": 35.9,
+            "p50": 8.5,
+            "p95": 14.6,
+            "max": 44.5,
+            "over100": 0
+          },
+          "首夜 · 精简": {
+            "frames": 4,
+            "seconds": 0.04,
+            "p50": 9.8,
+            "p95": 14.5,
+            "max": 14.5,
+            "over100": 0
+          }
+        }
+      },
+      "tolls": 0,
+      "intervals": {
+        "tower": {
+          "n": 2485,
+          "seconds": 17.67,
+          "p50": 6.9,
+          "p95": 8.3,
+          "max": 142.1,
+          "over100": 1
+        },
+        "train": {
+          "n": 13211,
+          "seconds": 92.172,
+          "p50": 6.9,
+          "p95": 8.2,
+          "max": 43.7,
+          "over100": 0
+        },
+        "forest": {
+          "n": 1153,
+          "seconds": 8.015,
+          "p50": 6.9,
+          "p95": 8.1,
+          "max": 12.1,
+          "over100": 0
+        },
+        "glass": {
+          "n": 3801,
+          "seconds": 35.94,
+          "p50": 8.5,
+          "p95": 14.6,
+          "max": 44.5,
+          "over100": 0
+        }
+      }
+    }
+  ],
+  "returns": [
+    [
+      {
+        "memory": {
+          "geometries": 1373,
+          "textures": 72,
+          "programs": 123
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 3,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1608,
+          "jsEventListeners": 318
+        },
+        "heap": 38141712
+      },
+      {
+        "memory": {
+          "geometries": 1235,
+          "textures": 64,
+          "programs": 120
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1611,
+          "jsEventListeners": 318
+        },
+        "heap": 36880680
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1374,
+          "textures": 72,
+          "programs": 123
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 3,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1609,
+          "jsEventListeners": 318
+        },
+        "heap": 38269356
+      },
+      {
+        "memory": {
+          "geometries": 1236,
+          "textures": 64,
+          "programs": 120
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1612,
+          "jsEventListeners": 318
+        },
+        "heap": 38001980
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1374,
+          "textures": 72,
+          "programs": 123
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 3,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1609,
+          "jsEventListeners": 318
+        },
+        "heap": 37641768
+      },
+      {
+        "memory": {
+          "geometries": 1236,
+          "textures": 64,
+          "programs": 120
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1612,
+          "jsEventListeners": 318
+        },
+        "heap": 37120160
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1374,
+          "textures": 72,
+          "programs": 123
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 3,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1609,
+          "jsEventListeners": 318
+        },
+        "heap": 37267048
+      },
+      {
+        "memory": {
+          "geometries": 1236,
+          "textures": 64,
+          "programs": 120
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1612,
+          "jsEventListeners": 318
+        },
+        "heap": 38057092
+      }
+    ]
+  ]
+}

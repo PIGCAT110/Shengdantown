@@ -1,0 +1,75 @@
+{
+  "scenario": "neighbours",
+  "sha256": "f3bc10bc379d050b82bbda0679ed560657c47fbacb034da7b9857553afa730f1",
+  "delay": 0,
+  "at": "2026-12-17T09:03:29.088Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        800,
+        520
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 27.8
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 1.4
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 40618,
+    "offset": 3879,
+    "frames": 1116,
+    "gap": 83,
+    "sha256": "6f55c940ff2694da60dabdc1e9161b00c9db8ed2ecc71c58d59d9ccba71c76d0",
+    "file": "neighbours.webm",
+    "cheer": 22099,
+    "clips": [
+      0,
+      6280,
+      17569,
+      23844,
+      30864,
+      35288
+    ],
+    "lines": [
+      "小柚，你好！",
+      "一起玩雪吧！",
+      "榛果师傅，你好！",
+      "来，闻闻姜饼香！",
+      "老柏，你好！",
+      "轻点，雪兔在睡觉。"
+    ]
+  }
+}

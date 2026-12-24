@@ -1,0 +1,16 @@
+{
+  "4188": {
+    "url": "http://127.0.0.1:4188/",
+    "status": 200,
+    "bytes": 2135380,
+    "temporary": false,
+    "game": "d9dd68cd243cb40ce8105dadef3d4072776163843d67de30e36d56f5bab42b5e"
+  },
+  "4198": {
+    "url": "http://127.0.0.1:4198/",
+    "status": 200,
+    "bytes": 2136859,
+    "temporary": true,
+    "game": "d9dd68cd243cb40ce8105dadef3d4072776163843d67de30e36d56f5bab42b5e"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "scenario": "pups",
+  "sha256": "e85e3a395deeef1cb8d5244028775bdd0928fc069c1026c4efa59c666a8bfc57",
+  "delay": 0,
+  "at": "2026-12-16T21:50:23.992Z",
+  "clients": [
+    {
+      "width": 1440,
+      "height": 810,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1440,
+        810
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0
+}

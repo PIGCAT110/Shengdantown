@@ -1,0 +1,243 @@
+{
+  "sha256": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+  "builds": {
+    "cold": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+    "portrait": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+    "light": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+    "controls": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+    "load": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+    "recovery": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+    "journey": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+    "recording": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+    "audio": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb"
+  },
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "overflow": 0,
+      "images": 9,
+      "files": [
+        "after/light/10-first-1-0.jpg",
+        "after/light/10-first-1-1.jpg",
+        "after/invite.jpg",
+        "after/large.jpg",
+        "after/crate-320.jpg",
+        "after/plan-390.jpg",
+        "after/plan-667.jpg",
+        "after/east-1.jpg",
+        "README.md",
+        "after/journey.json",
+        "after/load.json",
+        "after/recovery.json",
+        "after/light.json",
+        "regression.txt",
+        "../../output/雪松镇项目手册.html"
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "images": 9,
+      "files": [
+        "after/light/10-first-1-0.jpg",
+        "after/light/10-first-1-1.jpg",
+        "after/invite.jpg",
+        "after/large.jpg",
+        "after/crate-320.jpg",
+        "after/plan-390.jpg",
+        "after/plan-667.jpg",
+        "after/east-1.jpg",
+        "README.md",
+        "after/journey.json",
+        "after/load.json",
+        "after/recovery.json",
+        "after/light.json",
+        "regression.txt",
+        "../../output/雪松镇项目手册.html"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "images": 9,
+      "files": [
+        "after/light/10-first-1-0.jpg",
+        "after/light/10-first-1-1.jpg",
+        "after/invite.jpg",
+        "after/large.jpg",
+        "after/crate-320.jpg",
+        "after/plan-390.jpg",
+        "after/plan-667.jpg",
+        "after/east-1.jpg",
+        "README.md",
+        "after/journey.json",
+        "after/load.json",
+        "after/recovery.json",
+        "after/light.json",
+        "regression.txt",
+        "../../output/雪松镇项目手册.html"
+      ]
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "images": 9,
+      "files": [
+        "after/light/10-first-1-0.jpg",
+        "after/light/10-first-1-1.jpg",
+        "after/invite.jpg",
+        "after/large.jpg",
+        "after/crate-320.jpg",
+        "after/plan-390.jpg",
+        "after/plan-667.jpg",
+        "after/east-1.jpg",
+        "README.md",
+        "after/journey.json",
+        "after/load.json",
+        "after/recovery.json",
+        "after/light.json",
+        "regression.txt",
+        "../../output/雪松镇项目手册.html"
+      ]
+    }
+  ],
+  "buttons": 138,
+  "light": [
+    "after/light/10-first-0-0.jpg",
+    "after/light/10-first-0-1.jpg",
+    "after/light/10-first-1-0.jpg",
+    "after/light/10-first-1-1.jpg",
+    "after/light/10-first-2-0.jpg",
+    "after/light/10-first-2-1.jpg",
+    "after/light/10-follow-0-0.jpg",
+    "after/light/10-follow-0-1.jpg",
+    "after/light/10-follow-1-0.jpg",
+    "after/light/10-follow-1-1.jpg",
+    "after/light/10-follow-2-0.jpg",
+    "after/light/10-follow-2-1.jpg",
+    "after/light/10-map-0-0.jpg",
+    "after/light/10-map-0-1.jpg",
+    "after/light/10-map-1-0.jpg",
+    "after/light/10-map-1-1.jpg",
+    "after/light/10-map-2-0.jpg",
+    "after/light/10-map-2-1.jpg",
+    "after/light/8-first-0-0.jpg",
+    "after/light/8-first-0-1.jpg",
+    "after/light/8-first-1-0.jpg",
+    "after/light/8-first-1-1.jpg",
+    "after/light/8-first-2-0.jpg",
+    "after/light/8-first-2-1.jpg",
+    "after/light/8-follow-0-0.jpg",
+    "after/light/8-follow-0-1.jpg",
+    "after/light/8-follow-1-0.jpg",
+    "after/light/8-follow-1-1.jpg",
+    "after/light/8-follow-2-0.jpg",
+    "after/light/8-follow-2-1.jpg",
+    "after/light/8-map-0-0.jpg",
+    "after/light/8-map-0-1.jpg",
+    "after/light/8-map-1-0.jpg",
+    "after/light/8-map-1-1.jpg",
+    "after/light/8-map-2-0.jpg",
+    "after/light/8-map-2-1.jpg",
+    "after/light/5-first-0-0.jpg",
+    "after/light/5-first-0-1.jpg",
+    "after/light/5-first-1-0.jpg",
+    "after/light/5-first-1-1.jpg",
+    "after/light/5-first-2-0.jpg",
+    "after/light/5-first-2-1.jpg",
+    "after/light/5-follow-0-0.jpg",
+    "after/light/5-follow-0-1.jpg",
+    "after/light/5-follow-1-0.jpg",
+    "after/light/5-follow-1-1.jpg",
+    "after/light/5-follow-2-0.jpg",
+    "after/light/5-follow-2-1.jpg",
+    "after/light/5-map-0-0.jpg",
+    "after/light/5-map-0-1.jpg",
+    "after/light/5-map-1-0.jpg",
+    "after/light/5-map-1-1.jpg",
+    "after/light/5-map-2-0.jpg",
+    "after/light/5-map-2-1.jpg"
+  ],
+  "clips": [
+    {
+      "key": "forest-0",
+      "sha256": "f92323d5fbf198dc033580bdd8dc9feb1b91b7d6cd1d239b1a814f5b8fe4ba35",
+      "jumps": 4,
+      "peak": 0.39850127696990967,
+      "audioSeconds": 89.52,
+      "duration": 89.459,
+      "size": [
+        1280,
+        720
+      ],
+      "samples": 90,
+      "uniform": []
+    },
+    {
+      "key": "forest-1",
+      "sha256": "e984a2e0deb0318db870f38cff3243af5d87396fbdd78c5493c2d18f29c5690d",
+      "jumps": 4,
+      "peak": 2.0345869483764863e-34,
+      "audioSeconds": 89.52,
+      "duration": 89.459,
+      "size": [
+        1264,
+        711
+      ],
+      "samples": 90,
+      "uniform": []
+    },
+    {
+      "key": "ice-tower",
+      "sha256": "e53e5b052640a307cc9f2762cf44d18bd48d57621426b6f68bc6dc49d6b223b2",
+      "jumps": 3,
+      "peak": 0.39921632409095764,
+      "audioSeconds": 20.46,
+      "duration": 20.406,
+      "size": [
+        1280,
+        720
+      ],
+      "samples": 20,
+      "uniform": []
+    },
+    {
+      "key": "controls-0",
+      "sha256": "b66b3336f452a4b9705c018c1b97236f5964ffce3be3d0fb74d8c88088ecc176",
+      "jumps": 3,
+      "duration": 61.84,
+      "size": [
+        1440,
+        900
+      ],
+      "samples": 62,
+      "uniform": []
+    },
+    {
+      "key": "controls-1",
+      "sha256": "aee230256c5283a26d45406695a552e098030065935a09e89d2e5c9339c0f20e",
+      "jumps": 4,
+      "duration": 51.28,
+      "size": [
+        844,
+        390
+      ],
+      "samples": 51,
+      "uniform": []
+    },
+    {
+      "key": "bells",
+      "sha256": "aa1dfa0c3b869761b63a5ff0f7bf0fe25e9746b09481a1d08102c1c6be91f0af",
+      "jumps": 0,
+      "peak": 0.2347133904695511,
+      "audioSeconds": 5.34
+    }
+  ],
+  "external": 0,
+  "errors": [],
+  "edge": "159.0.4402.55"
+}

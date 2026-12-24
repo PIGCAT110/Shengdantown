@@ -1,0 +1,73 @@
+{
+  "scenario": "snowday",
+  "sha256": "40ec93641ce1bdd8ff15a2e12f260c259e614379a5cf39973927fc5b18977daf",
+  "delay": 0,
+  "at": "2026-12-17T06:38:12.224Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        800,
+        520
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 13.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 15
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 41548,
+    "offset": 3870,
+    "frames": 1131,
+    "gap": 72,
+    "sha256": "7abe66209dd1af6145689e4721591123f119e6dd6deed5f5ba9391fb40c81233",
+    "file": "snowday.webm",
+    "cheer": 12271,
+    "clips": [
+      7,
+      13347,
+      18496,
+      27261
+    ],
+    "lines": [
+      "榛果师傅，你好！",
+      "来，闻闻姜饼香！",
+      "今天烤了什么？",
+      "满满一盘小星星！",
+      "我想尝一颗。",
+      "小心，糖霜还烫呢。"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "scenario": "portraits",
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "delay": 0,
+  "at": "2026-12-16T23:25:30.331Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "visits": [
+    {
+      "id": "robin-station",
+      "name": "站台的红胸鸟",
+      "light": 1,
+      "place": 19,
+      "pos": [
+        22.65,
+        0.058,
+        122.861
+      ],
+      "a": {
+        "id": "robin-station",
+        "x": 22.549,
+        "z": 121.658,
+        "yaw": 5.949022766238033,
+        "walk": 0,
+        "look": 0.417919117124051,
+        "reply": 0,
+        "distance": 1.2072323719980371,
+        "visit": false,
+        "rest": false,
+        "pixel": {
+          "x": 800.0000639618561,
+          "y": 390.8151897375253,
+          "inFront": true
+        }
+      },
+      "file": "portraits/robin-station.jpg"
+    },
+    {
+      "id": "robin-bakery",
+      "name": "面包房的红胸鸟",
+      "light": 1,
+      "place": 8,
+      "pos": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "a": {
+        "id": "robin-bakery",
+        "x": -5.194,
+        "z": 104.697,
+        "yaw": 1.6503725774513907,
+        "walk": 0,
+        "look": 0.8131235535375863,
+        "reply": 0,
+        "distance": 1.2038957596071187,
+        "visit": false,
+        "rest": false,
+        "pixel": {
+          "x": 799.9999106964316,
+          "y": 392.1941374038408,
+          "inFront": true
+        }
+      },
+      "file": "portraits/robin-bakery.jpg"
+    },
+    {
+      "id": "skate",
+      "name": "冰舞者露露",
+      "light": 1,
+      "place": 11,
+      "pos": [
+        60,
+        0.058,
+        -37
+      ],
+      "a": {
+        "id": "skate",
+        "x": 58.25018052690721,
+        "z": -40.727658071272025,
+        "yaw": 704578343.9612235,
+        "walk": 1,
+        "look": -0.26356508520121136,
+        "reply": 0,
+        "distance": 4.117924584634134,
+        "visit": false,
+        "rest": false,
+        "pixel": {
+          "x": 873.3543593233137,
+          "y": 395.72883818415556,
+          "inFront": true
+        }
+      },
+      "file": "portraits/skate.jpg"
+    },
+    {
+      "id": "robin-lake",
+      "name": "湖畔的红胸鸟",
+      "light": 2,
+      "place": 11,
+      "pos": [
+        57.025072838683755,
+        0.058,
+        -31.36282359506098
+      ],
+      "a": {
+        "id": "robin-lake",
+        "x": 55.32,
+        "z": -28.803,
+        "yaw": 8.020667384956877,
+        "walk": 0,
+        "look": 0.6182567990930868,
+        "reply": 0,
+        "distance": 3.075706459181044,
+        "visit": false,
+        "rest": false,
+        "pixel": {
+          "x": 799.9998908534353,
+          "y": 396.351886287843,
+          "inFront": true
+        }
+      },
+      "file": "portraits/robin-lake.jpg"
+    }
+  ]
+}

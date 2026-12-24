@@ -1,0 +1,190 @@
+{
+  "scenario": "night",
+  "sha256": "df3374dca95f34f02670c71d59cc2488be4b952c0400d8de7068384b7e1dcb30",
+  "delay": 0,
+  "at": "2026-12-16T22:26:37.943Z",
+  "clients": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 12.4
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "near": {
+    "outdoor": true,
+    "flakes": [
+      3290,
+      830,
+      65,
+      68
+    ],
+    "crystal": {
+      "age": 0.32372511552803446,
+      "point": [
+        -0.753115765883434,
+        1.8461848414037567,
+        22.175065737586497
+      ],
+      "radius": 0.10311479243774921,
+      "alpha": 1,
+      "ndc": [
+        -0.7748091107120318,
+        0.48978310123686447,
+        0.9012576062045529
+      ],
+      "inFrame": true
+    },
+    "wind": 9.114199999999977,
+    "meteor": -1,
+    "bearing": [
+      -0.5241123019347502,
+      0.5845893020722012,
+      -0.6193235365004256
+    ]
+  },
+  "sky": {
+    "light": 2,
+    "place": 5,
+    "mode": "first",
+    "weather": {
+      "outdoor": true,
+      "flakes": [
+        3290,
+        830,
+        65,
+        68
+      ],
+      "crystal": null,
+      "wind": 11.968299999999985,
+      "meteor": 0.13920054173853355,
+      "bearing": [
+        -0.4445581907907476,
+        0.6031427275394452,
+        -0.6622589110137633
+      ]
+    },
+    "residents": {
+      "total": 16,
+      "people": 9,
+      "dogs": 2,
+      "wildlife": 5,
+      "seen": 4,
+      "tracks": 82,
+      "interactions": 0,
+      "visible": [
+        {
+          "id": "child",
+          "x": -4.29,
+          "z": 15.61,
+          "yaw": 3.2905083938901414,
+          "walk": 0,
+          "look": -2.5874516338277393e-25,
+          "reply": 0,
+          "distance": 8.544951726019287,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 413.613654142723,
+            "y": 830.231927036163,
+            "inFront": true
+          }
+        },
+        {
+          "id": "spaniel",
+          "x": 0.8165087811266392,
+          "z": 17.79679721863662,
+          "yaw": 2.0419344324055673,
+          "walk": 1,
+          "look": -0.15091691501263332,
+          "reply": 0,
+          "distance": 5.266878181014302,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 1111.6074243539583,
+            "y": 939.485855925794,
+            "inFront": true
+          }
+        },
+        {
+          "id": "gift",
+          "x": 4.364583145219628,
+          "z": 17.53080041743636,
+          "yaw": 0.18825504659408532,
+          "walk": 1,
+          "look": 0,
+          "reply": 0,
+          "distance": 6.99726590215418,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 1711.929942651848,
+            "y": 834.7155824210693,
+            "inFront": true
+          }
+        },
+        {
+          "id": "robin-plaza",
+          "x": 7.272,
+          "z": 16.714,
+          "yaw": 4.953185307179586,
+          "walk": 0,
+          "look": 0,
+          "reply": 0,
+          "distance": 9.612272364014663,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 2073.5129837119184,
+            "y": 923.7603792740186,
+            "inFront": true
+          }
+        }
+      ]
+    },
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 0,
+      "tolls": 0,
+      "horns": 0,
+      "plucks": 0,
+      "visitorSounds": 0,
+      "live": 0,
+      "context": "idle"
+    },
+    "camera": [
+      0,
+      1.3780000000000001,
+      23
+    ],
+    "tilt": -0.23,
+    "yaw": 0,
+    "frames": 1678,
+    "low": false,
+    "reduce": false
+  },
+  "tree": {
+    "star": 1,
+    "tiers": 6
+  },
+  "tracks": 91
+}

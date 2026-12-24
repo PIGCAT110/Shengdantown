@@ -1,0 +1,53 @@
+{
+  "edge": "159.0.4402.55",
+  "offline": true,
+  "map": {
+    "entryM": 96.61704796560116,
+    "walkM": 678.3589920818939,
+    "railM": 829.3804605477054,
+    "at2_5mps": {
+      "entrySeconds": 38.646819186240464,
+      "walkSeconds": 271.34359683275756
+    },
+    "buildingCount": 22,
+    "roadCount": 5,
+    "centerlineIntersections": 0
+  },
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#progress/T13",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10 / T07 → R08 → Q12 / T08 → R09 → Q13 / T09 → R10 → Q14 / T10 → R11 → Q15 / T11 → R12 → Q17 / T12 → R06 → Q08 / T13 → R14 → Q21"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#progress/T13",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10 / T07 → R08 → Q12 / T08 → R09 → Q13 / T09 → R10 → Q14 / T10 → R11 → Q15 / T11 → R12 → Q17 / T12 → R06 → Q08 / T13 → R14 → Q21"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#progress/T13",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10 / T07 → R08 → Q12 / T08 → R09 → Q13 / T09 → R10 → Q14 / T10 → R11 → Q15 / T11 → R12 → Q17 / T12 → R06 → Q08 / T13 → R14 → Q21"
+    }
+  ],
+  "errors": [],
+  "network": []
+}

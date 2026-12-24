@@ -1,0 +1,38 @@
+{
+  "scenario": "sleigh",
+  "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+  "delay": 0,
+  "at": "2026-12-17T00:01:48.355Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 14326,
+    "offset": 3582,
+    "frames": 431,
+    "gap": 62,
+    "sha256": "8d5ae2991d500ba195ab9b670aa144b188882074ed04091e79b46c6963049c04",
+    "file": "sleigh.webm",
+    "star": 7569,
+    "ice": 2332,
+    "paw": null,
+    "tap": 3266,
+    "nod": 3437
+  }
+}

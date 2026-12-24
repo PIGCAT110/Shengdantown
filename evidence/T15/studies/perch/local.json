@@ -1,0 +1,62 @@
+{
+  "version": 15,
+  "firstFrameMs": 12996,
+  "quality": "精简",
+  "size": [
+    390,
+    844
+  ],
+  "sampling": {
+    "width": 390,
+    "height": 844,
+    "scale": 1,
+    "msaa": 0,
+    "indirect": [
+      195,
+      422
+    ]
+  },
+  "shadowSize": 1536,
+  "low": true,
+  "touch": true,
+  "dpr": 2,
+  "changes": [
+    {
+      "ms": 6242,
+      "width": 844,
+      "height": 390,
+      "quality": "精简"
+    },
+    {
+      "ms": 28951,
+      "width": 390,
+      "height": 844,
+      "quality": "精简"
+    }
+  ],
+  "hidden": 0,
+  "scenes": 4,
+  "memory": {
+    "geometries": 866,
+    "textures": 55,
+    "programs": 122,
+    "voices": 0
+  },
+  "peak": {
+    "calls": 984,
+    "triangles": 9811580,
+    "geometries": 866,
+    "textures": 55,
+    "programs": 122
+  },
+  "samples": {
+    "街区 · 精简": {
+      "frames": 1879,
+      "seconds": 16.89,
+      "p50": 8,
+      "p95": 14.2,
+      "max": 265.3,
+      "over100": 2
+    }
+  }
+}

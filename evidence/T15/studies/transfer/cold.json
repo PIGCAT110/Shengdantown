@@ -1,0 +1,107 @@
+{
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "rounds": [
+    {
+      "now": 9353.700000017881,
+      "go": 422,
+      "firstReady": 9256,
+      "fromEntryMs": 8931.700000017881,
+      "keyToMotionMs": 56.10000002384186,
+      "low": false,
+      "sampling": {
+        "width": 2700,
+        "height": 1688,
+        "scale": 1.875,
+        "msaa": 4,
+        "indirect": [
+          1350,
+          844
+        ]
+      },
+      "memory": {
+        "geometries": 1097,
+        "textures": 77,
+        "programs": 116
+      },
+      "render": {
+        "frame": 84,
+        "calls": 317,
+        "triangles": 5389211,
+        "points": 0,
+        "lines": 0
+      },
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "pageBytes": 659140,
+      "coverBytes": 301768
+    },
+    {
+      "now": 9389.299999982119,
+      "go": 427,
+      "firstReady": 9285,
+      "fromEntryMs": 8962.299999982119,
+      "keyToMotionMs": 72.19999998807907,
+      "low": false,
+      "sampling": {
+        "width": 2700,
+        "height": 1688,
+        "scale": 1.875,
+        "msaa": 4,
+        "indirect": [
+          1350,
+          844
+        ]
+      },
+      "memory": {
+        "geometries": 1097,
+        "textures": 77,
+        "programs": 116
+      },
+      "render": {
+        "frame": 84,
+        "calls": 707,
+        "triangles": 10190767,
+        "points": 0,
+        "lines": 0
+      },
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "pageBytes": 659140,
+      "coverBytes": 301768
+    },
+    {
+      "now": 9018.40000000596,
+      "go": 438.5,
+      "firstReady": 8900.300000011921,
+      "fromEntryMs": 8579.90000000596,
+      "keyToMotionMs": 66.40000000596046,
+      "low": false,
+      "sampling": {
+        "width": 2700,
+        "height": 1688,
+        "scale": 1.875,
+        "msaa": 4,
+        "indirect": [
+          1350,
+          844
+        ]
+      },
+      "memory": {
+        "geometries": 1097,
+        "textures": 77,
+        "programs": 116
+      },
+      "render": {
+        "frame": 90,
+        "calls": 318,
+        "triangles": 5467071,
+        "points": 0,
+        "lines": 0
+      },
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "pageBytes": 659140,
+      "coverBytes": 301768
+    }
+  ],
+  "browser": "159.0.4402.55",
+  "medianMs": 9353.700000017881,
+  "maxMs": 9389.299999982119
+}

@@ -1,0 +1,924 @@
+{
+  "scenario": "controls",
+  "sha256": "4a1a11a943fda349faf02a530ed3b14ad5fdd5502f5ad4bc93012a2df73866eb",
+  "delay": 0,
+  "at": "2026-12-16T19:31:25.334Z",
+  "clients": [
+    {
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1440,
+        900
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "dpr": 2,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        844,
+        390
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 1,
+      "type": "act",
+      "ms": 6.4
+    },
+    {
+      "seat": 1,
+      "type": "act",
+      "ms": 5.4
+    },
+    {
+      "seat": 1,
+      "type": "act",
+      "ms": 4.7
+    },
+    {
+      "seat": 0,
+      "type": "act",
+      "ms": 23.6
+    },
+    {
+      "seat": 0,
+      "type": "act",
+      "ms": 0.2
+    },
+    {
+      "seat": 0,
+      "type": "act",
+      "ms": 3.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 9.3
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 11.4
+    },
+    {
+      "seat": 0,
+      "type": "yard",
+      "ms": 8.4
+    },
+    {
+      "seat": 0,
+      "type": "yard",
+      "ms": 0.8
+    },
+    {
+      "seat": 0,
+      "type": "yard",
+      "ms": 9.3
+    },
+    {
+      "seat": 1,
+      "type": "yard",
+      "ms": 4.2
+    },
+    {
+      "seat": 1,
+      "type": "yard",
+      "ms": 0.6
+    },
+    {
+      "seat": 1,
+      "type": "yard",
+      "ms": 0.5
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "windows": [
+    {
+      "group": "邀请1440#copyInvite",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "rects": [
+        {
+          "id": "#copyInvite",
+          "w": 375,
+          "h": 48,
+          "x": 533,
+          "y": 434,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "邀请1440#another",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "rects": [
+        {
+          "id": "#another",
+          "w": 375,
+          "h": 44,
+          "x": 533,
+          "y": 482,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "邀请390#copyInvite",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "rects": [
+        {
+          "id": "#copyInvite",
+          "w": 313,
+          "h": 48,
+          "x": 39,
+          "y": 402,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "邀请390#another",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "rects": [
+        {
+          "id": "#another",
+          "w": 313,
+          "h": 44,
+          "x": 39,
+          "y": 450,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "邀请844#copyInvite",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "rects": [
+        {
+          "id": "#copyInvite",
+          "w": 522,
+          "h": 48,
+          "x": 161,
+          "y": 171,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "邀请844#another",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "rects": [
+        {
+          "id": "#another",
+          "w": 522,
+          "h": 44,
+          "x": 161,
+          "y": 173,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "横屏会合",
+      "size": {
+        "width": 844,
+        "height": 390
+      },
+      "rects": [
+        {
+          "id": "#view",
+          "w": 44,
+          "h": 44,
+          "x": 738,
+          "y": 329,
+          "ok": true
+        },
+        {
+          "id": "#map",
+          "w": 44,
+          "h": 44,
+          "x": 782,
+          "y": 329,
+          "ok": true
+        },
+        {
+          "id": "#ticket",
+          "w": 164,
+          "h": 65,
+          "x": 13,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#gear",
+          "w": 44,
+          "h": 44,
+          "x": 787,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#sound",
+          "w": 44,
+          "h": 44,
+          "x": 738,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#partner",
+          "w": 56,
+          "h": 44,
+          "x": 259,
+          "y": 93,
+          "ok": true
+        },
+        {
+          "id": "#stick",
+          "w": 85,
+          "h": 85,
+          "x": 13,
+          "y": 291,
+          "ok": true
+        },
+        {
+          "id": "#rack",
+          "w": 44,
+          "h": 44,
+          "x": 295,
+          "y": 319,
+          "ok": true
+        },
+        {
+          "id": "[data-bell=\"3\"]",
+          "w": 46,
+          "h": 44,
+          "x": 503,
+          "y": 319,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "竖屏合奏",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "rects": [
+        {
+          "id": "#view",
+          "w": 44,
+          "h": 44,
+          "x": 284,
+          "y": 703,
+          "ok": true
+        },
+        {
+          "id": "#map",
+          "w": 44,
+          "h": 44,
+          "x": 328,
+          "y": 703,
+          "ok": true
+        },
+        {
+          "id": "#ticket",
+          "w": 211,
+          "h": 65,
+          "x": 13,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#gear",
+          "w": 46,
+          "h": 46,
+          "x": 331,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#sound",
+          "w": 46,
+          "h": 46,
+          "x": 279,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#stick",
+          "w": 94,
+          "h": 94,
+          "x": 13,
+          "y": 656,
+          "ok": true
+        },
+        {
+          "id": "#rack",
+          "w": 44,
+          "h": 44,
+          "x": 68,
+          "y": 773,
+          "ok": true
+        },
+        {
+          "id": "[data-bell=\"0\"]",
+          "w": 46,
+          "h": 44,
+          "x": 120,
+          "y": 773,
+          "ok": true
+        },
+        {
+          "id": "[data-bell=\"3\"]",
+          "w": 46,
+          "h": 44,
+          "x": 276,
+          "y": 773,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "漫游1440",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "rects": [
+        {
+          "id": "#openBuild",
+          "w": 100,
+          "h": 46,
+          "x": 672,
+          "y": 822,
+          "ok": true
+        },
+        {
+          "id": "#prep",
+          "w": 93,
+          "h": 46,
+          "x": 575,
+          "y": 822,
+          "ok": true
+        },
+        {
+          "id": "#scrap",
+          "w": 89,
+          "h": 46,
+          "x": 776,
+          "y": 822,
+          "ok": true
+        },
+        {
+          "id": "#view",
+          "w": 108,
+          "h": 44,
+          "x": 1257,
+          "y": 827,
+          "ok": true
+        },
+        {
+          "id": "#map",
+          "w": 44,
+          "h": 44,
+          "x": 1365,
+          "y": 827,
+          "ok": true
+        },
+        {
+          "id": "#ticket",
+          "w": 243,
+          "h": 76,
+          "x": 24,
+          "y": 22,
+          "ok": true
+        },
+        {
+          "id": "#gear",
+          "w": 50,
+          "h": 50,
+          "x": 1366,
+          "y": 22,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "木箱1440",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "rects": [
+        {
+          "id": "#finishBuild",
+          "w": 96,
+          "h": 46,
+          "x": 1315,
+          "y": 27,
+          "ok": true
+        },
+        {
+          "id": "#prevPlot",
+          "w": 44,
+          "h": 44,
+          "x": 29,
+          "y": 32,
+          "ok": true
+        },
+        {
+          "id": "#nextPlot",
+          "w": 44,
+          "h": 44,
+          "x": 171,
+          "y": 32,
+          "ok": true
+        },
+        {
+          "id": "#zoomIn",
+          "w": 44,
+          "h": 46,
+          "x": 1227,
+          "y": 27,
+          "ok": true
+        },
+        {
+          "id": "#stock",
+          "w": 99,
+          "h": 46,
+          "x": 518,
+          "y": 821,
+          "ok": true
+        },
+        {
+          "id": "#bag",
+          "w": 114,
+          "h": 46,
+          "x": 621,
+          "y": 821,
+          "ok": true
+        },
+        {
+          "id": "#plant",
+          "w": 90,
+          "h": 46,
+          "x": 738,
+          "y": 821,
+          "ok": true
+        },
+        {
+          "id": "[data-kind=\"shop\"]",
+          "w": 84,
+          "h": 78,
+          "x": 330,
+          "y": 714,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "试摆1440",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "rects": [
+        {
+          "id": "#drop",
+          "w": 90,
+          "h": 46,
+          "x": 572,
+          "y": 821,
+          "ok": true
+        },
+        {
+          "id": "#rotate",
+          "w": 90,
+          "h": 46,
+          "x": 666,
+          "y": 821,
+          "ok": true
+        },
+        {
+          "id": "#commit",
+          "w": 108,
+          "h": 46,
+          "x": 760,
+          "y": 821,
+          "ok": true
+        },
+        {
+          "id": "#finishBuild",
+          "w": 96,
+          "h": 46,
+          "x": 1315,
+          "y": 27,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "漫游390",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "rects": [
+        {
+          "id": "#openBuild",
+          "w": 44,
+          "h": 44,
+          "x": 185,
+          "y": 780,
+          "ok": true
+        },
+        {
+          "id": "#prep",
+          "w": 67,
+          "h": 44,
+          "x": 117,
+          "y": 780,
+          "ok": true
+        },
+        {
+          "id": "#scrap",
+          "w": 44,
+          "h": 44,
+          "x": 229,
+          "y": 780,
+          "ok": true
+        },
+        {
+          "id": "#view",
+          "w": 44,
+          "h": 44,
+          "x": 284,
+          "y": 703,
+          "ok": true
+        },
+        {
+          "id": "#map",
+          "w": 44,
+          "h": 44,
+          "x": 328,
+          "y": 703,
+          "ok": true
+        },
+        {
+          "id": "#ticket",
+          "w": 211,
+          "h": 65,
+          "x": 13,
+          "y": 12,
+          "ok": true
+        },
+        {
+          "id": "#gear",
+          "w": 46,
+          "h": 46,
+          "x": 331,
+          "y": 12,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "木箱390",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "rects": [
+        {
+          "id": "#finishBuild",
+          "w": 46,
+          "h": 44,
+          "x": 334,
+          "y": 15,
+          "ok": true
+        },
+        {
+          "id": "#prevPlot",
+          "w": 44,
+          "h": 44,
+          "x": 10,
+          "y": 15,
+          "ok": true
+        },
+        {
+          "id": "#nextPlot",
+          "w": 44,
+          "h": 44,
+          "x": 120,
+          "y": 15,
+          "ok": true
+        },
+        {
+          "id": "#zoomIn",
+          "w": 44,
+          "h": 44,
+          "x": 246,
+          "y": 15,
+          "ok": true
+        },
+        {
+          "id": "#stock",
+          "w": 66,
+          "h": 44,
+          "x": 57,
+          "y": 782,
+          "ok": true
+        },
+        {
+          "id": "#bag",
+          "w": 78,
+          "h": 44,
+          "x": 123,
+          "y": 782,
+          "ok": true
+        },
+        {
+          "id": "#plant",
+          "w": 66,
+          "h": 44,
+          "x": 201,
+          "y": 782,
+          "ok": true
+        },
+        {
+          "id": "[data-kind=\"shop\"]",
+          "w": 74,
+          "h": 62,
+          "x": 43,
+          "y": 570,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "group": "试摆390",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "rects": [
+        {
+          "id": "#drop",
+          "w": 44,
+          "h": 44,
+          "x": 112,
+          "y": 782,
+          "ok": true
+        },
+        {
+          "id": "#rotate",
+          "w": 44,
+          "h": 44,
+          "x": 156,
+          "y": 782,
+          "ok": true
+        },
+        {
+          "id": "#commit",
+          "w": 79,
+          "h": 44,
+          "x": 200,
+          "y": 782,
+          "ok": true
+        },
+        {
+          "id": "#finishBuild",
+          "w": 46,
+          "h": 44,
+          "x": 334,
+          "y": 15,
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "actions": [
+    [
+      {
+        "playing": true,
+        "kind": "cocoa",
+        "from": 0,
+        "seconds": 2.439500000011922,
+        "gaps": [
+          0,
+          0
+        ]
+      },
+      {
+        "playing": true,
+        "kind": "cocoa",
+        "from": 0,
+        "seconds": 2.446399999982119,
+        "gaps": [
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "playing": true,
+        "kind": "hug",
+        "from": 0,
+        "seconds": 2.4344000000119195,
+        "gaps": [
+          3.3306690738754696e-16,
+          2.220446049250313e-16
+        ]
+      },
+      {
+        "playing": true,
+        "kind": "hug",
+        "from": 0,
+        "seconds": 2.43339999998808,
+        "gaps": [
+          5.551115123125783e-16,
+          0
+        ]
+      }
+    ]
+  ],
+  "cues": {
+    "390": 34.89340000000596,
+    "1440": 43.16909999999404,
+    "cup": [
+      22.708699999988077,
+      11.092800000011922
+    ],
+    "hug": [
+      28.4415,
+      16.82240000000596
+    ]
+  },
+  "cancels": [
+    {
+      "width": 1440,
+      "detail": {
+        "busy": false,
+        "preview": true,
+        "width": 1440,
+        "height": 900,
+        "rect": {
+          "x": 571.9921875,
+          "y": 821,
+          "width": 90,
+          "height": 46,
+          "top": 821,
+          "right": 661.9921875,
+          "bottom": 867,
+          "left": 571.9921875
+        },
+        "scale": 1
+      },
+      "preview": false,
+      "events": [
+        {
+          "event": "pointerdown",
+          "id": "drop",
+          "x": 616.989990234375,
+          "y": 844
+        },
+        {
+          "event": "pointerup",
+          "id": "drop",
+          "x": 616.989990234375,
+          "y": 844
+        },
+        {
+          "event": "click",
+          "id": "drop",
+          "x": 616,
+          "y": 844
+        }
+      ],
+      "ack": true,
+      "ms": 88
+    },
+    {
+      "width": 390,
+      "detail": {
+        "busy": false,
+        "preview": true,
+        "width": 844,
+        "height": 390,
+        "rect": {
+          "x": 311,
+          "y": 334,
+          "width": 69,
+          "height": 44,
+          "top": 334,
+          "right": 380,
+          "bottom": 378,
+          "left": 311
+        },
+        "scale": 1
+      },
+      "preview": true,
+      "events": [
+        {
+          "event": "pointerdown",
+          "id": "drop",
+          "x": 345.5,
+          "y": 356
+        },
+        {
+          "event": "pointerup",
+          "id": "drop",
+          "x": 345.5,
+          "y": 356
+        }
+      ],
+      "ack": false,
+      "ms": 2051
+    }
+  ],
+  "gesture": {
+    "start": {
+      "position": [
+        22.72,
+        0.058,
+        125.59
+      ],
+      "mode": "follow",
+      "yaw": -0.696,
+      "arm": 3.1411008067626423,
+      "changing": false,
+      "low": true
+    },
+    "moved": {
+      "position": [
+        22.21730414586195,
+        0.058,
+        125.34156447236262
+      ],
+      "mode": "follow",
+      "yaw": -1.1199999999999999,
+      "arm": 3.5651953958484364,
+      "changing": false,
+      "low": true
+    },
+    "rest": {
+      "position": [
+        22.187399913555474,
+        0.058,
+        125.32708969990966
+      ],
+      "mode": "follow",
+      "yaw": -1.1199999999999999,
+      "arm": 3.5737621048423143,
+      "changing": false,
+      "low": true
+    },
+    "settled": {
+      "position": [
+        22.187399913555474,
+        0.058,
+        125.32708969990966
+      ],
+      "mode": "follow",
+      "yaw": -1.1199999999999999,
+      "arm": 3.5739867628130386,
+      "changing": false,
+      "low": true
+    }
+  }
+}

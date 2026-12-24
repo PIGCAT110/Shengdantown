@@ -1,0 +1,101 @@
+{
+  "at": "2026-12-16T23:34:25.679Z",
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "browser": "159.0.4402.55",
+  "views": [
+    {
+      "width": 1344,
+      "height": 756,
+      "still": false,
+      "captions": [
+        {
+          "at": 1797464067587.5,
+          "visible": true,
+          "text": "正在准备雪景和小镇居民",
+          "x": 607.1257934570312,
+          "y": 248.92266845703125,
+          "width": 129.7327880859375,
+          "height": 129.7327880859375,
+          "animation": "arrival"
+        },
+        {
+          "at": 1797464070837.5,
+          "visible": true,
+          "text": "正在准备灯光与材质",
+          "x": 607.1257934570312,
+          "y": 248.92266845703125,
+          "width": 129.7327880859375,
+          "height": 129.7327880859375,
+          "animation": "arrival"
+        },
+        {
+          "at": 1797464075201.5,
+          "visible": false,
+          "text": "正在准备灯光与材质",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "animation": "arrival"
+        }
+      ],
+      "reduce": false,
+      "samples": [
+        {
+          "file": "loading-1344-1.jpg",
+          "at": 1797464067735.599
+        },
+        {
+          "file": "loading-1344-2.jpg",
+          "at": 1797464071173.1602
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "still": true,
+      "captions": [
+        {
+          "at": 1797464076153.1,
+          "visible": true,
+          "text": "正在准备雪景和小镇居民",
+          "x": 156.984375,
+          "y": 333.453125,
+          "width": 76,
+          "height": 76,
+          "animation": "none"
+        },
+        {
+          "at": 1797464079295.1,
+          "visible": true,
+          "text": "正在准备灯光与材质",
+          "x": 157,
+          "y": 333.453125,
+          "width": 76,
+          "height": 76,
+          "animation": "none"
+        },
+        {
+          "at": 1797464080514.4001,
+          "visible": false,
+          "text": "正在准备灯光与材质",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "animation": "none"
+        }
+      ],
+      "reduce": true,
+      "samples": [
+        {
+          "file": "loading-390-2.jpg",
+          "at": 1797464080340.014
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0
+}

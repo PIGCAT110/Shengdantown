@@ -1,0 +1,23 @@
+{
+  "sha256": "f3bc10bc379d050b82bbda0679ed560657c47fbacb034da7b9857553afa730f1",
+  "errors": [],
+  "tabs": [
+    {
+      "seat": 0,
+      "at": 21,
+      "people": 10,
+      "tally": 19,
+      "dogs": 3,
+      "stage": "roll"
+    },
+    {
+      "seat": 1,
+      "at": 21,
+      "people": 10,
+      "tally": 19,
+      "dogs": 3,
+      "stage": "roll"
+    }
+  ],
+  "buttons": true
+}

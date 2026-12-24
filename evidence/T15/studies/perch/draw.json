@@ -1,0 +1,897 @@
+{
+  "scenario": "draw",
+  "sha256": "83de8577ea255bf00c10de1d59e51a7e30d8bcf298ee19aa5701781f87284d18",
+  "delay": 0,
+  "at": "2026-12-16T23:01:40.777Z",
+  "clients": [
+    {
+      "width": 1440,
+      "height": 810,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1440,
+        810
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "cost": [
+    {
+      "quality": "fine",
+      "place": 10,
+      "interval": {
+        "min": 6.699999999998909,
+        "mean": 7.19,
+        "p50": 6.9,
+        "p95": 7.1,
+        "max": 13.9
+      },
+      "draws": {
+        "min": 330,
+        "mean": 430.47,
+        "p50": 330,
+        "p95": 721,
+        "max": 721
+      },
+      "triangles": {
+        "min": 5582903,
+        "mean": 6818511.78,
+        "p50": 5586455,
+        "p95": 10385295,
+        "max": 10386479
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1097,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 2880,
+        "height": 1620,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1440,
+          810
+        ]
+      },
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "fine",
+      "place": 5,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 6.94,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 7.1
+      },
+      "draws": {
+        "min": 300,
+        "mean": 340.25,
+        "p50": 300,
+        "p95": 461,
+        "max": 461
+      },
+      "triangles": {
+        "min": 5174983,
+        "mean": 6064333.47,
+        "p50": 5183469,
+        "p95": 8715385,
+        "max": 8719131
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1160,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 2880,
+        "height": 1620,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1440,
+          810
+        ]
+      },
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "fine",
+      "place": 0,
+      "interval": {
+        "min": 6.700000000000728,
+        "mean": 8.83,
+        "p50": 7,
+        "p95": 13.9,
+        "max": 14.1
+      },
+      "draws": {
+        "min": 448,
+        "mean": 570.52,
+        "p50": 448,
+        "p95": 850,
+        "max": 850
+      },
+      "triangles": {
+        "min": 5189565,
+        "mean": 6704890.24,
+        "p50": 5195775,
+        "p95": 10148563,
+        "max": 10151029
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1206,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 2880,
+        "height": 1620,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1440,
+          810
+        ]
+      },
+      "position": [
+        0,
+        0.058,
+        116
+      ],
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "fine",
+      "place": 15,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 8.05,
+        "p50": 7,
+        "p95": 13.9,
+        "max": 14
+      },
+      "draws": {
+        "min": 569,
+        "mean": 638.28,
+        "p50": 575,
+        "p95": 807,
+        "max": 807
+      },
+      "triangles": {
+        "min": 5608550,
+        "mean": 7003994.67,
+        "p50": 5627174,
+        "p95": 10599222,
+        "max": 10599222
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1242,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 2880,
+        "height": 1620,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1440,
+          810
+        ]
+      },
+      "position": [
+        -66.105,
+        0.058,
+        82.28833333333333
+      ],
+      "camera": [
+        -66.105,
+        1.3780000000000001,
+        82.28833333333333
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "fine",
+      "place": 18,
+      "interval": {
+        "min": 6.700000000000728,
+        "mean": 7.09,
+        "p50": 6.9,
+        "p95": 7.1,
+        "max": 13.9
+      },
+      "draws": {
+        "min": 488,
+        "mean": 524.23,
+        "p50": 488,
+        "p95": 629,
+        "max": 629
+      },
+      "triangles": {
+        "min": 6049132,
+        "mean": 6956238.39,
+        "p50": 6052684,
+        "p95": 9574212,
+        "max": 9575396
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1291,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 2880,
+        "height": 1620,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1440,
+          810
+        ]
+      },
+      "position": [
+        -46,
+        5.91535418865222,
+        -48.3
+      ],
+      "camera": [
+        -46,
+        7.08635418865222,
+        -48.3
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "standard",
+      "place": 10,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 7.09,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 13.8
+      },
+      "draws": {
+        "min": 326,
+        "mean": 429.05,
+        "p50": 332,
+        "p95": 718,
+        "max": 719
+      },
+      "triangles": {
+        "min": 5628085,
+        "mean": 6866828.03,
+        "p50": 5645529,
+        "p95": 10401601,
+        "max": 10474725
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1291,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 1440,
+        "height": 810,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          720,
+          405
+        ]
+      },
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "standard",
+      "place": 5,
+      "interval": {
+        "min": 6.700000000000728,
+        "mean": 6.95,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 7.2
+      },
+      "draws": {
+        "min": 300,
+        "mean": 340.25,
+        "p50": 300,
+        "p95": 461,
+        "max": 461
+      },
+      "triangles": {
+        "min": 5233967,
+        "mean": 6121682.79,
+        "p50": 5239887,
+        "p95": 8773083,
+        "max": 8775453
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1291,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 1440,
+        "height": 810,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          720,
+          405
+        ]
+      },
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "standard",
+      "place": 0,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 7.38,
+        "p50": 6.9,
+        "p95": 13.8,
+        "max": 14
+      },
+      "draws": {
+        "min": 448,
+        "mean": 555.52,
+        "p50": 448,
+        "p95": 845,
+        "max": 845
+      },
+      "triangles": {
+        "min": 5242139,
+        "mean": 6575020.36,
+        "p50": 5245689,
+        "p95": 10156993,
+        "max": 10158177
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1291,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 1440,
+        "height": 810,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          720,
+          405
+        ]
+      },
+      "position": [
+        0,
+        0.058,
+        116
+      ],
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "standard",
+      "place": 15,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 7.81,
+        "p50": 7,
+        "p95": 13.9,
+        "max": 14
+      },
+      "draws": {
+        "min": 575,
+        "mean": 639.44,
+        "p50": 575,
+        "p95": 807,
+        "max": 807
+      },
+      "triangles": {
+        "min": 5672262,
+        "mean": 7053057.56,
+        "p50": 5672262,
+        "p95": 10643126,
+        "max": 10643126
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1291,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 1440,
+        "height": 810,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          720,
+          405
+        ]
+      },
+      "position": [
+        -66.105,
+        0.058,
+        82.28833333333333
+      ],
+      "camera": [
+        -66.105,
+        1.3780000000000001,
+        82.28833333333333
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "standard",
+      "place": 18,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 7.14,
+        "p50": 6.9,
+        "p95": 7.1,
+        "max": 13.9
+      },
+      "draws": {
+        "min": 482,
+        "mean": 523.81,
+        "p50": 488,
+        "p95": 629,
+        "max": 629
+      },
+      "triangles": {
+        "min": 6075596,
+        "mean": 6994458.39,
+        "p50": 6090668,
+        "p95": 9612196,
+        "max": 9612196
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1291,
+        "textures": 77,
+        "programs": 125
+      },
+      "low": false,
+      "sampling": {
+        "width": 1440,
+        "height": 810,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          720,
+          405
+        ]
+      },
+      "position": [
+        -46,
+        5.91535418865222,
+        -48.3
+      ],
+      "camera": [
+        -46,
+        7.08635418865222,
+        -48.3
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "quality": "low",
+      "place": 10,
+      "interval": {
+        "min": 6.799999999999272,
+        "mean": 6.94,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 7.1
+      },
+      "draws": {
+        "min": 307,
+        "mean": 331.72,
+        "p50": 307,
+        "p95": 663,
+        "max": 663
+      },
+      "triangles": {
+        "min": 3994372,
+        "mean": 4230076.58,
+        "p50": 3994372,
+        "p95": 7388518,
+        "max": 7388518
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1293,
+        "textures": 74,
+        "programs": 125
+      },
+      "low": true,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "quality": "low",
+      "place": 5,
+      "interval": {
+        "min": 6.799999999995634,
+        "mean": 6.94,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 7.1
+      },
+      "draws": {
+        "min": 279,
+        "mean": 289.63,
+        "p50": 279,
+        "p95": 432,
+        "max": 432
+      },
+      "triangles": {
+        "min": 3762832,
+        "mean": 3936167.83,
+        "p50": 3762832,
+        "p95": 6258868,
+        "max": 6258868
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1295,
+        "textures": 74,
+        "programs": 125
+      },
+      "low": true,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "quality": "low",
+      "place": 0,
+      "interval": {
+        "min": 6.799999999995634,
+        "mean": 6.94,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 7.1
+      },
+      "draws": {
+        "min": 403,
+        "mean": 428.83,
+        "p50": 403,
+        "p95": 775,
+        "max": 775
+      },
+      "triangles": {
+        "min": 4151148,
+        "mean": 4401093.42,
+        "p50": 4151148,
+        "p95": 7750362,
+        "max": 7750362
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1295,
+        "textures": 74,
+        "programs": 125
+      },
+      "low": true,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "position": [
+        0,
+        0.058,
+        116
+      ],
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "quality": "low",
+      "place": 15,
+      "interval": {
+        "min": 6.700000000004366,
+        "mean": 7.33,
+        "p50": 6.9,
+        "p95": 13.8,
+        "max": 13.9
+      },
+      "draws": {
+        "min": 542,
+        "mean": 550.63,
+        "p50": 542,
+        "p95": 655,
+        "max": 655
+      },
+      "triangles": {
+        "min": 5103742,
+        "mean": 5265790.03,
+        "p50": 5103742,
+        "p95": 7225098,
+        "max": 7225098
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1295,
+        "textures": 74,
+        "programs": 125
+      },
+      "low": true,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "position": [
+        -66.105,
+        0.058,
+        82.28833333333333
+      ],
+      "camera": [
+        -66.105,
+        1.3780000000000001,
+        82.28833333333333
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "quality": "low",
+      "place": 18,
+      "interval": {
+        "min": 6.799999999995634,
+        "mean": 6.94,
+        "p50": 6.9,
+        "p95": 7,
+        "max": 7.1
+      },
+      "draws": {
+        "min": 454,
+        "mean": 467.38,
+        "p50": 460,
+        "p95": 583,
+        "max": 583
+      },
+      "triangles": {
+        "min": 5071332,
+        "mean": 5253544.86,
+        "p50": 5086404,
+        "p95": 7535434,
+        "max": 7535434
+      },
+      "samples": 144,
+      "memory": {
+        "geometries": 1296,
+        "textures": 74,
+        "programs": 125
+      },
+      "low": true,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "position": [
+        -46,
+        5.91535418865222,
+        -48.3
+      ],
+      "camera": [
+        -46,
+        7.08635418865222,
+        -48.3
+      ],
+      "light": 0,
+      "mode": "first",
+      "size": [
+        1264,
+        711
+      ]
+    }
+  ]
+}

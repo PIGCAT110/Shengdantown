@@ -1,0 +1,78 @@
+{
+  "scenario": "together",
+  "sha256": "d9dd68cd243cb40ce8105dadef3d4072776163843d67de30e36d56f5bab42b5e",
+  "delay": 0,
+  "at": "2026-12-17T08:00:30.229Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        800,
+        520
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 30.4
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 33.5
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 34467,
+    "offset": 3874,
+    "frames": 897,
+    "gap": 86,
+    "sha256": "a7e63d3b8d22955885d3001e1fd583787b82da16c91aef7a218442da7f7177d0",
+    "file": "together.webm",
+    "cheer": 12175,
+    "clips": [
+      2992,
+      10228,
+      14617,
+      17703,
+      26521
+    ],
+    "sounds": {
+      "hold": 1,
+      "step": 7,
+      "hug": 1,
+      "five": 1,
+      "carry": 1,
+      "boot": 7,
+      "down": 1,
+      "pack": 4,
+      "fly": 4,
+      "hit": 4
+    }
+  }
+}

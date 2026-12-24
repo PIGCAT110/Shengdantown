@@ -1,0 +1,43 @@
+{
+  "scenario": "starfall",
+  "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+  "delay": 0,
+  "at": "2026-12-17T00:00:39.286Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 16.8
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 16765,
+    "offset": 3600,
+    "frames": 504,
+    "gap": 39,
+    "sha256": "23d491bf7a8b4ae88ca6139e0538f3497b248471d142ecf397e44ca903e0cd76",
+    "file": "starfall.webm",
+    "star": 6245,
+    "ice": 3175,
+    "paw": null,
+    "tap": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "sha256": "83de8577ea255bf00c10de1d59e51a7e30d8bcf298ee19aa5701781f87284d18",
+  "source": "e3178b1b05874ebf929086c65ee47f065669a637b43cdd3b596727f942c6cdd0",
+  "copy": "13437f3616557abb0b70aad9f5fdf9b8b553aefbcae4c03987e92639532bd918",
+  "bytes": 29866880,
+  "browser": "159.0.4402.55",
+  "frames": 707,
+  "duration": 23.565,
+  "width": 1080,
+  "height": 1920,
+  "audio": {
+    "duration": 23.530666666666665,
+    "channels": 2,
+    "lag": 0,
+    "correlation": 0.997568
+  },
+  "images": [
+    {
+      "time": 0.25,
+      "delta": 1.132
+    },
+    {
+      "time": 1.17,
+      "delta": 0.89
+    },
+    {
+      "time": 2.96,
+      "delta": 0.813
+    },
+    {
+      "time": 3.45,
+      "delta": 1.118
+    },
+    {
+      "time": 5.31,
+      "delta": 0.796
+    },
+    {
+      "time": 6.69,
+      "delta": 0.995
+    },
+    {
+      "time": 7.1,
+      "delta": 3.87
+    },
+    {
+      "time": 9.21,
+      "delta": 0.942
+    },
+    {
+      "time": 10.14,
+      "delta": 0.986
+    },
+    {
+      "time": 11.66,
+      "delta": 0.779
+    },
+    {
+      "time": 12.2,
+      "delta": 0.851
+    },
+    {
+      "time": 13.4,
+      "delta": 0.798
+    },
+    {
+      "time": 14.9,
+      "delta": 0.768
+    },
+    {
+      "time": 15.84,
+      "delta": 3.454
+    },
+    {
+      "time": 17.55,
+      "delta": 0.969
+    },
+    {
+      "time": 18.74,
+      "delta": 0.878
+    },
+    {
+      "time": 19.26,
+      "delta": 0.92
+    },
+    {
+      "time": 20.53,
+      "delta": 0.843
+    },
+    {
+      "time": 21.96,
+      "delta": 0.925
+    },
+    {
+      "time": 23.28,
+      "delta": 0.878
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "scenario": "friends",
+  "sha256": "83de8577ea255bf00c10de1d59e51a7e30d8bcf298ee19aa5701781f87284d18",
+  "delay": 0,
+  "at": "2026-12-16T22:52:45.592Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "hello": [
+    {
+      "id": "corgi",
+      "message": "小栗 · 汪！小栗把脑袋歪到你手边。",
+      "reply": 1,
+      "distance": 1.482999999999999,
+      "newSounds": 1
+    },
+    {
+      "id": "spaniel",
+      "message": "可可 · 可可的尾巴摇得像一把小扫帚。",
+      "reply": 1,
+      "distance": 1.4830000000000005,
+      "newSounds": 1
+    }
+  ],
+  "motion": [
+    {
+      "early": {
+        "id": "corgi",
+        "x": 25.132886393017426,
+        "z": 123.60983786195428,
+        "yaw": -1.3354742929865455,
+        "walk": 0.10072708129882811,
+        "look": -0.023338429216612135,
+        "reply": 0,
+        "distance": 4.839818409724443,
+        "visit": true,
+        "rest": false,
+        "pixel": {
+          "x": 826.423735225959,
+          "y": 387.382804272904,
+          "inFront": true
+        }
+      },
+      "close": {
+        "id": "corgi",
+        "x": 21.807694459684633,
+        "z": 124.0772072907779,
+        "yaw": -1.385796326794895,
+        "walk": 0,
+        "look": 0.18460278040407033,
+        "reply": 0.002548586465090518,
+        "distance": 1.482999999999999,
+        "visit": true,
+        "rest": true,
+        "pixel": {
+          "x": 800,
+          "y": 424.59635361259416,
+          "inFront": true
+        }
+      }
+    },
+    {
+      "early": {
+        "id": "spaniel",
+        "x": -2.3732245398100167,
+        "z": 19.417146894522528,
+        "yaw": -5.209904029341395,
+        "walk": 0.15163681723854755,
+        "look": -0.19528750076510745,
+        "reply": 0,
+        "distance": 4.297561063182934,
+        "visit": true,
+        "rest": false,
+        "pixel": {
+          "x": 317.0120698699048,
+          "y": 430.2933752997455,
+          "inFront": true
+        }
+      },
+      "close": {
+        "id": "spaniel",
+        "x": 0,
+        "z": 21.517,
+        "yaw": 0,
+        "walk": 0,
+        "look": -0.1083795939988206,
+        "reply": 0.0026234265088482837,
+        "distance": 1.4830000000000005,
+        "visit": true,
+        "rest": true,
+        "pixel": {
+          "x": 800,
+          "y": 421.4155799059634,
+          "inFront": true
+        }
+      }
+    }
+  ],
+  "sleigh": {
+    "id": "deer",
+    "message": "驯鹿松果 · 它向你点点头，颈铃叮当响。",
+    "reply": 1,
+    "distance": 3.203482308367756,
+    "newSounds": 1
+  },
+  "muted": {
+    "id": "corgi",
+    "message": "小栗 · 汪！小栗把脑袋歪到你手边。",
+    "reply": 0,
+    "distance": 1.482999999999999,
+    "newSounds": 0
+  }
+}

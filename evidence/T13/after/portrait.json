@@ -1,0 +1,117 @@
+{
+  "sha256": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+  "width": 390,
+  "height": 844,
+  "dpr": 3,
+  "simulated": true,
+  "rounds": [
+    {
+      "now": 8778.600000023842,
+      "fromEntryMs": 8352.300000011921,
+      "stickToMotion": 61.900000005960464,
+      "firstFrame": 8639,
+      "low": true,
+      "size": [
+        390,
+        844
+      ],
+      "shadowSize": 1536,
+      "dpr": 3,
+      "sampling": {
+        "width": 390,
+        "height": 844,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          195,
+          422
+        ]
+      }
+    },
+    {
+      "now": 8363.299999982119,
+      "fromEntryMs": 7936.0999999940395,
+      "stickToMotion": 69.2999999821186,
+      "firstFrame": 8239,
+      "low": true,
+      "size": [
+        390,
+        844
+      ],
+      "shadowSize": 1536,
+      "dpr": 3,
+      "sampling": {
+        "width": 390,
+        "height": 844,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          195,
+          422
+        ]
+      }
+    },
+    {
+      "now": 8272.5,
+      "fromEntryMs": 7973.800000011921,
+      "stickToMotion": 63.400000005960464,
+      "firstFrame": 8165,
+      "low": true,
+      "size": [
+        390,
+        844
+      ],
+      "shadowSize": 1536,
+      "dpr": 3,
+      "sampling": {
+        "width": 390,
+        "height": 844,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          195,
+          422
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "edge": "159.0.4402.55",
+  "invites": [
+    {
+      "width": 390,
+      "height": 844,
+      "w": 312.6875,
+      "h": 44,
+      "centre": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "w": 522,
+      "h": 44,
+      "centre": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "w": 265.59375,
+      "h": 44,
+      "centre": true
+    },
+    {
+      "width": 667,
+      "height": 320,
+      "w": 522,
+      "h": 44,
+      "centre": true
+    }
+  ],
+  "restored": [
+    true,
+    true,
+    true
+  ],
+  "median": 8363.299999982119,
+  "slowest": 8778.600000023842
+}

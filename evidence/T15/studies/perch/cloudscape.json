@@ -1,0 +1,37 @@
+{
+  "scenario": "cloudscape",
+  "sha256": "83de8577ea255bf00c10de1d59e51a7e30d8bcf298ee19aa5701781f87284d18",
+  "delay": 0,
+  "at": "2026-12-16T22:54:15.874Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 14931,
+    "offset": 3598,
+    "frames": 449,
+    "gap": 40,
+    "sha256": "818c53cd362a0fb911f0bcb2f1ef9b5f4e056577b27a71999996aaf2a445d682",
+    "file": "cloudscape.webm",
+    "star": null,
+    "ice": 3237,
+    "paw": null,
+    "tap": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-16T23:34:04.319Z",
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "errors": [],
+  "external": 0,
+  "stations": [
+    {
+      "origin": "http://127.0.0.1:4185/",
+      "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:4195/",
+      "sha256": "2e57e7c709244e2ac266b1e3d9fc24895293e5431032c0e3647d080de389cb19",
+      "temporary": true,
+      "type": "临时车票",
+      "names": [
+        "去看雪 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    },
+    {
+      "origin": "http://127.0.0.1:59946/",
+      "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:59947/",
+      "sha256": "2e57e7c709244e2ac266b1e3d9fc24895293e5431032c0e3647d080de389cb19",
+      "temporary": true,
+      "type": "临时车票",
+      "names": [
+        "去看雪 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    }
+  ],
+  "browser": "159.0.4402.55",
+  "file": "请双击同目录的「启动雪松镇-T15.cmd」，由房间服务打开车站。",
+  "seats": [
+    {
+      "seat": 0,
+      "place": 5,
+      "light": 2,
+      "mode": "first",
+      "phase": "night",
+      "flakes": [
+        3290,
+        830,
+        65,
+        68
+      ],
+      "neighbours": [
+        "child",
+        "spaniel",
+        "gift",
+        "robin-plaza",
+        "deer"
+      ]
+    },
+    {
+      "seat": 1,
+      "place": 5,
+      "light": 2,
+      "mode": "first",
+      "phase": "night",
+      "flakes": [
+        3290,
+        830,
+        65,
+        68
+      ],
+      "neighbours": [
+        "child",
+        "spaniel",
+        "gift",
+        "robin-plaza",
+        "deer"
+      ]
+    }
+  ]
+}

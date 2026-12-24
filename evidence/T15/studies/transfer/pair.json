@@ -1,0 +1,235 @@
+{
+  "scenario": "pair",
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "delay": 0,
+  "at": "2026-12-16T23:34:41.932Z",
+  "clients": [
+    {
+      "width": 1440,
+      "height": 810,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        844,
+        390
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 14
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 15.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 10.5
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "first": {
+    "id": "spaniel",
+    "message": "可可 · 可可的尾巴摇得像一把小扫帚。",
+    "before": {
+      "visits": 0,
+      "sounds": 0,
+      "notes": 6,
+      "tones": 0
+    },
+    "after": {
+      "visits": 1,
+      "sounds": 1,
+      "notes": 6,
+      "tones": 0
+    },
+    "position": {
+      "x": 720,
+      "y": 379.2739856897014
+    },
+    "distance": 1.4830000000000005
+  },
+  "mutual": [
+    {
+      "id": "spaniel",
+      "message": "可可 · 可可的尾巴摇得像一把小扫帚。",
+      "before": {
+        "visits": 1,
+        "sounds": 1,
+        "notes": 6,
+        "tones": 0
+      },
+      "after": {
+        "visits": 2,
+        "sounds": 2,
+        "notes": 6,
+        "tones": 0
+      },
+      "position": {
+        "x": 720,
+        "y": 379.27398544376115
+      },
+      "distance": 1.4830000000000005
+    },
+    {
+      "id": "corgi",
+      "message": "小栗 · 汪！小栗把脑袋歪到你手边。",
+      "before": {
+        "visits": 0,
+        "sounds": 0,
+        "notes": 6,
+        "tones": 0
+      },
+      "after": {
+        "visits": 1,
+        "sounds": 1,
+        "notes": 6,
+        "tones": 0
+      },
+      "position": {
+        "x": 421.72945423332146,
+        "y": 185.28257658505933
+      },
+      "distance": 1.4830000000000048
+    }
+  ],
+  "end": [
+    {
+      "seat": 0,
+      "live": [
+        true,
+        true
+      ],
+      "phase": "night",
+      "star": 1,
+      "place": 5,
+      "rested": [
+        "spaniel"
+      ],
+      "notes": 6,
+      "tones": 0,
+      "sounds": 2
+    },
+    {
+      "seat": 1,
+      "live": [
+        true,
+        true
+      ],
+      "phase": "night",
+      "star": 1,
+      "place": 10,
+      "rested": [
+        "corgi"
+      ],
+      "notes": 6,
+      "tones": 0,
+      "sounds": 1
+    }
+  ],
+  "clearing": [
+    {
+      "x": -12.949600313838717,
+      "z": 63.352969880870646,
+      "other": [
+        -11.858701702936514,
+        62.06382906415105
+      ],
+      "seat": 0
+    },
+    {
+      "x": -11.858701702936514,
+      "z": 62.06382906415105,
+      "other": [
+        -12.949600313838717,
+        63.352969880870646
+      ],
+      "seat": 1
+    }
+  ],
+  "deer": [
+    {
+      "id": "deer",
+      "message": "驯鹿松果 · 它向你点点头，颈铃叮当响。",
+      "before": {
+        "visits": 2,
+        "sounds": 2,
+        "notes": 6,
+        "tones": 0
+      },
+      "after": {
+        "visits": 3,
+        "sounds": 3,
+        "notes": 6,
+        "tones": 0
+      },
+      "position": {
+        "x": 945.7253462967109,
+        "y": 349.2906047153782
+      },
+      "distance": 3.203482308367756
+    },
+    {
+      "id": "deer",
+      "message": "驯鹿松果 · 它向你点点头，颈铃叮当响。",
+      "before": {
+        "visits": 1,
+        "sounds": 1,
+        "notes": 6,
+        "tones": 0
+      },
+      "after": {
+        "visits": 2,
+        "sounds": 2,
+        "notes": 6,
+        "tones": 0
+      },
+      "position": {
+        "x": 517.1574836959879,
+        "y": 173.21748438242585
+      },
+      "distance": 2.6579152961404082
+    }
+  ],
+  "gaze": [
+    {
+      "expected": -0.21683656469963408,
+      "actual": -0.20101220361807953,
+      "reply": 1
+    },
+    {
+      "expected": 0.33796611559110634,
+      "actual": 0.3363107710701316,
+      "reply": 1
+    }
+  ],
+  "restored": [
+    -11.858701702936514,
+    0.058,
+    62.06382906415105
+  ]
+}

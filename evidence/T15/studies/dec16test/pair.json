@@ -1,0 +1,149 @@
+{
+  "scenario": "pair",
+  "sha256": "df3374dca95f34f02670c71d59cc2488be4b952c0400d8de7068384b7e1dcb30",
+  "delay": 0,
+  "at": "2026-12-16T22:35:20.027Z",
+  "clients": [
+    {
+      "width": 1440,
+      "height": 810,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        844,
+        390
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 12.8
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 14.3
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "first": {
+    "id": "spaniel",
+    "message": "可可 · 可可的尾巴摇得像一把小扫帚。",
+    "before": {
+      "visits": 0,
+      "sounds": 0,
+      "notes": 6,
+      "tones": 0
+    },
+    "after": {
+      "visits": 1,
+      "sounds": 1,
+      "notes": 6,
+      "tones": 0
+    },
+    "position": {
+      "x": 720,
+      "y": 379.27398544461096
+    },
+    "distance": 1.4830000000000005
+  },
+  "mutual": [
+    {
+      "id": "spaniel",
+      "message": "可可 · 可可的尾巴摇得像一把小扫帚。",
+      "before": {
+        "visits": 1,
+        "sounds": 1,
+        "notes": 6,
+        "tones": 0
+      },
+      "after": {
+        "visits": 2,
+        "sounds": 2,
+        "notes": 6,
+        "tones": 0
+      },
+      "position": {
+        "x": 720,
+        "y": 379.27398544376115
+      },
+      "distance": 1.4830000000000005
+    },
+    {
+      "id": "corgi",
+      "message": "小栗 · 汪！小栗把脑袋歪到你手边。",
+      "before": {
+        "visits": 0,
+        "sounds": 0,
+        "notes": 6,
+        "tones": 0
+      },
+      "after": {
+        "visits": 1,
+        "sounds": 1,
+        "notes": 6,
+        "tones": 0
+      },
+      "position": {
+        "x": 421.7096721782791,
+        "y": 185.27994543780156
+      },
+      "distance": 1.4830000000000048
+    }
+  ],
+  "end": [
+    {
+      "seat": 0,
+      "live": [
+        true,
+        true
+      ],
+      "phase": "night",
+      "star": 1,
+      "place": 5,
+      "rested": [
+        "spaniel"
+      ],
+      "notes": 6,
+      "tones": 0,
+      "sounds": 2
+    },
+    {
+      "seat": 1,
+      "live": [
+        true,
+        true
+      ],
+      "phase": "night",
+      "star": 1,
+      "place": 10,
+      "rested": [
+        "corgi"
+      ],
+      "notes": 6,
+      "tones": 0,
+      "sounds": 1
+    }
+  ]
+}

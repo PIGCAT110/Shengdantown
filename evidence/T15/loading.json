@@ -1,0 +1,119 @@
+{
+  "at": "2026-12-17T00:08:28.694Z",
+  "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+  "browser": "159.0.4402.55",
+  "views": [
+    {
+      "width": 1344,
+      "height": 756,
+      "still": false,
+      "captions": [
+        {
+          "at": 1797466110569.4001,
+          "visible": true,
+          "text": "正在准备雪景和小镇居民",
+          "x": 607.1257934570312,
+          "y": 248.92266845703125,
+          "width": 129.7327880859375,
+          "height": 129.7327880859375,
+          "animation": "arrival",
+          "readable": true
+        },
+        {
+          "at": 1797466113692.3,
+          "visible": true,
+          "text": "正在准备灯光与材质",
+          "x": 607.1257934570312,
+          "y": 248.92266845703125,
+          "width": 129.7327880859375,
+          "height": 129.7327880859375,
+          "animation": "arrival",
+          "readable": true
+        },
+        {
+          "at": 1797466118290.2002,
+          "visible": false,
+          "text": "正在准备灯光与材质",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "animation": "arrival",
+          "readable": true
+        }
+      ],
+      "reduce": false,
+      "samples": [
+        {
+          "file": "loading-1344-1.jpg",
+          "at": 1797466110723.341,
+          "surface": {
+            "average": 62,
+            "blue": 29
+          }
+        },
+        {
+          "file": "loading-1344-2.jpg",
+          "at": 1797466113987.405,
+          "surface": {
+            "average": 60,
+            "blue": 29
+          }
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "still": true,
+      "captions": [
+        {
+          "at": 1797466119276.2,
+          "visible": true,
+          "text": "正在准备雪景和小镇居民",
+          "x": 156.984375,
+          "y": 333.453125,
+          "width": 76,
+          "height": 76,
+          "animation": "none",
+          "readable": true
+        },
+        {
+          "at": 1797466122178,
+          "visible": true,
+          "text": "正在准备灯光与材质",
+          "x": 157,
+          "y": 333.453125,
+          "width": 76,
+          "height": 76,
+          "animation": "none",
+          "readable": true
+        },
+        {
+          "at": 1797466123611.7,
+          "visible": false,
+          "text": "正在准备灯光与材质",
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "animation": "none",
+          "readable": true
+        }
+      ],
+      "reduce": true,
+      "samples": [
+        {
+          "file": "loading-390-2.jpg",
+          "at": 1797466123425.041,
+          "surface": {
+            "average": 61,
+            "blue": 28
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0
+}

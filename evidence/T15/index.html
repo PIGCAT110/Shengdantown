@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>雪松镇的平安夜 · 两个人的水晶球</title>
+<style>
+*{box-sizing:border-box}
+:root{--midnight:#0c1b32;--teal:#153e40;--pine:#153f3a;--gold:#f6ce91;--cream:#faf5e9;--paper:#fffaf0;--thin:#d8cfba;--serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;--pad:clamp(18px,5vw,78px)}
+html{scroll-behavior:smooth}
+html:has(#streetBook:target),html:has(dialog[open]){scroll-behavior:auto}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;font:16px/1.8 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--teal);background:var(--cream);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:5px}button,a,input,select{touch-action:manipulation}button{cursor:pointer}a,button{-webkit-tap-highlight-color:transparent}button,select{font:inherit;color:inherit}
+button{border:0;background:none;padding:0}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cb693d;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.25;letter-spacing:.03em}
+h2{font-size:clamp(29px,3.3vw,50px)}h3{font-size:clamp(22px,2vw,31px)}
+svg{display:block;flex:none}
+.wrap{width:min(100%,1500px);margin:auto;padding-inline:var(--pad)}
+.hero{background:#0c1e3d;color:var(--cream);position:relative;isolation:isolate;overflow:hidden}
+.hero>img,.hero::before{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 51%}
+.hero>img{width:105%;left:10%}
+.hero::before{content:"";z-index:-1;background:linear-gradient(90deg,#07172f 11%,#091a35e0 17%,#13294799 30%,transparent 51%),linear-gradient(0deg,#0918319c,transparent 32%,transparent 86%,#061627a6)}
+header,.brand,nav,.flex,.sectionTop,.titleRow,.controls,.tabs,.pill,.clip-title,.eyebrow,.footer-top{display:flex;align-items:center}
+header,.sectionTop,.footer-top,.titleRow{justify-content:space-between;gap:22px}
+header{min-height:81px;border-bottom:1px solid #fff3cd46}
+.brand{gap:13px;font-family:var(--serif);font-weight:bold;font-size:21px;letter-spacing:.08em}
+.crest{width:34px;height:34px;color:var(--gold)}
+nav{gap:clamp(15px,2.6vw,43px);font-size:14px}
+nav a{text-decoration:none}nav a:hover{color:var(--gold)}nav a:last-child{border:1px solid #f8d8a967;padding:6px 18px;border-radius:40px}
+.hero-main{min-height:clamp(530px,49vw,805px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:6% 0 9%}
+.eyebrow{gap:14px;font-weight:600;color:#976435;font-size:13px;letter-spacing:.17em;margin-bottom:15px}
+.eyebrow:before{content:"";width:35px;height:1px;background:currentColor}
+.hero .eyebrow,.dark .eyebrow{color:var(--gold)}
+h1{font-size:clamp(56px,5.45vw,91px);line-height:1.2;color:#fff6e6;letter-spacing:.065em;text-shadow:0 2px 28px #0d193b6b}
+.hero p{font-family:var(--serif);font-weight:600;letter-spacing:.05em;font-size:clamp(16px,1.4vw,22px);margin:24px 0 31px;text-shadow:0 2px 10px #081e37}
+.pill{display:inline-flex;gap:12px;padding:12px 23px 12px 21px;min-height:50px;color:#102741;background:var(--gold);border-radius:48px;font-size:15px;font-weight:bold;text-decoration:none;white-space:nowrap;justify-content:center;transition:background-color .18s,transform .18s}
+.pill:hover{transform:translateY(-2px);background:#ffe1ad}.hero small{opacity:.87;font-size:12px;margin:14px 0 0 4px;letter-spacing:.12em}
+.phone-link{display:inline-flex;align-items:center;min-height:44px;margin-left:1.4em;color:inherit;text-decoration:underline;text-underline-offset:4px}
+.phone-link:hover{color:var(--gold)}
+.watch{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+.portrait-link{color:var(--cream);font:inherit;font-size:14px;display:inline-flex;gap:7px;align-items:center;min-height:44px;white-space:nowrap}
+.portrait-link:before{content:"";display:inline-block;width:10px;height:17px;border:1.6px solid currentColor;border-radius:3px}
+.portrait-link:hover{color:var(--gold)}
+#movie.portrait{width:min(45dvh,94vw);max-height:80dvh;aspect-ratio:9/16}
+@media(max-width:380px){.watch{gap:9px}.watch .pill{padding-inline:13px;font-size:14px}.portrait-link{font-size:13px}}
+.triangle{width:0;height:0;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:2px}
+section.content{padding-block:clamp(46px,6.2vw,100px)}
+.sectionTop{margin-bottom:31px;align-items:end}.sectionTop p{color:#4a605a;max-width:29em;font-size:15px}
+.clips,.details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,30px)}
+.clips{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+.clips button,.details button{width:100%;text-align:left}
+.still{display:block;aspect-ratio:16/9;position:relative;overflow:hidden;background:#c9c4b5;border-radius:4px}
+.still img,.slide img,.porch img{display:block;width:100%;height:100%;object-fit:cover}
+.still img{transition:transform .4s}button:hover .still img{transform:scale(1.035)}
+.play{position:absolute;left:5%;bottom:9%;display:grid;place-content:center;width:40px;height:40px;background:#0a1c36ad;color:white;border:1px solid #fff9;border-radius:100%}
+.clip-title{justify-content:space-between;font:600 clamp(19px,1.65vw,25px)/1.45 var(--serif);padding-top:14px;gap:8px}
+.length{font:13px/1.3 Georgia,serif;opacity:.75;letter-spacing:.08em} .clips small,.details small{color:#56706a;display:block;font-size:14px;padding-top:3px}
+.nightWalk{margin-top:clamp(34px,4vw,66px)}
+.nightWalk button{display:grid;width:100%;position:relative;background:#122b40;border-radius:4px;overflow:hidden;text-align:left;color:var(--cream);min-height:clamp(236px,26vw,364px);align-items:end}
+.nightWalk img,.nightWalk button:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.nightWalk button:after{content:'';background:linear-gradient(0deg,#081b2fe8,transparent 79%)}
+.walkTitle{display:flex;align-items:center;position:relative;z-index:1;gap:20px;padding:clamp(20px,4vw,50px);font:600 clamp(23px,3vw,38px)/1.35 var(--serif)}
+.walkTitle .play{position:static;flex:0 0 54px;height:54px;transform:none;border-radius:50%}
+.walkTitle small{display:block;font:400 13px/1.6 var(--sans,system-ui);color:var(--gold);letter-spacing:.15em;margin-bottom:4px}
+.walkFoot{display:flex;justify-content:space-between;flex-wrap:wrap;column-gap:20px;align-items:baseline;padding-top:8px;color:#486158;font-size:15px}
+.walkFoot a{color:#7b4d28;text-underline-offset:.32em;display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:480px){.walkTitle{gap:12px;font-size:21px}.walkTitle .play{height:41px;flex-basis:41px}.walkFoot{font-size:14px}}
+.dark{background:#112e35;color:var(--cream)}
+.visit{display:grid;grid-template-columns:1.82fr 1fr;gap:clamp(30px,5vw,84px);align-items:center}
+.porch{width:100%;aspect-ratio:16/9;cursor:zoom-in;border-radius:4px;overflow:hidden;display:block}
+.visitor .eyebrow{margin-bottom:12px}.visitor p{font-size:16px;color:#e7dfc9;margin:20px 0 26px;min-height:5.4em}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:366px}.tabs button{padding:7px 5px;border-radius:50px;font-size:14px;border:1px solid #eadcbe45;min-height:44px;color:inherit;transition:background-color .2s}
+.tabs button[aria-pressed=true]{color:#133135;background:#f8d397;border-color:#f8d397}
+.tabs button:hover{border-color:#f8d397}
+.details{padding-top:clamp(33px,4vw,69px)}
+.details .still{aspect-ratio:16/10}
+.details small{color:#d0dcd7}.details button{cursor:zoom-in}.details .clip-title{font-size:20px}
+.controls{margin-bottom:17px;gap:11px;flex-wrap:wrap}.controls label{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;color:#4a665a;font-size:14px}
+.controls select{border:1px solid #cbbf9f;padding:8px 24px 8px 13px;background:#fffbf2;color:var(--pine);border-radius:8px;min-height:44px;font-weight:600}
+#twoFrames{font-size:14px;font-weight:600;min-height:44px;padding-inline:15px;color:var(--pine);border:1px solid #b5b09e;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-left:auto}
+#twoFrames:before{content:'';display:inline-block;width:17px;height:13px;border:1.5px solid currentColor;border-radius:2px;background:linear-gradient(90deg,transparent 45%,currentColor 45%,currentColor 55%,transparent 55%)}
+#twoFrames:hover{background:#ece8d8}
+#twoFrames[aria-pressed=true]{background:var(--teal);color:var(--cream);border-color:var(--teal)}
+#twoFrames[aria-pressed=true]:before{background:linear-gradient(90deg,transparent 36%,currentColor 36%,currentColor 46%,transparent 46%)}
+.slide.both{aspect-ratio:32/9}
+.slide.both img{width:50%}
+.slide.both #before{clip-path:none}
+.slide.both #after{left:50%}
+.slide.both .handle,.slide.both input{display:none}
+.slide.both:after{content:'';position:absolute;top:0;bottom:0;width:2px;left:calc(50% - 1px);background:var(--cream)}
+@media(max-width:760px){
+  #twoFrames{grid-column:1/-1;width:100%;margin:4px 0 0}
+  .slide.both{aspect-ratio:8/9}
+  .slide.both img{width:100%;height:50%}
+  .slide.both #after{left:0;top:50%}
+  .slide.both .tag{top:2%}
+  .slide.both .right{top:52%;left:2.3%;right:auto}
+  .slide.both:after{top:calc(50% - 1px);bottom:auto;left:0;height:2px;width:100%}
+}
+.slide{overflow:hidden;position:relative;width:100%;aspect-ratio:16/9;background:#e5e1d8;border-radius:5px;--split:41%;isolation:isolate}
+.slide img,.slide input{position:absolute;inset:0}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.slide input{width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0;touch-action:pan-y;z-index:2}
+.slide:focus-within{outline:3px solid #a36126;outline-offset:5px}
+.handle{pointer-events:none;position:absolute;left:var(--split);top:0;height:100%;background:#ffdfa0;width:2px;box-shadow:1px 0 6px #0004}
+.handle b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:700 20px/1 Georgia;color:var(--pine);background:var(--paper);width:48px;height:48px;display:grid;place-content:center;border-radius:100%;box-shadow:0 3px 13px #0003}
+.tag{position:absolute;top:4%;background:#0e2135bf;color:#fff9ec;border-radius:4px;padding:5px 13px;font-size:13px;pointer-events:none}
+.tag.left{left:2.3%}.tag.right{right:2.3%}.hint{font-size:13px;margin-top:14px;color:#52675c}
+footer{background:#0d2134;color:var(--cream);padding:62px 0 38px}.footer-top{align-items:start;gap:45px}
+footer p{max-width:41em;color:#d9e1e4;font-size:15px;margin:14px 0}
+footer .actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:16px}
+.secondary{box-shadow:inset 0 0 0 1px #d6c79d77;background:none;color:#ffe0ac}.secondary:hover{background:#223447}
+footer .foot{display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid #efe2c439;margin-top:40px;padding-top:20px;font-size:13px;color:#c5cdd1}
+dialog{color:#fff9e9;background:#0d1a2a;border:0;padding:0;border-radius:7px;max-width:min(1460px,96vw);max-height:95dvh;overflow:auto}
+#viewer.seekable{min-width:min(310px,94vw)}
+#viewer.seekable video{margin-inline:auto;max-height:min(80dvh,calc(95dvh - 111px))}
+#chapters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #ffffff19;background:#0d1a2a;padding-block:3px}
+#chapters button{width:100%;height:46px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:3px;font-size:15px;color:#e2e5ed;letter-spacing:.04em}
+#chapters button b{color:#a4b2bf;font:normal 14px/1 Georgia,serif;letter-spacing:0}
+#chapters button[aria-current],#chapters button[aria-current] b{color:#f5cd92}
+#chapters button:focus-visible{outline-offset:-3px}
+@media(max-width:585px){#chapters button{font-size:13px;gap:4px;flex-direction:column}#chapters button b{font-size:12px}}
+@media(max-height:690px){#viewer.seekable #movie.portrait{width:100%;max-width:min(310px,94vw)}#chapters button{font-size:13px;gap:4px;flex-direction:column}#chapters button b{font-size:12px}}
+dialog::backdrop{background:#07111dce;backdrop-filter:blur(9px)}
+dialog video,dialog img{display:block;width:min(1460px,94vw);height:auto;max-height:80dvh;object-fit:contain;background:#070c10}
+[hidden]{display:none!important}
+dialog .titleRow{padding:4px 12px 4px 20px;min-height:54px}
+dialog button{border-radius:100%;width:44px;height:44px;font-size:29px;line-height:1}
+dialog button:hover{background:#eff6ff17}
+@media(max-width:980px){
+  .hero>img{left:6%;width:119%;object-position:48% 52%}
+  .hero::before{background:linear-gradient(90deg,#091a35 6%,#091a35a3 26%,transparent 52%),linear-gradient(0deg,#07182c61,transparent 55%,#07182c87)}
+  .hero-main{min-height:470px}
+  .visit{grid-template-columns:1.46fr 1fr;gap:24px}.visitor p{margin:13px 0 18px;font-size:15px}
+  .tabs button{padding:6px 4px}.sectionTop{align-items:start;flex-direction:column;gap:12px}
+  .footer-top{align-items:start;flex-direction:column;gap:6px}.clip-title{font-size:18px}
+}
+@media(max-width:760px){
+  header{min-height:62px}.brand{font-size:17px;gap:7px}.crest{width:25px;height:25px}nav a:not(:last-child){display:none}nav a:last-child{padding:5px 13px}
+  .hero{background:#09182c}.hero>img{inset:0;width:100%;height:max(420px,75vw);object-position:center}
+  .hero::before{background:linear-gradient(0deg,#09182c 2%,#09182caa 17%,transparent 55%,#07182c8c 100%);height:max(420px,75vw)}
+  .hero-main{padding:max(247px,44vw) 0 38px;min-height:0}
+  .hero .eyebrow{display:none}
+  h1{font-size:clamp(33px,8vw,51px);letter-spacing:.025em}h1 br{display:none}
+  .hero p{font-size:16px;line-height:1.62;margin:12px 0 19px}
+  .clips,.visit,.details{grid-template-columns:1fr;gap:26px}
+  .visitor p{min-height:0}.tabs button{padding-inline:4px}
+  .clip-title{padding-top:10px;font-size:21px}
+  .details{grid-template-columns:1fr 1fr;gap:21px 13px}.details button:first-child{grid-column:1/-1}.details .clip-title{font-size:17px}
+  .details small{font-size:13px}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .controls label{display:grid;gap:3px}.controls select{width:100%;padding-right:8px}
+  .tag{font-size:11px;padding:3px 7px}.handle b{width:35px;height:35px;font-size:16px}
+  .foot{flex-wrap:wrap}dialog{border-radius:4px}dialog .titleRow{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+#streetBook{font:500 15px/1.4 var(--serif);display:flex;align-items:center;gap:10px;color:var(--gold);min-height:44px;margin-top:12px}
+#streetBook:after{content:'→';font:23px Georgia,serif;transition:transform .18s}#streetBook:hover:after{transform:translateX(4px)}
+#pages{display:grid;grid-template-columns:44px 1fr 44px;gap:13px;align-items:center;font-size:16px;line-height:1.5;text-align:center;padding:8px 18px 15px;color:#ffe7c1}
+#pages button{display:grid;place-content:center;border:1px solid #ffe7c14d;font-family:Georgia,serif}
+#pages button:hover{background:#ffe7c11a}
+#viewer.album .titleRow{font:600 17px/1.5 var(--serif);color:#fff2d6;gap:10px}
+#viewer.album #exit{flex-shrink:0}
+#viewer.album #photo{height:min(52.875vw,calc(95dvh - 147px));touch-action:pan-y pinch-zoom}
+@media(max-width:670px){#viewer.album .titleRow{font-size:14px;padding-left:14px}#pages{padding-inline:9px;gap:8px;font-size:14px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <defs><g id="ray"><path d="M0 -19L0 0M0 -8L5 -13M0 -8L-5 -13M0 -13L3 -16M0 -13L-3 -16M-3 -5L0 -4L3 -5"/></g></defs>
+  <symbol id="crystal" viewBox="-21 -21 42 42"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.42"><use href="#ray"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/></g></symbol>
+</svg>
+<main>
+<div class="hero">
+  <img src="after/shooting-star.jpg" alt="星光树最后一颗灯亮起，流星从蓝色夜空划过" fetchpriority="high">
+  <div class="wrap">
+    <header>
+      <div class="brand"><svg class="crest" aria-hidden="true"><use href="#crystal"/></svg>两个人的水晶球</div>
+      <nav aria-label="画册目录"><a href="#shorts">看短片</a><a href="#visit">见邻居</a><a href="#compare">看变化</a><a href="#play">去镇上 ↗</a></nav>
+    </header>
+    <div class="hero-main">
+      <div class="eyebrow">雪松铁路　12 月 24 日</div>
+      <h1>雪松镇的<br>平安夜</h1>
+      <p>等一片雪花飘过手套，<br>再抬头，流星就到了。</p>
+      <div class="watch"><button class="pill" data-film="starfall"><i class="triangle"></i>看广场的雪夜</button>
+        <button class="portrait-link" data-film="portrait-night">竖屏逛小镇</button>
+      </div>
+      <small>游戏实录　·　含原声<a class="phone-link" href="after/portrait-night.mp4" download="雪松镇的平安夜.mp4">保存竖屏 MP4 ↓</a></small>
+    </div>
+  </div>
+</div>
+<section class="wrap content" id="shorts">
+  <div class="sectionTop">
+    <div><div class="eyebrow">01　沿途短片</div><h2>从天光到灯火</h2></div>
+    <p>这些画面都录自游戏。留意雪花翻转时的闪光，听听小栗的项圈和松果的颈铃，两种声音各有什么不同。</p>
+  </div>
+  <div class="clips">
+    <button data-film="cloudscape">
+      <span class="still"><img src="after/clouds-a.jpg" alt="白天的树顶和层叠的薄云"><span class="play"><i class="triangle"></i></span></span>
+      <span class="clip-title">云从山那边来<span class="length">00:15</span></span><small>同一个机位里，薄云慢慢染上粉金色。</small>
+    </button>
+    <button data-film="starfall">
+      <span class="still"><img src="after/crystal.jpg" alt="近处一片有六个分枝的冰晶"><span class="play"><i class="triangle"></i></span></span>
+      <span class="clip-title">树梢上的流星<span class="length">00:17</span></span><small>先看近处的冰晶，再留意树梢左上方。</small>
+    </button>
+    <button data-film="paw">
+      <span class="still"><img src="after/corgi.jpg" alt="柯基小栗歪头伸出前爪"><span class="play"><i class="triangle"></i></span></span>
+      <span class="clip-title">小栗，过来呀<span class="length">00:14</span></span><small>一串小脚印，从铃架一直跟到手边。</small>
+    </button>
+    <button data-film="sleigh">
+      <span class="still"><img src="after/sleigh.jpg" alt="驯鹿松果和装满礼物的红雪橇"><span class="play"><i class="triangle"></i></span></span>
+      <span class="clip-title">雪橇旁的铃声<span class="length">00:14</span></span><small>暮色里，松果低下头来打了个招呼。</small>
+    </button>
+  </div>
+  <div class="nightWalk" id="stroll">
+    <button data-film="stroll">
+      <img loading="lazy" src="after/stroll.jpg" alt="站前街的木屋沿着灯火延伸">
+      <span class="walkTitle"><span class="play"><i class="triangle"></i></span><span><small>第一人称　·　连续实录</small>从站前街走到星光树</span></span>
+    </button>
+    <div class="walkFoot"><span>听着脚下的雪声，绕过三道弯，抬头等一颗流星。</span><a href="after/stroll.mp4" download="夜游雪松镇.mp4">保存横屏 MP4 ↓</a></div>
+  </div>
+</section>
+<div class="dark">
+  <section class="wrap content" id="visit">
+    <div class="visit">
+      <button class="porch" id="portrait" aria-label="放大邻居的画面"><img id="neighbor" src="after/spaniel.jpg" alt="广场上系绿围巾的可可"></button>
+      <div class="visitor">
+        <div class="eyebrow">02　镇上的新邻居</div>
+        <div aria-live="polite"><h2 id="name">可可的绿围巾</h2><p id="story">可可总爱绕着广场跑。点左上角的车票找它，蹲下来等一等，再轻轻点一下它的鼻尖。</p></div>
+        <div class="tabs" role="group" aria-label="切换镇上的邻居">
+          <button data-who="spaniel" aria-pressed="true">可可</button><button data-who="corgi" aria-pressed="false">小栗</button>
+          <button data-who="sleigh" aria-pressed="false">松果</button>
+          <button data-who="hare" aria-pressed="false">雪团</button><button data-who="robin" aria-pressed="false">红胸鸟</button>
+          <button data-who="station" aria-pressed="false">松木站长</button><button data-who="bakery" aria-pressed="false">榛果师傅</button>
+          <button data-who="skate" aria-pressed="false">露露</button><button data-who="bridge" aria-pressed="false">栗子</button>
+        </div>
+        <button id="streetBook" aria-haspopup="dialog">翻开街坊相册　·　17 张</button>
+      </div>
+    </div>
+    <div class="details">
+      <button data-photo="gingerbread"><span class="still"><img loading="lazy" src="after/gingerbread.jpg" alt="炉边的两只圣诞袜和热可可"></span><span class="clip-title">姜饼刚刚出炉</span><small>案台上有糖霜，窗外还在下雪。</small></button>
+      <button data-photo="glass-baubles"><span class="still"><img loading="lazy" src="after/glass-baubles.jpg" alt="树下印着雪花的彩球、糖杖和礼盒"></span><span class="clip-title">松枝垂下来的地方</span><small>靠近些，彩球上有一圈金色雪花。</small></button>
+      <button data-photo="town-night"><span class="still"><img loading="lazy" src="after/town-night.jpg" alt="车站前亮起灯火的商铺和行人"></span><span class="clip-title">邮差经过站前街</span><small>顺着一串脚印，去和路过的人打招呼。</small></button>
+    </div>
+  </section>
+</div>
+<section id="compare" class="content wrap">
+  <div class="sectionTop">
+    <div><div class="eyebrow">03　同机位对照</div><h2>把两个冬天放在一起</h2></div>
+    <p>拖动分隔线看同一处细节，也可以同时展开两张全图。先看看雪人的围巾和窗光，再到站台找站长和小狗。</p>
+  </div>
+  <div class="controls">
+    <label>地点<select id="place"><option value="8">面包房街角</option><option value="10">雪松站台</option><option value="5">星光树</option></select></label>
+    <label>视角<select id="mode"><option value="first">第一人称</option><option value="follow">近跟</option><option value="map">斜俯视</option></select></label>
+    <label>时段<select id="time"><option value="2">19:40 夜晚</option><option value="1">17:20 黄昏</option><option value="0">16:35 午后</option></select></label>
+    <label>画质<select id="low"><option value="0">标准</option><option value="1">精简</option></select></label>
+    <button id="twoFrames" aria-controls="slide" aria-pressed="false">看两张全图</button>
+  </div>
+  <div class="slide" id="slide">
+    <img id="after" src="after/light/8-first-2-0.jpg" alt="新版街角" loading="lazy">
+    <img id="before" src="before/light/8-first-2-0.jpg" alt="原版街角" loading="lazy">
+    <div class="handle" aria-hidden="true"><b>‹ ›</b></div>
+    <span class="tag left">原版 · T13</span><span class="tag right">新版 · T15</span>
+    <input id="scrub" type="range" min="0" max="100" value="41" aria-label="原版画面占比">
+  </div>
+  <p class="hint">54 组画面均从普通车票出发。切换时段只改变天色，树顶星留到两个人点灯的最后才亮。《树梢上的流星》录于点完灯的广场。</p>
+</section>
+</main>
+<footer id="play"><div class="wrap">
+  <div class="footer-top">
+    <div>
+      <div class="brand"><svg class="crest" aria-hidden="true"><use href="#crystal"/></svg>下一站，雪松镇</div>
+      <p>想一个人看雪，选「去看雪 · 小满」。想从头玩，领一张双人车票，再从左上角车票里另开一窗。车票还可以带你去找小栗、可可和松果。</p>
+      <div class="actions"><a class="pill" href="http://127.0.0.1:4195/" target="_blank" rel="noopener">试玩星光广场 ↗</a><a class="pill secondary" href="http://127.0.0.1:4185/" target="_blank" rel="noopener">从车站出发 ↗</a></div>
+    </div>
+    <div><p>两个入口仅限本机。服务停止后，可在项目的 output 文件夹双击「试玩星光广场-T15.cmd」或「启动雪松镇-T15.cmd」。</p><p>广场试玩停服清空。普通版独立保存，旧车票仍留在旧版。</p></div>
+  </div>
+  <div class="foot"><span>雪松镇　·　T15　圣诞雪景与居民</span><a href="README.md">查看本机验证记录</a></div>
+</div></footer>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="titleRow"><strong id="caption"></strong><button id="exit" aria-label="关闭">×</button></div>
+  <video id="movie" controls playsinline preload="none" hidden></video>
+  <div id="chapters" role="group" aria-label="跳到想看的片段" hidden>
+    <button></button><button></button><button></button><button></button>
+  </div>
+  <img id="photo" alt="" hidden>
+  <div id="pages" hidden><button id="lastPage" aria-label="上一张">‹</button><span id="hello" aria-live="polite"></span><button id="nextPage" aria-label="下一张">›</button></div>
+</dialog>
+<script>
+const $=id=>document.getElementById(id);
+const people={
+  spaniel:['可可的绿围巾','可可总爱绕着广场跑。点左上角的车票找它，蹲下来等一等，再轻轻点一下它的鼻尖。'],
+  corgi:['小栗的小脚印','月台边有只系红围巾的柯基。叫它过来，它会绕过铃架，一路踩出小小的爪印。'],
+  sleigh:['松果和红雪橇','木屋转弯的地方停着一架红雪橇。点一下松果，它会低头望向你，绿颈圈上挂着一排金铃。'],
+  robin:['在小橘身旁落脚','站台边有只红胸鸟，一会儿蹦上长椅，一会儿落到小橘身旁。等它站稳了，轻点一下会听见三声短鸣。'],
+  station:['松木站长的叮嘱','松木站长守在那四只铜铃旁。点一点他，再选一只喜欢的铃，敲出你们的第一声。'],
+  hare:['雪团在林间','北坡松树下，一只白兔子在雪里连跳两步。先看耳朵，再看它一动一动的鼻尖。'],
+  bakery:['榛果师傅的姜饼','红锅雪人旁，榛果师傅正捧着一盘姜饼。问个好，他会小心地端稳盘子，朝你点点头。'],
+  skate:['露露的冰上圆舞','冰湖上有人张开双臂，沿着弧线交替蹬冰。朝小木屋看一眼，冰面映着窗光和松林。'],
+  bridge:['栗子在桥边等你','看桥人举着一盏小灯。往他身旁走几步，看看桥下流过的溪水，再点一下他打个招呼。']
+};
+const films={stroll:'从站前街走到星光树',cloudscape:'云从山那边来',starfall:'树梢上的流星',paw:'小栗，过来呀',sleigh:'雪橇旁的铃声','portrait-night':'竖屏逛小镇'};
+const viewer=$('viewer'),player=$('movie');
+const meet=[
+  ["station","松木站长","车站","围巾收好啦，听听哪一只铃最清脆？"],
+  ["corgi","小栗","铃架","汪！小栗把脑袋歪到你手边。"],
+  ["robin-station","站台的红胸鸟","长椅","它正好奇地歪头看着小橘。"],
+  ["baker","榛果师傅","面包房","刚出炉的姜饼，还能闻到肉桂香。"],
+  ["robin-bakery","面包房的红胸鸟","雪人身旁","它在雪里找面包屑。"],
+  ["post","邮差冬青","站前街","我的邮包里有一封给远方的信。"],
+  ["lantern","巡灯人阿澈","松枝拱门","穿过松枝拱门，就能看见星光树。"],
+  ["deer","驯鹿松果","雪橇弯道","它向你点点头，颈铃叮当响。"],
+  ["child","小柚","星光树","你也看见那只跑得飞快的小狗了吗？"],
+  ["gift","礼物铺的莓莓","星光树","这根丝带要留长一点，才好打蝴蝶结。"],
+  ["spaniel","可可","广场","可可的尾巴摇得像一把小扫帚。"],
+  ["robin-plaza","广场的红胸鸟","广场长椅","红胸鸟唱了短短的三声。"],
+  ["keeper","守林人老柏","松林","嘘，别惊动松树下的小家伙。"],
+  ["hare","雪团","松林","雪团把耳朵竖得高高的。"],
+  ["bridge","看桥人栗子","溪桥","桥下的水还在流呢，听见了么？"],
+  ["skate","冰舞者露露","冰湖","膝盖弯一点，顺着冰面慢慢滑。"],
+  ["robin-lake","湖畔的红胸鸟","长椅","翅膀抖落了一小撮新雪。"]
+];
+let pageIndex=0;
+function turnPage(n){
+  pageIndex=(n+meet.length)%meet.length;
+  const [id,name,place,line]=meet[pageIndex];
+  const title=String(pageIndex+1).padStart(2,'0')+' / '+meet.length+'　'+name+' · '+place;
+  $('caption').textContent=title;$('hello').textContent=line;
+  const folder=['robin-station','robin-bakery','skate','robin-lake'].includes(id)?'portraits':'neighbors';
+  $('photo').alt=title;$('photo').src='after/'+folder+'/'+id+'.jpg';
+}
+function openAlbum(){
+  viewer.classList.add('album');
+  $('pages').hidden=false;player.hidden=true;$('photo').hidden=false;
+  turnPage(0);viewer.showModal();
+}
+$('streetBook').onclick=openAlbum;
+$('lastPage').onclick=()=>turnPage(pageIndex-1);
+$('nextPage').onclick=()=>turnPage(pageIndex+1);
+viewer.addEventListener('keydown',e=>{
+  if($('pages').hidden||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+  e.preventDefault();turnPage(pageIndex+(e.key==='ArrowRight'?1:-1));
+});
+let finger;
+$('photo').addEventListener('touchstart',e=>{finger=e.touches.length===1?e.touches[0]:null},{passive:true});
+$('photo').addEventListener('touchend',e=>{
+  if(!finger||$('pages').hidden||e.touches.length)return;
+  const dx=e.changedTouches[0].clientX-finger.clientX,dy=e.changedTouches[0].clientY-finger.clientY;
+  if(Math.abs(dx)>42&&Math.abs(dx)>Math.abs(dy)*1.6)turnPage(pageIndex+(dx<0?1:-1));
+  finger=null;
+},{passive:true});
+if(location.hash==='#streetBook')openAlbum();
+const cueTable={
+  stroll:[[4.2,'站前街'],[16.2,'雪橇'],[35.3,'广场'],[42.6,'流星']],
+  'portrait-night':[[2.2,'冰晶'],[5.4,'流星'],[10.7,'松果'],[17.1,'碰爪']]
+};
+const jumps=[...$('chapters').querySelectorAll('button')];
+function switchChapter(){
+  if($('chapters').hidden)return;
+  const k=jumps.findLastIndex(b=>Number(b.dataset.seconds)<=player.currentTime+.06);
+  jumps.forEach((b,i)=>{if(i===k)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
+}
+function chapters(key){
+  const group=cueTable[key];
+  viewer.classList.toggle('seekable',!!group);
+  $('chapters').hidden=!group;
+  if(!group)return;
+  jumps.forEach((button,i)=>{
+    const [t,label]=group[i];
+    const t0=document.createElement('b');
+    t0.textContent='0:'+String(Math.floor(t)).padStart(2,'0');
+    button.replaceChildren(t0,label);
+    button.dataset.seconds=t;
+    button.setAttribute('aria-label','从第 '+Math.floor(t)+' 秒看'+label);
+    button.removeAttribute('aria-current');
+    button.onclick=()=>{player.currentTime=t;player.play().catch(()=>{});};
+  });
+}
+player.addEventListener('timeupdate',switchChapter);
+let current='spaniel';
+function display(asset,title,film){
+  $('caption').textContent=title;
+  player.hidden=!film;$('photo').hidden=film;
+  if(film){
+    chapters(asset);
+    player.classList.toggle('portrait',asset==='portrait-night');
+    const mobile=['portrait-night','stroll'].includes(asset)&&!player.canPlayType('video/webm;codecs="vp8,opus"');
+    player.src='after/'+asset+(mobile?'.mp4':'.webm');
+    viewer.showModal();player.play().catch(()=>{});
+  }else{
+    $('photo').src='after/'+asset+'.jpg';$('photo').alt=title;viewer.showModal();
+  }
+}
+$('exit').onclick=()=>viewer.close();
+// Some touch browsers report a completed tap without synthesizing a
+// click while a preceding swipe is settling. Activate one button once.
+for(const button of viewer.querySelectorAll('button')){
+  let first;
+  button.addEventListener('touchstart',e=>{first=e.touches.length===1?e.touches[0]:null},{passive:true});
+  button.addEventListener('touchcancel',()=>{first=null},{passive:true});
+  button.addEventListener('touchend',e=>{
+    const t=e.changedTouches[0],down=first;first=null;
+    if(e.touches.length||!down||down.identifier!==t.identifier||!e.cancelable)return;
+    if(Math.hypot(t.clientX-down.clientX,t.clientY-down.clientY)>9)return;
+    if(!button.contains(document.elementFromPoint(t.clientX,t.clientY)))return;
+    e.preventDefault();button.click();
+  },{passive:false});
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
+viewer.addEventListener('close',()=>{
+  chapters();player.pause();player.removeAttribute('src');player.load();
+  $('photo').removeAttribute('src');viewer.classList.remove('album');$('pages').hidden=true;
+});
+for(const b of document.querySelectorAll('[data-film]'))b.onclick=()=>display(b.dataset.film,films[b.dataset.film],true);
+for(const b of document.querySelectorAll('[data-photo]'))b.onclick=()=>display(b.dataset.photo,b.querySelector('.clip-title').textContent,false);
+for(const b of document.querySelectorAll('[data-who]'))b.onclick=()=>{
+  current=b.dataset.who;
+  for(const k of document.querySelectorAll('[data-who]'))k.setAttribute('aria-pressed',String(k===b));
+  const [name,text]=people[current];
+  $('neighbor').src='after/'+current+'.jpg';$('neighbor').alt=$('name').textContent=name;
+  $('story').textContent=text;
+};
+$('portrait').onclick=()=>display(current,people[current][0],false);
+const fields=['place','mode','time','low'].map($);
+let version=0;
+async function change(){
+  const id=++version;
+  const path='light/'+fields.map(v=>v.value).join('-')+'.jpg';
+  const desc=fields.map(v=>v.selectedOptions[0].textContent).join('，');
+  const pair=['before','after'].map(k=>{const image=new Image();image.src=k+'/'+path;return image;});
+  await Promise.all(pair.map(i=>i.decode()));
+  if(id!==version)return;
+  ['before','after'].forEach((k,i)=>{$(k).src=pair[i].src;$(k).alt=(i?'新版':'原版')+'，'+desc;});
+}
+for(const el of fields)el.addEventListener('change',change);
+const sync=()=>{
+  const value=+$('scrub').value;
+  $('slide').style.setProperty('--split',value+'%');
+  $('scrub').setAttribute('aria-valuetext','原版 '+value+'%，新版 '+(100-value)+'%');
+};
+$('twoFrames').onclick=()=>{
+  const both=$('slide').classList.toggle('both');
+  $('twoFrames').setAttribute('aria-pressed',String(both));
+  $('twoFrames').textContent=both?'回到滑动对照':'看两张全图';
+};
+$('scrub').oninput=sync;sync();change();
+</script>
+</body>
+</html>

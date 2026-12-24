@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "seats": [
+    {
+      "index": 0,
+      "notes": 6,
+      "items": 96,
+      "opened": true
+    },
+    {
+      "index": 1,
+      "notes": 6,
+      "items": 96,
+      "opened": true
+    }
+  ],
+  "temporary": true,
+  "sha256": "26cc2422c37f4025f9fe48d290eaf09717a8cb35460b666d3397b9cbe5427455"
+}

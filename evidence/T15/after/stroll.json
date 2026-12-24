@@ -1,0 +1,56 @@
+{
+  "scenario": "stroll",
+  "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+  "delay": 0,
+  "at": "2026-12-16T23:45:46.447Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 13.4
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 46405,
+    "offset": 3591,
+    "frames": 1393,
+    "gap": 44,
+    "sha256": "6cce4849d096170f0bb71bac6384694c81c4cc73ac515d880fbd0aeb6ffcad27",
+    "file": "stroll.webm",
+    "star": 6214,
+    "ice": 45713,
+    "paw": null,
+    "tap": null,
+    "residents": [
+      "baker",
+      "post",
+      "lantern",
+      "robin-bakery",
+      "deer",
+      "child",
+      "spaniel",
+      "gift",
+      "robin-plaza"
+    ],
+    "square": 39212,
+    "finale": 43382
+  }
+}

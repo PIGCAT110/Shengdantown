@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-16T22:34:09.563Z",
+  "sha256": "df3374dca95f34f02670c71d59cc2488be4b952c0400d8de7068384b7e1dcb30",
+  "errors": [],
+  "external": 0,
+  "stations": [
+    {
+      "origin": "http://127.0.0.1:54842/",
+      "sha256": "df3374dca95f34f02670c71d59cc2488be4b952c0400d8de7068384b7e1dcb30",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:54843/",
+      "sha256": "2209316e27d33689d6cc3a9d0c3e8b00aa92ebed2bee0c0846a1ffbc0bb46d62",
+      "temporary": true,
+      "type": "临时车票",
+      "names": [
+        "去看雪 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    }
+  ],
+  "browser": "159.0.4402.55",
+  "file": "请双击同目录的「启动雪松镇-T15.cmd」，由房间服务打开车站。",
+  "seats": [
+    {
+      "seat": 0,
+      "place": 5,
+      "light": 2,
+      "mode": "first",
+      "phase": "night",
+      "flakes": [
+        3290,
+        830,
+        65,
+        68
+      ],
+      "neighbours": [
+        "child",
+        "spaniel",
+        "gift",
+        "robin-plaza"
+      ]
+    },
+    {
+      "seat": 1,
+      "place": 5,
+      "light": 2,
+      "mode": "first",
+      "phase": "night",
+      "flakes": [
+        3290,
+        830,
+        65,
+        68
+      ],
+      "neighbours": [
+        "child",
+        "spaniel",
+        "gift",
+        "robin-plaza"
+      ]
+    }
+  ]
+}

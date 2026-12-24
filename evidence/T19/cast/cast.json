@@ -1,0 +1,346 @@
+{
+  "sha256": "f3bc10bc379d050b82bbda0679ed560657c47fbacb034da7b9857553afa730f1",
+  "errors": [],
+  "roles": [
+    {
+      "role": "station",
+      "name": "松木站长",
+      "idle": {
+        "file": "station.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 39796,
+        "draws": 4
+      },
+      "hello": {
+        "file": "station-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 39796,
+        "draws": 4
+      }
+    },
+    {
+      "role": "post",
+      "name": "邮差冬青",
+      "idle": {
+        "file": "post.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 38084,
+        "draws": 4
+      },
+      "hello": {
+        "file": "post-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 38084,
+        "draws": 4
+      }
+    },
+    {
+      "role": "baker",
+      "name": "榛果师傅",
+      "idle": {
+        "file": "baker.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 54574,
+        "draws": 4
+      },
+      "hello": {
+        "file": "baker-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 54574,
+        "draws": 4
+      }
+    },
+    {
+      "role": "lantern",
+      "name": "巡灯人阿澈",
+      "idle": {
+        "file": "lantern.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 39604,
+        "draws": 4
+      },
+      "hello": {
+        "file": "lantern-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 39604,
+        "draws": 4
+      }
+    },
+    {
+      "role": "gift",
+      "name": "礼物铺的莓莓",
+      "idle": {
+        "file": "gift.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 51480,
+        "draws": 4
+      },
+      "hello": {
+        "file": "gift-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 51480,
+        "draws": 4
+      }
+    },
+    {
+      "role": "child",
+      "name": "小柚",
+      "idle": {
+        "file": "child.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 52452,
+        "draws": 4
+      },
+      "hello": {
+        "file": "child-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 52452,
+        "draws": 4
+      }
+    },
+    {
+      "role": "pippin",
+      "name": "冬豆",
+      "idle": {
+        "file": "pippin.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 37648,
+        "draws": 4
+      },
+      "hello": {
+        "file": "pippin-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 37648,
+        "draws": 4
+      }
+    },
+    {
+      "role": "skate",
+      "name": "冰舞者露露",
+      "idle": {
+        "file": "skate.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 42852,
+        "draws": 4
+      },
+      "hello": {
+        "file": "skate-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 42852,
+        "draws": 4
+      }
+    },
+    {
+      "role": "keeper",
+      "name": "守林人老柏",
+      "idle": {
+        "file": "keeper.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 44860,
+        "draws": 4
+      },
+      "hello": {
+        "file": "keeper-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 44860,
+        "draws": 4
+      }
+    },
+    {
+      "role": "bridge",
+      "name": "看桥人栗子",
+      "idle": {
+        "file": "bridge.jpg",
+        "expression": "smile",
+        "gesture": "idle",
+        "triangles": 47476,
+        "draws": 4
+      },
+      "hello": {
+        "file": "bridge-hello.jpg",
+        "expression": "laugh",
+        "gesture": "talk",
+        "triangles": 47476,
+        "draws": 4
+      }
+    },
+    {
+      "role": "tabby",
+      "name": "小橘",
+      "idle": {
+        "file": "tabby.jpg",
+        "expression": "watch",
+        "triangles": 51600,
+        "draws": 21
+      },
+      "hello": {
+        "file": "tabby-hello.jpg",
+        "expression": "grin",
+        "triangles": 48068,
+        "draws": 18
+      }
+    },
+    {
+      "role": "corgi",
+      "name": "小栗",
+      "idle": {
+        "file": "corgi.jpg",
+        "expression": "smile",
+        "triangles": 42184,
+        "draws": 4
+      },
+      "hello": {
+        "file": "corgi-hello.jpg",
+        "expression": "joy",
+        "triangles": 42184,
+        "draws": 4
+      }
+    },
+    {
+      "role": "spaniel",
+      "name": "可可",
+      "idle": {
+        "file": "spaniel.jpg",
+        "expression": "smile",
+        "triangles": 44700,
+        "draws": 4
+      },
+      "hello": {
+        "file": "spaniel-hello.jpg",
+        "expression": "joy",
+        "triangles": 44700,
+        "draws": 4
+      }
+    },
+    {
+      "role": "husky",
+      "name": "小霜",
+      "idle": {
+        "file": "husky.jpg",
+        "expression": "smile",
+        "triangles": 44540,
+        "draws": 4
+      },
+      "hello": {
+        "file": "husky-hello.jpg",
+        "expression": "joy",
+        "triangles": 44540,
+        "draws": 4
+      }
+    },
+    {
+      "role": "hare",
+      "name": "雪团",
+      "idle": {
+        "file": "hare.jpg",
+        "expression": "smile",
+        "triangles": 31540,
+        "draws": 4
+      },
+      "hello": {
+        "file": "hare-hello.jpg",
+        "expression": "joy",
+        "triangles": 31540,
+        "draws": 4
+      }
+    },
+    {
+      "role": "deer",
+      "name": "驯鹿松果",
+      "idle": {
+        "file": "deer.jpg",
+        "expression": "smile",
+        "triangles": 54844,
+        "draws": 4
+      },
+      "hello": {
+        "file": "deer-hello.jpg",
+        "expression": "joy",
+        "triangles": 54844,
+        "draws": 4
+      }
+    },
+    {
+      "role": "robin-station",
+      "name": "站台的红胸鸟",
+      "idle": {
+        "file": "robin-station.jpg",
+        "expression": "smile",
+        "triangles": 24120,
+        "draws": 4
+      },
+      "hello": {
+        "file": "robin-station-hello.jpg",
+        "expression": "joy",
+        "triangles": 24120,
+        "draws": 4
+      }
+    },
+    {
+      "role": "robin-bakery",
+      "name": "面包房的红胸鸟",
+      "idle": {
+        "file": "robin-bakery.jpg",
+        "expression": "smile",
+        "triangles": 24888,
+        "draws": 4
+      },
+      "hello": {
+        "file": "robin-bakery-hello.jpg",
+        "expression": "sing",
+        "triangles": 24888,
+        "draws": 4
+      }
+    },
+    {
+      "role": "robin-plaza",
+      "name": "广场的红胸鸟",
+      "idle": {
+        "file": "robin-plaza.jpg",
+        "expression": "smile",
+        "triangles": 26588,
+        "draws": 4
+      },
+      "hello": {
+        "file": "robin-plaza-hello.jpg",
+        "expression": "sing",
+        "triangles": 26588,
+        "draws": 4
+      }
+    },
+    {
+      "role": "robin-lake",
+      "name": "湖畔的红胸鸟",
+      "idle": {
+        "file": "robin-lake.jpg",
+        "expression": "smile",
+        "triangles": 24888,
+        "draws": 4
+      },
+      "hello": {
+        "file": "robin-lake-hello.jpg",
+        "expression": "joy",
+        "triangles": 24888,
+        "draws": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "scenario": "portrait-night",
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "delay": 0,
+  "at": "2026-12-16T23:40:16.470Z",
+  "clients": [
+    {
+      "width": 1080,
+      "height": 1920,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1080,
+        1920
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 13
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 23397,
+    "offset": 3607,
+    "frames": 703,
+    "gap": 42,
+    "sha256": "faf46fb4b16d53ccd93532df6c60e06c1d70822b06e1781d64d4c6a2dbb7b0e9",
+    "file": "portrait-night.webm",
+    "star": 6203,
+    "ice": 3008,
+    "paw": 18237,
+    "tap": 11607,
+    "nod": 11806,
+    "greeting": 19904
+  }
+}

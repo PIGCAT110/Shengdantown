@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小镇的朋友们 · 雪松镇</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f4e8;color:#173e36;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:#0b322e;color:#f8edcf;border-bottom:3px solid #bc9349}main,header>div,footer{max-width:1160px;margin:auto;padding:0 4%}
+header>div,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header>div{padding-block:15px}header b{letter-spacing:.2em}header small{color:#f8c984}a{color:inherit;text-underline-offset:5px}
+h1,h2{font-family:"STZhongsong","Songti SC","SimSun",serif;margin:0;line-height:1.4}h1{font-size:clamp(29px,4.2vw,46px)}h2{font-size:27px}
+.line{padding:30px 0 17px}.play{background:#982f29;color:#fff6e6;text-decoration:none;font-weight:bold;padding:9px 19px;border-radius:28px}
+video{display:block;width:100%;max-height:71vh;aspect-ratio:16/9;object-fit:contain;background:#10293d;border-radius:16px;box-shadow:0 9px 26px #26392921}
+nav{display:grid;grid-template-columns:repeat(6,1fr);margin:15px 0;gap:8px}button{cursor:pointer;font:inherit;line-height:1.5;border:1px solid #cfbb96;background:#fffbf1;
+color:inherit;padding:9px 6px;border-radius:12px}button:hover{border-color:#245b49}button[aria-pressed=true]{color:#fff7e3;background:#164f42;border-color:#164f42}
+button small{display:block;font-variant-numeric:tabular-nums;color:#9c4436}button[aria-pressed=true] small{color:#ffe2ae}
+p{margin:8px 0 19px;color:#47594e}section{margin:35px 0;border-top:1px solid #d4c6ab;padding-top:27px}
+aside{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}aside button{padding:7px 16px}article{display:grid;gap:16px;grid-template-columns:3.85fr 1fr}
+figure{margin:0}figure img{display:block;width:100%;border-radius:12px}figcaption{margin-top:8px;color:#6f5848;font-size:14px}
+footer{padding-block:20px 44px;border-top:1px solid #d4c6ab;font-size:14px}
+@media(max-width:700px){nav{grid-template-columns:repeat(2,1fr)}article{display:block}article figure+figure{max-width:76%;margin:18px auto}button{font-size:14px}aside button{padding:7px 12px}.line{padding-top:21px}.play{font-size:14px}p{font-size:15px}}
+
+.cast{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+main,header>div,footer{max-width:1440px}.plate{padding:1em 1.6em 1.6em;background:#fff9ec;border:1px solid #ddcfad;border-radius:20px;margin:18px 0}
+.heading{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:0 0 13px}.heading b{font:700 clamp(22px,2vw,32px)/1.5 "STZhongsong","SimSun",serif}
+.heading i{font:700 13px "Microsoft YaHei";color:#a86433}.cast button{border-radius:14px;border:none;background:#fff9ec;padding:0 0 7px;font-size:clamp(14px,1.3vw,20px)}
+.cast img{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:7px}.cast button:hover img,.cast button:focus-visible img{outline:3px solid #b58444}
+.cast button small,.cast button[aria-pressed=true] small{font-size:.78em;color:#945434}.cast button[aria-pressed=true]{color:#942d24}
+.jump{display:flex;gap:12px 22px;align-items:center;flex-wrap:wrap;font-weight:bold}.jump button{padding:6px 20px;border-radius:25px;background:#194c40;border-color:#194c40;color:#fff6e6}
+h2+video{margin-top:16px}section{scroll-margin-top:1em}button{touch-action:manipulation}
+@media(max-width:900px){.plate{padding:12px}.cast{gap:9px;grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.heading i{font-size:10px;letter-spacing:-1px}.jump{font-size:14px}.cast button small{font-size:12px}}
+.walk{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}.walk a{font-weight:bold;text-decoration:none}.walk img{display:block;width:100%;height:auto;border-radius:13px;margin-bottom:6px}.walk a:hover{text-decoration:underline}@media(max-width:690px){.walk{grid-template-columns:1fr}}
+</style></head>
+<body><header><div><b>雪松镇 <small>✦</small> 两个人的水晶球</b><small>平安夜　 /　 角色小册</small></div></header>
+<main>
+<div class="line"><h1>小镇的朋友们</h1><a class="play" href="http://127.0.0.1:4199/">双人试玩 →</a></div>
+<div class="jump"><button id="all">一起打招呼</button><a href="#animals">小动物</a><a href="#movie">看游戏实录</a><a href="#pair">双人对照</a></div>
+<p>点一下头像，看看谁会笑弯眼睛。再点一次，回到平时的模样。这里用同一套灯光拍下游戏中的立体模型，雪夜里的样子可以在下方实录中看到。</p><div class="plate" id="people"><div class="heading"><b>街坊邻里</b><i>雪 松 镇　 ✦　 平 安 夜</i></div><div class="cast"><button data-key="station" aria-pressed="false" aria-label="松木站长，切换表情"><img width="560" height="630" src="cast/station.jpg" alt="松木站长"><b>松木站长</b><small>银胡子与翼轮帽</small></button><button data-key="post" aria-pressed="false" aria-label="邮差冬青，切换表情"><img width="560" height="630" src="cast/post.jpg" alt="邮差冬青"><b>邮差冬青</b><small>金围巾和邮差包</small></button><button data-key="baker" aria-pressed="false" aria-label="榛果师傅，切换表情"><img width="560" height="630" src="cast/baker.jpg" alt="榛果师傅"><b>榛果师傅</b><small>肉桂卷发和姜饼</small></button><button data-key="lantern" aria-pressed="false" aria-label="巡灯人阿澈，切换表情"><img width="560" height="630" src="cast/lantern.jpg" alt="巡灯人阿澈"><b>巡灯人阿澈</b><small>灯笼与星星帽</small></button><button data-key="gift" aria-pressed="false" aria-label="礼物铺的莓莓，切换表情"><img width="560" height="630" src="cast/gift.jpg" alt="礼物铺的莓莓"><b>礼物铺的莓莓</b><small>侧辫与丝带礼盒</small></button><button data-key="child" aria-pressed="false" aria-label="小柚，切换表情"><img width="560" height="630" src="cast/child.jpg" alt="小柚"><b>小柚</b><small>橘子帽和双发团</small></button><button data-key="pippin" aria-pressed="false" aria-label="冬豆，切换表情"><img width="560" height="630" src="cast/pippin.jpg" alt="冬豆"><b>冬豆</b><small>小熊帽与熊口袋</small></button><button data-key="skate" aria-pressed="false" aria-label="冰舞者露露，切换表情"><img width="560" height="630" src="cast/skate.jpg" alt="冰舞者露露"><b>冰舞者露露</b><small>蓝冰冠与粉耳罩</small></button><button data-key="keeper" aria-pressed="false" aria-label="守林人老柏，切换表情"><img width="560" height="630" src="cast/keeper.jpg" alt="守林人老柏"><b>守林人老柏</b><small>雪白胡子和护耳帽</small></button><button data-key="bridge" aria-pressed="false" aria-label="看桥人栗子，切换表情"><img width="560" height="630" src="cast/bridge.jpg" alt="看桥人栗子"><b>看桥人栗子</b><small>提灯与钥匙串</small></button></div></div><div class="plate" id="animals"><div class="heading"><b>雪地里的小伙伴</b><i>雪 松 镇　 ✦　 平 安 夜</i></div><div class="cast"><button data-key="tabby" aria-pressed="false" aria-label="小橘，切换表情"><img width="560" height="630" src="cast/tabby.jpg" alt="小橘"><b>小橘</b><small>铃铛领巾的橘猫</small></button><button data-key="corgi" aria-pressed="false" aria-label="小栗，切换表情"><img width="560" height="630" src="cast/corgi.jpg" alt="小栗"><b>小栗</b><small>绿帽子柯基</small></button><button data-key="spaniel" aria-pressed="false" aria-label="可可，切换表情"><img width="560" height="630" src="cast/spaniel.jpg" alt="可可"><b>可可</b><small>大蝴蝶结垂耳犬</small></button><button data-key="husky" aria-pressed="false" aria-label="小霜，切换表情"><img width="560" height="630" src="cast/husky.jpg" alt="小霜"><b>小霜</b><small>蓝眼睛雪橇犬</small></button><button data-key="hare" aria-pressed="false" aria-label="雪团，切换表情"><img width="560" height="630" src="cast/hare.jpg" alt="雪团"><b>雪团</b><small>冬青耳饰的雪兔</small></button><button data-key="deer" aria-pressed="false" aria-label="驯鹿松果，切换表情"><img width="560" height="630" src="cast/deer.jpg" alt="驯鹿松果"><b>驯鹿松果</b><small>挂着铃铛的驯鹿</small></button><button data-key="robin-station" aria-pressed="false" aria-label="站台的红胸鸟，切换表情"><img width="560" height="630" src="cast/robin-station.jpg" alt="站台的红胸鸟"><b>站台的红胸鸟</b><small>藏蓝小站帽</small></button><button data-key="robin-bakery" aria-pressed="false" aria-label="面包房的红胸鸟，切换表情"><img width="560" height="630" src="cast/robin-bakery.jpg" alt="面包房的红胸鸟"><b>面包房的红胸鸟</b><small>奶油色厨师帽</small></button><button data-key="robin-plaza" aria-pressed="false" aria-label="广场的红胸鸟，切换表情"><img width="560" height="630" src="cast/robin-plaza.jpg" alt="广场的红胸鸟"><b>广场的红胸鸟</b><small>冬青圣诞帽</small></button><button data-key="robin-lake" aria-pressed="false" aria-label="湖畔的红胸鸟，切换表情"><img width="560" height="630" src="cast/robin-lake.jpg" alt="湖畔的红胸鸟"><b>湖畔的红胸鸟</b><small>紫色暖耳罩</small></button></div></div><section id="movie"><h2>平安夜，去街上走走</h2><video id="film" controls playsinline preload="metadata" poster="after/neighbours.jpg" aria-label="小满和阿岚的双人实录，带游戏原声"><source src="after/neighbours.webm" type="video/webm"><source src="after/neighbours.mp4" type="video/mp4"></video>
+<nav aria-label="跳到一段实录">
+<button data-at="0" aria-pressed="true"><small>00:00</small>孩子们的雪人</button>
+<button data-at="6.28" aria-pressed="false"><small>00:06</small>小狗捡球</button>
+<button data-at="17.569" aria-pressed="false"><small>00:17</small>姜饼出炉</button>
+<button data-at="23.844" aria-pressed="false"><small>00:23</small>松林里的朋友</button>
+<button data-at="30.864" aria-pressed="false"><small>00:30</small>松果摇铃</button>
+<button data-at="35.288" aria-pressed="false"><small>00:35</small>小橘抬爪</button></nav><p>小满的游戏视角，保留现场音效，隐藏操作界面。点上面的章节可跳转，也可以打开 <a href="after/neighbours.mp4">MP4 视频</a> 或 <a href="after/neighbours.webm">原始 WebM 录像</a>。</p></section>
+<section id="pair"><h2>两个人眼中的小镇</h2>
+<p>左边是小满的横屏，右边是阿岚的模拟竖屏。两边可以分别选择远近，点图片能放大。抓取时间可能相差几帧。</p>
+<aside aria-label="双席对照"><button data-scene="chef" aria-pressed="true">姜饼托盘</button><button data-scene="portrait" aria-pressed="false">近看小柚</button><button data-scene="wave-child" aria-pressed="false">问好</button><button data-scene="lift" aria-pressed="false">堆雪人</button><button data-scene="made" aria-pressed="false">戴好帽子</button><button data-scene="cross" aria-pressed="false">打雪仗</button><button data-scene="pet" aria-pressed="false">逗可可</button><button data-scene="offer" aria-pressed="false">叼球回来</button><button data-scene="husky" aria-pressed="false">小霜接力</button><button data-scene="cat-paw" aria-pressed="false">小橘抬爪</button><button data-scene="hare" aria-pressed="false">雪团欢呼</button><button data-scene="deer" aria-pressed="false">松果低头</button><button data-scene="pine" aria-pressed="false">老柏提灯</button><button data-scene="reply" aria-pressed="false">接着聊</button><button data-scene="chat" aria-pressed="false">路上相逢</button><button data-scene="walk" aria-pressed="false">牵手散步</button><button data-scene="carry" aria-pressed="false">背着逛</button></aside><article><figure><a href="after/chef-0.jpg"><img src="after/chef-0.jpg" alt="甲座看到的榛果师傅"></a><figcaption>甲座 · 桌面横屏</figcaption></figure>
+<figure><a href="after/chef-1.jpg"><img src="after/chef-1.jpg" alt="乙座看到的榛果师傅"></a><figcaption>乙座 · 模拟竖屏</figcaption></figure></article>
+</section>
+<section><h2>从站台走到冰湖</h2><div class="walk"><a href="after/walk-station.jpg"><img src="after/walk-station.jpg" alt="站台上的松木站长" width="1600" height="900">站台上的松木站长</a>
+<a href="after/walk-corgi.jpg"><img src="after/walk-corgi.jpg" alt="小栗跑到手边" width="1600" height="900">小栗跑到手边</a>
+<a href="after/walk-gift.jpg"><img src="after/walk-gift.jpg" alt="广场上的莓莓" width="1600" height="900">广场上的莓莓</a>
+<a href="after/walk-bridge.jpg"><img src="after/walk-bridge.jpg" alt="溪桥边的栗子" width="1600" height="900">溪桥边的栗子</a>
+<a href="after/walk-skate.jpg"><img src="after/walk-skate.jpg" alt="露露滑到岸边" width="1600" height="900">露露滑到岸边</a>
+<a href="after/walk-robin-lake.jpg"><img src="after/walk-robin-lake.jpg" alt="冰湖的紫色耳罩" width="1600" height="900">冰湖的紫色耳罩</a>
+<a href="after/walk-robin-station.jpg"><img src="after/walk-robin-station.jpg" alt="长椅旁的小站帽" width="1600" height="900">长椅旁的小站帽</a>
+<a href="after/walk-robin-bakery.jpg"><img src="after/walk-robin-bakery.jpg" alt="面包房的小厨帽" width="1600" height="900">面包房的小厨帽</a>
+<a href="after/walk-robin-plaza.jpg"><img src="after/walk-robin-plaza.jpg" alt="路灯下的圣诞帽" width="1600" height="900">路灯下的圣诞帽</a></div></section>
+<section><h2>找他们一起玩</h2>
+<p>打开<a href="http://127.0.0.1:4199/">临时车票</a>，选「打开甲座 · 小满」，进镇后点「另开乙座 · 阿岚」。从广场开始，和孩子们堆雪人、打雪仗。再点车票找小狗扔雪球，或找街坊一起聊天。第一人称下，互动栏的放大镜能拉近看表情。</p>
+<p>下次在这台电脑上双击 <a href="../../output/试玩黏土街坊-T19.cmd">试玩黏土街坊-T19.cmd</a> 启动。临时房间停服后清空。</p></section>
+</main><footer><span>雪松镇 · T19　2026.12.17</span><a href="http://127.0.0.1:4189/">从车站开始</a><a href="README.md">本机验证记录</a></footer>
+<script>
+const faces=[...document.querySelectorAll('.cast button')],toggle=document.getElementById('all');
+function pose(card,active){
+  card.querySelector('img').src='cast/'+card.dataset.key+(active?'-hello':'')+'.jpg';
+  card.setAttribute('aria-pressed',String(active));
+}
+const lifted=b=>b.getAttribute('aria-pressed')==='true';
+function caption(){toggle.textContent=faces.every(lifted)?'回到平时':'一起打招呼'}
+toggle.onclick=()=>{const active=!faces.every(lifted);faces.forEach(b=>pose(b,active));caption()};
+for(const b of faces)b.onclick=()=>{pose(b,!lifted(b));caption()};
+
+const player=document.querySelector('video'),chapters=[...document.querySelectorAll('nav button')];
+function press(group,current){for(const b of group)b.setAttribute('aria-pressed',String(b===current))}
+player.ontimeupdate=()=>press(chapters,chapters.findLast(b=>player.currentTime>=+b.dataset.at));
+for(const b of chapters)b.onclick=()=>{player.currentTime=+b.dataset.at;player.play().catch(()=>{});press(chapters,b)};
+const scenes=document.querySelectorAll('aside button');
+for(const b of scenes)b.onclick=()=>{
+  press(scenes,b);
+  document.querySelectorAll('figure img').forEach((image,i)=>{
+    image.src='after/'+b.dataset.scene+'-'+i+'.jpg';image.parentNode.href=image.src;
+    image.alt=(i?'乙':'甲')+'座 · '+b.textContent;
+  });
+};
+</script></body></html>

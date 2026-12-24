@@ -1,0 +1,37 @@
+{
+  "scenario": "paw",
+  "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+  "delay": 0,
+  "at": "2026-12-17T00:01:15.257Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 13534,
+    "offset": 3599,
+    "frames": 407,
+    "gap": 43,
+    "sha256": "e3774bb7cccc297981da73fbe6e2b0ad18827d4fa1d9989a743f6048fdcb5a77",
+    "file": "paw.webm",
+    "star": null,
+    "ice": 2908,
+    "paw": 7473,
+    "tap": 9771
+  }
+}

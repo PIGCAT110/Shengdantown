@@ -1,0 +1,207 @@
+{
+  "scenario": "night",
+  "sha256": "1f72dd9f75a3e94caea390af614a78995e46ee6f61da62de86f298e26bad0cce",
+  "delay": 0,
+  "at": "2026-12-16T23:28:42.917Z",
+  "clients": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 13.2
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "near": {
+    "outdoor": true,
+    "flakes": [
+      3290,
+      830,
+      65,
+      68
+    ],
+    "crystal": {
+      "age": 0.3213442906676145,
+      "point": [
+        -0.7539341968182914,
+        1.8491260860471468,
+        22.174531218521796
+      ],
+      "radius": 0.10311479243774921,
+      "alpha": 1,
+      "ndc": [
+        -0.7746372344906947,
+        0.49415129004397434,
+        0.9013869022470314
+      ],
+      "inFrame": true
+    },
+    "wind": 9.093299999999973,
+    "meteor": -1,
+    "bearing": [
+      -0.5241123019347502,
+      0.5845893020722012,
+      -0.6193235365004256
+    ]
+  },
+  "sky": {
+    "light": 2,
+    "place": 5,
+    "mode": "first",
+    "weather": {
+      "outdoor": true,
+      "flakes": [
+        3290,
+        830,
+        65,
+        68
+      ],
+      "crystal": null,
+      "wind": 11.961399999999976,
+      "meteor": 0.13425978176942047,
+      "bearing": [
+        -0.4445581907907476,
+        0.6031427275394452,
+        -0.6622589110137633
+      ]
+    },
+    "residents": {
+      "total": 17,
+      "people": 9,
+      "dogs": 2,
+      "wildlife": 6,
+      "seen": 5,
+      "tracks": 66,
+      "interactions": 0,
+      "visible": [
+        {
+          "id": "child",
+          "x": -3.555342137712435,
+          "z": 19.978765421070058,
+          "yaw": 3.29062097288617,
+          "walk": 0.7910636402311779,
+          "look": -0.1378169058594415,
+          "reply": 0,
+          "distance": 4.665652805033354,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": -180.09833989521582,
+            "y": 951.358222753532,
+            "inFront": true
+          }
+        },
+        {
+          "id": "spaniel",
+          "x": -2.37,
+          "z": 19.42,
+          "yaw": 0.574670770317842,
+          "walk": 0,
+          "look": 0.007613599154998936,
+          "reply": 0,
+          "distance": 4.2934019145661155,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 306.5844879951193,
+            "y": 1031.1502365573583,
+            "inFront": true
+          }
+        },
+        {
+          "id": "gift",
+          "x": 4.562776428093161,
+          "z": 18.571125312213145,
+          "yaw": 0.18825504659408532,
+          "walk": 1,
+          "look": 0,
+          "reply": 0,
+          "distance": 6.358762437210696,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 1935.49077847301,
+            "y": 855.0260942902428,
+            "inFront": true
+          }
+        },
+        {
+          "id": "robin-plaza",
+          "x": 8.238,
+          "z": 15.697,
+          "yaw": -1.33,
+          "walk": 0,
+          "look": 0,
+          "reply": 0,
+          "distance": 11.009016895254543,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 1996.6101827081757,
+            "y": 732.6152193879126,
+            "inFront": true
+          }
+        },
+        {
+          "id": "deer",
+          "x": -13.82,
+          "z": 60.27,
+          "yaw": 0.492,
+          "walk": 0,
+          "look": 0,
+          "reply": 0,
+          "distance": 39.74978364720996,
+          "visit": false,
+          "rest": false,
+          "pixel": {
+            "x": 1295.0408677766775,
+            "y": 745.5308489871996,
+            "inFront": false
+          }
+        }
+      ]
+    },
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 0,
+      "tolls": 0,
+      "horns": 0,
+      "plucks": 0,
+      "visitorSounds": 0,
+      "live": 0,
+      "context": "idle"
+    },
+    "camera": [
+      0,
+      1.3780000000000001,
+      23
+    ],
+    "tilt": -0.23,
+    "yaw": 0,
+    "frames": 1666,
+    "low": false,
+    "reduce": false
+  },
+  "tree": {
+    "star": 1,
+    "tiers": 6
+  },
+  "tracks": 74
+}

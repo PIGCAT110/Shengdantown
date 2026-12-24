@@ -1,0 +1,2133 @@
+{
+  "scenario": "light",
+  "sha256": "83de8577ea255bf00c10de1d59e51a7e30d8bcf298ee19aa5701781f87284d18",
+  "delay": 0,
+  "at": "2026-12-16T22:59:57.869Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [],
+  "errors": [],
+  "external": 0,
+  "shots": [
+    {
+      "exposure": 1,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "first",
+      "vFov": 55.7,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 145.34,
+      "id": 10,
+      "file": "light/10-first-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "first",
+      "vFov": 55.7,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 133.32,
+      "id": 10,
+      "file": "light/10-first-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "first",
+      "vFov": 55.7,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 113.39,
+      "id": 10,
+      "file": "light/10-first-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "follow",
+      "vFov": 49,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 1,
+      "luma": 151.34,
+      "id": 10,
+      "file": "light/10-follow-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "follow",
+      "vFov": 49,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 137.62,
+      "id": 10,
+      "file": "light/10-follow-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "follow",
+      "vFov": 49,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 114.48,
+      "id": 10,
+      "file": "light/10-follow-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -24.8454636683105,
+        55.246896707325014,
+        132.8078718789218
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 2,
+      "luma": 198.25,
+      "id": 10,
+      "file": "light/10-map-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -24.8454636683105,
+        55.246896707325014,
+        132.8078718789218
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 162.58,
+      "id": 10,
+      "file": "light/10-map-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -24.8454636683105,
+        55.246896707325014,
+        132.8078718789218
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 111.13,
+      "id": 10,
+      "file": "light/10-map-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 1,
+      "luma": 151.69,
+      "id": 8,
+      "file": "light/8-first-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 133.87,
+      "id": 8,
+      "file": "light/8-first-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 111.59,
+      "id": 8,
+      "file": "light/8-first-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -0.13842360316343605,
+        2.242908337948647,
+        105.692971473272
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 1,
+      "luma": 172.73,
+      "id": 8,
+      "file": "light/8-follow-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -0.13842360316343605,
+        2.242908337948647,
+        105.692971473272
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 146.74,
+      "id": 8,
+      "file": "light/8-follow-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -0.13842360316343605,
+        2.242908337948647,
+        105.692971473272
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 108.09,
+      "id": 8,
+      "file": "light/8-follow-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        37.64509480212131,
+        55.246896707325014,
+        122.46628419022788
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 196.65,
+      "id": 8,
+      "file": "light/8-map-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        37.64509480212131,
+        55.246896707325014,
+        122.46628419022788
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 164.33,
+      "id": 8,
+      "file": "light/8-map-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        37.64509480212131,
+        55.246896707325014,
+        122.46628419022788
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 112.45,
+      "id": 8,
+      "file": "light/8-map-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 2,
+      "luma": 180.62,
+      "id": 5,
+      "file": "light/5-first-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 1,
+      "luma": 141.91,
+      "id": 5,
+      "file": "light/5-first-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 1,
+      "dark": 1,
+      "luma": 81.48,
+      "id": 5,
+      "file": "light/5-first-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        2.2429083379486476,
+        27.640749066622455
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 1,
+      "luma": 185.14,
+      "id": 5,
+      "file": "light/5-follow-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        2.2429083379486476,
+        27.640749066622455
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 1,
+      "luma": 155.96,
+      "id": 5,
+      "file": "light/5-follow-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        2.2429083379486476,
+        27.640749066622455
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 107.77,
+      "id": 5,
+      "file": "light/5-follow-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 207.76,
+      "id": 5,
+      "file": "light/5-map-0-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 169.58,
+      "id": 5,
+      "file": "light/5-map-1-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ],
+      "shadowSize": 3072,
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 111.36,
+      "id": 5,
+      "file": "light/5-map-2-0.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "first",
+      "vFov": 55.7,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 146.34,
+      "id": 10,
+      "file": "light/10-first-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "first",
+      "vFov": 55.7,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 129.41,
+      "id": 10,
+      "file": "light/10-first-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "first",
+      "vFov": 55.7,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 99.88,
+      "id": 10,
+      "file": "light/10-first-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "follow",
+      "vFov": 49,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 154.67,
+      "id": 10,
+      "file": "light/10-follow-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "follow",
+      "vFov": 49,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 134.28,
+      "id": 10,
+      "file": "light/10-follow-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "follow",
+      "vFov": 49,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 100.65,
+      "id": 10,
+      "file": "light/10-follow-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -24.8454636683105,
+        55.246896707325014,
+        132.8078718789218
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 199.92,
+      "id": 10,
+      "file": "light/10-map-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -24.8454636683105,
+        55.246896707325014,
+        132.8078718789218
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 162.77,
+      "id": 10,
+      "file": "light/10-map-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -24.8454636683105,
+        55.246896707325014,
+        132.8078718789218
+      ],
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 110.44,
+      "id": 10,
+      "file": "light/10-map-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 152.84,
+      "id": 8,
+      "file": "light/8-first-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 130.12,
+      "id": 8,
+      "file": "light/8-first-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 99.51,
+      "id": 8,
+      "file": "light/8-first-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -0.13842360316343605,
+        2.242908337948647,
+        105.692971473272
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 173.05,
+      "id": 8,
+      "file": "light/8-follow-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -0.13842360316343605,
+        2.242908337948647,
+        105.692971473272
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 145.91,
+      "id": 8,
+      "file": "light/8-follow-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -0.13842360316343605,
+        2.242908337948647,
+        105.692971473272
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 103.83,
+      "id": 8,
+      "file": "light/8-follow-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        37.64509480212131,
+        55.246896707325014,
+        122.46628419022788
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 199.35,
+      "id": 8,
+      "file": "light/8-map-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        37.64509480212131,
+        55.246896707325014,
+        122.46628419022788
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 165.41,
+      "id": 8,
+      "file": "light/8-map-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        37.64509480212131,
+        55.246896707325014,
+        122.46628419022788
+      ],
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 111.47,
+      "id": 8,
+      "file": "light/8-map-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 185.56,
+      "id": 5,
+      "file": "light/5-first-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 146.21,
+      "id": 5,
+      "file": "light/5-first-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        1.3780000000000001,
+        23
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "first",
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 81.27,
+      "id": 5,
+      "file": "light/5-first-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        2.2429083379486476,
+        27.640749066622455
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 188.18,
+      "id": 5,
+      "file": "light/5-follow-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        2.2429083379486476,
+        27.640749066622455
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 154.88,
+      "id": 5,
+      "file": "light/5-follow-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        0,
+        2.2429083379486476,
+        27.640749066622455
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "follow",
+      "vFov": 54,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 98.59,
+      "id": 5,
+      "file": "light/5-follow-2-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 208.3,
+      "id": 5,
+      "file": "light/5-map-0-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "17:20",
+      "light": 1,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 169.26,
+      "id": 5,
+      "file": "light/5-map-1-1.jpg"
+    },
+    {
+      "exposure": 1,
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "position": [
+        0,
+        0.058,
+        23
+      ],
+      "mode": "map",
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ],
+      "shadowSize": 1536,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "pixels": 921600,
+      "clipped": 0,
+      "dark": 0,
+      "luma": 110.28,
+      "id": 5,
+      "file": "light/5-map-2-1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+  "previous": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+  "bytes": 2014301,
+  "reports": {
+    "before/draw": "c75f86499f611051339a3d4907b37b26b8202d8e649b3e9a73dcdb7547aa5a58",
+    "after/draw": "f0deafc80242edc9c79c5f379e915fcfe175c8add9ba2a0affed4163547fd83c",
+    "before/light": "b4619466d2e154791c0148cd9e561ee355fe7f8d11cebd316c44e319b0257aa1",
+    "after/light": "5788c24e080d55a527b7c4c9da372d44afb3d717b3ae6e972e4a9c34742b8ef8",
+    "entry": "3533b3a81f5c7c5c0b4d0a577e6b8249a29cdfb416ae9803d6f09cadae1c8f25",
+    "loading": "198c0b5bc762fe229653d020b2481f724fbe130d43f5581bca1b3f82d3a3c1c6",
+    "after/pearl": "2286c049f4f1b2ad747f58f443ab35abf32f9984cfbd5eb739e661f95bcefb60",
+    "tour": "9f4d75cb8cbc5fb48b9a091ca8e2827cdd36b89ed6f7922b0dfe4b2e74ac3091",
+    "phone": "6306ff69b018afb85760983cb8e3cbaae612e5549190f4aa8829ce1042823fbf",
+    "gallery": "0d93ffe3b5f9c19fdd72b51824b56046359286b3b52aad68d60847b4de59a89c",
+    "after/stroll": "2f28b197944cc6dc0d8a2c982319798290a4704d6976d3c20c42c573d2d9bbeb",
+    "after/cloudscape": "a0d10ba6615c7176fffcbab61fb5106d4ac76093628b4ee8fe502b798d919362",
+    "after/starfall": "b318b56a3bc45b14cbfd6da002af06c789bd848a9922b6debb485e124c344f45",
+    "after/paw": "f6aa0289620708e26ca3bb108b15bdecee56c69457d521950d268d16ebdd14c5",
+    "after/sleigh": "2fe9c69b7615598e7960fc93c66c47b3e61f1e8c1cf858ada721ee1a8a1efd03",
+    "after/portrait-night": "3eb6e246105eea682baf82f4b41b306dc8870f3131b172f5dacc84235543bf0b",
+    "after/weather": "928a14159750c9cf71a3b03d155224e1a9e24eee13348088b660aa9dda883132",
+    "after/night": "fe55dd88c1e9f32a43faefe18ad7232ecfd2d4cde7f294760bb2d7ec2255aa21",
+    "after/friends": "6c11bd17e230d769ca79b815ba19fb263d605900c7e9a767b6be01a537bd076d",
+    "after/friends-portrait": "2b924df57824e94ac26d758495f47fb5276066a03e56c5cb56b316f4d07d3b3a",
+    "after/neighbors": "376c380b07604bcf98a208a2848cedfcbd23f89db5673d8963e665bd962037f0",
+    "after/portraits": "fd76ab7c357d6d281f33e79179c3177bdd2a8511bca954f0f071745ef370460d",
+    "after/pair": "1c3b833604f4dc48249aa6172b2786ae17592785545ab7d651412ac105e09a4b",
+    "after/walk": "792688e057cec8d861105d7cc31c46e5aa4602b25e80f0dead46a4684f887fad",
+    "after/cold": "a223c55043801cef3991b16625a8e531bdbb8fb1471fef68bc640d3f7b0618da",
+    "after/portrait": "d6285929dec9d45ba6d812d3f366c3f67bbff64385621c4529e4310bafb9ed05",
+    "after/controls": "bcd6f925706cb18cc4db2c6f88dfc0665000962675d28190c9a072752dd77da8",
+    "after/load": "f4b89d3f5d87e46446352b9ad922438649dfe5ab2474355cdae8af01c6925fab",
+    "after/journey": "322d9adda3fa9d9c55de3c0548fba9ed2f59d6af317ffe998dd0755e905594f0"
+  },
+  "films": [
+    {
+      "name": "stroll",
+      "digest": "6cce4849d096170f0bb71bac6384694c81c4cc73ac515d880fbd0aeb6ffcad27",
+      "ms": 46405,
+      "frames": 1393,
+      "decoded": 55
+    },
+    {
+      "name": "cloudscape",
+      "digest": "5bf71c9d88ea0b5fc83d44171034690cbc28053e050be55f53f6bb56c65bb4bc",
+      "ms": 14932,
+      "frames": 449,
+      "decoded": 18
+    },
+    {
+      "name": "starfall",
+      "digest": "23d491bf7a8b4ae88ca6139e0538f3497b248471d142ecf397e44ca903e0cd76",
+      "ms": 16765,
+      "frames": 504,
+      "decoded": 20
+    },
+    {
+      "name": "paw",
+      "digest": "e3774bb7cccc297981da73fbe6e2b0ad18827d4fa1d9989a743f6048fdcb5a77",
+      "ms": 13534,
+      "frames": 407,
+      "decoded": 17
+    },
+    {
+      "name": "sleigh",
+      "digest": "8d5ae2991d500ba195ab9b670aa144b188882074ed04091e79b46c6963049c04",
+      "ms": 14326,
+      "frames": 431,
+      "decoded": 18
+    },
+    {
+      "name": "portrait-night",
+      "digest": "bda810ee8a8d322c2e61d0b7466910433b9a3947256327e9dc9772b2485a2233",
+      "ms": 23299,
+      "frames": 700,
+      "decoded": 28
+    }
+  ],
+  "draw": [
+    {
+      "quality": "fine",
+      "place": 10,
+      "oldTriangles": 9309956,
+      "triangles": 6772188,
+      "triangleDeltaPct": -27.26,
+      "oldCalls": 348.91,
+      "calls": 425.5,
+      "callDeltaPct": 21.95
+    },
+    {
+      "quality": "fine",
+      "place": 5,
+      "oldTriangles": 7481896,
+      "triangles": 6060052,
+      "triangleDeltaPct": -19,
+      "oldCalls": 217,
+      "calls": 340.25,
+      "callDeltaPct": 56.8
+    },
+    {
+      "quality": "fine",
+      "place": 0,
+      "oldTriangles": 8379570,
+      "triangles": 6580509,
+      "triangleDeltaPct": -21.47,
+      "oldCalls": 411.33,
+      "calls": 561.03,
+      "callDeltaPct": 36.39
+    },
+    {
+      "quality": "fine",
+      "place": 15,
+      "oldTriangles": 8772015,
+      "triangles": 7092644,
+      "triangleDeltaPct": -19.14,
+      "oldCalls": 530.19,
+      "calls": 643.07,
+      "callDeltaPct": 21.29
+    },
+    {
+      "quality": "fine",
+      "place": 18,
+      "oldTriangles": 7680630,
+      "triangles": 6918128,
+      "triangleDeltaPct": -9.93,
+      "oldCalls": 389.5,
+      "calls": 523.25,
+      "callDeltaPct": 34.34
+    },
+    {
+      "quality": "standard",
+      "place": 10,
+      "oldTriangles": 9284191,
+      "triangles": 6920909,
+      "triangleDeltaPct": -25.45,
+      "oldCalls": 345.5,
+      "calls": 429.97,
+      "callDeltaPct": 24.45
+    },
+    {
+      "quality": "standard",
+      "place": 5,
+      "oldTriangles": 7510048,
+      "triangles": 6108291,
+      "triangleDeltaPct": -18.67,
+      "oldCalls": 217,
+      "calls": 340.25,
+      "callDeltaPct": 56.8
+    },
+    {
+      "quality": "standard",
+      "place": 0,
+      "oldTriangles": 8329912,
+      "triangles": 6538471,
+      "triangleDeltaPct": -21.51,
+      "oldCalls": 405.49,
+      "calls": 553.58,
+      "callDeltaPct": 36.52
+    },
+    {
+      "quality": "standard",
+      "place": 15,
+      "oldTriangles": 8620369,
+      "triangles": 7000394,
+      "triangleDeltaPct": -18.79,
+      "oldCalls": 526.5,
+      "calls": 637.83,
+      "callDeltaPct": 21.15
+    },
+    {
+      "quality": "standard",
+      "place": 18,
+      "oldTriangles": 7695773,
+      "triangles": 6950603,
+      "triangleDeltaPct": -9.68,
+      "oldCalls": 387.54,
+      "calls": 522.33,
+      "callDeltaPct": 34.78
+    },
+    {
+      "quality": "low",
+      "place": 10,
+      "oldTriangles": 5528780,
+      "triangles": 4232166,
+      "triangleDeltaPct": -23.45,
+      "oldCalls": 272.9,
+      "calls": 331.72,
+      "callDeltaPct": 21.55
+    },
+    {
+      "quality": "low",
+      "place": 5,
+      "oldTriangles": 5747515,
+      "triangles": 3938257,
+      "triangleDeltaPct": -31.48,
+      "oldCalls": 191.76,
+      "calls": 289.63,
+      "callDeltaPct": 51.04
+    },
+    {
+      "quality": "low",
+      "place": 0,
+      "oldTriangles": 6752072,
+      "triangles": 4450318,
+      "triangleDeltaPct": -34.09,
+      "oldCalls": 323.99,
+      "calls": 434.18,
+      "callDeltaPct": 34.01
+    },
+    {
+      "quality": "low",
+      "place": 15,
+      "oldTriangles": 6930948,
+      "triangles": 5251058,
+      "triangleDeltaPct": -24.24,
+      "oldCalls": 467.36,
+      "calls": 549.85,
+      "callDeltaPct": 17.65
+    },
+    {
+      "quality": "low",
+      "place": 18,
+      "oldTriangles": 6546238,
+      "triangles": 5255638,
+      "triangleDeltaPct": -19.72,
+      "oldCalls": 364.35,
+      "calls": 468.21,
+      "callDeltaPct": 28.51
+    }
+  ],
+  "quality": [
+    {
+      "quality": "fine",
+      "oldTriangles": 8324813,
+      "triangles": 6684704,
+      "triangleDeltaPct": -19.7,
+      "oldCalls": 379.39,
+      "calls": 498.62,
+      "callDeltaPct": 31.43
+    },
+    {
+      "quality": "standard",
+      "oldTriangles": 8288059,
+      "triangles": 6703734,
+      "triangleDeltaPct": -19.12,
+      "oldCalls": 376.41,
+      "calls": 496.79,
+      "callDeltaPct": 31.98
+    },
+    {
+      "quality": "low",
+      "oldTriangles": 6301111,
+      "triangles": 4625488,
+      "triangleDeltaPct": -26.59,
+      "oldCalls": 324.07,
+      "calls": 414.72,
+      "callDeltaPct": 27.97
+    }
+  ],
+  "overall": {
+    "oldTriangles": 7637994,
+    "triangles": 6004642,
+    "triangleDeltaPct": -21.38,
+    "oldCalls": 359.95,
+    "calls": 470.04,
+    "callDeltaPct": 30.58
+  },
+  "firstSecond": [
+    {
+      "n": 54,
+      "p95": 22.5,
+      "max": 23.6,
+      "over100": 0
+    },
+    {
+      "n": 65,
+      "p95": 18,
+      "max": 24.7,
+      "over100": 0
+    }
+  ],
+  "exposure": [
+    {
+      "sha256": "8e749dc86d4204cdbba0be65727758afb3feb7e990b8d9ad2506265884be89b1",
+      "maxClip": 0,
+      "maxDark": 2,
+      "avgLuma": [
+        176.77,
+        148.94,
+        113.87
+      ]
+    },
+    {
+      "sha256": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+      "maxClip": 1,
+      "maxDark": 2,
+      "avgLuma": [
+        178.13,
+        149.32,
+        105.03
+      ]
+    }
+  ],
+  "residents": {
+    "people": 9,
+    "dogs": 2,
+    "wildlife": 6,
+    "total": 17
+  },
+  "gaze": [
+    0.01464,
+    0.00155
+  ],
+  "walk": {
+    "start": [
+      0,
+      0.058,
+      116
+    ],
+    "end": [
+      0.044,
+      22.885
+    ],
+    "samples": 5219,
+    "ms": 36987.6,
+    "p50": 6.9,
+    "p95": 7.1,
+    "max": 27.7,
+    "over100": 0,
+    "firstTrack": 3,
+    "lastTrack": 59,
+    "crystals": 26,
+    "locals": [
+      "station",
+      "corgi",
+      "baker",
+      "post",
+      "lantern",
+      "robin-station",
+      "robin-bakery",
+      "deer",
+      "child",
+      "gift",
+      "spaniel",
+      "robin-plaza"
+    ],
+    "maxDeviation": 0.15608087306922797
+  },
+  "startup": {
+    "desktopMs": 9078.1,
+    "maximumMs": 9268,
+    "portraitMs": 8656.5,
+    "portraitMaximumMs": 8671.6
+  },
+  "cancels": [
+    121,
+    266,
+    62,
+    67,
+    70,
+    101
+  ],
+  "controls": {
+    "groups": 26,
+    "hits": 138,
+    "sizes": [
+      "1440 × 900",
+      "390 × 844",
+      "844 × 390",
+      "360 × 640",
+      "667 × 320",
+      "320 × 568"
+    ]
+  },
+  "items": 96,
+  "ride": [
+    {
+      "low": false,
+      "winter": {
+        "cab": 42,
+        "cinema": 1534,
+        "prematureStar": 0,
+        "stray": 0,
+        "leaks": 0
+      },
+      "intervals": {
+        "tower": {
+          "n": 2088,
+          "seconds": 17.709,
+          "p50": 7.9,
+          "p95": 12.1,
+          "max": 158.1,
+          "over100": 1
+        },
+        "train": {
+          "n": 11297,
+          "seconds": 92.12,
+          "p50": 7.6,
+          "p95": 12.5,
+          "max": 66,
+          "over100": 0
+        },
+        "forest": {
+          "n": 1122,
+          "seconds": 8.014,
+          "p50": 6.9,
+          "p95": 9.3,
+          "max": 14.7,
+          "over100": 0
+        },
+        "glass": {
+          "n": 2433,
+          "seconds": 35.961,
+          "p50": 14.7,
+          "p95": 20.9,
+          "max": 59.7,
+          "over100": 0
+        }
+      },
+      "over100": 1,
+      "worstLongFrameMs": 158.1,
+      "otherLongFrames": [
+        [
+          "town",
+          15,
+          141.8
+        ],
+        [
+          "town",
+          15,
+          130.1
+        ]
+      ],
+      "visits": [
+        {
+          "memory": {
+            "geometries": 1358,
+            "textures": 69,
+            "programs": 118
+          },
+          "handlers": 303,
+          "live": 0
+        },
+        {
+          "memory": {
+            "geometries": 1359,
+            "textures": 69,
+            "programs": 118
+          },
+          "handlers": 303,
+          "live": 0
+        },
+        {
+          "memory": {
+            "geometries": 1359,
+            "textures": 69,
+            "programs": 118
+          },
+          "handlers": 303,
+          "live": 0
+        },
+        {
+          "memory": {
+            "geometries": 1359,
+            "textures": 69,
+            "programs": 118
+          },
+          "handlers": 303,
+          "live": 0
+        }
+      ]
+    },
+    {
+      "low": true,
+      "winter": {
+        "cab": 61,
+        "cinema": 1760,
+        "prematureStar": 0,
+        "stray": 0,
+        "leaks": 0
+      },
+      "intervals": {
+        "tower": {
+          "n": 2441,
+          "seconds": 17.741,
+          "p50": 7,
+          "p95": 9,
+          "max": 151.1,
+          "over100": 1
+        },
+        "train": {
+          "n": 12969,
+          "seconds": 92.111,
+          "p50": 7,
+          "p95": 8.7,
+          "max": 49.4,
+          "over100": 0
+        },
+        "forest": {
+          "n": 1153,
+          "seconds": 8.007,
+          "p50": 6.9,
+          "p95": 8.3,
+          "max": 13.8,
+          "over100": 0
+        },
+        "glass": {
+          "n": 3437,
+          "seconds": 35.972,
+          "p50": 9.6,
+          "p95": 15.9,
+          "max": 44.7,
+          "over100": 0
+        }
+      },
+      "over100": 1,
+      "worstLongFrameMs": 151.1,
+      "otherLongFrames": [
+        [
+          "town",
+          15,
+          118.4
+        ]
+      ],
+      "visits": [
+        {
+          "memory": {
+            "geometries": 1221,
+            "textures": 61,
+            "programs": 115
+          },
+          "handlers": 303,
+          "live": 0
+        },
+        {
+          "memory": {
+            "geometries": 1222,
+            "textures": 61,
+            "programs": 115
+          },
+          "handlers": 303,
+          "live": 0
+        },
+        {
+          "memory": {
+            "geometries": 1222,
+            "textures": 61,
+            "programs": 115
+          },
+          "handlers": 303,
+          "live": 0
+        },
+        {
+          "memory": {
+            "geometries": 1222,
+            "textures": 61,
+            "programs": 115
+          },
+          "handlers": 303,
+          "live": 0
+        }
+      ]
+    }
+  ]
+}
