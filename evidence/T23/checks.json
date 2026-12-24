@@ -1,0 +1,68 @@
+{
+  "sha256": "035b0356484b56544bbd999018d52665f9ba52335b52761e25e96fb855321046",
+  "video": "ae42dddd2eccac7ce44b86923d839277c44174e8a89e4b57fb0945ad26e19416",
+  "entries": [
+    {
+      "url": "http://127.0.0.1:4203/",
+      "status": 200,
+      "entry": "临时车票",
+      "links": 2
+    },
+    {
+      "url": "http://127.0.0.1:4213/",
+      "status": 200,
+      "entry": "双人车票",
+      "links": 0
+    }
+  ],
+  "errors": [],
+  "views": [
+    {
+      "width": 1440,
+      "groups": 6
+    },
+    {
+      "width": 844,
+      "groups": 6
+    },
+    {
+      "width": 390,
+      "groups": 6
+    },
+    {
+      "width": 320,
+      "groups": 6
+    }
+  ],
+  "playback": {
+    "url": "glide.webm",
+    "duration": 21.52,
+    "width": 1280,
+    "height": 720
+  },
+  "media": {
+    "duration": 21.52,
+    "size": [
+      1280,
+      720
+    ],
+    "samples": [
+      235,
+      237,
+      255,
+      251,
+      240,
+      247,
+      255,
+      255,
+      242,
+      234,
+      235,
+      246,
+      243,
+      250,
+      255,
+      250
+    ]
+  }
+}

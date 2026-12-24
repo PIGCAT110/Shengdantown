@@ -1,0 +1,20 @@
+{
+  "res": [
+    {
+      "width": 1360,
+      "height": 940,
+      "pairs": 15
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "pairs": 15
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "pairs": 15
+    }
+  ],
+  "errors": []
+}

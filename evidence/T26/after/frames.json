@@ -1,0 +1,217 @@
+{
+  "scenario": "frames",
+  "sha256": "a0918fcd8b28f4b562f8d185cf5f43dabaace103ed687085ea8067c369174051",
+  "delay": 0,
+  "at": "2026-12-18T15:18:12.998Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 0.4
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "windows": {
+    "town": {
+      "fps": 83.03,
+      "frames": 466,
+      "p50": 11.8,
+      "p95": 14.7,
+      "p99": 17.6,
+      "max": 19.2,
+      "over50": 0,
+      "over100": 0,
+      "positions": 0,
+      "movementFrames": 0,
+      "posePackets": 0,
+      "sampling": {
+        "views": 1,
+        "time": null,
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ],
+        "focus": null
+      },
+      "gl": {
+        "frame": 4286,
+        "calls": 516,
+        "triangles": 9203666,
+        "points": 224,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    },
+    "ice": {
+      "fps": 143.91,
+      "frames": 806,
+      "p50": 6.9,
+      "p95": 8.5,
+      "p99": 9.5,
+      "max": 15.1,
+      "over50": 0,
+      "over100": 0,
+      "positions": 806,
+      "movementFrames": 806,
+      "posePackets": 123,
+      "sampling": {
+        "views": 1,
+        "time": 7.223600000001494,
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ],
+        "focus": [
+          0,
+          -25.867860730428458
+        ]
+      },
+      "gl": {
+        "frame": 14177,
+        "calls": 242,
+        "triangles": 4349806,
+        "points": 0,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    },
+    "solo": {
+      "fps": 144,
+      "frames": 807,
+      "p50": 7,
+      "p95": 7.9,
+      "p99": 8.4,
+      "max": 8.8,
+      "over50": 0,
+      "over100": 0,
+      "positions": 807,
+      "movementFrames": 807,
+      "posePackets": 123,
+      "sampling": {
+        "views": 1,
+        "time": 6.354100000001492,
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ],
+        "focus": [
+          8.522105329088896,
+          -49.783628785620294
+        ]
+      },
+      "gl": {
+        "frame": 23245,
+        "calls": 134,
+        "triangles": 1778018,
+        "points": 0,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    },
+    "race": {
+      "fps": 143.52,
+      "frames": 804,
+      "p50": 6.9,
+      "p95": 8.9,
+      "p99": 10,
+      "max": 11.2,
+      "over50": 0,
+      "over100": 0,
+      "positions": 804,
+      "movementFrames": 804,
+      "posePackets": 123,
+      "sampling": {
+        "views": 2,
+        "time": 6.356349999999634,
+        "width": 1280,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          640,
+          720
+        ],
+        "focus": [
+          9.747414729533252,
+          -39.91041440100948
+        ]
+      },
+      "gl": {
+        "frame": 40273,
+        "calls": 457,
+        "triangles": 5467344,
+        "points": 0,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    }
+  },
+  "gapsIncludingScreens": [
+    {
+      "ms": 69.1,
+      "mode": "town"
+    },
+    {
+      "ms": 487.8,
+      "mode": "town"
+    },
+    {
+      "ms": 50.8,
+      "mode": "rink"
+    },
+    {
+      "ms": 44,
+      "mode": "rink"
+    },
+    {
+      "ms": 89.4,
+      "mode": "ridge"
+    },
+    {
+      "ms": 189,
+      "mode": "ridge"
+    }
+  ],
+  "sameCanvas": true
+}

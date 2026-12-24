@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星光冰场 · 双人花滑手册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f4ea;color:#123949;font:16px/1.7 "Microsoft YaHei",sans-serif}
+main,.wrap,footer{width:min(1110px,94%);margin:auto}header{background:radial-gradient(ellipse at 60% 240%,#67a9ae,transparent 72%),linear-gradient(113deg,#142644,#165460);color:#fff7de;padding:32px 0 112px;border-top:5px solid #ddac62}
+.wrap,nav,footer,.controls,.tabs,.action,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+small,.cap{font-weight:700;letter-spacing:.15em;color:#a74d31;font-size:13px}header small{color:#ffdb94}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(34px,5vw,56px);letter-spacing:.12em;line-height:1.35}
+a{color:inherit;text-underline-offset:4px}nav a,button{color:inherit;font:inherit;border:1px solid #bfad89;border-radius:28px;cursor:pointer;background:none;padding:8px 18px;white-space:nowrap;font-size:15px;font-weight:750;text-decoration:none}
+nav a:first-child,button.on{background:#ffdd95;border-color:#ffdd95;color:#5b2e1f}
+button:focus-visible,a:focus-visible{outline:3px solid #d96138;outline-offset:2px}button:hover{border-color:#a43d25}
+main{margin-top:-87px}
+.panel{background:#fffdf6;border-radius:22px;padding:12px;box-shadow:0 12px 28px #18344a21;border:1px solid #e0d5bc}
+video,img{display:block;width:100%;border-radius:13px}video{aspect-ratio:16/9;background:#152f4a}
+.controls,.tabs{justify-content:flex-start;gap:7px;margin:12px 0 2px}
+.controls button,.tabs button{font-size:14px;padding:6px 14px}
+.controls button:last-child{margin-left:auto}
+.action{padding:15px 10px 9px;gap:18px;justify-content:flex-start}
+.action div{flex:1;min-width:180px}h3{font-size:20px}#move{color:#b14d32}
+#clock{color:#275964;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}
+#ice{width:145px;border-radius:14px;background:#173f59}
+section{margin:35px 0;padding-bottom:31px;border-bottom:1px dashed #c4ab89}
+h2{font-size:clamp(23px,3vw,32px);line-height:1.45;margin:3px 0 12px}
+.intro{display:grid;grid-template-columns:1fr 1.1fr;gap:24px;align-items:center}
+kbd{font-family:inherit;font-size:14px;background:#f2e6d1;padding:2px 6px;border:1px solid #dbc6a9;border-bottom:2px solid #b99671;border-radius:6px;white-space:nowrap}
+table{width:100%;text-align:left;border-collapse:collapse;margin-top:13px;font-size:15px}
+td,th{padding:7px 8px;border-bottom:1px solid #e1d3b5}th{background:#e6eada}
+.gallery{display:grid;grid-template-columns:minmax(0,3.85fr) minmax(0,1fr);gap:16px;margin-top:14px}
+.notes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:23px;margin-top:15px}.notes h3{margin:12px 0 4px}
+footer,figcaption{font-size:14px;color:#54646a}footer{padding-bottom:35px}figcaption{margin:8px 10px 1px}
+@media(max-width:760px){.intro,.notes{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery a:last-child img{max-width:310px;margin:auto}.panel{padding:7px}.action{gap:8px}.action svg{width:108px!important}.controls button:last-child{margin-left:0}.wrap{gap:20px}nav a{font-size:14px;padding:8px 13px}.controls button,.tabs button{padding:6px 11px;font-size:13px}table{font-size:14px}section{margin:25px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div><small>雪松镇　/　双人花样滑冰</small><h1>星光冰场</h1><p>三座灯门，两次双旋，最后交换托举。</p></div>
+<nav><a href="http://127.0.0.1:4205/">上冰试玩 ↗</a><a href="http://127.0.0.1:4215/">从车站开始</a></nav></div></header>
+<main>
+<figure class="panel">
+<video controls playsinline preload="metadata" poster="after/two-turn-0.jpg" src="after/waltz.webm" aria-label="星光冰场双人挑战实录"></video>
+<div class="controls"><button data-cue>牵手</button><button data-cue>穿灯</button><button data-cue>第一处双旋</button><button data-cue>反向弯</button><button data-cue>甲座托举</button><button data-cue>换手</button><button data-cue>谢幕</button><button id="speed">半速看动作</button></div>
+<div class="action"><svg viewBox="-48 -34 96 68" id="ice" aria-label="实录中两人中心位置与七个目标"><ellipse rx="42" ry="29" stroke="#a2cce0" fill="#335d78"/><path id="trail" stroke="#ffefc7" stroke-width=".6" stroke-dasharray="2 1" fill="none"/><g id="points"></g><circle id="dot" cx="0" cy="19" r="2.7" fill="#dd4e3c" stroke="white"/></svg>
+<div><span id="clock"></span><h3 id="move"></h3><p id="hint"></p></div></div>
+<figcaption>点动作可跳转。实录来自本机游戏画布，保留原声，按键由测试脚本控制。冰场图的红点按实测轨迹显示两人的中点。</figcaption>
+</figure>
+<section class="intro"><div><div class="cap">01　/　同一把键盘</div><h2>先在「双人花滑」里合拍</h2>
+<p>打开<a href="../../output/试玩星光冰场-T25.cmd">临时试玩</a>后只开甲座，选「双人花滑」。双方一起按主动作键牵手，之后可以随意滑行。要换人托举，让另一人先按 Shift。</p>
+<table><thead><tr><th>动作</th><th>甲座</th><th>乙座</th></tr></thead><tbody>
+<tr><td>滑行</td><td>WASD</td><td>方向键</td></tr>
+<tr><td>牵手、双旋、稳落</td><td>空格</td><td>回车</td></tr>
+<tr><td>托举或独旋</td><td>左 Shift</td><td>右 Shift</td></tr>
+<tr><td>松手</td><td>X</td><td>/</td></tr></tbody></table></div>
+<a href="after/dance-menu-0.jpg"><img src="after/dance-menu-0.jpg" alt="星光冰场和牵手的两位旅客"></a></section>
+<section><div class="cap">02　/　默契挑战</div><h2>用 150 秒点亮七朵冰花</h2>
+<p>也可以各开一座，由同伴接受邀请。两人都能操控方向，同向蹬冰速度最快。点下方按钮看横屏和竖屏的提示和动作。</p>
+<div class="tabs"><button data-frame="gate">牵手穿灯</button><button data-frame="turn">双人旋转</button><button data-frame="up">第一次托举</button><button data-frame="swap">交换角色</button><button data-frame="result">双人谢幕</button></div>
+<div class="gallery"><a id="wide"><img alt="电脑端实际游戏"></a><a id="narrow"><img alt="模拟触屏窗口"></a></div>
+</section>
+<section><div class="cap">03　/　继续练习</div><h2>松开手，各自画圆</h2><div class="notes">
+<div><a href="after/dance-mirror-0.jpg"><img src="after/dance-mirror-0.jpg" alt="两人分开独旋"></a><h3>镜像独旋</h3><p>按 <kbd>X</kbd> 松手。两人松开方向键，在 0.65 秒内分别按下左右 Shift，反向独旋可得 190 分。</p></div>
+<div><a href="after/practice-map-0.jpg"><img src="after/practice-map-0.jpg" alt="新冰场俯视图"></a><h3>一个人点亮冰花</h3><p>单人练习没有时限。按 <kbd>B</kbd> 俯视，跟着金色光点进入花环，按空格旋转。也可以按 <kbd>V</kbd> 看第一人称。</p></div>
+<div><a href="after/heart.png"><img src="after/heart.png" alt="原冰湖心形合影"></a><h3>回原湖留影</h3><p>选择「心形冰舞」，沿原湖的两条路线滑出一颗心，保存冰舞照。也可以从大冰场去雪坡竞速。</p></div>
+</div></section>
+</main><footer><span>本机临时票随停服清空。实体手机、异地和真人手感待验证。</span><a href="README.md">检查记录</a><a href="after/waltz.webm">原声录像</a></footer>
+<script>
+const {trace,stages,total}={"total":31.63,"stages":[8.567,14.383,19.533,26.55],"trace":[[0,0,19,0,0],[0.133,0,19,0,0],[0.267,0,19,0,0],[0.45,0,19,0,0],[0.6,0,19,0,0],[0.733,0,19,0,0],[0.867,0,19,0,0],[1.017,0,19,0,0],[1.15,0,19,0,0],[1.3,0,19,0,0],[1.433,0,18.91,0,0],[1.567,0,18.51,0,0],[1.717,0,17.81,0,0],[1.85,0,17.04,0,0],[2,0,16.08,0,0],[2.133,0,15.17,0,0],[2.267,0,14.22,0,0],[2.4,0,13.25,0,0],[2.55,-0.01,12.14,1,180],[2.683,-0.22,11.23,1,180],[2.833,-0.66,10.29,1,180],[3.017,-1.38,9.2,1,180],[3.15,-1.99,8.44,1,180],[3.283,-2.63,7.7,1,180],[3.433,-3.38,6.87,1,180],[3.567,-4.07,6.14,1,180],[3.7,-4.77,5.42,1,180],[3.85,-5.56,4.61,1,180],[4.033,-6.53,3.62,1,180],[4.167,-7.25,2.9,1,180],[4.3,-7.96,2.18,1,180],[4.45,-8.83,1.54,2,360],[4.583,-9.61,0.99,2,360],[4.733,-10.47,0.29,2,360],[4.917,-11.49,-0.61,2,360],[5.05,-12.22,-1.29,2,360],[5.2,-13.03,-2.07,2,360],[5.333,-13.76,-2.77,2,360],[5.467,-14.48,-3.48,2,360],[5.617,-15.28,-4.28,2,360],[5.8,-16.27,-5.26,2,360],[5.933,-16.99,-5.98,2,360],[6.083,-17.8,-6.78,3,540],[6.217,-18.28,-7.5,3,540],[6.367,-18.33,-8.3,3,540],[6.5,-18.09,-9.02,3,540],[6.633,-17.69,-9.73,3,540],[6.767,-17.18,-10.45,3,540],[6.917,-16.52,-11.26,3,540],[7.05,-15.89,-11.97,3,540],[7.183,-15.22,-12.69,3,540],[7.333,-14.46,-13.49,3,540],[7.467,-13.76,-14.21,3,540],[7.6,-13.06,-14.93,3,540],[7.75,-12.26,-15.73,3,540],[7.883,-11.55,-16.45,3,540],[8.017,-10.82,-17.04,3,540],[8.167,-10.11,-17.46,3,540],[8.3,-9.56,-17.69,3,540],[8.433,-9.22,-17.78,3,540],[8.567,-9.12,-17.81,3,540],[8.717,-9.12,-17.81,3,540],[8.9,-9.12,-17.81,3,540],[9.033,-9.12,-17.81,3,540],[9.167,-9.12,-17.81,3,540],[9.317,-9.12,-17.81,3,540],[9.45,-9.12,-17.81,3,540],[9.6,-9.12,-17.81,3,540],[9.733,-9.12,-17.81,3,540],[9.883,-9.12,-17.81,3,540],[10.067,-9.12,-17.81,3,540],[10.2,-9.12,-17.81,3,540],[10.35,-9.12,-17.81,3,540],[10.483,-9.12,-17.81,3,540],[10.633,-9.12,-17.81,3,540],[10.767,-9.12,-17.81,3,540],[10.9,-9.12,-17.81,3,540],[11.05,-9.12,-17.81,3,540],[11.183,-9.1,-17.8,4,860],[11.317,-8.9,-17.59,4,860],[11.467,-8.45,-17.15,4,860],[11.65,-7.73,-16.43,4,860],[11.783,-7.13,-15.83,4,860],[11.917,-6.49,-15.18,4,860],[12.067,-5.73,-14.43,4,860],[12.2,-5.05,-13.74,4,860],[12.333,-4.35,-13.05,4,860],[12.483,-3.55,-12.27,4,860],[12.617,-2.76,-11.77,4,860],[12.767,-1.77,-11.41,4,860],[12.9,-0.91,-11.35,4,860],[13.05,0.01,-11.58,4,860],[13.183,0.88,-11.76,4,860],[13.317,1.8,-11.87,4,860],[13.467,2.88,-11.95,4,860],[13.65,4.23,-12.01,4,860],[13.783,5.22,-12.03,4,860],[13.917,6.2,-12.05,4,860],[14.067,7.09,-12.06,4,860],[14.2,7.64,-12.07,4,860],[14.333,7.85,-12.07,4,860],[14.483,7.87,-12.07,4,860],[14.617,7.87,-12.07,4,860],[14.75,7.87,-12.07,4,860],[14.9,7.87,-12.07,4,860],[15.033,7.87,-12.07,4,860],[15.183,7.87,-12.07,4,860],[15.317,7.87,-12.07,4,860],[15.467,7.87,-12.07,4,860],[15.65,7.87,-12.07,4,860],[15.783,7.87,-12.07,4,860],[15.917,7.87,-12.07,4,860],[16.067,7.87,-12.07,4,860],[16.2,7.87,-12.07,4,860],[16.333,7.87,-12.07,4,860],[16.483,7.87,-12.07,4,860],[16.617,7.87,-12.07,4,860],[16.75,7.87,-12.07,4,860],[16.9,7.87,-12.07,4,860],[17.033,7.94,-12,5,1180],[17.183,8.27,-11.67,5,1180],[17.317,8.72,-11.23,5,1180],[17.45,9.26,-10.68,5,1180],[17.6,9.94,-10,5,1180],[17.733,10.59,-9.36,5,1180],[17.867,11.26,-8.69,5,1180],[18.017,12.03,-7.91,5,1180],[18.15,12.73,-7.22,5,1180],[18.283,13.43,-6.51,5,1180],[18.417,14.14,-5.8,5,1180],[18.567,14.94,-5,5,1180],[18.7,15.65,-4.29,5,1180],[18.85,16.46,-3.48,5,1180],[18.983,17.17,-2.77,5,1180],[19.117,17.82,-2.12,5,1180],[19.267,18.4,-1.54,5,1180],[19.4,18.68,-1.27,5,1180],[19.533,18.76,-1.18,5,1180],[19.667,18.76,-1.18,5,1180],[19.8,18.76,-1.18,5,1180],[19.933,18.76,-1.18,5,1180],[20.083,18.76,-1.18,5,1180],[20.217,18.76,-1.18,5,1180],[20.367,18.76,-1.18,5,1180],[20.5,18.76,-1.18,5,1180],[20.633,18.76,-1.18,5,1180],[20.783,18.76,-1.18,5,1180],[20.917,18.76,-1.18,5,1180],[21.1,18.76,-1.18,5,1180],[21.233,18.76,-1.18,5,1180],[21.367,18.76,-1.18,5,1180],[21.517,18.76,-1.18,5,1180],[21.65,18.76,-1.18,5,1180],[21.783,18.76,-1.18,5,1180],[21.917,18.76,-1.18,5,1180],[22.067,18.76,-1.18,5,1180],[22.2,18.76,-1.18,5,1180],[22.35,18.76,-1.18,5,1180],[22.483,18.76,-1.18,5,1180],[22.617,18.76,-1.18,5,1180],[22.767,18.76,-1.18,5,1180],[22.9,18.76,-1.18,5,1180],[23.033,18.76,-1.18,5,1180],[23.167,18.76,-1.18,5,1180],[23.317,18.76,-1.18,5,1180],[23.5,18.76,-1.18,5,1180],[23.633,18.76,-1.18,5,1180],[23.783,18.76,-1.18,5,1180],[23.917,18.69,-1.1,6,1680],[24.05,18.4,-0.81,6,1680],[24.2,17.9,-0.31,6,1680],[24.333,17.35,0.24,6,1680],[24.467,16.74,0.84,6,1680],[24.617,16.02,1.57,6,1680],[24.75,15.35,2.24,6,1680],[24.883,14.66,2.93,6,1680],[25.017,13.96,3.62,6,1680],[25.15,13.26,4.33,6,1680],[25.3,12.46,5.12,6,1680],[25.433,11.75,5.84,6,1680],[25.567,11.04,6.55,6,1680],[25.717,10.25,7.36,6,1680],[25.85,9.74,8.16,6,1680],[25.983,9.41,9.02,6,1680],[26.133,9.22,9.84,6,1680],[26.267,9.22,10.4,6,1680],[26.417,9.26,10.76,6,1680],[26.55,9.27,10.85,6,1680],[26.683,9.27,10.85,6,1680],[26.817,9.27,10.86,6,1680],[26.95,9.27,10.86,6,1680],[27.1,9.27,10.86,6,1680],[27.233,9.27,10.86,6,1680],[27.383,9.27,10.86,6,1680],[27.517,9.27,10.86,6,1680],[27.667,9.27,10.86,6,1680],[27.8,9.27,10.86,6,1680],[27.933,9.27,10.86,6,1680],[28.083,9.27,10.86,6,1680],[28.217,9.27,10.86,6,1680],[28.367,9.27,10.86,6,1680],[28.5,9.27,10.86,6,1680],[28.633,9.27,10.86,6,1680],[28.783,9.27,10.86,6,1680],[28.917,9.27,10.86,6,1680],[29.05,9.27,10.86,6,1680],[29.2,9.27,10.86,6,1680],[29.333,9.27,10.86,6,1680],[29.467,9.27,10.86,6,1680],[29.6,9.27,10.86,6,1680],[29.733,9.27,10.86,6,1680],[29.883,9.27,10.86,6,1680],[30.017,9.27,10.86,6,1680],[30.167,9.27,10.86,6,1680],[30.3,9.27,10.86,6,1680],[30.433,9.27,10.86,6,1680],[30.583,9.27,10.86,6,1680],[30.75,9.27,10.86,6,1680],[30.9,9.27,10.86,7,2180],[31.033,9.27,10.86,7,2180],[31.183,9.27,10.86,7,2180],[31.317,9.27,10.86,7,2180],[31.483,9.27,10.86,7,2180]]};
+const get=x=>document.getElementById(x),video=document.querySelector('video');
+const cues=[...document.querySelectorAll('[data-cue]')],tabs=[...document.querySelectorAll('[data-frame]')];
+const points=[[0,10],[-11,2],[-19,-9],[-8,-17],[9,-12],[20,-1],[10,12]];
+const steps=[
+  ['伸手相牵','靠近后，甲按空格，乙按回车。3 秒内回应就能牵住对方。'],
+  ['点亮三座灯门','跟着金色光点走，两人都要蹬冰。入弯时提前松开方向键，利用惯性滑过去。'],
+  ['进入第一朵冰花','金圈亮成青色时一起按空格和回车，在 0.65 秒内接上就是完美双旋。'],
+  ['沿弧线再转两圈','继续滑向下一朵冰花，再完成一次双旋。错过了还可以在原地重试。'],
+  ['甲座先做支撑','甲先按左 Shift，乙在 2.6 秒内按右 Shift。金条亮起时，甲按空格、乙按回车稳住。'],
+  ['交换角色','这次乙先按右 Shift，甲再按左 Shift。等到空中提示亮起，两人各按一次主动作键。'],
+  ['双人谢幕','完成七站、至少一次完美双旋和两次双人稳落，获得三星。再来一局，路线和首位托举者同时交换。']
+];
+get('points').innerHTML=points.map(([x,y])=>'<circle r="2.25" cx="'+x+'" cy="'+y+'" fill="#ffda88"/>').join('');
+get('trail').setAttribute('d','M'+trace.map(p=>p[1]+' '+p[2]).join(' L'));
+const start=[0,1.62,stages[0]-.96,stages[1]-.93,stages[2]-.91,stages[3]-.94,total-1.61];
+function offset(){return Math.max(0,(video.duration||35)-total-.6)}
+function paint(){
+  const t=Math.max(0,video.currentTime-offset());
+  const i=start.reduce((j,v,k)=>t+.01>=v?k:j,0),row=trace.find(v=>v[0]>=t)||trace.at(-1);
+  get('move').textContent=steps[i][0];get('hint').textContent=steps[i][1];
+  get('clock').textContent='已完成 '+row[3]+' / 7　·　'+row[5]+' 分';
+  get('dot').setAttribute('cx',row[1]);get('dot').setAttribute('cy',row[2]);
+  for(const [j,p] of [...get('points').children].entries())p.setAttribute('fill',j<row[3]?'#73e3c7':'#ffda88');
+  for(const [j,b] of cues.entries()){b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',String(j===i));}
+}
+for(const [i,b] of cues.entries())b.onclick=()=>{
+  video.currentTime=i?offset()+start[i]+.02:0;paint();video.play().catch(()=>{});
+};
+get('speed').onclick=()=>{
+  const half=video.playbackRate===1;video.playbackRate=half?.5:1;
+  get('speed').textContent=half?'恢复原速':'半速看动作';
+};
+for(const e of ['timeupdate','seeked','loadedmetadata'])video.addEventListener(e,paint);
+function show(b){
+  for(const v of tabs){v.classList.toggle('on',v===b);v.setAttribute('aria-pressed',String(v===b));}
+  for(const [j,id] of ['wide','narrow'].entries()){
+    get(id).href=get(id).firstChild.src='after/two-'+b.dataset.frame+'-'+j+'.jpg';
+  }
+}
+for(const b of tabs)b.onclick=()=>show(b);
+show(tabs[3]);paint();
+</script>
+</body>
+</html>

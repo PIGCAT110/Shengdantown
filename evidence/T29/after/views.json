@@ -1,0 +1,438 @@
+{
+  "browser": "159.0.4402.72",
+  "errors": [],
+  "views": [
+    {
+      "name": "birch-map",
+      "position": [
+        32.68,
+        0.058,
+        44.4
+      ],
+      "mode": "map",
+      "tilt": 0.8726646259971648,
+      "yaw": 0.29,
+      "low": false,
+      "render": {
+        "frame": 756,
+        "calls": 376,
+        "triangles": 5027494,
+        "points": 0,
+        "lines": 37
+      },
+      "memory": {
+        "geometries": 1131,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "birch",
+      "position": [
+        32.68,
+        0.058,
+        44.4
+      ],
+      "mode": "first",
+      "tilt": -0.1729999496459961,
+      "yaw": -0.1252665713225219,
+      "low": false,
+      "render": {
+        "frame": 1704,
+        "calls": 374,
+        "triangles": 4326408,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1193,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "birch-night",
+      "position": [
+        32.68,
+        0.058,
+        44.4
+      ],
+      "mode": "first",
+      "tilt": -0.1729999496459961,
+      "yaw": -0.1252665713225219,
+      "low": false,
+      "render": {
+        "frame": 3276,
+        "calls": 496,
+        "triangles": 6057604,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1193,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "birch-low",
+      "position": [
+        32.68,
+        0.058,
+        44.4
+      ],
+      "mode": "first",
+      "tilt": -0.1729999496459961,
+      "yaw": -0.1252665713225219,
+      "low": true,
+      "render": {
+        "frame": 4102,
+        "calls": 346,
+        "triangles": 3574994,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1195,
+        "textures": 83,
+        "programs": 134
+      }
+    },
+    {
+      "name": "birch-follow",
+      "position": [
+        32.68,
+        0.058,
+        44.4
+      ],
+      "mode": "follow",
+      "tilt": -0.093,
+      "yaw": -0.1252665713225219,
+      "low": false,
+      "render": {
+        "frame": 5148,
+        "calls": 396,
+        "triangles": 4466458,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1195,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "birch-turned",
+      "position": [
+        32.68,
+        0.058,
+        44.4
+      ],
+      "mode": "first",
+      "tilt": -0.1729999496459961,
+      "yaw": -0.1252665713225219,
+      "low": false,
+      "render": {
+        "frame": 1596,
+        "calls": 372,
+        "triangles": 4270452,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1193,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "garden-map",
+      "position": [
+        32.68,
+        0.058,
+        41.68
+      ],
+      "mode": "map",
+      "tilt": 0.8726646259971648,
+      "yaw": 0.29,
+      "low": false,
+      "render": {
+        "frame": 798,
+        "calls": 165,
+        "triangles": 2348678,
+        "points": 0,
+        "lines": 37
+      },
+      "memory": {
+        "geometries": 1149,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "garden",
+      "position": [
+        32.68,
+        0.058,
+        41.68
+      ],
+      "mode": "first",
+      "tilt": 0.18499998779296875,
+      "yaw": -0.24848742065740276,
+      "low": false,
+      "render": {
+        "frame": 2112,
+        "calls": 374,
+        "triangles": 4711010,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1211,
+        "textures": 86,
+        "programs": 134
+      }
+    },
+    {
+      "name": "lamp-map",
+      "position": [
+        32.68,
+        0.058,
+        42.79
+      ],
+      "mode": "map",
+      "tilt": 0.8726646259971648,
+      "yaw": 0.29,
+      "low": false,
+      "render": {
+        "frame": 882,
+        "calls": 220,
+        "triangles": 2385154,
+        "points": 0,
+        "lines": 37
+      },
+      "memory": {
+        "geometries": 1179,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "lamp",
+      "position": [
+        32.68,
+        0.058,
+        42.79
+      ],
+      "mode": "first",
+      "tilt": -0.07099997100830079,
+      "yaw": -0.1775306235987158,
+      "low": false,
+      "render": {
+        "frame": 2124,
+        "calls": 419,
+        "triangles": 4421510,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1241,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "lamp-night",
+      "position": [
+        32.68,
+        0.058,
+        42.79
+      ],
+      "mode": "first",
+      "tilt": -0.07099997100830079,
+      "yaw": -0.1775306235987158,
+      "low": false,
+      "render": {
+        "frame": 4128,
+        "calls": 417,
+        "triangles": 4387666,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1241,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "snow-map",
+      "position": [
+        32.68,
+        0.058,
+        42.75
+      ],
+      "mode": "map",
+      "tilt": 0.8726646259971648,
+      "yaw": 0.29,
+      "low": false,
+      "render": {
+        "frame": 888,
+        "calls": 192,
+        "triangles": 2385084,
+        "points": 0,
+        "lines": 37
+      },
+      "memory": {
+        "geometries": 1152,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "snow",
+      "position": [
+        32.68,
+        0.058,
+        42.75
+      ],
+      "mode": "first",
+      "tilt": 0.03899997863769529,
+      "yaw": -0.17938412644041873,
+      "low": false,
+      "render": {
+        "frame": 2208,
+        "calls": 390,
+        "triangles": 4399790,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1212,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "snow-night",
+      "position": [
+        32.68,
+        0.058,
+        42.75
+      ],
+      "mode": "first",
+      "tilt": 0.03899997863769529,
+      "yaw": -0.17938412644041873,
+      "low": false,
+      "render": {
+        "frame": 4194,
+        "calls": 388,
+        "triangles": 4366036,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1212,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "sled-map",
+      "position": [
+        32.68,
+        0.058,
+        42.35
+      ],
+      "mode": "map",
+      "tilt": 0.8726646259971648,
+      "yaw": 0.29,
+      "low": false,
+      "render": {
+        "frame": 852,
+        "calls": 178,
+        "triangles": 2371040,
+        "points": 0,
+        "lines": 37
+      },
+      "memory": {
+        "geometries": 1129,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "sled",
+      "position": [
+        32.68,
+        0.058,
+        42.35
+      ],
+      "mode": "first",
+      "tilt": 0.11899994201660154,
+      "yaw": -0.20026416930778407,
+      "low": false,
+      "render": {
+        "frame": 2178,
+        "calls": 499,
+        "triangles": 6013830,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1191,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "bench-map",
+      "position": [
+        32.68,
+        0.058,
+        42.14
+      ],
+      "mode": "map",
+      "tilt": 0.8726646259971648,
+      "yaw": 0.29,
+      "low": false,
+      "render": {
+        "frame": 876,
+        "calls": 187,
+        "triangles": 2367404,
+        "points": 0,
+        "lines": 37
+      },
+      "memory": {
+        "geometries": 1153,
+        "textures": 85,
+        "programs": 133
+      }
+    },
+    {
+      "name": "bench",
+      "position": [
+        32.68,
+        0.058,
+        42.14
+      ],
+      "mode": "first",
+      "tilt": 0.09999996337890624,
+      "yaw": -0.2132672428416708,
+      "low": false,
+      "render": {
+        "frame": 1992,
+        "calls": 389,
+        "triangles": 4557954,
+        "points": 18,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1215,
+        "textures": 85,
+        "programs": 133
+      }
+    }
+  ]
+}

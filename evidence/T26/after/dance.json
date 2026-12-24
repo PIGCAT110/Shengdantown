@@ -1,0 +1,363 @@
+{
+  "scenario": "dance",
+  "sha256": "a0918fcd8b28f4b562f8d185cf5f43dabaace103ed687085ea8067c369174051",
+  "delay": 0,
+  "at": "2026-12-18T15:22:08.970Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 0.8
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "hits": {
+    "menu": [
+      [
+        [
+          "rink-practice",
+          true,
+          431,
+          622
+        ],
+        [
+          "rink-dance",
+          true,
+          559,
+          622
+        ],
+        [
+          "rink-suite",
+          true,
+          687,
+          622
+        ],
+        [
+          "rink-recital",
+          true,
+          832,
+          622
+        ],
+        [
+          "rink-classic",
+          true,
+          550,
+          666
+        ],
+        [
+          "rink-ski",
+          true,
+          631,
+          666
+        ],
+        [
+          "rink-mate",
+          true,
+          721,
+          666
+        ]
+      ]
+    ],
+    "ready": [
+      [
+        [
+          "rink-exit",
+          true,
+          613,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          667,
+          671
+        ]
+      ]
+    ],
+    "joined": [
+      [
+        [
+          "rink-exit",
+          true,
+          585,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          640,
+          671
+        ],
+        [
+          "rink-release",
+          true,
+          695,
+          671
+        ]
+      ]
+    ],
+    "glide": [
+      [
+        [
+          "rink-exit",
+          true,
+          585,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          640,
+          671
+        ],
+        [
+          "rink-release",
+          true,
+          695,
+          671
+        ]
+      ]
+    ],
+    "pirouette": [
+      [
+        [
+          "rink-exit",
+          true,
+          585,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          640,
+          671
+        ],
+        [
+          "rink-release",
+          true,
+          695,
+          671
+        ]
+      ]
+    ],
+    "up": [
+      [
+        [
+          "rink-exit",
+          true,
+          585,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          640,
+          671
+        ],
+        [
+          "rink-release",
+          true,
+          695,
+          671
+        ]
+      ]
+    ],
+    "float": [
+      [
+        [
+          "rink-exit",
+          true,
+          585,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          640,
+          671
+        ],
+        [
+          "rink-release",
+          true,
+          695,
+          671
+        ]
+      ]
+    ],
+    "mirror": [
+      [
+        [
+          "rink-exit",
+          true,
+          613,
+          671
+        ],
+        [
+          "rink-view",
+          true,
+          667,
+          671
+        ]
+      ]
+    ],
+    "heart": [
+      []
+    ]
+  },
+  "hand": {
+    "gap": 0.09199999999999975,
+    "heights": [
+      0,
+      0
+    ],
+    "support": [],
+    "blades": [
+      [
+        0.181934734297294,
+        0.053000000000000005
+      ],
+      [
+        0.181934734297294,
+        0.053000000000000005
+      ]
+    ]
+  },
+  "glide": {
+    "gap": 0.09200000000000028,
+    "heights": [
+      0,
+      0
+    ],
+    "support": [],
+    "blades": [
+      [
+        0.052999999999999964,
+        0.11970876461452792
+      ],
+      [
+        0.052999999999999964,
+        0.11970876461452792
+      ]
+    ]
+  },
+  "twirl": {
+    "gap": 0.10223220982631462,
+    "heights": [
+      0,
+      0
+    ],
+    "support": [],
+    "blades": [
+      [
+        0.26187694352991586,
+        0.05295198929383477
+      ],
+      [
+        0.07122906127902705,
+        0.23492225996302474
+      ]
+    ]
+  },
+  "support": {
+    "gap": 1.0149807879955166,
+    "heights": [
+      0.615,
+      0
+    ],
+    "support": [
+      9.945640348601413e-16,
+      2.2887833992611187e-16
+    ],
+    "blades": [
+      [
+        0.8946626412952614,
+        0.7006341888913846
+      ],
+      [
+        0.05300000000000005,
+        0.052999999999999964
+      ]
+    ]
+  },
+  "final": {
+    "id": 2,
+    "kind": "ice",
+    "ids": [
+      0,
+      1
+    ],
+    "duo": true,
+    "start": 15.464,
+    "score": 1010,
+    "sync": 1,
+    "mirrors": 1,
+    "people": [
+      {
+        "x": -0.579,
+        "z": 5.757020178593717,
+        "vx": 0,
+        "vz": 0,
+        "face": 6.283185307179586,
+        "spin": {
+          "at": 10.8,
+          "sign": -1,
+          "match": false
+        },
+        "solos": 0,
+        "leads": 0,
+        "flights": 1
+      },
+      {
+        "x": 0.579,
+        "z": 5.757020178593717,
+        "vx": 0,
+        "vz": 0,
+        "face": 6.283185307179586,
+        "spin": {
+          "at": 10.8,
+          "sign": 1,
+          "match": false
+        },
+        "solos": 0,
+        "leads": 1,
+        "flights": 0
+      }
+    ],
+    "variant": 0,
+    "best": 0,
+    "limit": null,
+    "total": 0,
+    "route": "dance",
+    "elapsed": 11.633333333333333,
+    "index": 0,
+    "linked": false,
+    "pending": null,
+    "move": null,
+    "serial": 13,
+    "turns": 1,
+    "lifts": 1,
+    "perfect": 1,
+    "history": [],
+    "note": "镜像独旋  +190",
+    "sound": "sync",
+    "at": 10.8
+  },
+  "returned": true
+}

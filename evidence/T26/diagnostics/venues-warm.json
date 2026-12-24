@@ -1,0 +1,731 @@
+{
+  "scenario": "switch",
+  "sha256": "13cd6d5c977e98c672e52f5e7dda609149623aac7d43f2859553630ea4a75261",
+  "delay": 0,
+  "at": "2026-12-18T15:12:02.990Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 10.4
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "first": {
+    "version": 26,
+    "firstFrameMs": 11318,
+    "quality": "精细",
+    "size": [
+      1280,
+      720
+    ],
+    "sampling": {
+      "views": 1,
+      "time": 11.868400000000372,
+      "width": 2560,
+      "height": 1440,
+      "scale": 2,
+      "msaa": 4,
+      "indirect": [
+        1280,
+        720
+      ],
+      "focus": [
+        -0.1448013955661551,
+        2.3155009991719626
+      ]
+    },
+    "shadowSize": 3072,
+    "low": false,
+    "warmMs": {
+      "at": 3971,
+      "materials": 626,
+      "groups": 39,
+      "maxBatch": 802,
+      "parallel": true,
+      "compile": 4786,
+      "world": 1451,
+      "globe": 920
+    },
+    "transitions": [
+      {
+        "at": 11407,
+        "from": "星光冰场",
+        "to": "星光冰场",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 61.7,
+        "gap": 52.3,
+        "update": 1.2,
+        "submit": 8.2,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      }
+    ],
+    "touch": false,
+    "dpr": 1,
+    "changes": [
+      {
+        "ms": 3742,
+        "width": 1280,
+        "height": 720,
+        "quality": "精细"
+      }
+    ],
+    "hidden": 0,
+    "scenes": 4,
+    "memory": {
+      "geometries": 1086,
+      "textures": 88,
+      "programs": 132,
+      "voices": 0
+    },
+    "peak": {
+      "calls": 319,
+      "triangles": 5885820,
+      "geometries": 1086,
+      "textures": 88,
+      "programs": 132
+    },
+    "samples": {
+      "星光冰场 · 精细": {
+        "frames": 137,
+        "seconds": 1.02,
+        "p50": 6.9,
+        "p95": 9.3,
+        "max": 61.7,
+        "over100": 0
+      }
+    }
+  },
+  "route": [
+    [
+      "rink-classic",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 12493,
+            "from": "星光冰场",
+            "to": "街区",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 81.1,
+            "gap": 55.5,
+            "update": 13.4,
+            "submit": 12.2,
+            "after": 0,
+            "delta": {
+              "geometries": 26,
+              "textures": 1,
+              "programs": 0
+            }
+          },
+          {
+            "at": 13022,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 500.9,
+            "gap": 479.9,
+            "update": 2.7,
+            "submit": 18.3,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 13077,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 55,
+            "gap": 41.4,
+            "update": 1.5,
+            "submit": 12.1,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9153934,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 923
+      }
+    ],
+    [
+      "frost-rink",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 13402,
+            "from": "街区",
+            "to": "星光冰场",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 7.2,
+            "gap": 3.2,
+            "update": 0.7,
+            "submit": 3.3,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9153934,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 856
+      }
+    ],
+    [
+      "rink-ski",
+      {
+        "place": 18,
+        "frames": [
+          {
+            "at": 14216,
+            "from": "星光冰场",
+            "to": "林间雪道",
+            "places": [
+              11,
+              18
+            ],
+            "ms": 8,
+            "gap": 3.7,
+            "update": 2,
+            "submit": 2.3,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 14282,
+            "from": "林间雪道",
+            "to": "林间雪道",
+            "places": [
+              18,
+              18
+            ],
+            "ms": 51.3,
+            "gap": 47.4,
+            "update": 0.9,
+            "submit": 3,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9153934,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 818
+      }
+    ],
+    [
+      "ridge-ice",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 14989,
+            "from": "林间雪道",
+            "to": "星光冰场",
+            "places": [
+              18,
+              11
+            ],
+            "ms": 10.1,
+            "gap": 6.2,
+            "update": 0.5,
+            "submit": 3.4,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9153934,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 757
+      }
+    ],
+    [
+      "rink-ski",
+      {
+        "place": 18,
+        "frames": [
+          {
+            "at": 15765,
+            "from": "星光冰场",
+            "to": "林间雪道",
+            "places": [
+              11,
+              18
+            ],
+            "ms": 6,
+            "gap": 2.6,
+            "update": 0.8,
+            "submit": 2.6,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9153934,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 770
+      }
+    ],
+    [
+      "ridge-ice",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 16531,
+            "from": "林间雪道",
+            "to": "星光冰场",
+            "places": [
+              18,
+              11
+            ],
+            "ms": 9.2,
+            "gap": 5.5,
+            "update": 0.5,
+            "submit": 3.2,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9153934,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 773
+      }
+    ],
+    [
+      "rink-classic",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 17338,
+            "from": "星光冰场",
+            "to": "街区",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 22.7,
+            "gap": 4.6,
+            "update": 2.5,
+            "submit": 15.6,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 518,
+          "triangles": 9163256,
+          "geometries": 1112,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 796
+      }
+    ]
+  ],
+  "last": {
+    "version": 26,
+    "firstFrameMs": 11318,
+    "quality": "精细",
+    "size": [
+      1280,
+      720
+    ],
+    "sampling": {
+      "views": 1,
+      "time": null,
+      "width": 2560,
+      "height": 1440,
+      "scale": 2,
+      "msaa": 4,
+      "indirect": [
+        1280,
+        720
+      ],
+      "focus": null
+    },
+    "shadowSize": 3072,
+    "low": false,
+    "warmMs": {
+      "at": 3971,
+      "materials": 626,
+      "groups": 39,
+      "maxBatch": 802,
+      "parallel": true,
+      "compile": 4786,
+      "world": 1451,
+      "globe": 920
+    },
+    "transitions": [
+      {
+        "at": 11407,
+        "from": "星光冰场",
+        "to": "星光冰场",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 61.7,
+        "gap": 52.3,
+        "update": 1.2,
+        "submit": 8.2,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 12493,
+        "from": "星光冰场",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 81.1,
+        "gap": 55.5,
+        "update": 13.4,
+        "submit": 12.2,
+        "after": 0,
+        "delta": {
+          "geometries": 26,
+          "textures": 1,
+          "programs": 0
+        }
+      },
+      {
+        "at": 13022,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 500.9,
+        "gap": 479.9,
+        "update": 2.7,
+        "submit": 18.3,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 13077,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 55,
+        "gap": 41.4,
+        "update": 1.5,
+        "submit": 12.1,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 13402,
+        "from": "街区",
+        "to": "星光冰场",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 7.2,
+        "gap": 3.2,
+        "update": 0.7,
+        "submit": 3.3,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 14216,
+        "from": "星光冰场",
+        "to": "林间雪道",
+        "places": [
+          11,
+          18
+        ],
+        "ms": 8,
+        "gap": 3.7,
+        "update": 2,
+        "submit": 2.3,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 14282,
+        "from": "林间雪道",
+        "to": "林间雪道",
+        "places": [
+          18,
+          18
+        ],
+        "ms": 51.3,
+        "gap": 47.4,
+        "update": 0.9,
+        "submit": 3,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 14989,
+        "from": "林间雪道",
+        "to": "星光冰场",
+        "places": [
+          18,
+          11
+        ],
+        "ms": 10.1,
+        "gap": 6.2,
+        "update": 0.5,
+        "submit": 3.4,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 15765,
+        "from": "星光冰场",
+        "to": "林间雪道",
+        "places": [
+          11,
+          18
+        ],
+        "ms": 6,
+        "gap": 2.6,
+        "update": 0.8,
+        "submit": 2.6,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 16531,
+        "from": "林间雪道",
+        "to": "星光冰场",
+        "places": [
+          18,
+          11
+        ],
+        "ms": 9.2,
+        "gap": 5.5,
+        "update": 0.5,
+        "submit": 3.2,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 17338,
+        "from": "星光冰场",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 22.7,
+        "gap": 4.6,
+        "update": 2.5,
+        "submit": 15.6,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      }
+    ],
+    "touch": false,
+    "dpr": 1,
+    "changes": [
+      {
+        "ms": 3742,
+        "width": 1280,
+        "height": 720,
+        "quality": "精细"
+      }
+    ],
+    "hidden": 0,
+    "scenes": 4,
+    "memory": {
+      "geometries": 1112,
+      "textures": 89,
+      "programs": 132,
+      "voices": 0
+    },
+    "peak": {
+      "calls": 518,
+      "triangles": 9163256,
+      "geometries": 1112,
+      "textures": 89,
+      "programs": 132
+    },
+    "samples": {
+      "星光冰场 · 精细": {
+        "frames": 471,
+        "seconds": 3.48,
+        "p50": 7,
+        "p95": 10.1,
+        "max": 61.7,
+        "over100": 0
+      },
+      "街区 · 精细": {
+        "frames": 80,
+        "seconds": 1.76,
+        "p50": 14,
+        "p95": 27.3,
+        "max": 500.9,
+        "over100": 1
+      },
+      "林间雪道 · 精细": {
+        "frames": 215,
+        "seconds": 1.53,
+        "p50": 7,
+        "p95": 8.1,
+        "max": 51.3,
+        "over100": 0
+      }
+    }
+  }
+}

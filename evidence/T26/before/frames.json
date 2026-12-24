@@ -1,0 +1,165 @@
+{
+  "scenario": "frames",
+  "sha256": "5ebce25d7cc7b480c1c7ff7a23bcea00e5fc19d59b789ec3ddc14258dccaf490",
+  "delay": 0,
+  "at": "2026-12-18T14:56:46.879Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 5.8
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "windows": {
+    "town": {
+      "fps": 113.74,
+      "frames": 637,
+      "p50": 8.8,
+      "p95": 11.4,
+      "p99": 12.8,
+      "max": 16.6,
+      "over50": 0,
+      "over100": 0,
+      "movementFrames": 0,
+      "posePackets": 0,
+      "sampling": {
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ]
+      },
+      "gl": {
+        "frame": 4829,
+        "calls": 326,
+        "triangles": 6580718,
+        "points": 224,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    },
+    "ice": {
+      "fps": 143.83,
+      "frames": 806,
+      "p50": 6.9,
+      "p95": 7.7,
+      "p99": 8.3,
+      "max": 15,
+      "over50": 0,
+      "over100": 0,
+      "movementFrames": 0,
+      "posePackets": 121,
+      "sampling": {
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ]
+      },
+      "gl": {
+        "frame": 7747,
+        "calls": 228467,
+        "triangles": 1996256166,
+        "points": 2417084,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    },
+    "solo": {
+      "fps": 144.14,
+      "frames": 808,
+      "p50": 6.9,
+      "p95": 7.2,
+      "p99": 7.4,
+      "max": 8.4,
+      "over50": 0,
+      "over100": 0,
+      "movementFrames": 0,
+      "posePackets": 121,
+      "sampling": {
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ]
+      },
+      "gl": {
+        "frame": 9283,
+        "calls": 356818,
+        "triangles": 3191637182,
+        "points": 2441444,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    },
+    "race": {
+      "fps": 144.13,
+      "frames": 808,
+      "p50": 6.9,
+      "p95": 7.5,
+      "p99": 7.8,
+      "max": 8.2,
+      "over50": 0,
+      "over100": 0,
+      "movementFrames": 0,
+      "posePackets": 121,
+      "sampling": {
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ]
+      },
+      "gl": {
+        "frame": 12128,
+        "calls": 610204,
+        "triangles": 5433310070,
+        "points": 2441444,
+        "lines": 0
+      },
+      "shadows": 3072,
+      "low": false,
+      "hdr": true,
+      "light": 2
+    }
+  }
+}

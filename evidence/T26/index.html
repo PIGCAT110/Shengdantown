@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>雪落时的约定 · 雪松镇星光冰场</title>
+<style>
+*{box-sizing:border-box}
+:root{--gold:#f8dca4;--cream:#fff7e5;--ice:#bcdfe4;--rule:#91c6d338}
+body{margin:0;background:radial-gradient(ellipse 78% 36% at 76% 0,#2e4966,transparent),linear-gradient(#11243b,#102f38 68%,#0c212f);color:var(--cream);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main,header,footer{width:min(1140px,91vw);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header,footer{font-size:.9rem;letter-spacing:.09em;padding:20px 0;border-bottom:1px solid var(--rule);color:var(--gold)}
+footer{border-top:1px solid var(--rule);border-bottom:none;letter-spacing:0;color:var(--ice);margin-top:50px}
+a{color:var(--gold);text-underline-offset:5px}
+header a,button{font:inherit;letter-spacing:0;cursor:pointer;border-radius:40px;border:1px solid #e6cb9463;background:#0c273883;color:var(--cream);padding:8px 17px;text-decoration:none}
+button:hover,header a,button[aria-pressed=true]{color:#442d18;background:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid #b7f3fd;outline-offset:3px}
+h1,h2{font-family:"Songti SC","STSong","SimSun",serif;letter-spacing:.07em;line-height:1.22}
+h1{font-size:clamp(2rem,5vw,3.8rem);margin:14px 0}
+h2{font-size:clamp(1.55rem,3.4vw,2.1rem);margin:10px 0 18px}
+p{margin:0 0 1.1rem;color:var(--ice)}
+section{padding-top:44px}section+section{margin-top:42px;border-top:1px solid var(--rule)}
+small{color:var(--gold);letter-spacing:.15em}strong{color:var(--gold)}
+video,img{border-radius:15px;display:block;max-width:100%;width:100%;height:auto;background:#081f31;box-shadow:0 12px 26px #030e202b}
+video{aspect-ratio:16/9;object-fit:contain;margin:14px auto 20px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+#move{font-size:.92rem;color:var(--ice)}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center}
+.grid>*{min-width:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:9px 0 16px}
+th,td{text-align:center;font-size:.96rem;border-bottom:1px solid var(--rule);padding:9px 2px}
+th{color:var(--gold)}th:first-child,td:first-child{text-align:left}
+kbd{font-family:inherit;color:var(--cream);white-space:nowrap}
+figure{margin:0;min-width:0}
+figcaption,.note{color:var(--ice);font-size:.88rem;line-height:1.65;margin:12px 0}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+#views{margin-top:10px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.compare{gap:10px}section{padding-top:32px}section+section{margin-top:28px}header{padding:12px 0}nav button,header a{padding:7px 12px;font-size:.91rem}}
+@media(max-width:640px){.compare{grid-template-columns:1fr}header{font-size:.79rem;letter-spacing:0}h1{font-size:1.85rem}body{font-size:15px}nav{gap:7px}th,td{font-size:.85rem}}
+</style></head>
+<body><header><b>✧　雪松镇　/　星光冰场</b><a href="http://127.0.0.1:4206/">上冰试玩　↗</a></header>
+<main>
+<section>
+<div class="row"><div><small>双人花滑表演　·　游戏实录</small><h1>雪落时的约定</h1></div>
+<span>♬　100 BPM　 ·　 48 秒　 ·　 13 个动作</span></div>
+<p>等两束光在金星处相遇，一起伸手。托举时留出一拍，等同伴接住你。</p>
+<video id="film" controls playsinline preload="metadata" src="after/recital.webm" poster="after/stage-lift0.jpg" aria-label="双人花滑表演，游戏画面与音乐"></video>
+<div class="row">
+<nav id="cues" aria-label="选一段舞步回看">
+<button data-cue="0">从头听</button><button data-cue="2.2">牵手</button><button data-cue="4.55">双旋</button><button data-cue="9.25">第一次托举</button><button data-cue="18.92">互换位置</button><button data-cue="38.12">稳住</button><button data-cue="45.25">谢幕</button>
+</nav><span id="move" aria-live="polite">点选舞步回看</span>
+</div>
+<div class="note">同屏自动按键示范，录自游戏画布和音乐总线。回放不含操作栏，实际游玩时的节拍提示见下图。</div>
+</section>
+<section class="grid">
+<figure><a href="after/stage-lead0.jpg"><img src="after/stage-lead0.jpg" width="1280" height="720" alt="第一次托举前，分两拍出现的提示"></a>
+<figcaption>托举看先后顺序。两人各按一次自己的 Shift，等「稳住」亮起再一起按。</figcaption></figure>
+<div><small>01　 /　 合拍</small><h2>两个人，一副键盘</h2>
+<p>试玩时只开甲座，选「双人花滑表演」。人物会沿冰面画出双弧，手指只要跟住节拍。</p>
+<table><thead><tr><th>舞步</th><th>甲座</th><th>乙座</th></tr></thead><tbody>
+<tr><td>牵手 · 稳住 · 谢幕</td><td>空格</td><td>回车</td></tr>
+<tr><td>旋转</td><td>F</td><td>L</td></tr>
+<tr><td>托举 · 相隔一拍</td><td><kbd>左 Shift</kbd></td><td><kbd>右 Shift</kbd></td></tr>
+</tbody></table>
+<p class="note">分开玩时各开一座，收到邀请后同意。两边都用空格、F、Shift，或点画面下的<a href="after/stage-pair-lead1.jpg">触屏动作键</a>。</p></div>
+</section>
+<section class="grid">
+<div><small>02　 /　 评分</small><h2>一起踩准，还是一前一后？</h2>
+<p>每个动作最高 <strong>100 分</strong>。两个人都要按对，慢半拍也能接上。完成度看各自离目标拍有多远，最多 60 分。默契看两人的节奏偏差，最多 40 分。</p>
+<p>托举要按提示先托、后跳，相隔 0.6 秒才算合拍。漏接一次就准备下一组动作。点「再来一次」可以轮换角色。</p>
+<a href="after/stage-pair-result0.jpg">看双窗故意漏拍后的分数　↗</a></div>
+<figure><a href="after/stage-result0.jpg"><img src="after/stage-result0.jpg" width="1280" height="720" alt="两人全曲合作评分与连击"></a><figcaption>共用键盘的演出取样，两人完成 13 项。整曲最高 1300 分。</figcaption></figure>
+</section>
+<section>
+<small>03　 /　 冰与雪</small><h2>从湖面滑进松林</h2>
+<p>选一处场地，对照更新前后的实机画面。冰面反光、暖窗、雪松与远山都来自镇里的同一套场景和光照。</p>
+<nav id="views" aria-label="选择场地">
+<button data-frame="menu" aria-pressed="true">星光冰场</button><button data-frame="ice">牵手滑行</button><button data-frame="ridge">雪坡起点</button><button data-frame="solo">林间速降</button><button data-frame="race">分屏竞速</button><button data-frame="town">镇内原湖</button>
+</nav>
+<div class="compare">
+<figure><a id="oldLink" href="before/menu.jpg"><img id="old" src="before/menu.jpg" width="1280" height="720" alt="更新前的游戏截图"></a><figcaption>T25　·　更新前</figcaption></figure>
+<figure><a id="newLink" href="after/menu.jpg"><img id="new" src="after/menu.jpg" width="1280" height="720" alt="更新后的游戏截图"></a><figcaption>T26　·　统一场景、光影与画质档位</figcaption></figure>
+</div></section>
+<section class="grid"><div><small>04　 /　 帧时间</small><h2>连续滑行时的表现</h2>
+<p>同一台电脑、同一画布。精细档以 2 倍宽高采样，开启 4 倍多重采样抗锯齿与 3072 像素阴影。分屏时两边各画一半。</p>
+<p class="note">Edge 159 · RTX 2080 Ti · 1280 × 720。每段取样约 5.6 秒，统计浏览器画面回调。表中 95% 的帧间隔不超过所列时间。不同平台的帧率会有差别。</p></div>
+<div><table><thead><tr><th>场地</th><th>平均帧率</th><th>95% 帧间隔</th></tr></thead>
+<tbody><tr><td>镇内原湖</td><td>83.0</td><td>14.7 毫秒</td></tr><tr><td>双人滑冰</td><td>143.9</td><td>8.5 毫秒</td></tr><tr><td>单人速降</td><td>144.0</td><td>7.9 毫秒</td></tr><tr><td>分屏竞速</td><td>143.5</td><td>8.9 毫秒</td></tr></tbody></table>
+<div class="note">切场单独计时。首次从大冰场返回镇内原湖曾出现 487 毫秒的停顿。实体手机和异地双人仍待实测。</div></div>
+</section></main>
+<footer><span>雪松镇　·　T26　 /　 本机实录</span><a href="after/recital.webm">打开原片</a><a href="http://127.0.0.1:4216/">从车站开始　↗</a></footer>
+<script>
+const $=id=>document.getElementById(id),film=$('film');
+function select(id,act){
+  const buttons=[...$(id).querySelectorAll('button')];
+  for(const button of buttons)button.onclick=()=>{
+    for(const b of buttons)b.setAttribute('aria-pressed',String(b===button));
+    act(button);
+  }
+}
+select('cues',button=>{
+  $('move').textContent='♪　'+button.textContent;
+  film.currentTime=Number(button.dataset.cue);
+  film.play().catch(()=>{$('move').textContent='请点播放器继续';});
+});
+select('views',button=>{
+  for(const [id,dir] of [['old','before'],['new','after']]){
+    $(id).src=$(id+'Link').href=dir+'/'+button.dataset.frame+'.jpg';
+    $(id).alt=button.textContent+(id==='old'?' · 更新前':' · 更新后');
+  }
+});
+</script></body></html>

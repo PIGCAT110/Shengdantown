@@ -1,0 +1,31 @@
+{
+  "scenario": "sports",
+  "sha256": "7a58f8add467b7cfef5628008af42c258ffab453b1f9803012ffba06fa132039",
+  "delay": 0,
+  "at": "2026-12-18T14:19:44.805Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 5.1
+    }
+  ],
+  "errors": [],
+  "external": 0
+}

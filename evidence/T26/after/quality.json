@@ -1,0 +1,267 @@
+{
+  "scenario": "quality",
+  "sha256": "a0918fcd8b28f4b562f8d185cf5f43dabaace103ed687085ea8067c369174051",
+  "delay": 0,
+  "at": "2026-12-18T15:21:49.882Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 0.6
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "settings": {
+    "low": {
+      "rink": {
+        "low": true,
+        "size": [
+          1264,
+          711
+        ],
+        "shadowSize": 1536,
+        "hdr": true,
+        "width": 1264,
+        "height": 711,
+        "msaa": 0,
+        "scale": 1,
+        "views": 1,
+        "light": 2,
+        "reduce": true,
+        "flakes": [
+          1130,
+          339,
+          0,
+          0
+        ]
+      },
+      "town": {
+        "low": true,
+        "size": [
+          1264,
+          711
+        ],
+        "shadowSize": 1536,
+        "hdr": true,
+        "width": 1264,
+        "height": 711,
+        "msaa": 0,
+        "scale": 1,
+        "views": 1,
+        "light": 2,
+        "reduce": true,
+        "flakes": [
+          1130,
+          339,
+          0,
+          0
+        ]
+      },
+      "ski": {
+        "low": true,
+        "size": [
+          1264,
+          711
+        ],
+        "shadowSize": 1536,
+        "hdr": true,
+        "width": 1264,
+        "height": 711,
+        "msaa": 0,
+        "scale": 1,
+        "views": 1,
+        "light": 2,
+        "reduce": true,
+        "flakes": [
+          1130,
+          339,
+          0,
+          0
+        ]
+      }
+    },
+    "normal": {
+      "rink": {
+        "low": false,
+        "size": [
+          1280,
+          720
+        ],
+        "shadowSize": 3072,
+        "hdr": true,
+        "width": 1280,
+        "height": 720,
+        "msaa": 4,
+        "scale": 1,
+        "views": 1,
+        "light": 2,
+        "reduce": false,
+        "flakes": [
+          3290,
+          830,
+          65,
+          68
+        ]
+      },
+      "town": {
+        "low": false,
+        "size": [
+          1280,
+          720
+        ],
+        "shadowSize": 3072,
+        "hdr": true,
+        "width": 1280,
+        "height": 720,
+        "msaa": 4,
+        "scale": 1,
+        "views": 1,
+        "light": 2,
+        "reduce": false,
+        "flakes": [
+          3290,
+          830,
+          65,
+          68
+        ]
+      },
+      "ski": {
+        "low": false,
+        "size": [
+          1280,
+          720
+        ],
+        "shadowSize": 3072,
+        "hdr": true,
+        "width": 1280,
+        "height": 720,
+        "msaa": 4,
+        "scale": 1,
+        "views": 1,
+        "light": 2,
+        "reduce": false,
+        "flakes": [
+          3290,
+          830,
+          65,
+          68
+        ]
+      }
+    },
+    "fine": {
+      "rink": {
+        "low": false,
+        "size": [
+          1280,
+          720
+        ],
+        "shadowSize": 3072,
+        "hdr": true,
+        "width": 2560,
+        "height": 1440,
+        "msaa": 4,
+        "scale": 2,
+        "views": 1,
+        "light": 2,
+        "reduce": false,
+        "flakes": [
+          3290,
+          830,
+          65,
+          68
+        ]
+      },
+      "town": {
+        "low": false,
+        "size": [
+          1280,
+          720
+        ],
+        "shadowSize": 3072,
+        "hdr": true,
+        "width": 2560,
+        "height": 1440,
+        "msaa": 4,
+        "scale": 2,
+        "views": 1,
+        "light": 2,
+        "reduce": false,
+        "flakes": [
+          3290,
+          830,
+          65,
+          68
+        ]
+      },
+      "ski": {
+        "low": false,
+        "size": [
+          1280,
+          720
+        ],
+        "shadowSize": 3072,
+        "hdr": true,
+        "width": 2560,
+        "height": 1440,
+        "msaa": 4,
+        "scale": 2,
+        "views": 1,
+        "light": 2,
+        "reduce": false,
+        "flakes": [
+          3290,
+          830,
+          65,
+          68
+        ]
+      }
+    }
+  },
+  "stack": {
+    "low": false,
+    "size": [
+      841,
+      761
+    ],
+    "shadowSize": 3072,
+    "hdr": true,
+    "width": 1682,
+    "height": 762,
+    "msaa": 4,
+    "scale": 2,
+    "views": 2,
+    "light": 2,
+    "reduce": false,
+    "flakes": [
+      3290,
+      830,
+      65,
+      68
+    ]
+  },
+  "views": [
+    "first",
+    "map",
+    "follow",
+    "first",
+    "map",
+    "follow"
+  ]
+}

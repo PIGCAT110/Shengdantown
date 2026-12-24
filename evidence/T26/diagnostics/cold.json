@@ -1,0 +1,599 @@
+{
+  "scenario": "switch",
+  "sha256": "cdc30e722a0aa42f7827ad27c6fdf08b1b13bf310a2e1f8b7a9519234acea3d8",
+  "delay": 0,
+  "at": "2026-12-18T15:11:15.356Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 5.6
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "first": {
+    "version": 22,
+    "firstFrameMs": 10607,
+    "quality": "精细",
+    "size": [
+      1280,
+      720
+    ],
+    "sampling": {
+      "views": 1,
+      "time": 11.131800000000744,
+      "width": 2560,
+      "height": 1440,
+      "scale": 2,
+      "msaa": 4,
+      "indirect": [
+        1280,
+        720
+      ],
+      "focus": [
+        -0.6171399303643812,
+        2.0507151229723224
+      ]
+    },
+    "shadowSize": 3072,
+    "low": false,
+    "warmMs": {
+      "at": 3950,
+      "materials": 564,
+      "groups": 36,
+      "maxBatch": 655,
+      "parallel": true,
+      "compile": 4330,
+      "world": 1086,
+      "globe": 758
+    },
+    "transitions": [
+      {
+        "at": 10680,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 51.4,
+        "gap": 44.7,
+        "update": 0.7,
+        "submit": 6,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      }
+    ],
+    "touch": false,
+    "dpr": 1,
+    "changes": [
+      {
+        "ms": 3731,
+        "width": 1280,
+        "height": 720,
+        "quality": "精细"
+      }
+    ],
+    "hidden": 0,
+    "scenes": 4,
+    "memory": {
+      "geometries": 1040,
+      "textures": 88,
+      "programs": 128,
+      "voices": 0
+    },
+    "peak": {
+      "calls": 318,
+      "triangles": 5884692,
+      "geometries": 1040,
+      "textures": 88,
+      "programs": 128
+    },
+    "samples": {
+      "街区 · 精细": {
+        "frames": 135,
+        "seconds": 1,
+        "p50": 7,
+        "p95": 8.5,
+        "max": 51.4,
+        "over100": 0
+      }
+    }
+  },
+  "route": [
+    [
+      "rink-classic",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 11733,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 77.9,
+            "gap": 50,
+            "update": 12.1,
+            "submit": 15.8,
+            "after": 0,
+            "delta": {
+              "geometries": 26,
+              "textures": 1,
+              "programs": 0
+            }
+          },
+          {
+            "at": 12136,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              11,
+              11
+            ],
+            "ms": 377.3,
+            "gap": 361.6,
+            "update": 2.3,
+            "submit": 13.4,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9149198,
+          "geometries": 1066,
+          "textures": 89,
+          "programs": 128
+        },
+        "ms": 880
+      }
+    ],
+    [
+      "frost-rink",
+      {
+        "place": 11,
+        "frames": [],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9151566,
+          "geometries": 1066,
+          "textures": 89,
+          "programs": 128
+        },
+        "ms": 822
+      }
+    ],
+    [
+      "rink-ski",
+      {
+        "place": 18,
+        "frames": [
+          {
+            "at": 14002,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              11,
+              18
+            ],
+            "ms": 660.6,
+            "gap": 4.8,
+            "update": 30.7,
+            "submit": 625.1,
+            "after": 0,
+            "delta": {
+              "geometries": 29,
+              "textures": 0,
+              "programs": 4
+            }
+          },
+          {
+            "at": 14079,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              18,
+              18
+            ],
+            "ms": 65.4,
+            "gap": 62.3,
+            "update": 0.6,
+            "submit": 2.5,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9151566,
+          "geometries": 1095,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 1424
+      }
+    ],
+    [
+      "ridge-ice",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 14772,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              18,
+              11
+            ],
+            "ms": 8.2,
+            "gap": 5.1,
+            "update": 0.4,
+            "submit": 2.7,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9151566,
+          "geometries": 1095,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 759
+      }
+    ],
+    [
+      "rink-ski",
+      {
+        "place": 18,
+        "frames": [
+          {
+            "at": 15552,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              11,
+              18
+            ],
+            "ms": 9.6,
+            "gap": 6.3,
+            "update": 0.5,
+            "submit": 2.8,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9151566,
+          "geometries": 1095,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 782
+      }
+    ],
+    [
+      "ridge-ice",
+      {
+        "place": 11,
+        "frames": [
+          {
+            "at": 16322,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              18,
+              11
+            ],
+            "ms": 8.5,
+            "gap": 4.9,
+            "update": 0.5,
+            "submit": 3.1,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "scenes": 4,
+        "peak": {
+          "calls": 516,
+          "triangles": 9151566,
+          "geometries": 1095,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 756
+      }
+    ],
+    [
+      "rink-classic",
+      {
+        "place": 11,
+        "frames": [],
+        "scenes": 4,
+        "peak": {
+          "calls": 518,
+          "triangles": 9160888,
+          "geometries": 1095,
+          "textures": 89,
+          "programs": 132
+        },
+        "ms": 766
+      }
+    ]
+  ],
+  "last": {
+    "version": 22,
+    "firstFrameMs": 10607,
+    "quality": "精细",
+    "size": [
+      1280,
+      720
+    ],
+    "sampling": {
+      "views": 1,
+      "time": null,
+      "width": 2560,
+      "height": 1440,
+      "scale": 2,
+      "msaa": 4,
+      "indirect": [
+        1280,
+        720
+      ],
+      "focus": null
+    },
+    "shadowSize": 3072,
+    "low": false,
+    "warmMs": {
+      "at": 3950,
+      "materials": 564,
+      "groups": 36,
+      "maxBatch": 655,
+      "parallel": true,
+      "compile": 4330,
+      "world": 1086,
+      "globe": 758
+    },
+    "transitions": [
+      {
+        "at": 10680,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 51.4,
+        "gap": 44.7,
+        "update": 0.7,
+        "submit": 6,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 11733,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 77.9,
+        "gap": 50,
+        "update": 12.1,
+        "submit": 15.8,
+        "after": 0,
+        "delta": {
+          "geometries": 26,
+          "textures": 1,
+          "programs": 0
+        }
+      },
+      {
+        "at": 12136,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          11
+        ],
+        "ms": 377.3,
+        "gap": 361.6,
+        "update": 2.3,
+        "submit": 13.4,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 14002,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          18
+        ],
+        "ms": 660.6,
+        "gap": 4.8,
+        "update": 30.7,
+        "submit": 625.1,
+        "after": 0,
+        "delta": {
+          "geometries": 29,
+          "textures": 0,
+          "programs": 4
+        }
+      },
+      {
+        "at": 14079,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          18,
+          18
+        ],
+        "ms": 65.4,
+        "gap": 62.3,
+        "update": 0.6,
+        "submit": 2.5,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 14772,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          18,
+          11
+        ],
+        "ms": 8.2,
+        "gap": 5.1,
+        "update": 0.4,
+        "submit": 2.7,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 15552,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          11,
+          18
+        ],
+        "ms": 9.6,
+        "gap": 6.3,
+        "update": 0.5,
+        "submit": 2.8,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      },
+      {
+        "at": 16322,
+        "from": "街区",
+        "to": "街区",
+        "places": [
+          18,
+          11
+        ],
+        "ms": 8.5,
+        "gap": 4.9,
+        "update": 0.5,
+        "submit": 3.1,
+        "after": 0,
+        "delta": {
+          "geometries": 0,
+          "textures": 0,
+          "programs": 0
+        }
+      }
+    ],
+    "touch": false,
+    "dpr": 1,
+    "changes": [
+      {
+        "ms": 3731,
+        "width": 1280,
+        "height": 720,
+        "quality": "精细"
+      }
+    ],
+    "hidden": 0,
+    "scenes": 4,
+    "memory": {
+      "geometries": 1095,
+      "textures": 89,
+      "programs": 132,
+      "voices": 0
+    },
+    "peak": {
+      "calls": 518,
+      "triangles": 9160888,
+      "geometries": 1095,
+      "textures": 89,
+      "programs": 132
+    },
+    "samples": {
+      "街区 · 精细": {
+        "frames": 813,
+        "seconds": 7.23,
+        "p50": 7.1,
+        "p95": 10.3,
+        "max": 660.6,
+        "over100": 2
+      }
+    }
+  }
+}

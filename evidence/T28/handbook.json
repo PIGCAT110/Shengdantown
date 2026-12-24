@@ -1,0 +1,53 @@
+{
+  "edge": "159.0.4402.72",
+  "offline": true,
+  "map": {
+    "entryM": 96.61704796560116,
+    "walkM": 678.3589920818939,
+    "railM": 829.3804605477054,
+    "at2_5mps": {
+      "entrySeconds": 38.646819186240464,
+      "walkSeconds": 271.34359683275756
+    },
+    "buildingCount": 22,
+    "roadCount": 5,
+    "centerlineIntersections": 0
+  },
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#progress/T13",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10 / T07 → R08 → Q12 / T08 → R09 → Q13 / T09 → R10 → Q14 / T10 → R11 → Q15 / T11 → R12 → Q17 / T12 → R06 → Q08 / T13 → R14 → Q21 / T15 → R13 → Q23 / T16 → R14 → Q24 / T17 → R13 → Q25 / T18 → R13 → Q26 / T19 → R13 → Q27 / T20 → R13 → Q28 / T21 → R13 → Q29 / T22 → R13 → Q30 / T23 → R15 → Q31 / T24 → R16 → Q32 / T25 → R17 → Q33 / T26 → R18 → Q34 / T27 → R19 → Q35 / T28 → R20 → Q36"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#progress/T13",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10 / T07 → R08 → Q12 / T08 → R09 → Q13 / T09 → R10 → Q14 / T10 → R11 → Q15 / T11 → R12 → Q17 / T12 → R06 → Q08 / T13 → R14 → Q21 / T15 → R13 → Q23 / T16 → R14 → Q24 / T17 → R13 → Q25 / T18 → R13 → Q26 / T19 → R13 → Q27 / T20 → R13 → Q28 / T21 → R13 → Q29 / T22 → R13 → Q30 / T23 → R15 → Q31 / T24 → R16 → Q32 / T25 → R17 → Q33 / T26 → R18 → Q34 / T27 → R19 → Q35 / T28 → R20 → Q36"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#progress/T13",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10 / T07 → R08 → Q12 / T08 → R09 → Q13 / T09 → R10 → Q14 / T10 → R11 → Q15 / T11 → R12 → Q17 / T12 → R06 → Q08 / T13 → R14 → Q21 / T15 → R13 → Q23 / T16 → R14 → Q24 / T17 → R13 → Q25 / T18 → R13 → Q26 / T19 → R13 → Q27 / T20 → R13 → Q28 / T21 → R13 → Q29 / T22 → R13 → Q30 / T23 → R15 → Q31 / T24 → R16 → Q32 / T25 → R17 → Q33 / T26 → R18 → Q34 / T27 → R19 → Q35 / T28 → R20 → Q36"
+    }
+  ],
+  "errors": [],
+  "network": []
+}
