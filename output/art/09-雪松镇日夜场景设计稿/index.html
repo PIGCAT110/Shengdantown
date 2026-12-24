@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪松镇 · 从晴日到平安夜</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f3e7;color:#173e39;font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:#0d3531;color:#fff3dc;border-bottom:3px solid #c89c57}main,header div,footer{margin:auto;width:min(92%,1440px)}
+header div,.bar,.sub,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header div{padding:14px 0;letter-spacing:.14em}header span{font-size:14px;color:#ffe0a0}
+h1,h2{font-family:"STZhongsong","Songti SC","SimSun",serif;line-height:1.35;letter-spacing:.04em}
+h1{font-size:clamp(31px,4vw,54px);margin:34px 0 4px}h2{font-size:clamp(24px,2.4vw,34px);margin:0}em{font:italic 1em Georgia,serif;color:#a04d36;margin-right:.5em}
+p{margin:0;color:#52645d}section{padding:26px 0 32px}section+section,footer{border-top:1px solid #d7c7a9}
+.switches{display:inline-flex;gap:3px;border-radius:26px;background:#ebe2cd;padding:4px}button{font:inherit;font-size:15px;cursor:pointer;border:0;background:none;color:#21433a;padding:6px 19px;border-radius:23px}
+button[aria-pressed=true]{background:#155047;color:#fff9e8}button:hover{box-shadow:inset 0 0 0 1px #99845b}
+.view{--portion:50%;margin:16px 0;aspect-ratio:1672/941;background:#173e39;position:relative;overflow:hidden;border-radius:15px;isolation:isolate;box-shadow:0 6px 22px #36250a18}
+.view img{display:block;position:absolute;width:100%;height:100%;inset:0;user-select:none}
+.day{clip-path:inset(0 calc(100% - var(--portion)) 0 0)}
+.line{position:absolute;top:0;bottom:0;left:var(--portion);width:2px;background:#fff9e5;transform:translateX(-50%);box-shadow:0 1px 7px #13273e64}
+.line span{position:absolute;top:50%;left:50%;display:grid;place-items:center;transform:translate(-50%,-50%);background:#0e3932;color:#fff1ca;width:48px;height:48px;font:20px/1 Georgia,serif;border-radius:50%;border:2px solid #ffedc1;box-shadow:0 2px 12px #12272054;white-space:nowrap}
+input{appearance:none;-webkit-appearance:none;position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+input::-webkit-slider-thumb{appearance:none;width:1px;height:1px}input::-moz-range-thumb{width:1px;height:1px}
+.view:has(input:focus-visible){outline:3px solid #b75432;outline-offset:3px}
+a{color:#8a3b2c;text-underline-offset:4px;font-weight:bold}a+a{margin-left:20px}.sub,footer{font-size:15px}footer{padding:20px 0 38px;color:#536058}
+@media(max-width:700px){header div{font-size:14px}header span{font-size:12px}body{font-size:14px}h1{margin-top:24px}.bar{gap:8px}.sub,footer{font-size:14px}button{padding:5px 15px;font-size:14px}.line span{height:33px;width:33px;font-size:14px}.view{margin:12px 0;border-radius:9px}section{padding:18px 0 24px}}
+</style></head>
+<body><header><div><strong>雪松镇　✦　两个人的水晶球</strong><span>场景设计稿　/　待审</span></div></header>
+<main><h1>从晴日到平安夜</h1><p>左右拖动画面，比较同一地点的日光与灯火。也可以点选时段看全景。</p>
+<section id="scene0">
+<div class="bar"><h2><em>01</em>星光广场</h2>
+<div class="switches" role="group" aria-label="星光广场光照">
+<button type="button" data-pos="100" aria-pressed="false">晴日</button>
+<button type="button" data-pos="50" aria-pressed="true">日夜对照</button>
+<button type="button" data-pos="0" aria-pressed="false">平安夜</button></div></div>
+<div class="view">
+<img src="02-星光广场-平安夜.png" alt="星光广场平安夜" draggable="false">
+<img class="day" src="01-星光广场-晴日.png" alt="星光广场晴日" draggable="false">
+<div class="line"><span>‹　›</span></div>
+<input type="range" aria-label="星光广场晴日画面占比" min="0" max="100" value="50">
+</div>
+<div class="sub"><p>从长凳旁望向钟楼。日光勾出松枝上的厚雪，点灯后，树顶星和礼盒间的金光把目光引向树下。</p><div><a href="01-星光广场-晴日.png" target="_blank" rel="noopener">晴日原图 ↗</a><a href="02-星光广场-平安夜.png" target="_blank" rel="noopener">夜景原图 ↗</a></div></div>
+</section>
+<section id="scene1">
+<div class="bar"><h2><em>02</em>榛果面包房</h2>
+<div class="switches" role="group" aria-label="榛果面包房光照">
+<button type="button" data-pos="100" aria-pressed="false">晴日</button>
+<button type="button" data-pos="50" aria-pressed="true">日夜对照</button>
+<button type="button" data-pos="0" aria-pressed="false">平安夜</button></div></div>
+<div class="view">
+<img src="04-榛果面包房-平安夜.png" alt="榛果面包房平安夜" draggable="false">
+<img class="day" src="03-榛果面包房-晴日.png" alt="榛果面包房晴日" draggable="false">
+<div class="line"><span>‹　›</span></div>
+<input type="range" aria-label="榛果面包房晴日画面占比" min="0" max="100" value="50">
+</div>
+<div class="sub"><p>沿着雪路走近橱窗。白天看木梁的刻纹、铜灯和条纹布篷，入夜后看窗格的光影落在脚印上。</p><div><a href="03-榛果面包房-晴日.png" target="_blank" rel="noopener">晴日原图 ↗</a><a href="04-榛果面包房-平安夜.png" target="_blank" rel="noopener">夜景原图 ↗</a></div></div>
+</section></main>
+<footer><span>美术提案　·　游戏仍保留 T19 版</span><a href="生成提示词.md">查看生成提示词</a></footer>
+<script>
+for(const section of document.querySelectorAll('section')){
+  const view=section.querySelector('.view'),input=view.querySelector('input'),line=view.querySelector('.line'),buttons=section.querySelectorAll('button');
+  function select(value){
+    input.value=value;
+    view.style.setProperty('--portion',input.value+'%');
+    line.hidden=input.value==='0'||input.value==='100';
+    for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.pos===input.value));
+    input.setAttribute('aria-valuetext','晴日 '+input.value+'%，平安夜 '+(100-input.value)+'%');
+  }
+  for(const button of buttons)button.onclick=()=>select(button.dataset.pos);
+  input.oninput=()=>select(input.value);
+  select(50);
+}
+</script></body></html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪松镇 · Railway 首次上线指南</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ed;color:#203c36;font:17px/1.78 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main,header div{width:min(850px,90%);margin:auto}
+header{background:#103e36;color:#fffdf5;border-bottom:5px solid #d89e51}
+header div{padding:36px 0 30px}header p{margin:4px 0;color:#e3efe7}
+small{font-weight:650;color:#ffd79d;letter-spacing:2px}
+h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(29px,5vw,42px);line-height:1.35;margin:8px 0}
+h2{font-size:23px;line-height:1.45}h3{font-size:18px;margin-top:18px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0;font-size:15px}
+a{color:#08695b;text-underline-offset:4px}a:hover{color:#922d26}
+section{background:#fffefa;border:1px solid #dddccf;border-radius:15px;padding:clamp(16px,3.5vw,30px);margin:16px 0;scroll-margin-top:16px}
+h2 span{margin-right:10px;color:#a3392c;font:700 20px/1.6 Georgia,serif}
+ol,ul{padding-left:1.45em;margin:12px 0}li{margin:6px 0}
+aside,blockquote{margin:14px 0;padding:12px 16px;border-left:4px solid #bf782b;background:#fff2dc;color:#6a391a}
+blockquote{background:#edf4ee;color:#174d41;border-color:#388675;user-select:all}
+code,pre{font:15px/1.65 Consolas,"Microsoft YaHei",monospace}
+code{background:#edf1eb;padding:2px 5px;border-radius:4px}
+pre{white-space:pre-wrap;word-break:break-word;background:#183f37;color:#fff;padding:14px;border-radius:9px;user-select:all}
+summary{color:#14594f;cursor:pointer;font-weight:700}
+details{font-size:16px;padding:12px 0}
+label{display:flex;align-items:baseline;gap:9px;cursor:pointer;margin-top:14px;font-weight:650}
+input{accent-color:#116452;flex:none;width:18px;height:18px;transform:translateY(3px)}
+label:has(:checked){color:#126f5a}section:has(>label:last-child input:checked){border-color:#62a38d}
+footer{padding:8px 0 40px;color:#46665d;font-size:14px}
+@media print{body{font-size:11pt;background:white}header,header p,small,pre{color:black;background:white}nav{display:none}section{break-inside:avoid}a{color:inherit}}
+</style>
+<header><div>
+<small>雪松镇　 /　双人试玩　 /　T44</small>
+<h1>雪松镇已上线</h1>
+<p>用一个 Railway 服务运行游戏，先让两台不同网络的设备进同一座镇。电脑关机后，云端仍能独立提供游戏。</p>
+</div></header>
+<main>
+<nav aria-label="操作步骤"><a href="#account">01 看套餐</a><a href="#package">02 备好文件</a><a href="#project">03 建新项目</a><a href="#deploy">04 上传</a><a href="#domain">05 拿网址</a><a href="#test">06 两人试玩</a><a href="#help">常见问题</a></nav>
+<aside><b>首次部署和重新部署回访均已通过。</b> <a href="https://cedar-town-production.up.railway.app/">打开游戏</a> · <a href="https://railway.com/project/b5ab3368-e4d4-4c17-a930-a0d8eeffa39b">进入控制台</a> · <a href="../evidence/T44/README.md">查看维护记录</a>。现有工作区使用试用额度。下方为部署过程备查，无需重复建站或重新生成域名。</aside>
+<section id="account">
+<h2><span>01</span>确认账号和费用</h2>
+<ol>
+<li>打开 <a href="https://railway.com/dashboard">Railway 控制台</a>，用原账号登录。查看左上角当前工作区，在工作区设置里查看 <b>Plans</b> 和 <b>Usage</b>。记下套餐、剩余额度和已有项目数。</li>
+<li>已有 Hobby 且还可建项目时，直接用原工作区。Hobby 每月 5 美元起，含 5 美元用量，工作区内各项目合并计费，超出另计。<a href="https://docs.railway.com/pricing">核对价格</a></li>
+<li>如果是 Free，先看能否新建独立项目。官方列出的 Free 限 1 个项目，容器空闲会休眠，用量耗尽会停服。若已有网站占用了名额，先停在这里核对预算。<a href="https://docs.railway.com/pricing/free-plan">核对免费额度</a></li>
+</ol>
+<p>若已有《星光来信》，保留它的服务、网址和存储。可以在 Usage → Set Usage Limits 里设邮件提醒。同工作区的 Compute 硬上限可能让两个网站同时停机。<a href="https://docs.railway.com/pricing/cost-control">费用提醒说明</a></p>
+<label><input type="checkbox">我已确认套餐和独立项目名额，没有改动旧网站。</label>
+</section>
+<section id="package">
+<h2><span>02</span>准备专用部署包</h2>
+<p>雪松镇用 Node.js 运行房间，靠 WebSocket 同步两人的动作，用 SQLite 保存小镇。旧版程序只认本机地址，直接上传会被拒绝。只传 HTML 也无法运行双人房间。</p>
+<p>已用 <code>node scripts/railway.cjs</code> 制作独立部署包，位置为 <code>output/railway-app</code>。当前版本部署时需有 /data 卷和公网域名。</p>
+<blockquote>新加坡单实例，试用卷 500 MB。想测试新版本时，先用本地服务验证，线上更新会短暂中断双人连接。</blockquote>
+<details><summary>展开查看部署包技术要求</summary>
+<ul>
+<li>保留 T43 游戏内容，使用本机依赖，打包命令内部执行 <code>node scripts/build.cjs --t26 --cloud</code>，云端使用 Node.js 24。T43 仍读取 <code>output/雪松镇-T26.html</code>。普通 <code>npm run build</code> 走其他入口。带齐运行用源码、站台图和音乐，核对 Linux 文件名大小写。</li>
+<li>在专用包中提供独立的云端启动入口和根目录 Dockerfile，设置实际启动命令。保留桌面启动器。仅云端按 <a href="https://docs.railway.com/networking/troubleshooting/application-failed-to-respond">Railway 的端口要求</a>监听 <code>0.0.0.0</code> 和 <code>process.env.PORT</code>。建议提供 <code>/healthz</code>，只返回就绪状态。若启用平台探测，按<a href="https://docs.railway.com/deployments/healthchecks">健康检查文档</a>仅为该路径接受探测主机名。</li>
+<li>云端在上传前已通过 Railway 命令行分配域名，未配置域名会停止启动。按 <a href="https://docs.railway.com/variables/reference">RAILWAY_PUBLIC_DOMAIN</a> 严格核验请求主机名及 HTTPS 来源。仅允许同域 <code>wss://游戏域名/station</code>，同步调整内容安全策略。保留座位验证，关闭线上版局域网按钮，主线和自由建造都复制线上邀请。参照 <a href="https://docs.railway.com/networking/public-networking/specs-and-limits">Railway 的连接说明</a>和 <a href="https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html">OWASP 的来源验证建议</a>。</li>
+<li>存档写到 <code>/data/t43.sqlite</code>，启动时检查实际挂载目录可写，缺卷时明确报错。保留一个进程、一个实例。限制新建房间和连接频率，避免日志收集信件、完整邀请或座位凭据。若要求限人内测，另做入口验证并验证未获邀请者无法创建或加入房间。</li>
+<li>按需要的文件清单单独打包，排除所有本机数据库、密钥、日志、录影、证据目录、开发手册、无用素材和 node_modules。复核包内容与打包后的实际启动结果。</li>
+</ul>
+</details>
+<label><input type="checkbox">已拿到独立文件夹和本机测试结果，确认包内没有原存档。</label>
+</section>
+<section id="project">
+<h2><span>03</span>建一座新的云端车站</h2>
+<ol>
+<li>回到控制台首页，点 <b>New Project → Empty Project</b>。将新项目命名为 <code>cedar-town</code>。</li>
+<li>在新项目画布点 <b>New → Empty Service</b>，将服务命名为 <code>cedar-town</code>。保持环境为 <code>production</code>。<a href="https://docs.railway.com/deployments/monorepo">新建空项目和服务</a></li>
+<li>在服务 Settings 中保留 <b>1 个实例</b>。若套餐允许选地区、试玩者主要在东亚，可先试 <b>Southeast Asia Metal（Singapore）</b>。实际可访问性和延迟需用玩家网络测。<a href="https://docs.railway.com/deployments/regions">可选地区</a></li>
+<li>右键画布空白处，添加 <b>Volume</b>，选择刚建的 <b>cedar-town</b>。在 Mount Path 填 <code>/data</code>。这是云端硬盘，程序会在里面新建存档。看到待应用的更改时，核对项目名后点 <b>Deploy</b>。<a href="https://docs.railway.com/volumes">添加持久卷</a></li>
+</ol>
+<aside>这里按第 2 步约定的绝对路径填写。只有程序实际写入这块盘，重部署后才能继续读到原来的镇。</aside>
+<label><input type="checkbox">cedar-town 内只有一个 cedar-town 服务，已连接 /data。</label>
+</section>
+<section id="deploy">
+<h2><span>04</span>从电脑上传专用文件夹</h2>
+<p>这台电脑已安装 Railway CLI。打开部署包文件夹，在资源管理器地址栏输入 <code>powershell</code>，回车。先逐行执行下面的检查。</p>
+<pre>Get-Location
+Get-ChildItem -Force
+railway.cmd whoami</pre>
+<p>路径应以 <code>output\railway-app</code> 结尾，并能看见 Dockerfile。若账号未登录，执行 <code>railway.cmd login</code>，在浏览器登录后回到窗口。不要分享登录码或令牌。</p>
+<p>执行第一行，在提示中依次选择正确的工作区、<b>cedar-town</b>、<b>production</b> 和 <b>cedar-town</b>。再执行第二行复核。</p>
+<pre>railway.cmd link
+railway.cmd status</pre>
+<aside><b>上传前最后核对</b>　项目应为 cedar-town。若显示其他项目、找不到新服务，或当前目录是整个游戏工程，停在这里。检查目录并重新关联。</aside>
+<p>决定把代码上传到云端后，单独运行下面一行。此时会上传、构建并启动服务，可能产生资源费。</p>
+<pre>railway.cmd up . --path-as-root --service cedar-town --environment production</pre>
+<p>在 <b>cedar-town → Deployments</b> 查看最新记录。构建失败看 Build Logs，启动后崩溃看 Deploy Logs。<a href="https://docs.railway.com/cli/link">关联项目</a> · <a href="https://docs.railway.com/cli/up">上传指令</a></p>
+<label><input type="checkbox">部署成功，日志显示进程持续运行，数据库位于挂载目录。</label>
+</section>
+<section id="domain">
+<h2><span>05</span>生成可以分享的网址</h2>
+<p>线上已使用 Railway 自动分配的域名。首次部署如需新建，先在第 4 步上传前分配域名。仅打算给几位朋友玩时，先确认部署包提供了所需的访问限制。单纯不转发网址不能限制访客。</p>
+<ol>
+<li>点 <b>cedar-town → Settings → Networking → Public Networking → Generate Domain</b>。若已有域名，跳过此步。目标端口与服务实际监听的 PORT 保持一致。</li>
+<li>保存生成的 <code>https://…up.railway.app</code> 地址。应用更改，并在域名生成后重新部署一次，让新进程取得域名配置。等部署成功再打开首页。<a href="https://docs.railway.com/networking/public-networking">域名和 HTTPS</a></li>
+<li>用普通浏览器进入，点「领取双人车票」。检查邀请地址使用刚生成的域名，并带有 <code>#invite=</code>。只把完整邀请私发给同伴。公开介绍游戏时只用首页网址。</li>
+</ol>
+<label><input type="checkbox">首页能打开，能领票，邀请链接指向同一个 HTTPS 域名。</label>
+</section>
+<section id="test">
+<h2><span>06</span>两台设备，两个网络</h2>
+<p>用测试昵称和虚构信件。电脑接 Wi-Fi，手机关闭 Wi-Fi 改用移动数据。两边都保留原浏览器和站点数据。</p>
+<label><input type="checkbox">电脑领票，手机打开完整邀请，两边看到同一对角色并能合奏。换第三个浏览器不能挤掉原玩家。</label>
+<label><input type="checkbox">新开自由建造，摆一棵树，邀请另一人加入。另一人能看见树，双方能看见彼此移动和摆放。</label>
+<label><input type="checkbox">手机短暂断网后恢复，能回到原座。检查音乐、操作和实际延迟。</label>
+<label><input type="checkbox">双方退出测试房，等写入完成。趁无其他玩家时重新部署同一服务，原设备从同一网址点「继续建造」，树还在。</label>
+<label><input type="checkbox">关闭电脑上的本地游戏服务后，手机仍能从云端网址进入小镇。</label>
+<aside>回程票存在当前浏览器。初次上线要领新票。换网址、换浏览器、清理数据或退出无痕窗口，都可能找不到原票。云端小镇和设备上的回程票需要分别保护。<a href="https://developer.mozilla.org/zh-CN/docs/Web/API/Window/localStorage">浏览器存储范围</a></aside>
+<p>公开推广前，确认访问地区、音乐和美术授权、存档保留及删除办法、真实双人体验和并发承载量。通过 <b>cedar-town → Backups</b> 制作备份并验证恢复。备份及恢复出的新服务可能产生费用。<a href="https://docs.railway.com/volumes/backups">备份与恢复</a></p>
+</section>
+<section id="help">
+<h2>遇到问题时先看这里</h2>
+<details><summary>提示 502 或 Application failed to respond</summary>看 Deploy Logs 是否崩溃，确认启动的是云端入口，监听地址为 0.0.0.0，端口取自 PORT。检查域名指向的端口。不要照填本机的 4245。</details>
+<details><summary>提示 403，或有首页但领不到车票</summary>确认生成域名后已重新部署，域名和请求来源一致。让维护者查看浏览器网络面板中 /station 是否升级成功，检查 WSS 和内容安全策略。保留来源验证。</details>
+<details><summary>两人都能进游戏，却看不到对方</summary>由第一人创建房间，把带 #invite= 的完整链接发给第二人。两边各点一次「领取双人车票」会新建两个不同的镇。</details>
+<details><summary>重新部署后找不到镇</summary>先停下重复部署，保留原卷和备份。核对是不是原浏览器、原域名、原项目和原环境，再查 /data 是否接在 cedar-town 上、程序实际写到了哪个文件。</details>
+<details><summary>怎样暂停对外访问</summary>在这个新项目的 cedar-town 网络设置中移除对外域名，保留存档卷。移除域名可能影响后续回访，服务和存储也可能继续计费。先记下配置，在 Usage 复核费用。</details>
+</section>
+<footer>雪松镇 · 首次部署操作单　/　2026-12-24　/　勾选仅供当前页面自查，不会操作 Railway。套餐和界面以实际工作区为准。</footer>
+</main>
+</html>

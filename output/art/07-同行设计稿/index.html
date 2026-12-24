@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪松镇 · 一起走过的冬天 ｜角色与双人动作设计稿</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#203e37;--accent:#9b372c;--paper:#faf6ed;--line:#dcd2c0;--book:"STZhongsong","FangSong","Songti SC","SimSun",serif;--gold:#edcb88}
+body{margin:0;font:16px/1.72 "Microsoft YaHei UI","Pingfang SC",sans-serif;background:var(--paper);color:var(--ink)}
+a{color:inherit;text-underline-offset:5px}button{font:inherit;cursor:pointer;color:inherit;background:none;border:none;padding:0}a:focus-visible,button:focus-visible{outline:3px solid #da9545;outline-offset:4px}
+.wrap{width:min(1280px,91vw);margin:auto}
+header,header nav,footer .wrap,.eyebrow,.hd,.strip,figcaption{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{font-size:14px;border-bottom:1px solid var(--line);padding:18px 0}header nav{gap:24px}header b{display:flex;align-items:center;gap:10px;font:700 19px var(--book);letter-spacing:.115em}
+header a,footer a{text-decoration:none}header a:hover,footer a:hover{text-decoration:underline}
+.spark{color:var(--accent);width:25px;height:29px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font:700 clamp(28px,3.2vw,46px)/1.35 var(--book);letter-spacing:.05em}
+.eyebrow,small{font-size:12px;letter-spacing:.13em;font-weight:600}
+.eyebrow{color:var(--accent);justify-content:flex-start;gap:12px;margin:0 0 7px}.eyebrow i{font:italic 21px Georgia;letter-spacing:0}
+.hd{margin:30px 0 22px;align-items:flex-end}.hd p{max-width:36em;font-size:15px;color:#5b695f;text-align:right}
+.feat{display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);align-items:start;gap:clamp(22px,3.3vw,46px)}
+img{display:block;max-width:100%} .view{border-radius:18px;display:block;overflow:hidden;cursor:zoom-in;box-shadow:0 6px 16px #291c1212}
+.view img{width:100%;aspect-ratio:1.5;object-fit:contain;background:#e6e2df}
+figcaption{color:#66685a;font-size:13px;padding:10px 1px;gap:8px}figcaption a{flex:none}
+.picks{display:grid;gap:10px}.pick{display:grid;grid-template-columns:31% 1fr;align-items:center;gap:20px;padding:7px 12px 7px 7px;border-radius:14px;border:1px solid var(--line);text-align:left}
+.pick:hover{border-color:#6c8b78}.pick[aria-pressed=true]{color:#fffaf1;background:var(--ink);border-color:var(--ink)}
+.pick img{border-radius:9px;width:100%;aspect-ratio:1.5}
+.pick strong{font-size:17px;line-height:1.4;display:block}.pick em{font:italic 23px/1 Georgia;color:var(--accent);margin-right:9px}.pick[aria-pressed=true] em{color:var(--gold)}
+.pick small{letter-spacing:.05em;display:block;margin-top:3px;font-weight:400;opacity:.85}
+.reason{padding-top:22px}.reason h3{font-size:23px;letter-spacing:.01em}.reason p{margin:9px 0 17px;font-size:15px}.rec{font-size:13px;color:var(--accent);font-weight:bold}
+.pair{margin:29px 0 50px;padding-top:23px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.bio{display:grid;grid-template-columns:106px 1fr;align-items:center;gap:22px}.portrait{border-radius:50%;overflow:hidden;position:relative;aspect-ratio:1;background:#fff4e4}
+.portrait img{width:310%;max-width:none;position:absolute;left:-57%;top:-1%}.bio:last-child img{left:-143%;top:0}
+.bio b{font:700 22px var(--book)}.bio span{color:#8a6b48;font-size:13px;margin-left:10px}.bio p{margin-top:5px;font-size:14px;line-height:1.75;color:#536158}
+#actions{background:#123934;color:#faf5e8;padding:10px 0 45px}
+#actions .eyebrow{color:var(--gold)} #actions .hd p,#actions figcaption{color:#c3d3ca}
+.strip{gap:12px;margin:22px 0 26px}.strip button{flex:1;display:flex;align-items:center;gap:14px;overflow:hidden;padding:6px;border:1px solid #54716a;border-radius:10px;white-space:nowrap;font-weight:bold}
+.strip img{width:38%;aspect-ratio:1.5;object-fit:cover;border-radius:6px}
+.strip button[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--gold)}.strip button:hover{border-color:var(--gold)}
+#actions .feat{grid-template-columns:minmax(0,1.8fr) minmax(330px,1fr)}
+#story h3{font-size:clamp(22px,2vw,30px);margin-bottom:14px}
+.phase{padding:10px 0;font-size:15px;color:#f3f0e7;line-height:1.65;border-top:1px solid #fffff522}
+.phase b{font-size:13px;color:var(--gold);margin-right:14px}
+.shared{border-top:1px solid #ffffff32;margin-top:22px;padding-top:20px;display:grid;gap:4vw;grid-template-columns:1fr 1fr 1fr}
+.shared b{color:var(--gold);font:700 19px var(--book)}
+.shared p{margin-top:7px;color:#d2e0d9;font-size:14px}
+footer .wrap{padding:19px 0 26px;font-size:13px;color:#645c51}footer a{flex:none}
+@media(max-width:1020px){.pick{gap:10px;padding:6px}.pick strong{font-size:15px}.bio{grid-template-columns:75px 1fr;gap:15px}.strip button{gap:10px;font-size:14px}.phase{font-size:14px}.hd p{max-width:28em}}
+@media(max-width:840px){
+ .feat,#actions .feat{display:flex;flex-direction:column;gap:4px}.hd{display:block;margin:23px 0 17px}.hd p{text-align:left;margin-top:7px;max-width:none;font-size:14px}
+ .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.pick{display:flex;flex-direction:column;padding:5px;gap:5px;text-align:center}.pick small{display:none}.pick img{max-height:95px;object-fit:contain}.pick em{font-size:15px;margin-right:5px}.pick strong{font-size:13px}
+ .reason{padding-top:16px}.reason p{font-size:14px;margin-bottom:10px}.reason h3{font-size:21px}
+ .pair{margin:20px 0 32px;gap:15px;grid-template-columns:1fr}.bio{grid-template-columns:82px 1fr}.bio p{font-size:13px}
+ .strip{gap:5px;margin:14px 0}.strip button{font-size:13px;flex-direction:column;gap:4px;padding:4px}.strip img{width:100%}
+ .shared{grid-template-columns:1fr;gap:16px}.shared p{font-size:13px}#actions{padding-bottom:30px}#story h3{margin:10px 0}
+ header{font-size:13px;padding:13px 0}header b{font-size:16px;gap:5px}header nav{gap:13px}.spark{width:21px;height:24px}footer .wrap{flex-wrap:wrap;gap:12px}
+}
+@media(max-width:530px){.wrap{width:92vw}.view{border-radius:12px}.pick strong{font-size:12px}.pick em{display:block;margin:0 0 4px}figcaption{font-size:12px}.strip button{font-size:12px;padding:4px 2px}.strip{gap:3px}.hd p{font-size:13px}header nav{gap:9px}.extra{display:none}.phase{padding:9px 0}.bio span{font-size:12px}.bio{grid-template-columns:68px 1fr}footer .wrap{font-size:12px}}
+@media(max-width:355px){.pick strong,.strip button{font-size:11px}.pick{padding:3px}.strip button{padding:3px 0}.wrap{width:94vw}}</style></head>
+<body><div class="wrap">
+<header><b><svg class="spark" aria-hidden="true" viewBox="0 0 32 36"><path fill="currentColor" d="M16 0l2.3 12.4L27 7l-6 8.7L32 18l-11 2.3 6 8.7-8.7-5.4L16 36l-2.3-12.4L5 29l6-8.7L0 18l11-2.3L5 7l8.7 5.4Z"/></svg>雪松镇<span class="extra"> · 两个人的水晶球</span></b>
+<nav><a href="#looks">角色</a><a href="#actions">双人互动</a><a href="绘图提示词.md" target="_blank">提示词 ↗</a></nav></header></div>
+<main>
+<section class="wrap" id="looks">
+<div class="hd"><div><div class="eyebrow"><i>01</i> 角色提案　/　待审</div><h1>小满和阿岚的新冬装</h1></div><p>点选 A、B、C，在同一位置比较三种手作质感。<br class="extra">本页为概念设计，游戏仍保留现有版本。</p></div>
+<div class="feat">
+<figure><a class="view" target="_blank" href="C-黏土与针织.png"><img id="lead" alt="C 黏土脸与针织冬装" src="C-黏土与针织.png"></a>
+<figcaption><span id="lookLabel">C　小满与阿岚 · 黏土脸与针织冬装</span><a href="C-黏土与针织.png" target="_blank">查看原图 ↗</a></figcaption></figure>
+<div class="options"><div class="picks" role="group" aria-label="材质方案"><button class="pick" data-id="A" aria-pressed="false"><img alt="" src="A-手捏黏土.png"><span><strong><em>A</em>手捏黏土</strong><small>圆润块面 · 哑光压痕</small></span></button><button class="pick" data-id="B" aria-pressed="false"><img alt="" src="B-羊毛毡.png"><span><strong><em>B</em>羊毛毡</strong><small>柔软绒面 · 刺绣针脚</small></span></button><button class="pick" data-id="C" aria-pressed="true"><img alt="" src="C-黏土与针织.png"><span><strong><em>C</em>黏土脸与针织冬装</strong><small>手塑五官 · 羊毛与皮革</small></span></button></div>
+<div class="reason" aria-live="polite"><h3 id="current">黏土脸与针织冬装</h3><p id="why">眉眼、嘴角和腮红用手捏黏土表现，外套、辫结和围巾保留真实纤维。近看有神情，转过身也能从轮廓认出同伴。</p><div class="rec">建议选 C　·　保留黏土的表情和针织的暖意</div></div></div></div>
+<div class="pair">
+<div class="bio"><div class="portrait"><img alt="" src="C-黏土与针织.png"></div><div><b>小满</b><span>冬青与红莓</span><p>脸颊饱满，下巴收窄。眼尾轻轻翘起，笑起来露出几颗小雀斑。双辫、绒球和散开的衣摆让背影也好认。</p></div></div>
+<div class="bio"><div class="portrait"><img alt="" src="C-黏土与针织.png"></div><div><b>阿岚</b><span>松针与金星</span><p>下颌略方，深色短发下露出两道浓眉，笑起来一边嘴角先扬。平顶翻边帽、短款直身外套和方背包衬出肩线。</p></div></div></div>
+</section>
+<section id="actions"><div class="wrap">
+<div class="hd"><div><div class="eyebrow"><i>02</i> 双人动作　/　关键姿势</div><h2>一起走过的冬天</h2></div><p>下面五张用 C 版示意。两位玩家都能发起，也能互换角色。<br class="extra">动作节奏、声音和同步方式均为提案。</p></div>
+<div class="strip" role="group" aria-label="双人动作"><button data-id="walk" aria-pressed="true"><img alt="" src="01-牵手同行.png">牵手散步</button><button data-id="hug" aria-pressed="false"><img alt="" src="02-拥抱.png">拥抱</button><button data-id="high" aria-pressed="false"><img alt="" src="03-击掌.png">击掌</button><button data-id="snow" aria-pressed="false"><img alt="" src="04-双人雪仗.png">双人雪仗</button><button data-id="carry" aria-pressed="false"><img alt="" src="05-背着逛小镇.png">背着逛</button></div>
+<div class="feat">
+<figure><a class="view" target="_blank" href="01-牵手同行.png"><img id="scene" alt="牵手散步" src="01-牵手同行.png"></a><figcaption><span id="actLabel">01 / 05　牵手散步</span><a href="01-牵手同行.png" target="_blank">查看原图 ↗</a></figcaption></figure>
+<div id="story" aria-live="polite"><h3></h3><p class="phase"><b>起势</b><span></span></p><p class="phase"><b>动作</b><span></span></p><p class="phase"><b>收势</b><span></span></p><p class="phase"><b>声音</b><span></span></p><p class="phase"><b>双人同步</b><span></span></p></div></div>
+<div class="shared"><div><b>谁先伸手都可以</b><p>点一下身边的同伴，选动作。对方愿意就回应，没接或婉拒都能继续逛。两个人随时可以停下。</p></div><div><b>两个人，各自的镜头</b><p>第一人称看手套和对方的神情，近跟看步子和重心，俯视看小路和足迹。保留各自的视角、静音和减少动态设置。</p></div><div><b>同一个瞬间</b><p>以房间时间对齐动作、碰触、脚步和声音。断线或换场就近站稳解开，重连后不会补演上一次拥抱，也不会重复响起击掌声。</p></div></div>
+</div></section>
+</main><footer><div class="wrap"><span>雪松镇　·　角色与动作设计稿　/　第一版　　2026.12.17</span><span>静态概念图　·　尚未改动游戏</span><a href="#looks">回到角色 ↑</a></div></footer>
+<script>
+const looks=[["A","手捏黏土","最接近参考图里的手作感。头发是一绺绺压出来的，帽檐、围巾和牛角扣都有清楚的圆边。","圆润块面 · 哑光压痕"],["B","羊毛毡","像摆在圣诞橱窗里的一对手工布偶。细绒顺着颊边透光，针脚包住大衣的边，眼睛像缝上去的玻璃珠。","柔软绒面 · 刺绣针脚"],["C","黏土脸与针织冬装","眉眼、嘴角和腮红用手捏黏土表现，外套、辫结和围巾保留真实纤维。近看有神情，转过身也能从轮廓认出同伴。","手塑五官 · 羊毛与皮革"]],actions=[["walk","牵手散步","从车站走到亮灯的广场","先对视，伸出靠近对方的手。掌心碰上后再迈步，手臂随着步子自然摆动。","转弯时，外侧的人迈大步，内侧的人收半步。路窄就错开半身，实在过不去就一起停下。","发起人先领路，停下后可换人带路。松手时先放慢脚步，再把手收回身侧。","手套相触时一声轻软的摩擦。左右两道踩雪声略微错开，转弯时步频跟着变。","两端共用行走路线、牵手的位置和落脚节奏，各自可以转头看风景。"],["hug","拥抱","再靠近半步","收到回应后相向转身，张开手臂，靠近的一步慢慢收住。","两颗脑袋错开，手臂一高一低环住对方的背。贴上时围巾轻压，肩膀放松，停一拍再松手。","约 3 秒后自然分开，也可以提前松开。先抬头、再松手，后退半步站稳。","靠近时两声浅浅的踩雪声。拥住的瞬间只留羊毛大衣的窸窣和一声轻呼气。","房间确定两人脚下的位置与拥抱、分开的时刻。第一人称稍微侧看，帽子不会迎面挡住视线。"],["high","击掌","啪，正好碰上","一人抬起手掌等回应，另一人顺着视线抬手。个头高的稍微屈膝，矮一些的踮脚。","在两人都够得到的位置碰掌，手套压扁一瞬，手腕轻轻弹开。","落脚后互相笑一下，手臂顺着惯性收回。整套动作约 1.3 秒。","掌心相碰的一帧响一次短促、带厚度的「啪」，随后落下一点雪粉。","双方使用同一个掌心接触点和碰掌时刻。切视角、重连都不重复播响。"],["snow","双人雪仗","这回轮到你躲了","两人答应开局后，各自俯身捧雪、团紧，抬手瞄准。松开就扔，能同时出手。","雪球按出手方向划弧线。可以侧移闪躲，也可以趁对方蓄力抢先投。碰到大衣时缩肩、抖落雪粉，马上就能回击。","任一人收手便结束这场雪仗。最后飞出的雪球散成雪粉，手套拍一拍就能接着逛。","团雪的咯吱声、掠过耳边的风声、碰到大衣的闷扑声和落地的沙沙声各有区别。","同一颗球只有一条轨迹。是否擦身、碰墙、落地或击中，由房间统一判断。双方各自听到相对自己位置的声音。"],["carry","背着逛","换我背你走一段","两人都可以背人。先把背包收好，背人的一方转身蹲低，另一方扶肩靠上来。","双手托稳膝弯再起身。背人者重心稍向前，步子短一些。背上的人随步伐轻轻起伏，靴尖和围巾慢半拍跟上。","背人者控制方向，另一人能看风景、示意停下。双方都能结束。站稳后蹲低，等两只靴子着地再松开。","起身时衣料拉紧，雪面只响一人的脚步，声音更沉。放下时补一声轻轻的双脚落雪。","两端共享背负关系和行进路线。狭窄处先停下，确认落脚处有空地再放人。"]],files={"A":"A-手捏黏土.png","B":"B-羊毛毡.png","C":"C-黏土与针织.png","walk":"01-牵手同行.png","hug":"02-拥抱.png","high":"03-击掌.png","snow":"04-双人雪仗.png","carry":"05-背着逛小镇.png"};
+const get=id=>document.getElementById(id);
+function swap(el,id,description){
+ el.src=files[id];el.alt=description;
+ for(const link of el.closest('figure').querySelectorAll('a'))link.href=files[id];
+}
+function group(names,set,fn){
+ const buttons=[...document.querySelectorAll(names)];
+ function press(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));fn(set[i],i)}
+ buttons.forEach((b,i)=>{
+   b.onclick=()=>press(i);
+   b.onkeydown=e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+     e.preventDefault();let next=(i+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;buttons[next].focus();press(next);};
+ });
+ press(buttons.findIndex(b=>b.getAttribute('aria-pressed')==='true'));
+}
+group('.pick',looks,([id,name,note])=>{
+ swap(get('lead'),id,id+' '+name);
+ get('lookLabel').textContent=id+'　小满与阿岚 · '+name;
+ get('current').textContent=name;get('why').textContent=note;
+ for(const img of document.querySelectorAll('.portrait img'))img.src=files[id];
+});
+group('.strip button',actions,([id,name,head,...notes],i)=>{
+ swap(get('scene'),id,name);
+ get('actLabel').textContent='0'+(i+1)+' / 05　'+name;
+ document.querySelector('#story h3').textContent=head;
+ document.querySelectorAll('.phase span').forEach((el,j)=>el.textContent=notes[j]);
+});
+</script></body></html>
