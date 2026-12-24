@@ -1,0 +1,69 @@
+{
+  "edge": "159.0.4402.55",
+  "sources": {
+    "src/town.js": "22db5226a15d62ca86d1161e8694b3a4f81aa8356484119171210b9c7ea588d8",
+    "src/forms.js": "e531e55623a602230611462cc4912b8d04aa857b3c618241faeac49ea0346536",
+    "src/world.js": "82ccb5ea477d163be80a93f46bc7f90450a9d7418df2429861280bd441b24fc0"
+  },
+  "toleranceM": 0.001,
+  "reference": {
+    "groundM": [
+      300,
+      300
+    ],
+    "avenueM": 10,
+    "laneM": 4,
+    "cubeM": 1,
+    "doorClearM": 2.25,
+    "avatarM": 1.55,
+    "plazaM": [
+      46,
+      46
+    ],
+    "starTopM": 18,
+    "crownM": [
+      12,
+      12
+    ],
+    "lakeM": [
+      50,
+      35
+    ],
+    "railSegments": 1024,
+    "trackRadiusM": [
+      131.25,
+      132.75
+    ],
+    "centreLengthM": 829.3752562569122
+  },
+  "actual": {
+    "avatarM": 1.55,
+    "plazaM": [
+      46,
+      46
+    ],
+    "lakeM": [
+      50,
+      35
+    ],
+    "groundM": [
+      300,
+      300
+    ],
+    "avenueM": 10.000000000000004,
+    "laneM": 4,
+    "cubeM": 1,
+    "doorClearM": 2.249999925494194,
+    "starTopM": 18.000000715255737,
+    "crownM": [
+      12.000000215310479,
+      12.000000215310479
+    ],
+    "railSegments": 1024,
+    "trackRadiusM": [
+      131.24999965360462,
+      132.74999926728682
+    ],
+    "centreLengthM": 829.375255255222
+  }
+}

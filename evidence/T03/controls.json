@@ -1,0 +1,598 @@
+{
+  "started": "2026-12-15T17:24:49.520Z",
+  "sha256": "6813c021576ce442827a3f1e525cb30150f685fdba8911f3963098f47427e32f",
+  "bytes": 651323,
+  "offline": true,
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "touch": true,
+  "network": [],
+  "errors": [],
+  "layouts": {
+    "landscape": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "landscape places": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "controls": [
+        "close",
+        "place-0",
+        "place-1",
+        "place-2",
+        "place-3",
+        "place-4",
+        "place-5",
+        "place-6",
+        "place-7",
+        "place-8",
+        "place-9"
+      ],
+      "overflow": 0
+    },
+    "landscape walking": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "stop",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "landscape follow": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "landscape map": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "plus",
+        "minus",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "landscape settings": {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "controls": [
+        "close",
+        "low",
+        "reduce",
+        "volume"
+      ],
+      "overflow": 0
+    },
+    "portrait": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "portrait places": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "controls": [
+        "close",
+        "place-0",
+        "place-1",
+        "place-2",
+        "place-3",
+        "place-4",
+        "place-5",
+        "place-6",
+        "place-7",
+        "place-8",
+        "place-9"
+      ],
+      "overflow": 0
+    },
+    "portrait walking": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "stop",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "portrait follow": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "portrait map": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "plus",
+        "minus",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    },
+    "portrait settings": {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "controls": [
+        "close",
+        "low",
+        "reduce",
+        "volume"
+      ],
+      "overflow": 0
+    },
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "errors": [],
+      "controls": [
+        "ticket",
+        "暖阳",
+        "蓝调",
+        "雪夜",
+        "sound",
+        "gear",
+        "view",
+        "map",
+        "photo",
+        "rack",
+        "试奏 C",
+        "试奏 D",
+        "试奏 E",
+        "试奏 G"
+      ],
+      "overflow": 0
+    }
+  },
+  "landscape": {
+    "result": {
+      "frames": 1112,
+      "firstReady": 2504.300000011921,
+      "readyMs": 2510.5,
+      "position": [
+        7.012,
+        0.058,
+        108.64
+      ],
+      "other": [
+        8.998,
+        108.96
+      ],
+      "mode": "first",
+      "camera": [
+        7.012,
+        1.3780000000000001,
+        108.64
+      ],
+      "yaw": 0.42114916518953327,
+      "tilt": 0.04199698689602609,
+      "arm": 0,
+      "vFov": 62,
+      "changing": false,
+      "exposure": 1,
+      "place": 1,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "reduce": false,
+      "steps": 7,
+      "contacts": 61,
+      "lastHit": {
+        "i": 2,
+        "t": 0.5636000000000005,
+        "gapM": 0.03593797256050536,
+        "palm": [
+          7.227087077835546,
+          1.2412455149430486,
+          108.24383065865278
+        ],
+        "target": [
+          7.226999999999999,
+          1.241434891370909,
+          108.20789329055523
+        ]
+      },
+      "active": false,
+      "i": -1,
+      "seconds": 0,
+      "strikes": 2,
+      "audio": {
+        "enabled": false,
+        "level": 0.56,
+        "tones": 1,
+        "live": 0,
+        "context": "running"
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 22,
+        "programs": 29
+      },
+      "render": {
+        "frame": 1129,
+        "calls": 109,
+        "triangles": 900570,
+        "points": 2520,
+        "lines": 0
+      },
+      "trees": {
+        "tiles": 56,
+        "instances": 4704
+      },
+      "size": [
+        844,
+        390
+      ],
+      "body": false,
+      "head": false,
+      "gloves": true,
+      "bells": [
+        {
+          "x": 4738.665700726869,
+          "y": 1154.5514873944257,
+          "inFront": false
+        },
+        {
+          "x": -670.0291629294281,
+          "y": -311.0262929501439,
+          "inFront": true
+        },
+        {
+          "x": 421.99031071368915,
+          "y": -15.125060468146064,
+          "inFront": true
+        },
+        {
+          "x": 694.1848632872935,
+          "y": 58.6306788070113,
+          "inFront": true
+        }
+      ]
+    },
+    "pngBytes": 534746
+  },
+  "portrait": {
+    "result": {
+      "frames": 2215,
+      "firstReady": 2504.300000011921,
+      "readyMs": 2510.5,
+      "position": [
+        7.012,
+        0.058,
+        108.64
+      ],
+      "other": [
+        8.998,
+        108.96
+      ],
+      "mode": "first",
+      "camera": [
+        7.012,
+        1.3780000000000001,
+        108.64
+      ],
+      "yaw": 0.4211491655700467,
+      "tilt": 0.04199698685342345,
+      "arm": 0,
+      "vFov": 72,
+      "changing": false,
+      "exposure": 1,
+      "place": 1,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "reduce": false,
+      "steps": 17,
+      "contacts": 128,
+      "lastHit": {
+        "i": 2,
+        "t": 0.5635999999999985,
+        "gapM": 0.035937918968134266,
+        "palm": [
+          7.227087077835546,
+          1.2412588303681518,
+          108.24405216640024
+        ],
+        "target": [
+          7.226999999999999,
+          1.241448210179632,
+          108.20811485191379
+        ]
+      },
+      "active": false,
+      "i": -1,
+      "seconds": 0,
+      "strikes": 4,
+      "audio": {
+        "enabled": false,
+        "level": 0.56,
+        "tones": 2,
+        "live": 0,
+        "context": "running"
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 22,
+        "programs": 29
+      },
+      "render": {
+        "frame": 2232,
+        "calls": 77,
+        "triangles": 742136,
+        "points": 2520,
+        "lines": 0
+      },
+      "trees": {
+        "tiles": 56,
+        "instances": 4704
+      },
+      "size": [
+        390,
+        844
+      ],
+      "body": false,
+      "head": false,
+      "gloves": true,
+      "bells": [
+        {
+          "x": 7920.719821860028,
+          "y": 2139.3500242952973,
+          "inFront": false
+        },
+        {
+          "x": -1759.4509554512958,
+          "y": -483.6567398865578,
+          "inFront": true
+        },
+        {
+          "x": 194.98265844612257,
+          "y": 45.93025886896679,
+          "inFront": true
+        },
+        {
+          "x": 682.140804509736,
+          "y": 177.93403666864378,
+          "inFront": true
+        }
+      ]
+    },
+    "pngBytes": 560347
+  },
+  "mouse": {
+    "frames": 2591,
+    "firstReady": 2504.300000011921,
+    "readyMs": 2510.5,
+    "position": [
+      5.504,
+      0.058,
+      108.64
+    ],
+    "other": [
+      8.998,
+      108.96
+    ],
+    "mode": "first",
+    "camera": [
+      5.504,
+      1.3780000000000001,
+      108.64
+    ],
+    "yaw": 0.421106688755257,
+    "tilt": 0.041996311163516854,
+    "arm": 0,
+    "vFov": 62,
+    "changing": false,
+    "exposure": 1,
+    "place": 1,
+    "time": "19:40",
+    "light": 2,
+    "low": false,
+    "reduce": true,
+    "steps": 23,
+    "contacts": 161,
+    "lastHit": {
+      "i": 0,
+      "t": 0.5636999999999971,
+      "gapM": 0.035943916254930104,
+      "palm": [
+        5.719091966861084,
+        1.2399042624664451,
+        108.2088371284066
+      ],
+      "target": [
+        5.718999999999999,
+        1.2401039144065833,
+        108.17289388429953
+      ]
+    },
+    "active": false,
+    "i": -1,
+    "seconds": 0,
+    "strikes": 5,
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 3,
+      "live": 7,
+      "context": "running"
+    },
+    "memory": {
+      "geometries": 192,
+      "textures": 22,
+      "programs": 29
+    },
+    "render": {
+      "frame": 2608,
+      "calls": 104,
+      "triangles": 864968,
+      "points": 2520,
+      "lines": 0
+    },
+    "trees": {
+      "tiles": 56,
+      "instances": 4704
+    },
+    "size": [
+      1440,
+      900
+    ],
+    "body": false,
+    "head": false,
+    "gloves": true,
+    "bells": [
+      {
+        "x": 720.0102885077266,
+        "y": -34.90326731523159,
+        "inFront": true
+      },
+      {
+        "x": 1348.1734405441812,
+        "y": 135.29208030515042,
+        "inFront": true
+      },
+      {
+        "x": 1633.4705011268982,
+        "y": 212.59083978114072,
+        "inFront": true
+      },
+      {
+        "x": 1796.4324526397277,
+        "y": 256.74396448561816,
+        "inFront": true
+      }
+    ]
+  }
+}

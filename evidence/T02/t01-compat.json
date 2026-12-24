@@ -1,0 +1,284 @@
+[
+  {
+    "file": "output/雪松镇-T01.html",
+    "sha256": "7c2bc786e75b25e9a2a6cc6a05ec7c01a3b621d3456d7f4db2c739b90e4e25fe",
+    "sample": {
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "camera": [
+        0,
+        2.3263001636444574,
+        121.46523229092239
+      ],
+      "mode": "ready",
+      "sight": [
+        {
+          "x": 0,
+          "z": 116,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              0,
+              1.29,
+              67.75
+            ]
+          }
+        },
+        {
+          "x": -9,
+          "z": 65,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.26,
+              1.32,
+              47.65
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "z": 43,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": true
+          }
+        },
+        {
+          "x": 0,
+          "z": 23,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": true
+          }
+        },
+        {
+          "x": -8,
+          "z": -108,
+          "star": {
+            "clear": false,
+            "at": [
+              -7.2,
+              2.97,
+              -97.17
+            ]
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.91,
+              1.35,
+              -92.15
+            ]
+          }
+        },
+        {
+          "x": -7.72,
+          "z": -107,
+          "star": {
+            "clear": false,
+            "at": [
+              -7,
+              2.86,
+              -97.06
+            ]
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.73,
+              1.35,
+              -92.28
+            ]
+          }
+        },
+        {
+          "x": -7.44,
+          "z": -106,
+          "star": {
+            "clear": false,
+            "at": [
+              -6.8,
+              2.75,
+              -96.87
+            ]
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.54,
+              1.35,
+              -92.28
+            ]
+          }
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "file": "tmp/雪松镇-T01.html",
+    "sha256": "87464adfdc5df55d0b7e105f7f945af616d8ad495f5595cd7788530f4de69dcf",
+    "sample": {
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "camera": [
+        0,
+        2.3263001636444574,
+        121.46523229092239
+      ],
+      "mode": "ready",
+      "sight": [
+        {
+          "x": 0,
+          "z": 116,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              0,
+              1.29,
+              67.75
+            ]
+          }
+        },
+        {
+          "x": -9,
+          "z": 65,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.26,
+              1.32,
+              47.65
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "z": 43,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": true
+          }
+        },
+        {
+          "x": 0,
+          "z": 23,
+          "star": {
+            "clear": true
+          },
+          "partner": {
+            "clear": true
+          }
+        },
+        {
+          "x": -8,
+          "z": -108,
+          "star": {
+            "clear": false,
+            "at": [
+              -7.2,
+              2.97,
+              -97.17
+            ]
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.91,
+              1.35,
+              -92.15
+            ]
+          }
+        },
+        {
+          "x": -7.72,
+          "z": -107,
+          "star": {
+            "clear": false,
+            "at": [
+              -7,
+              2.86,
+              -97.06
+            ]
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.73,
+              1.35,
+              -92.28
+            ]
+          }
+        },
+        {
+          "x": -7.44,
+          "z": -106,
+          "star": {
+            "clear": false,
+            "at": [
+              -6.8,
+              2.75,
+              -96.87
+            ]
+          },
+          "partner": {
+            "clear": false,
+            "at": [
+              -6.54,
+              1.35,
+              -92.28
+            ]
+          }
+        }
+      ]
+    },
+    "errors": []
+  }
+]

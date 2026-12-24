@@ -1,0 +1,146 @@
+{
+  "sha256": "6813c021576ce442827a3f1e525cb30150f685fdba8911f3963098f47427e32f",
+  "webm": "1ce284bfa6edfe71c63426b9a0ee54da61c0d4061eb187c97a8c3a39475930ab",
+  "edge": "159.0.4402.55",
+  "errors": [],
+  "requests": [],
+  "windows": [
+    {
+      "start": {
+        "width": 1440,
+        "height": 960,
+        "overflow": 0,
+        "view": "station-first-0.jpg",
+        "before": "../T02/station-first.png"
+      },
+      "low": {
+        "width": 1440,
+        "height": 960,
+        "overflow": 0,
+        "view": "bells-follow-2.jpg",
+        "before": "bells-follow-2-low.jpg"
+      }
+    },
+    {
+      "start": {
+        "width": 844,
+        "height": 390,
+        "overflow": 0,
+        "view": "station-first-0.jpg",
+        "before": "../T02/station-first.png"
+      },
+      "low": {
+        "width": 844,
+        "height": 390,
+        "overflow": 0,
+        "view": "bells-follow-2.jpg",
+        "before": "bells-follow-2-low.jpg"
+      }
+    },
+    {
+      "start": {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "view": "station-first-0.jpg",
+        "before": "../T02/station-first.png"
+      },
+      "low": {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "view": "bells-follow-2.jpg",
+        "before": "bells-follow-2-low.jpg"
+      }
+    }
+  ],
+  "stills": 80,
+  "video": {
+    "width": 1280,
+    "height": 800,
+    "duration": 16.8919,
+    "advanced": 0.17692,
+    "samples": [
+      {
+        "at": 0.4,
+        "bytes": 78386
+      },
+      {
+        "at": 4.8143,
+        "bytes": 85083
+      },
+      {
+        "at": 7.5741,
+        "bytes": 77244
+      },
+      {
+        "at": 9.318,
+        "bytes": 89110
+      },
+      {
+        "at": 12.5324,
+        "bytes": 78417
+      },
+      {
+        "at": 14.8919,
+        "bytes": 70261
+      },
+      {
+        "at": 16.6319,
+        "bytes": 79343
+      }
+    ]
+  },
+  "sound": {
+    "sampleRate": 48000,
+    "duration": 16.86,
+    "channels": 2,
+    "peak": 0.251245379447937,
+    "windows": [
+      {
+        "expected": 523.25,
+        "loudest": 523.25,
+        "levels": [
+          0.10087921030195761,
+          0.004175059751047734,
+          0.001955776134892193,
+          0.0012237290658699599
+        ],
+        "prior": 0.00020807031789528904
+      },
+      {
+        "expected": 587.33,
+        "loudest": 587.33,
+        "levels": [
+          0.004434802135383161,
+          0.10977146746342045,
+          0.003991748626018679,
+          0.0013283483852225687
+        ],
+        "prior": 0.00013975569569448464
+      },
+      {
+        "expected": 659.25,
+        "loudest": 659.25,
+        "levels": [
+          0.0020747122432107122,
+          0.004689892095142023,
+          0.10932747695260585,
+          0.0009743121524199489
+        ],
+        "prior": 0.0003115732876386699
+      },
+      {
+        "expected": 783.99,
+        "loudest": 783.99,
+        "levels": [
+          0.0014288456775981835,
+          0.00199272934472665,
+          0.0015569057424045913,
+          0.10084410035991169
+        ],
+        "prior": 0.0001797127067125948
+      }
+    ]
+  }
+}

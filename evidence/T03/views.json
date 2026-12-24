@@ -1,0 +1,3099 @@
+{
+  "started": "2026-12-15T17:24:54.741Z",
+  "sha256": "6813c021576ce442827a3f1e525cb30150f685fdba8911f3963098f47427e32f",
+  "bytes": 651323,
+  "offline": true,
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "touch": false,
+  "network": [],
+  "errors": [],
+  "views": {
+    "station-first-0": {
+      "image": "station-first-0.jpg",
+      "sha256": "621ed5b4804910bb52d25008b215922d290c9187afe1f5342019ad86704869fd",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        0,
+        0.035,
+        62,
+        0
+      ],
+      "place": 0,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 48,
+        "calls": 165,
+        "triangles": 1019700,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 150,
+        "textures": 18,
+        "programs": 28
+      },
+      "road": {
+        "rgb": [
+          217.77968409586057,
+          199.08376906318082,
+          205.0937908496732
+        ],
+        "clipped": 0,
+        "pixels": 18360
+      },
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-first-1": {
+      "image": "station-first-1.jpg",
+      "sha256": "c790efb72a4742b3453c916b90ac5a89b56ccd72cc2d5d812dfb5a6b80fcf162",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        0,
+        0.035,
+        62,
+        0
+      ],
+      "place": 0,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 202,
+        "calls": 165,
+        "triangles": 1019700,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 150,
+        "textures": 18,
+        "programs": 28
+      },
+      "road": {
+        "rgb": [
+          144.1511437908497,
+          152.89520697167757,
+          212.56606753812636
+        ],
+        "clipped": 0,
+        "pixels": 18360
+      },
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-first-2": {
+      "image": "station-first-2.jpg",
+      "sha256": "ba06032903c1f9c4928970038e2a97adae9625ce4b051f73d2e3afa8083a140b",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        0,
+        0.035,
+        62,
+        0
+      ],
+      "place": 0,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 354,
+        "calls": 165,
+        "triangles": 1019700,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 150,
+        "textures": 18,
+        "programs": 28
+      },
+      "road": {
+        "rgb": [
+          104.99177559912854,
+          118.95168845315904,
+          158.03643790849674
+        ],
+        "clipped": 0,
+        "pixels": 18360
+      },
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-follow-0": {
+      "image": "station-follow-0.jpg",
+      "sha256": "675b6002107c6b2ebbb2fd6be9068ebfdd73c36bc51ffca051f62e993f1b15db",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        0,
+        0.205,
+        54,
+        4.739999999999994
+      ],
+      "place": 0,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 591,
+        "calls": 202,
+        "triangles": 1082340,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 181,
+        "textures": 21,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-follow-1": {
+      "image": "station-follow-1.jpg",
+      "sha256": "5dcfa2ac34fe66f39513b820de3b17bfee02e29a72878e3233a15257d55ec91f",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        0,
+        0.205,
+        54,
+        4.739999999999994
+      ],
+      "place": 0,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 735,
+        "calls": 202,
+        "triangles": 1082340,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 181,
+        "textures": 21,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-follow-2": {
+      "image": "station-follow-2.jpg",
+      "sha256": "ed9d216501c19c4fb4cc8e9b685f0f8e924fc66a041d5f5b76663addf01fee12",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        0,
+        0.205,
+        54,
+        4.739999999999994
+      ],
+      "place": 0,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 881,
+        "calls": 202,
+        "triangles": 1082340,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 181,
+        "textures": 21,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-map-0": {
+      "image": "station-map-0.jpg",
+      "sha256": "a304c02bbc21ad53785bffb5bcb070c318af73ce793a61400011581d15bce526",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        0,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 0,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 1146,
+        "calls": 164,
+        "triangles": 753140,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-map-1": {
+      "image": "station-map-1.jpg",
+      "sha256": "48e173a92a205cbd143c8fe7df928f1da6c73d075ad5460839df2ed735861c55",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        0,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 0,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 1295,
+        "calls": 164,
+        "triangles": 753140,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-map-2": {
+      "image": "station-map-2.jpg",
+      "sha256": "5e504f77f48eefcf825d0f33c745bd4c67c9b486ec894bcfea34a0730f1cc4cc",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        0,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 0,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 1443,
+        "calls": 164,
+        "triangles": 753140,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-first-0": {
+      "image": "plaza-first-0.jpg",
+      "sha256": "6ce5bfacb227a32f2d2875068f23d266e4d76e8489fd13db07928a0b010fccaa",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          1.3780000000000001,
+          23
+        ],
+        0,
+        -0.23,
+        62,
+        0
+      ],
+      "place": 5,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 1714,
+        "calls": 84,
+        "triangles": 757700,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-first-1": {
+      "image": "plaza-first-1.jpg",
+      "sha256": "4de82cc196cea2eea30f48391934726beaa2d108da135310843b405f0cb2fceb",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          1.3780000000000001,
+          23
+        ],
+        0,
+        -0.23,
+        62,
+        0
+      ],
+      "place": 5,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 1863,
+        "calls": 84,
+        "triangles": 757700,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-first-2": {
+      "image": "plaza-first-2.jpg",
+      "sha256": "3f4a81d1f4f053af59e0a73457ba95dbb027fff408bc7405aecbe7ee5a1dfa34",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          1.3780000000000001,
+          23
+        ],
+        0,
+        -0.23,
+        62,
+        0
+      ],
+      "place": 5,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 2011,
+        "calls": 84,
+        "triangles": 757700,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-follow-0": {
+      "image": "plaza-follow-0.jpg",
+      "sha256": "94c54445ad406ae3bb3968388a6f67e64b13e543227550772311065cd5d630ce",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          2.2429083379486476,
+          27.640749066622455
+        ],
+        0,
+        0.205,
+        54,
+        4.740000000000001
+      ],
+      "place": 5,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 2247,
+        "calls": 102,
+        "triangles": 777170,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-follow-1": {
+      "image": "plaza-follow-1.jpg",
+      "sha256": "da37a562fc6e2e9f0c09f72e01ddbcf3c6fe9c9d7574245ac8380829432fbf38",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          2.2429083379486476,
+          27.640749066622455
+        ],
+        0,
+        0.205,
+        54,
+        4.740000000000001
+      ],
+      "place": 5,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 2395,
+        "calls": 102,
+        "triangles": 777170,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-follow-2": {
+      "image": "plaza-follow-2.jpg",
+      "sha256": "d77b8ec3145c3c50c7b2aefe3a74d24f12bd917c3377a96ac67a4f77a91bdf1a",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          2.2429083379486476,
+          27.640749066622455
+        ],
+        0,
+        0.205,
+        54,
+        4.740000000000001
+      ],
+      "place": 5,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 2544,
+        "calls": 102,
+        "triangles": 777170,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-map-0": {
+      "image": "plaza-map-0.jpg",
+      "sha256": "85921aa827151b99bf523bf23e1475b06862b72f9705a8e79afbc44ef2f46daa",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          -46.33230614256832,
+          73.31037364756818,
+          49.88814299156253
+        ],
+        0.86,
+        0.8726646259971648,
+        23.75,
+        95.11246286300897
+      ],
+      "place": 5,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 2810,
+        "calls": 79,
+        "triangles": 601322,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-map-1": {
+      "image": "plaza-map-1.jpg",
+      "sha256": "38ee8e18afa12200047272b4cadb5f91c783348da5e1f08973b3709f71eb0f6f",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          -46.33230614256832,
+          73.31037364756818,
+          49.88814299156253
+        ],
+        0.86,
+        0.8726646259971648,
+        23.75,
+        95.11246286300897
+      ],
+      "place": 5,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 2958,
+        "calls": 79,
+        "triangles": 601322,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "plaza-map-2": {
+      "image": "plaza-map-2.jpg",
+      "sha256": "ef0255eee8dfeb4afaeb23744d2413f5440d8bdbaf9a704301eb236a2051a457",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          -46.33230614256832,
+          73.31037364756818,
+          49.88814299156253
+        ],
+        0.86,
+        0.8726646259971648,
+        23.75,
+        95.11246286300897
+      ],
+      "place": 5,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 3107,
+        "calls": 79,
+        "triangles": 601322,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 182,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-first-0": {
+      "image": "bells-first-0.jpg",
+      "sha256": "ce6b3f576f377f89c0fe46c394cc395f8ae2aae2e6058db5411187ec8d76f0d3",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          6.23,
+          1.3780000000000001,
+          111.66
+        ],
+        0.138,
+        0.063,
+        62,
+        0
+      ],
+      "place": 1,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 3375,
+        "calls": 151,
+        "triangles": 1019388,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-first-1": {
+      "image": "bells-first-1.jpg",
+      "sha256": "55c494a08b7e81484366fb97320dd2fecdfd8025c00db56046652fdfaeedf793",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          6.23,
+          1.3780000000000001,
+          111.66
+        ],
+        0.138,
+        0.063,
+        62,
+        0
+      ],
+      "place": 1,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 3524,
+        "calls": 151,
+        "triangles": 1019388,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-first-2": {
+      "image": "bells-first-2.jpg",
+      "sha256": "a56a7457e59e8b07fcc7b9d08de3dc6a8a5021a18f37dbc471a7b50b5be55275",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          6.23,
+          1.3780000000000001,
+          111.66
+        ],
+        0.138,
+        0.063,
+        62,
+        0
+      ],
+      "place": 1,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 3672,
+        "calls": 151,
+        "triangles": 1019388,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-follow-0": {
+      "image": "bells-follow-0.jpg",
+      "sha256": "ec4b02e13242018bca3438670879ef2d5f7b992dd3c7de491342c3338bc15cdf",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          5.591607397923129,
+          2.2429083379486476,
+          116.25662993778819
+        ],
+        0.138,
+        0.205,
+        54,
+        4.739999999999999
+      ],
+      "place": 1,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 3906,
+        "calls": 172,
+        "triangles": 1061774,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-follow-1": {
+      "image": "bells-follow-1.jpg",
+      "sha256": "caad9841883638cfe4cbf6f6c40a5191623412c06db0752f019bc3a4dcad338c",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          5.591607397923129,
+          2.2429083379486476,
+          116.25662993778819
+        ],
+        0.138,
+        0.205,
+        54,
+        4.739999999999999
+      ],
+      "place": 1,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 4053,
+        "calls": 172,
+        "triangles": 1061774,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-follow-2": {
+      "image": "bells-follow-2.jpg",
+      "sha256": "f3a724d38f65450e7d2de99b358fbdb4bdf73e29deeb7793da1ddd32e88aff94",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          5.591607397923129,
+          2.2429083379486476,
+          116.25662993778819
+        ],
+        0.138,
+        0.205,
+        54,
+        4.739999999999999
+      ],
+      "place": 1,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 4201,
+        "calls": 172,
+        "triangles": 1061774,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-map-0": {
+      "image": "bells-map-0.jpg",
+      "sha256": "e72418ae263197f97ea9ca6b605589230d9ff387f4bf541cd30db0a1f0a3a8c3",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          -0.07762618346605521,
+          55.09528023567615,
+          157.07691626276943
+        ],
+        0.138,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 1,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 4467,
+        "calls": 150,
+        "triangles": 762790,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-map-1": {
+      "image": "bells-map-1.jpg",
+      "sha256": "46e6da3661a075ebf630a5ad73b724be0ff1d530801456e360b4628eb3ed606a",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          -0.07762618346605521,
+          55.09528023567615,
+          157.07691626276943
+        ],
+        0.138,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 1,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 4615,
+        "calls": 150,
+        "triangles": 762790,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bells-map-2": {
+      "image": "bells-map-2.jpg",
+      "sha256": "4a504002692bd5ca2c23b60275b913205edc4ba6c1904f35073804354b4739eb",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          -0.07762618346605521,
+          55.09528023567615,
+          157.07691626276943
+        ],
+        0.138,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 1,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 4765,
+        "calls": 150,
+        "triangles": 762790,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "porch-first-0": {
+      "image": "porch-first-0.jpg",
+      "sha256": "1a2bf45fcbd7a7ef7e48f83a3138c8ed9804b0c603850b9ba46008bf77e80f2c",
+      "pose": [
+        [
+          1.45,
+          0.058,
+          110.5
+        ],
+        [
+          1.45,
+          1.3780000000000001,
+          110.5
+        ],
+        3.351592653589793,
+        -0.19,
+        62,
+        0
+      ],
+      "place": 3,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5038,
+        "calls": 85,
+        "triangles": 631776,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "porch-first-1": {
+      "image": "porch-first-1.jpg",
+      "sha256": "e196b698770fcfa7dccaa400129ee5c3763b5fe6f955758a2a19d56c7f88b243",
+      "pose": [
+        [
+          1.45,
+          0.058,
+          110.5
+        ],
+        [
+          1.45,
+          1.3780000000000001,
+          110.5
+        ],
+        3.351592653589793,
+        -0.19,
+        62,
+        0
+      ],
+      "place": 3,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5188,
+        "calls": 85,
+        "triangles": 631776,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "porch-first-2": {
+      "image": "porch-first-2.jpg",
+      "sha256": "ce3d11637f5f8f7a0ba80f20813672677ea3b9304c8fd68928c55421e5b76151",
+      "pose": [
+        [
+          1.45,
+          0.058,
+          110.5
+        ],
+        [
+          1.45,
+          1.3780000000000001,
+          110.5
+        ],
+        3.351592653589793,
+        -0.19,
+        62,
+        0
+      ],
+      "place": 3,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5338,
+        "calls": 85,
+        "triangles": 631776,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 184,
+        "textures": 22,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "shop-first-0": {
+      "image": "shop-first-0.jpg",
+      "sha256": "0d762bb39d25867234d2637a7005cab4b1233a5d23194108acc27f1f5c6177c6",
+      "pose": [
+        [
+          -4.22,
+          0.058,
+          100.12
+        ],
+        [
+          -4.22,
+          1.3780000000000001,
+          100.12
+        ],
+        -1.14,
+        -0.06,
+        62,
+        0
+      ],
+      "place": 2,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5512,
+        "calls": 98,
+        "triangles": 859866,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "shop-first-1": {
+      "image": "shop-first-1.jpg",
+      "sha256": "186fabfa98725dcdbdaf4c137aea9612df843b757f6811681ed9db18f152bc33",
+      "pose": [
+        [
+          -4.22,
+          0.058,
+          100.12
+        ],
+        [
+          -4.22,
+          1.3780000000000001,
+          100.12
+        ],
+        -1.14,
+        -0.06,
+        62,
+        0
+      ],
+      "place": 2,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5662,
+        "calls": 98,
+        "triangles": 859866,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "shop-first-2": {
+      "image": "shop-first-2.jpg",
+      "sha256": "a49810a110d162e5e88433d37544f818c1f00d79c9f0acd80863b15c516101e9",
+      "pose": [
+        [
+          -4.22,
+          0.058,
+          100.12
+        ],
+        [
+          -4.22,
+          1.3780000000000001,
+          100.12
+        ],
+        -1.14,
+        -0.06,
+        62,
+        0
+      ],
+      "place": 2,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5813,
+        "calls": 98,
+        "triangles": 859866,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "snow-first-0": {
+      "image": "snow-first-0.jpg",
+      "sha256": "4a81e66faebec80d9c5628f74eeb3293bec14a81de3ecbb60d571fd88a913ac8",
+      "pose": [
+        [
+          -4.38,
+          0.058,
+          103.81
+        ],
+        [
+          -4.38,
+          1.3780000000000001,
+          103.81
+        ],
+        -1.153,
+        0.133,
+        62,
+        0
+      ],
+      "place": 8,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 5986,
+        "calls": 103,
+        "triangles": 853104,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "snow-first-1": {
+      "image": "snow-first-1.jpg",
+      "sha256": "d528486fc52178b62266c8294882d80f8bd812271430f6a89d0b300e03e6f8c8",
+      "pose": [
+        [
+          -4.38,
+          0.058,
+          103.81
+        ],
+        [
+          -4.38,
+          1.3780000000000001,
+          103.81
+        ],
+        -1.153,
+        0.133,
+        62,
+        0
+      ],
+      "place": 8,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 6137,
+        "calls": 103,
+        "triangles": 853104,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "snow-first-2": {
+      "image": "snow-first-2.jpg",
+      "sha256": "457cc8784e0cf78117b67e07948df278575baa51b5f2c191c8eb07832c46ef12",
+      "pose": [
+        [
+          -4.38,
+          0.058,
+          103.81
+        ],
+        [
+          -4.38,
+          1.3780000000000001,
+          103.81
+        ],
+        -1.153,
+        0.133,
+        62,
+        0
+      ],
+      "place": 8,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 6288,
+        "calls": 103,
+        "triangles": 853104,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "yarn-first-0": {
+      "image": "yarn-first-0.jpg",
+      "sha256": "68e8f1a6a95640cd0631fef43f48e2256aefdb6aaef51d8247e4f85615bbb2bc",
+      "pose": [
+        [
+          -0.27,
+          0.058,
+          115.15
+        ],
+        [
+          -0.27,
+          1.3780000000000001,
+          115.15
+        ],
+        0.09,
+        0.11,
+        62,
+        0
+      ],
+      "place": 9,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 6459,
+        "calls": 161,
+        "triangles": 1040792,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "yarn-first-1": {
+      "image": "yarn-first-1.jpg",
+      "sha256": "ca31396b15b4d295b5dc6896d262e57fc4b61f578208563b2541698ffa3b67df",
+      "pose": [
+        [
+          -0.27,
+          0.058,
+          115.15
+        ],
+        [
+          -0.27,
+          1.3780000000000001,
+          115.15
+        ],
+        0.09,
+        0.11,
+        62,
+        0
+      ],
+      "place": 9,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 6607,
+        "calls": 161,
+        "triangles": 1040792,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "yarn-first-2": {
+      "image": "yarn-first-2.jpg",
+      "sha256": "2f80a9b424efb8fac85d7dd13b63794a8ecc9f7dddd946749ac13986632463bd",
+      "pose": [
+        [
+          -0.27,
+          0.058,
+          115.15
+        ],
+        [
+          -0.27,
+          1.3780000000000001,
+          115.15
+        ],
+        0.09,
+        0.11,
+        62,
+        0
+      ],
+      "place": 9,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 6755,
+        "calls": 161,
+        "triangles": 1040792,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bench-first-0": {
+      "image": "bench-first-0.jpg",
+      "sha256": "019a8f35e8dd09744354328d2456fd656827606b896c81b2aab62d008a14dc54",
+      "pose": [
+        [
+          -2.18,
+          0.058,
+          108.7
+        ],
+        [
+          -2.18,
+          1.3780000000000001,
+          108.7
+        ],
+        -0.82,
+        0.03,
+        62,
+        0
+      ],
+      "place": 4,
+      "light": 0,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 6928,
+        "calls": 118,
+        "triangles": 903546,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bench-first-1": {
+      "image": "bench-first-1.jpg",
+      "sha256": "1f397375448a85718e52cc8cfa766b7f990ff6b88599ea4c659e2bf0c3be2577",
+      "pose": [
+        [
+          -2.18,
+          0.058,
+          108.7
+        ],
+        [
+          -2.18,
+          1.3780000000000001,
+          108.7
+        ],
+        -0.82,
+        0.03,
+        62,
+        0
+      ],
+      "place": 4,
+      "light": 1,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 7077,
+        "calls": 118,
+        "triangles": 903546,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "bench-first-2": {
+      "image": "bench-first-2.jpg",
+      "sha256": "f56dd86b5ab3dfc624985097a593fd4082348844783f6075c76d67f5162ec022",
+      "pose": [
+        [
+          -2.18,
+          0.058,
+          108.7
+        ],
+        [
+          -2.18,
+          1.3780000000000001,
+          108.7
+        ],
+        -0.82,
+        0.03,
+        62,
+        0
+      ],
+      "place": 4,
+      "light": 2,
+      "low": false,
+      "exposure": 1,
+      "render": {
+        "frame": 7225,
+        "calls": 118,
+        "triangles": 903546,
+        "points": 2520,
+        "lines": 3870
+      },
+      "memory": {
+        "geometries": 192,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1440,
+        900
+      ]
+    },
+    "station-first-0-low": {
+      "image": "station-first-0-low.jpg",
+      "sha256": "d56ea3fd8c843091c09f946d41f0aad4fc06d8d64ccb297504d785c5116d86a9",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        0,
+        0.035,
+        62,
+        0
+      ],
+      "place": 0,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 7409,
+        "calls": 148,
+        "triangles": 591078,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 241,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": {
+        "rgb": [
+          217.7545751633987,
+          199.05277777777778,
+          205.05659041394335
+        ],
+        "clipped": 0,
+        "pixels": 18360
+      },
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-first-1-low": {
+      "image": "station-first-1-low.jpg",
+      "sha256": "ff0f3d78e3f798c5f7f442ce546daee5088558937804301a126504b6644827cf",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        0,
+        0.035,
+        62,
+        0
+      ],
+      "place": 0,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 7560,
+        "calls": 148,
+        "triangles": 591078,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 241,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": {
+        "rgb": [
+          144.09842047930283,
+          152.8375816993464,
+          212.5562091503268
+        ],
+        "clipped": 0,
+        "pixels": 18360
+      },
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-first-2-low": {
+      "image": "station-first-2-low.jpg",
+      "sha256": "e2fc446fd8f0699d13ced0df81a81f581e02b22b02da6fa67ee89e652bc642a6",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        0,
+        0.035,
+        62,
+        0
+      ],
+      "place": 0,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 7713,
+        "calls": 148,
+        "triangles": 591078,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 241,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": {
+        "rgb": [
+          104.94270152505446,
+          118.90566448801744,
+          157.9850762527233
+        ],
+        "clipped": 0,
+        "pixels": 18360
+      },
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-follow-0-low": {
+      "image": "station-follow-0-low.jpg",
+      "sha256": "2b32bc91dee43ae56b23acb1ede6335e586d43273afb6a99af09fbf1aa034244",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        0,
+        0.205,
+        54,
+        4.739999999999994
+      ],
+      "place": 0,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 7946,
+        "calls": 177,
+        "triangles": 655174,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 241,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-follow-1-low": {
+      "image": "station-follow-1-low.jpg",
+      "sha256": "ea4b55fbf66d4bd2f0f6a70ff030b033dda49422fe4de9328f6cb03dda46bbf3",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        0,
+        0.205,
+        54,
+        4.739999999999994
+      ],
+      "place": 0,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 8091,
+        "calls": 177,
+        "triangles": 655174,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 241,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-follow-2-low": {
+      "image": "station-follow-2-low.jpg",
+      "sha256": "5b372ecb9e97a35f0f93ce2c398253285d1815247d9e83b05df48967248e4849",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        0,
+        0.205,
+        54,
+        4.739999999999994
+      ],
+      "place": 0,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 8235,
+        "calls": 177,
+        "triangles": 655174,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 241,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-map-0-low": {
+      "image": "station-map-0-low.jpg",
+      "sha256": "3917cd5c1bfe2743804c4c5d8271aaf57bab6dacf244c6a83d84bda54ade9f87",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        0,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 0,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 8501,
+        "calls": 141,
+        "triangles": 599766,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-map-1-low": {
+      "image": "station-map-1-low.jpg",
+      "sha256": "fc813a1a80160fb6be8908b9914c090fc69b976359e1de9c3b456cc765e0468b",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        0,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 0,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 8648,
+        "calls": 141,
+        "triangles": 599766,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "station-map-2-low": {
+      "image": "station-map-2-low.jpg",
+      "sha256": "6c0bd09f00084e2c3f0cec3495266ee953f4f5c3052f5239981a7702884e4b73",
+      "pose": [
+        [
+          0,
+          0.058,
+          116
+        ],
+        [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        0,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 0,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 8798,
+        "calls": 141,
+        "triangles": 599766,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-first-0-low": {
+      "image": "plaza-first-0-low.jpg",
+      "sha256": "d2906f8ed95418719d3f0c0e74d2417b28cc11dcd982b5ca6bed0c4f8fd4cc7c",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          1.3780000000000001,
+          23
+        ],
+        0,
+        -0.23,
+        62,
+        0
+      ],
+      "place": 5,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 9067,
+        "calls": 80,
+        "triangles": 450356,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-first-1-low": {
+      "image": "plaza-first-1-low.jpg",
+      "sha256": "590b80a7a32ad5d21e7705dc9df7de78b7976517562178b07493b851c238fb44",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          1.3780000000000001,
+          23
+        ],
+        0,
+        -0.23,
+        62,
+        0
+      ],
+      "place": 5,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 9214,
+        "calls": 80,
+        "triangles": 450356,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-first-2-low": {
+      "image": "plaza-first-2-low.jpg",
+      "sha256": "cf1bbf86138f892e80cf1060b505a4bf5adfc889791f5e4a92e70b4e7de52329",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          1.3780000000000001,
+          23
+        ],
+        0,
+        -0.23,
+        62,
+        0
+      ],
+      "place": 5,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 9360,
+        "calls": 80,
+        "triangles": 450356,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-follow-0-low": {
+      "image": "plaza-follow-0-low.jpg",
+      "sha256": "f3d23fc48cebe47282daf9674af619428d9e73e510a6752e0b5ee9c343fc36af",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          2.2429083379486476,
+          27.640749066622455
+        ],
+        0,
+        0.205,
+        54,
+        4.740000000000001
+      ],
+      "place": 5,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 9592,
+        "calls": 98,
+        "triangles": 502946,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-follow-1-low": {
+      "image": "plaza-follow-1-low.jpg",
+      "sha256": "7fed2d53ce38abf44b79ef6206dfe1530d499b12cf8c558bb31aaf22462688ce",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          2.2429083379486476,
+          27.640749066622455
+        ],
+        0,
+        0.205,
+        54,
+        4.740000000000001
+      ],
+      "place": 5,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 9739,
+        "calls": 98,
+        "triangles": 502946,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-follow-2-low": {
+      "image": "plaza-follow-2-low.jpg",
+      "sha256": "4e98955d3bb84ca2af7323bdee6cfc9ca0fd6f75beb9e91167a0e1e6306bfcf1",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          0,
+          2.2429083379486476,
+          27.640749066622455
+        ],
+        0,
+        0.205,
+        54,
+        4.740000000000001
+      ],
+      "place": 5,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 9888,
+        "calls": 98,
+        "triangles": 502946,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-map-0-low": {
+      "image": "plaza-map-0-low.jpg",
+      "sha256": "21d0a52c4edd6a8c694015d762e704cbbd2bc305be50da84cfae56f8203f555f",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          -46.33230614256832,
+          73.31037364756818,
+          49.88814299156253
+        ],
+        0.86,
+        0.8726646259971648,
+        23.75,
+        95.11246286300897
+      ],
+      "place": 5,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 10154,
+        "calls": 77,
+        "triangles": 472090,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-map-1-low": {
+      "image": "plaza-map-1-low.jpg",
+      "sha256": "d7f38a92992daef04cba7edbaea8b093dd7d2faa6997d03bf96f3b70bc62ffd5",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          -46.33230614256832,
+          73.31037364756818,
+          49.88814299156253
+        ],
+        0.86,
+        0.8726646259971648,
+        23.75,
+        95.11246286300897
+      ],
+      "place": 5,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 10304,
+        "calls": 77,
+        "triangles": 472090,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "plaza-map-2-low": {
+      "image": "plaza-map-2-low.jpg",
+      "sha256": "5ea7608f7734f855b7e7020672edc89d7f43920baefccda89ae27a6a468562ae",
+      "pose": [
+        [
+          0,
+          0.058,
+          23
+        ],
+        [
+          -46.33230614256832,
+          73.31037364756818,
+          49.88814299156253
+        ],
+        0.86,
+        0.8726646259971648,
+        23.75,
+        95.11246286300897
+      ],
+      "place": 5,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 10453,
+        "calls": 77,
+        "triangles": 472090,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 242,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-first-0-low": {
+      "image": "bells-first-0-low.jpg",
+      "sha256": "cc8a8d07b3630e670bd412cb2f0a48b5e18d21cb20ea6b942533483cc5790583",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          6.23,
+          1.3780000000000001,
+          111.66
+        ],
+        0.138,
+        0.063,
+        62,
+        0
+      ],
+      "place": 1,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 10724,
+        "calls": 143,
+        "triangles": 590048,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-first-1-low": {
+      "image": "bells-first-1-low.jpg",
+      "sha256": "55f337fb9b59b6e9dff9aa894d4c35009d5d74ee5ce56afadb15bc333853e6a3",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          6.23,
+          1.3780000000000001,
+          111.66
+        ],
+        0.138,
+        0.063,
+        62,
+        0
+      ],
+      "place": 1,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 10872,
+        "calls": 143,
+        "triangles": 590048,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-first-2-low": {
+      "image": "bells-first-2-low.jpg",
+      "sha256": "a4ded03d986c7c5f92b29ae2088df581089d65a58a88fe8a6a3bd40b3ed08cfd",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          6.23,
+          1.3780000000000001,
+          111.66
+        ],
+        0.138,
+        0.063,
+        62,
+        0
+      ],
+      "place": 1,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 11018,
+        "calls": 143,
+        "triangles": 590048,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-follow-0-low": {
+      "image": "bells-follow-0-low.jpg",
+      "sha256": "de651699cc56ee2216ecb803d4bb3232e31abce3d042796ebebd260eb8f471ad",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          5.591607397923129,
+          2.2429083379486476,
+          116.25662993778819
+        ],
+        0.138,
+        0.205,
+        54,
+        4.739999999999999
+      ],
+      "place": 1,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 11251,
+        "calls": 164,
+        "triangles": 646418,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-follow-1-low": {
+      "image": "bells-follow-1-low.jpg",
+      "sha256": "c78f18d2263d1fcd7417df791d8ba1763929cb4c2e765ff6a17972027b65a537",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          5.591607397923129,
+          2.2429083379486476,
+          116.25662993778819
+        ],
+        0.138,
+        0.205,
+        54,
+        4.739999999999999
+      ],
+      "place": 1,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 11399,
+        "calls": 164,
+        "triangles": 646418,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-follow-2-low": {
+      "image": "bells-follow-2-low.jpg",
+      "sha256": "997f8cc3ef26c60eb21fda9973229d97d2c57dcc1add63335f49a45299be7274",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          5.591607397923129,
+          2.2429083379486476,
+          116.25662993778819
+        ],
+        0.138,
+        0.205,
+        54,
+        4.739999999999999
+      ],
+      "place": 1,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 11547,
+        "calls": 164,
+        "triangles": 646418,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-map-0-low": {
+      "image": "bells-map-0-low.jpg",
+      "sha256": "850679980f4ebdc3afcde728eb67ec865ba8efda47b81c657a76748a19cb3d4b",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          -0.07762618346605521,
+          55.09528023567615,
+          157.07691626276943
+        ],
+        0.138,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 1,
+      "light": 0,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 11812,
+        "calls": 138,
+        "triangles": 601342,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-map-1-low": {
+      "image": "bells-map-1-low.jpg",
+      "sha256": "7fec60a26958606e878f9f179e6ea40bdcbfc6c019ab10e04c6df76f78124a8d",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          -0.07762618346605521,
+          55.09528023567615,
+          157.07691626276943
+        ],
+        0.138,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 1,
+      "light": 1,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 11962,
+        "calls": 138,
+        "triangles": 601342,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bells-map-2-low": {
+      "image": "bells-map-2-low.jpg",
+      "sha256": "aac24a61d58c442e71f771de7d19123bac32957fb06d88a232625b6cf0c0de0a",
+      "pose": [
+        [
+          6.23,
+          0.058,
+          111.66
+        ],
+        [
+          -0.07762618346605521,
+          55.09528023567615,
+          157.07691626276943
+        ],
+        0.138,
+        0.8726646259971648,
+        23.75,
+        71.33434714725674
+      ],
+      "place": 1,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 12111,
+        "calls": 138,
+        "triangles": 601342,
+        "points": 0,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "porch-first-2-low": {
+      "image": "porch-first-2-low.jpg",
+      "sha256": "53a6eec071769c202e534c2f1eae1bf4e2055d20ce2010bbf45fdbd929e3645a",
+      "pose": [
+        [
+          1.45,
+          0.058,
+          110.5
+        ],
+        [
+          1.45,
+          1.3780000000000001,
+          110.5
+        ],
+        3.351592653589793,
+        -0.19,
+        62,
+        0
+      ],
+      "place": 3,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 12231,
+        "calls": 76,
+        "triangles": 479170,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "shop-first-2-low": {
+      "image": "shop-first-2-low.jpg",
+      "sha256": "46862bebb789db4ae6bdf3cb0f3a970be3fa6716397df7ff1c2d4f8b793e05d9",
+      "pose": [
+        [
+          -4.22,
+          0.058,
+          100.12
+        ],
+        [
+          -4.22,
+          1.3780000000000001,
+          100.12
+        ],
+        -1.14,
+        -0.06,
+        62,
+        0
+      ],
+      "place": 2,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 12251,
+        "calls": 92,
+        "triangles": 515170,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "snow-first-2-low": {
+      "image": "snow-first-2-low.jpg",
+      "sha256": "1bd4053014ea6adeba6655c2a975c8036f346911773c0a47b462d23ff528f55a",
+      "pose": [
+        [
+          -4.38,
+          0.058,
+          103.81
+        ],
+        [
+          -4.38,
+          1.3780000000000001,
+          103.81
+        ],
+        -1.153,
+        0.133,
+        62,
+        0
+      ],
+      "place": 8,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 12272,
+        "calls": 97,
+        "triangles": 519448,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "yarn-first-2-low": {
+      "image": "yarn-first-2-low.jpg",
+      "sha256": "e515216943aedba790b5ad6d07e406b09784154d5525bfd4a9ebaf595978e3b3",
+      "pose": [
+        [
+          -0.27,
+          0.058,
+          115.15
+        ],
+        [
+          -0.27,
+          1.3780000000000001,
+          115.15
+        ],
+        0.09,
+        0.11,
+        62,
+        0
+      ],
+      "place": 9,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 12292,
+        "calls": 150,
+        "triangles": 598934,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    },
+    "bench-first-2-low": {
+      "image": "bench-first-2-low.jpg",
+      "sha256": "d5e40f3557e82dd1b641eac3303016861ae65b35c0a1658c00d6e43f21cddeec",
+      "pose": [
+        [
+          -2.18,
+          0.058,
+          108.7
+        ],
+        [
+          -2.18,
+          1.3780000000000001,
+          108.7
+        ],
+        -0.82,
+        0.03,
+        62,
+        0
+      ],
+      "place": 4,
+      "light": 2,
+      "low": true,
+      "exposure": 1,
+      "render": {
+        "frame": 12312,
+        "calls": 112,
+        "triangles": 528674,
+        "points": 494,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 247,
+        "textures": 24,
+        "programs": 29
+      },
+      "road": null,
+      "buffer": [
+        1152,
+        720
+      ]
+    }
+  },
+  "archive": "69c7d81d6ec5612eca8f53932ff7b0512094b9fbcfb7f5a02d9d42d8a1e2d634"
+}

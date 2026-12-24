@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 设定图与游戏实拍</title>
+<style>
+*{box-sizing:border-box}
+:root{--pine:#153b34;--honey:#f9d99c;--ink:#243e34;--paper:#f5f0e4}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Microsoft YaHei",sans-serif}
+header,footer{background:var(--pine);color:#fff2d7}
+nav,main,footer>div{width:min(94%,1440px);margin:auto}
+nav,footer>div,.head,.actions,.caption,.links,.footnote{display:flex;gap:14px;align-items:center;justify-content:space-between}
+nav,footer>div{min-height:60px}
+nav b{color:#fed497;font:700 18px Georgia,serif;letter-spacing:.12em;margin-right:auto}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+#game{border-radius:30px;padding:7px 18px;background:var(--honey);color:#143c32;font-weight:700}
+button{cursor:pointer;border:1px solid #c9c0ad;color:inherit;border-radius:10px;background:#fffbf0;min-height:44px;min-width:44px;font:inherit}
+button:hover{border-color:#a26836}
+button[aria-pressed=true],#hold{background:#1b4b40;border-color:#1b4b40;color:#fff0c8}
+#hold[aria-pressed=true]{background:var(--honey);border-color:#b98041;color:#643915}
+:is(a,button):focus-visible{outline:3px solid #c27d3c;outline-offset:3px}
+main{padding:18px 0 24px;width:min(94%,1440px,max(990px,calc(177.7778svh - 462px)))}
+h1{font:700 clamp(24px,2.15vw,36px)/1.24 SimSun,serif;letter-spacing:.05em;margin:0}
+small{display:block;color:#88572d;font-weight:600;letter-spacing:.06em;margin-top:3px}
+.actions{gap:7px}
+.actions button{padding:6px 14px;font-weight:600}
+#hold{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#prev,#next{font:26px/1 Georgia,serif;padding:5px}
+#frame{display:grid;gap:14px;margin-top:13px}
+figure{margin:0;min-width:0}
+[hidden]{display:none!important}
+#frame img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#173631;border-radius:13px;box-shadow:0 5px 18px #58472324}
+#frame[data-mode=pair]{grid-template-columns:repeat(2,minmax(0,1fr))}
+figcaption{font-size:14px;font-weight:600;color:#825634;text-align:center;margin-top:6px}
+#frame:not([data-mode=pair]) figcaption{display:none}
+.caption{margin:10px 0 16px;color:#78583c;font-size:14px}
+#kind{color:var(--pine);font-weight:700}
+.links{margin-left:auto;flex-shrink:0}
+.links a,.footnote a{color:#854719;border-bottom:1px solid #bc9b6b}
+#roll{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+#roll button{min-width:0;padding:3px;font-size:14px;line-height:30px}
+#roll img{width:100%;border-radius:7px;aspect-ratio:16/9;display:block}
+.footnote{border-top:1px dashed #bc9b6b;padding-top:14px;margin-top:20px;flex-wrap:wrap}
+footer{font-size:14px}
+@media(max-width:860px){
+ body{font-size:14px}
+ nav,footer>div{gap:10px;min-height:52px}
+ nav b{font-size:16px;letter-spacing:.06em}
+ #game{padding:6px 12px}
+ #roll{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ #roll button{font-size:13px}
+ .caption,.footnote{flex-wrap:wrap;gap:7px}
+ .actions button{padding:5px 9px}
+ .links{margin-left:0}
+ footer>div{flex-wrap:wrap;padding:10px 0}
+}
+@media(max-width:620px){
+ main{padding-top:12px}
+ .head{display:grid;grid-template-columns:1fr;gap:10px}
+ .actions{display:grid;grid-template-columns:44px 1.5fr 1fr 44px;gap:5px}
+ .actions button{padding:5px 1px}
+ #frame{margin-top:9px;gap:9px}
+ #frame[data-mode=pair]{grid-template-columns:1fr}
+ #roll{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .caption,.footnote,footer>div{font-size:13px}
+ #frame img{border-radius:9px}
+ figcaption{font-size:13px;margin-top:2px}
+ #hint{display:none}
+}
+@media(max-width:390px){
+ nav b{font-size:14px;letter-spacing:0}
+ nav{font-size:13px;gap:7px}
+ #game{padding:5px 8px}
+}
+@media(min-width:621px) and (max-height:520px){
+ .stage{display:grid;grid-template-columns:1fr 162px;gap:14px}
+ .head{grid-column:2;grid-row:1;display:block;align-self:center}
+ .actions{margin-top:10px;display:grid;grid-template-columns:1fr 1fr}
+ #hold,#pair{grid-column:span 2}
+ #prev{grid-row:3}
+ #frame{margin:0;grid-column:1;grid-row:1;align-items:center}
+ #frame img{max-height:91svh}
+ h1{font-size:21px}
+}
+</style>
+<header>
+<nav>
+<b>雪松镇 · T03</b>
+<a href="index.html">三时段对照</a>
+<a id="game" href="../../output/雪松镇-T03-光影版.html">进入光影版 ↗</a>
+</nav>
+</header>
+<main>
+<div class="stage">
+  <div class="head">
+    <div aria-live="polite"><h1 id="title">站台上的四只铃</h1><small id="meta"></small></div>
+    <div class="actions">
+      <button id="prev" aria-label="上一张" title="上一张（左方向键）">‹</button>
+      <button id="hold" aria-pressed="false" aria-controls="frame" aria-keyshortcuts="Space" title="按住按钮或空格键，松开返回">按住看画稿</button>
+      <button id="pair" aria-pressed="false" aria-controls="frame">并排看</button>
+      <button id="next" aria-label="下一张" title="下一张（右方向键）">›</button>
+    </div>
+  </div>
+  <div id="frame" data-mode="photo">
+    <figure><img id="photo" alt="雪松站台游戏实拍" src="photo-platform.png" fetchpriority="high"><figcaption>游戏实拍</figcaption></figure>
+    <figure hidden><img id="art" alt="雪松站台设定图" src="../../output/art/06-近跟视角/01.png"><figcaption>设定图</figcaption></figure>
+  </div>
+</div>
+<div class="caption">
+  <span><span id="kind" aria-live="polite">游戏实拍</span>　<span id="note"></span></span>
+  <div class="links">
+    <a id="full" target="_blank" rel="noopener">实拍原图 ↗</a>
+    <a id="draft" target="_blank" rel="noopener">画稿原图 ↗</a>
+  </div>
+</div>
+<section id="roll" aria-label="选择场景"></section>
+<div class="footnote">
+  <span>树顶星光仅在「钟楼试光」镜头中预览，点灯剧情尚未开放。</span>
+  <div class="links"><span>更多实拍</span><a href="photo-platform-dusk.png">站台蓝调 ↗</a><a href="photo-bridge.png">林间溪桥 ↗</a></div>
+</div>
+</main>
+<footer><div><span>雪松镇 · 设定图与游戏实拍　/　2560 × 1440 实拍</span><span id="hint">方向键切换场景，按住空格键看画稿</span></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const scenes=[
+  ['platform','站台近跟','站台上的四只铃','16:35','01','看小满的辫子、皮包和前方的四只铜铃。'],
+  ['station-eyes','第一人称','站台上的四只铃','16:35',null,'从红手套上方望向站钟与蒸汽列车。'],
+  ['bake','姜饼工坊','一起烤姜饼','17:20','02','看炉火和窗外的蓝光怎样落在工作台上。'],
+  ['ice','冰湖','冰湖转弯','16:35','03','沿着冰刀的方向看湖面倒影。'],
+  ['forest','北坡松林','北坡的雪兔','17:20','04','顺着阿岚指的方向找一找雪兔。'],
+  ['garland','广场灯串','红锅雪人与灯串','17:20','05','近处的彩灯衬着远处的雪松。'],
+  ['tower','钟楼试光','钟楼上的第一颗星','19:40','06','从钟绳之间望向雪松镇。']
+];
+let index=0,paired=false,pointer=null,keyHeld=false;
+const hold=$('hold'),pair=$('pair'),frame=$('frame'),photo=$('photo'),art=$('art');
+function show(){
+  const held=pointer!==null||keyHeld;
+  frame.dataset.mode=held?'art':paired?'pair':'photo';
+  photo.parentElement.hidden=held;
+  art.parentElement.hidden=!held&&!paired;
+  hold.setAttribute('aria-pressed',String(held));
+  pair.setAttribute('aria-pressed',String(paired));
+  pair.textContent=paired?'看实拍':'并排看';
+  $('kind').textContent=held?'设定图':paired?'实拍与设定图':'游戏实拍';
+}
+function select(i){
+  index=(i+scenes.length)%scenes.length;
+  const [id,name,title,time,number,note]=scenes[index];
+  const label=title+' · '+(number?'第三人称近跟':'第一人称');
+  $('title').textContent=title;
+  $('meta').textContent='0'+(index+1)+' / 07　'+(number?'第三人称近跟':'第一人称')+'　'+time;
+  $('note').textContent=note;
+  const reference=number?'06-近跟视角/'+number+'.png':'05-站台上的四只铃-第一人称UE风格-v2.png';
+  photo.alt=label+' · 游戏实拍';
+  art.alt=label+' · 设定图';
+  photo.src=$('full').href='photo-'+id+'.png';
+  art.src=$('draft').href='../../output/art/'+reference;
+  for(const b of $('roll').children)b.setAttribute('aria-pressed',String(b.dataset.scene===id));
+  show();
+}
+for(const [i,[id,name]] of scenes.entries()){
+  const b=document.createElement('button'),thumb=new Image();
+  b.dataset.scene=id;
+  thumb.alt='';thumb.src='photo-'+id+'.png';thumb.decoding='async';
+  b.append(thumb,name);b.onclick=()=>select(i);
+  $('roll').append(b);
+}
+$('prev').onclick=()=>select(index-1);
+$('next').onclick=()=>select(index+1);
+pair.onclick=()=>{paired=!paired;show();};
+// The temporary view is independent of the chosen one-up or two-up layout.
+hold.onpointerdown=e=>{
+  if(pointer!==null||e.button!==0)return;
+  pointer=e.pointerId;
+  hold.setPointerCapture(pointer);
+  show();
+};
+hold.onpointerup=hold.onpointercancel=hold.onlostpointercapture=e=>{
+  if(e.pointerId===pointer){pointer=null;show();}
+};
+hold.oncontextmenu=e=>e.preventDefault();
+function release(){pointer=null;keyHeld=false;show();}
+window.addEventListener('blur',release);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)release();});
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  const arrow=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0;
+  if(arrow){e.preventDefault();if(!e.repeat)select(index+arrow);return;}
+  if((e.key===' '&&!e.target.closest('a'))||
+      (e.key==='Enter'&&e.target===hold)){
+    e.preventDefault();keyHeld=true;show();
+  }
+});
+document.addEventListener('keyup',e=>{
+  if(keyHeld&&(e.key===' '||e.key==='Enter')){
+    e.preventDefault();keyHeld=false;show();
+  }
+});
+select(0);
+</script>
+</html>

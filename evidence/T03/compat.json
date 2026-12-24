@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-15T17:31:10.971Z",
+  "sha256": "6813c021576ce442827a3f1e525cb30150f685fdba8911f3963098f47427e32f",
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "T01": {
+    "archive": "7c2bc786e75b25e9a2a6cc6a05ec7c01a3b621d3456d7f4db2c739b90e4e25fe",
+    "rebuilt": "2ecee3940d4456eb5d3b73570f57953a578f5780f1726eed54029b9c64b97cc8",
+    "matched": [
+      {
+        "position": [
+          0,
+          0,
+          116
+        ],
+        "camera": [
+          0,
+          2.3263001636444574,
+          121.46523229092239
+        ],
+        "lakeSize": [
+          50,
+          0.03999999910593033,
+          35
+        ],
+        "plazaSize": [
+          46,
+          0.03999999910593033,
+          46
+        ],
+        "avatarHeight": 1.55,
+        "sights": [
+          {
+            "x": 0,
+            "z": 116,
+            "star": {
+              "clear": true
+            },
+            "partner": {
+              "clear": false,
+              "at": [
+                0,
+                1.29,
+                67.75
+              ]
+            }
+          },
+          {
+            "x": -9,
+            "z": 65,
+            "star": {
+              "clear": true
+            },
+            "partner": {
+              "clear": false,
+              "at": [
+                -6.26,
+                1.32,
+                47.65
+              ]
+            }
+          },
+          {
+            "x": 0,
+            "z": 43,
+            "star": {
+              "clear": true
+            },
+            "partner": {
+              "clear": true
+            }
+          },
+          {
+            "x": 0,
+            "z": 23,
+            "star": {
+              "clear": true
+            },
+            "partner": {
+              "clear": true
+            }
+          },
+          {
+            "x": -8,
+            "z": -108,
+            "star": {
+              "clear": false,
+              "at": [
+                -7.2,
+                2.97,
+                -97.17
+              ]
+            },
+            "partner": {
+              "clear": false,
+              "at": [
+                -6.91,
+                1.35,
+                -92.15
+              ]
+            }
+          },
+          {
+            "x": -7.72,
+            "z": -107,
+            "star": {
+              "clear": false,
+              "at": [
+                -7,
+                2.86,
+                -97.06
+              ]
+            },
+            "partner": {
+              "clear": false,
+              "at": [
+                -6.73,
+                1.35,
+                -92.28
+              ]
+            }
+          },
+          {
+            "x": -7.44,
+            "z": -106,
+            "star": {
+              "clear": false,
+              "at": [
+                -6.8,
+                2.75,
+                -96.87
+              ]
+            },
+            "partner": {
+              "clear": false,
+              "at": [
+                -6.54,
+                1.35,
+                -92.28
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "T02": {
+    "archive": "69c7d81d6ec5612eca8f53932ff7b0512094b9fbcfb7f5a02d9d42d8a1e2d634",
+    "rebuilt": "1428549ef2f7d5d311e21fc69cafb08efe87e7e5151f986e92ef90806d4b12e0",
+    "matched": [
+      {
+        "mode": "first",
+        "position": [
+          0,
+          0.058,
+          116
+        ],
+        "camera": [
+          0,
+          1.3780000000000001,
+          116
+        ],
+        "yaw": 0,
+        "arm": 0,
+        "tilt": 0.035,
+        "vFov": 62,
+        "buildings": 24,
+        "streetM": 48,
+        "body": false,
+        "gloves": true
+      },
+      {
+        "mode": "follow",
+        "position": [
+          0,
+          0.058,
+          116
+        ],
+        "camera": [
+          0,
+          2.2429083379486463,
+          120.64074906662245
+        ],
+        "yaw": 0,
+        "arm": 4.739999999999994,
+        "tilt": 0.205,
+        "vFov": 54,
+        "buildings": 24,
+        "streetM": 48,
+        "body": true,
+        "gloves": false
+      },
+      {
+        "mode": "map",
+        "position": [
+          0,
+          0.058,
+          116
+        ],
+        "camera": [
+          0,
+          55.09528023567615,
+          153.35283449133496
+        ],
+        "yaw": 0,
+        "arm": 71.33434714725674,
+        "tilt": 0.8726646259971648,
+        "vFov": 23.75,
+        "buildings": 4,
+        "streetM": 48,
+        "body": true,
+        "gloves": false
+      }
+    ]
+  }
+}

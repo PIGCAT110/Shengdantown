@@ -1,0 +1,736 @@
+{
+  "sha256": "7c2bc786e75b25e9a2a6cc6a05ec7c01a3b621d3456d7f4db2c739b90e4e25fe",
+  "edge": "159.0.4402.55",
+  "views": {
+    "station": {
+      "route": "entry",
+      "mode": "ready",
+      "speed": 1,
+      "frames": 31,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        2.3263001636444574,
+        121.46523229092239
+      ],
+      "calls": 257,
+      "triangles": 779760,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "street": {
+      "route": "entry",
+      "mode": "ready",
+      "speed": 1,
+      "frames": 828,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        2.3263001636444574,
+        121.46523229092239
+      ],
+      "calls": 257,
+      "triangles": 779760,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-reference": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 1298,
+      "yaw": -1.5707963267948966,
+      "arm": 3.15,
+      "pitch": 0.115,
+      "position": [
+        -3,
+        0,
+        108.7
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        -0.5039808435973239,
+        1.4074535549281852,
+        108.7
+      ],
+      "calls": 94,
+      "triangles": 729022,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-plaza": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 1765,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.16,
+      "position": [
+        0,
+        0,
+        23
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        28.481826031980713,
+        52.16163026819401
+      ],
+      "calls": 175,
+      "triangles": 753878,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-lake": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 2228,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.16,
+      "position": [
+        60,
+        0,
+        -29
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        60,
+        33.492944716293955,
+        -3.082637558479611
+      ],
+      "calls": 91,
+      "triangles": 727928,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-pine": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 2694,
+      "yaw": 3.141592653589793,
+      "arm": 5.55,
+      "pitch": 0.16,
+      "position": [
+        -8,
+        0,
+        -108
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        -7.000000000000001,
+        3.7635564856411374,
+        -113.61055438310771
+      ],
+      "calls": 262,
+      "triangles": 781906,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-bridge": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 3165,
+      "yaw": 3.141592653589793,
+      "arm": 5.55,
+      "pitch": 0.26,
+      "position": [
+        0,
+        5.6,
+        -144
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        -2.000000000000003,
+        14.386598888069033,
+        -156.19341743318918
+      ],
+      "calls": 261,
+      "triangles": 782252,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.5499999999999998
+    },
+    "scale-platform": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 3638,
+      "yaw": -1.6964600329384885,
+      "arm": 5.55,
+      "pitch": 0.16,
+      "position": [
+        0,
+        0,
+        128.3
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0.1122288947139154,
+        9.673804335288175,
+        148.72001335473192
+      ],
+      "calls": 215,
+      "triangles": 765266,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-lane": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 4103,
+      "yaw": 3.141592653589793,
+      "arm": 5.55,
+      "pitch": 0.24,
+      "position": [
+        -50,
+        0,
+        76
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        -50,
+        6.944285371707771,
+        73.31008545352898
+      ],
+      "calls": 17,
+      "triangles": 704304,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-tower": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 4563,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.16,
+      "position": [
+        -13.67,
+        0,
+        -36
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        -13.67,
+        2.2442160467090653,
+        -30.52088857726527
+      ],
+      "calls": 90,
+      "triangles": 727162,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "scale-corner": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 5026,
+      "yaw": 0.135,
+      "arm": 5.55,
+      "pitch": 0.16,
+      "position": [
+        -9,
+        0,
+        65
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        -9.737435310429781,
+        2.2442160467090653,
+        70.42925880260589
+      ],
+      "calls": 175,
+      "triangles": 753878,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "atlas": {
+      "route": "loop",
+      "mode": "ready",
+      "speed": 1,
+      "frames": 5079,
+      "yaw": -1.2134876437867965,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        5.120056497764586,
+        2.3263001636444574,
+        117.91148775916544
+      ],
+      "calls": 171,
+      "triangles": 759728,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "screen-390": {
+      "route": "entry",
+      "mode": "ready",
+      "speed": 1,
+      "frames": 5135,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        2.3263001636444574,
+        121.46523229092239
+      ],
+      "calls": 178,
+      "triangles": 755320,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "screen-844": {
+      "route": "entry",
+      "mode": "ready",
+      "speed": 1,
+      "frames": 5205,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        116
+      ],
+      "metres": 0,
+      "seconds": 0,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        2.3263001636444574,
+        121.46523229092239
+      ],
+      "calls": 258,
+      "triangles": 780336,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    }
+  },
+  "errors": [],
+  "network": [],
+  "sight": [
+    {
+      "x": 0,
+      "z": 116,
+      "star": {
+        "clear": true
+      },
+      "partner": {
+        "clear": false,
+        "at": [
+          0,
+          1.29,
+          67.75
+        ]
+      }
+    },
+    {
+      "x": -9,
+      "z": 65,
+      "star": {
+        "clear": true
+      },
+      "partner": {
+        "clear": false,
+        "at": [
+          -6.26,
+          1.32,
+          47.65
+        ]
+      }
+    },
+    {
+      "x": 0,
+      "z": 43,
+      "star": {
+        "clear": true
+      },
+      "partner": {
+        "clear": true
+      }
+    },
+    {
+      "x": 0,
+      "z": 23,
+      "star": {
+        "clear": true
+      },
+      "partner": {
+        "clear": true
+      }
+    },
+    {
+      "x": -8,
+      "z": -108,
+      "star": {
+        "clear": false,
+        "at": [
+          -7.2,
+          2.97,
+          -97.17
+        ]
+      },
+      "partner": {
+        "clear": false,
+        "at": [
+          -6.91,
+          1.35,
+          -92.15
+        ]
+      }
+    },
+    {
+      "x": -7.72,
+      "z": -107,
+      "star": {
+        "clear": false,
+        "at": [
+          -7,
+          2.86,
+          -97.06
+        ]
+      },
+      "partner": {
+        "clear": false,
+        "at": [
+          -6.73,
+          1.35,
+          -92.28
+        ]
+      }
+    },
+    {
+      "x": -7.44,
+      "z": -106,
+      "star": {
+        "clear": false,
+        "at": [
+          -6.8,
+          2.75,
+          -96.87
+        ]
+      },
+      "partner": {
+        "clear": false,
+        "at": [
+          -6.54,
+          1.35,
+          -92.28
+        ]
+      }
+    }
+  ],
+  "manual": {
+    "free": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 127,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        114.6977499999999
+      ],
+      "metres": 1.3022500000001003,
+      "seconds": 0.5208999999999997,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        2.3263001636444574,
+        120.16298229092229
+      ],
+      "calls": 256,
+      "triangles": 778896,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.5487460002497253
+    },
+    "orbit": {
+      "route": "entry",
+      "mode": "free",
+      "speed": 1,
+      "frames": 172,
+      "yaw": -0.77,
+      "arm": 6.578441924828028,
+      "pitch": -0.044999999999999984,
+      "position": [
+        0,
+        0,
+        114.6977499999999
+      ],
+      "metres": 1.3022500000001003,
+      "seconds": 0.5208999999999997,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        3.6825554123387163,
+        1.1217891859893954,
+        118.49549744224178
+      ],
+      "calls": 172,
+      "triangles": 753266,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    },
+    "pause": {
+      "route": "entry",
+      "mode": "paused",
+      "speed": 2,
+      "frames": 247,
+      "yaw": 0,
+      "arm": 5.55,
+      "pitch": 0.175,
+      "position": [
+        0,
+        0,
+        113.1530000000003
+      ],
+      "metres": 2.8469999999996958,
+      "seconds": 1.138799999999879,
+      "hit": null,
+      "splits": [],
+      "camera": [
+        0,
+        2.3263001636444574,
+        118.61823229092269
+      ],
+      "calls": 255,
+      "triangles": 779756,
+      "lakeSize": [
+        50,
+        0.03999999910593033,
+        35
+      ],
+      "plazaSize": [
+        46,
+        0.03999999910593033,
+        46
+      ],
+      "avatarHeight": 1.55
+    }
+  },
+  "measured": "直线 60.4 m",
+  "stick": 1.0245000000000175
+}

@@ -1,0 +1,214 @@
+{
+  "started": "2026-12-15T17:10:42.249Z",
+  "sha256": "c708675fc293e0ecf2a5dc4e3fd25052617000d3b95677141078a8494883bbe2",
+  "bytes": 650757,
+  "offline": true,
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "touch": false,
+  "network": [],
+  "errors": [],
+  "system": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "cpu": "AMD Ryzen 9 5900X 12-Core Processor            ",
+    "ramBytes": 68623847424,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.2147)"
+  },
+  "controlledMs": 3503.2999999821186,
+  "firstWalk": {
+    "frames": 10,
+    "firstReady": 2836.5,
+    "readyMs": 2849.199999988079,
+    "position": [
+      0,
+      0.058,
+      115.86099999999999
+    ],
+    "other": [
+      1.37,
+      112.67
+    ],
+    "mode": "first",
+    "camera": [
+      0,
+      1.3780000000000001,
+      115.86099999999999
+    ],
+    "yaw": 0,
+    "tilt": 0.035,
+    "arm": 0,
+    "vFov": 62,
+    "changing": false,
+    "exposure": 1,
+    "place": 0,
+    "time": "16:35",
+    "light": 0,
+    "low": false,
+    "reduce": false,
+    "steps": 0,
+    "contacts": 0,
+    "lastHit": null,
+    "active": false,
+    "i": -1,
+    "seconds": 0,
+    "strikes": 0,
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 0,
+      "live": 0,
+      "context": "running"
+    },
+    "memory": {
+      "geometries": 150,
+      "textures": 18,
+      "programs": 28
+    },
+    "render": {
+      "frame": 27,
+      "calls": 164,
+      "triangles": 1019698,
+      "points": 2520,
+      "lines": 3870
+    },
+    "trees": {
+      "tiles": 56,
+      "instances": 4704
+    },
+    "size": [
+      1280,
+      800
+    ],
+    "body": false,
+    "gloves": true,
+    "bells": [
+      {
+        "x": 1135.3792896102816,
+        "y": 349.8219396783241,
+        "inFront": true
+      },
+      {
+        "x": 1200.6907049566973,
+        "y": 349.8219396783241,
+        "inFront": true
+      },
+      {
+        "x": 1266.0021203031133,
+        "y": 349.8219396783241,
+        "inFront": true
+      },
+      {
+        "x": 1331.313535649529,
+        "y": 349.8219396783241,
+        "inFront": true
+      }
+    ]
+  },
+  "firstNote": {
+    "frames": 597,
+    "firstReady": 2836.5,
+    "readyMs": 2849.199999988079,
+    "position": [
+      5.504,
+      0.058,
+      108.64
+    ],
+    "other": [
+      1.37,
+      112.67
+    ],
+    "mode": "first",
+    "camera": [
+      5.504,
+      1.3780000000000001,
+      108.64
+    ],
+    "yaw": 0.4184315638525765,
+    "tilt": 0.04116483837355731,
+    "arm": 0,
+    "vFov": 62,
+    "changing": false,
+    "exposure": 1,
+    "place": 0,
+    "time": "16:35",
+    "light": 0,
+    "low": false,
+    "reduce": false,
+    "steps": 18,
+    "contacts": 8,
+    "lastHit": {
+      "i": 0,
+      "t": 0.39,
+      "gapM": 0.036000000000001364,
+      "palm": [
+        5.718999999999999,
+        1.24,
+        108.196
+      ],
+      "target": [
+        5.718999999999999,
+        1.24,
+        108.16
+      ]
+    },
+    "active": true,
+    "i": 0,
+    "seconds": 0.39,
+    "strikes": 1,
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 1,
+      "live": 10,
+      "context": "running"
+    },
+    "memory": {
+      "geometries": 162,
+      "textures": 18,
+      "programs": 28
+    },
+    "render": {
+      "frame": 614,
+      "calls": 106,
+      "triangles": 871298,
+      "points": 2520,
+      "lines": 0
+    },
+    "trees": {
+      "tiles": 56,
+      "instances": 4704
+    },
+    "size": [
+      1280,
+      800
+    ],
+    "body": false,
+    "gloves": true,
+    "bells": [
+      {
+        "x": 641.8358636587333,
+        "y": -30.24147756455635,
+        "inFront": true
+      },
+      {
+        "x": 1201.2495034425172,
+        "y": 120.3444533062873,
+        "inFront": true
+      },
+      {
+        "x": 1456.2229341646184,
+        "y": 188.979553850959,
+        "inFront": true
+      },
+      {
+        "x": 1602.1175512773846,
+        "y": 228.25224075838327,
+        "inFront": true
+      }
+    ]
+  }
+}

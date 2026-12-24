@@ -1,0 +1,119 @@
+{
+  "sha256": "73daf19703ab9b1918110159f19947d9e104a1f2d9c1e6913de5f1615f0b26bc",
+  "edge": "159.0.4402.55",
+  "results": [
+    {
+      "mute": false,
+      "tones": 2,
+      "windows": [
+        {
+          "at": 8000.8,
+          "deltas": [
+            [
+              118,
+              104.19999999999982
+            ]
+          ],
+          "peak": 104.19999999999982,
+          "longTasks": []
+        },
+        {
+          "at": 9313.3,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": true,
+      "tones": 0,
+      "windows": [
+        {
+          "at": 5816.7,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        },
+        {
+          "at": 7129.1,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": true,
+      "tones": 0,
+      "windows": [
+        {
+          "at": 5815.2,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        },
+        {
+          "at": 7120.8,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": false,
+      "tones": 2,
+      "windows": [
+        {
+          "at": 5533.5,
+          "deltas": [],
+          "peak": 7,
+          "longTasks": []
+        },
+        {
+          "at": 6839.1,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": false,
+      "tones": 2,
+      "windows": [
+        {
+          "at": 5682.3,
+          "deltas": [],
+          "peak": 7.199999999999818,
+          "longTasks": []
+        },
+        {
+          "at": 6980.9,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": true,
+      "tones": 0,
+      "windows": [
+        {
+          "at": 5702.9,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        },
+        {
+          "at": 7008.4,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    }
+  ]
+}

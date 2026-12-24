@@ -1,0 +1,106 @@
+{
+  "sha256": "69c7d81d6ec5612eca8f53932ff7b0512094b9fbcfb7f5a02d9d42d8a1e2d634",
+  "tracks": {
+    "cameras": {
+      "width": 1440,
+      "height": 900,
+      "duration": 20.24,
+      "sha256": "fc12425694007bae815153fcf9f113f492da3f39f9d1957404b7cb1319e472c9",
+      "encodedFrames": 507,
+      "samples": 614,
+      "maxGapMs": 621.3770999999997,
+      "wallTimeMs": 20314.8831,
+      "decodedFrames": 3
+    },
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "duration": 14.6,
+      "sha256": "3f44c4016f674f75777300d885dbe406ce37c79e73982161df16a1086393ad4c",
+      "encodedFrames": 366,
+      "samples": 470,
+      "maxGapMs": 204.58480000000418,
+      "wallTimeMs": 14682.244299999998,
+      "decodedFrames": 3
+    },
+    "landscape": {
+      "width": 844,
+      "height": 390,
+      "duration": 14.04,
+      "sha256": "4a5d460d7e8b37773182e27d1f0a3d9815446d156e9599e82ee8989e48ff2e33",
+      "encodedFrames": 352,
+      "samples": 468,
+      "maxGapMs": 103.86609999999928,
+      "wallTimeMs": 14094.9467,
+      "decodedFrames": 3
+    },
+    "portrait": {
+      "width": 390,
+      "height": 844,
+      "duration": 14.04,
+      "sha256": "44c84524563662f52cb5237bd6be3dcd6fdf9ea036fddfb650a0bf42956271af",
+      "encodedFrames": 352,
+      "samples": 458,
+      "maxGapMs": 352.50470000000496,
+      "wallTimeMs": 14134.058700000009,
+      "decodedFrames": 3
+    },
+    "pair-b": {
+      "width": 1280,
+      "height": 720,
+      "duration": 26.32,
+      "sha256": "6301c9b31319b3cbfaad5407ef6d9af05747ca6a71730d4bb664f0412aa54094",
+      "encodedFrames": 659,
+      "samples": 871,
+      "maxGapMs": 162.21369999999297,
+      "wallTimeMs": 26406.450299999997,
+      "decodedFrames": 3
+    },
+    "pair-a": {
+      "width": 1280,
+      "height": 720,
+      "duration": 26.36,
+      "sha256": "192a75684323bb32d6a8cf2855df1a2d85e3993bf8bdfe1acb01febb4b0a2bfa",
+      "encodedFrames": 660,
+      "samples": 872,
+      "maxGapMs": 163.2436000000016,
+      "wallTimeMs": 26417.037599999996,
+      "decodedFrames": 3
+    }
+  },
+  "gallery": [
+    {
+      "width": 1440,
+      "height": 900,
+      "shots": 15,
+      "valid": true,
+      "overflow": 0,
+      "zoom": true,
+      "keyboard": true,
+      "videos": 6
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "shots": 15,
+      "valid": true,
+      "overflow": 0,
+      "zoom": true,
+      "keyboard": true,
+      "videos": 6
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "shots": 15,
+      "valid": true,
+      "overflow": 0,
+      "zoom": true,
+      "keyboard": true,
+      "videos": 6
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "edge": "159.0.4402.55"
+}

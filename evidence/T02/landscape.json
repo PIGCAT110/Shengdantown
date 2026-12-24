@@ -1,0 +1,946 @@
+{
+  "name": "landscape",
+  "sha256": "69c7d81d6ec5612eca8f53932ff7b0512094b9fbcfb7f5a02d9d42d8a1e2d634",
+  "edge": "159.0.4402.55",
+  "offline": true,
+  "started": "2026-12-15T16:37:23.218Z",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "input": "touch-emulated",
+  "layout": {
+    "entry": {
+      "count": 11,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "ticket": {
+      "count": 5,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "invitation": {
+      "count": 3,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "follow": {
+      "count": 11,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "build": {
+      "count": 12,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "whole": {
+      "count": 7,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "settings": {
+      "count": 7,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    }
+  },
+  "video": {
+    "landscape": {
+      "frames": 352,
+      "samples": 468,
+      "maxGapMs": 103.86609999999928,
+      "duration": 14.08,
+      "elapsedMs": 14094.9467,
+      "dimensions": {
+        "width": 844,
+        "height": 390
+      },
+      "sha256": "4a5d460d7e8b37773182e27d1f0a3d9815446d156e9599e82ee8989e48ff2e33"
+    }
+  },
+  "errors": [],
+  "network": [],
+  "steps": {
+    "initial": {
+      "frames": 56,
+      "mode": "first",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": 0,
+        "first": 0.035,
+        "follow": 0.205,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0,
+        "z": 116,
+        "level": 2,
+        "yaw": 0
+      },
+      "position": [
+        0,
+        0.058,
+        116
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": false,
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "yaw": 0,
+      "tilt": 0.035,
+      "vFov": 62,
+      "arm": 0,
+      "body": false,
+      "gloves": true,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 1.4593891906910218e-11,
+      "friendFace": {
+        "x": 555.2170821549578,
+        "y": 202.14118804166986,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 27,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": null,
+      "mark": null,
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "invitation": {
+      "frames": 183,
+      "mode": "first",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": 0,
+        "first": 0.035,
+        "follow": 0.205,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0,
+        "z": 116,
+        "level": 2,
+        "yaw": 0
+      },
+      "position": [
+        0,
+        0.058,
+        116
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": false,
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "yaw": 0,
+      "tilt": 0.035,
+      "vFov": 62,
+      "arm": 0,
+      "body": false,
+      "gloves": true,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 1.4593891906910218e-11,
+      "friendFace": {
+        "x": 555.2170821549578,
+        "y": 202.14118804166986,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 27,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": null,
+      "mark": null,
+      "sheet": "invitation",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "twoFingers": {
+      "frames": 409,
+      "mode": "first",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": 0.2,
+        "first": 0.06820000000000001,
+        "follow": 0.205,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0,
+        "z": 116,
+        "level": 2,
+        "yaw": 0
+      },
+      "position": [
+        0.2690479412292118,
+        0.058,
+        114.67274483695824
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        0.2690479412292118,
+        1.3780000000000001,
+        114.67274483695824
+      ],
+      "yaw": 0.2,
+      "tilt": 0.06820000000000001,
+      "vFov": 62,
+      "arm": 0,
+      "body": false,
+      "gloves": true,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.556068920415096,
+      "otherM": 1.55,
+      "heightFraction": -1.5927817469510512e-12,
+      "friendFace": {
+        "x": 522.8059552002339,
+        "y": 201.0688525147963,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 27,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": null,
+      "mark": null,
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": true
+    },
+    "walk": {
+      "frames": 433,
+      "mode": "first",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": 0.2,
+        "first": 0.06820000000000001,
+        "follow": 0.205,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0,
+        "z": 116,
+        "level": 2,
+        "yaw": 0
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        0.27942841376325356,
+        1.3780000000000001,
+        114.62153635826604
+      ],
+      "yaw": 0.2,
+      "tilt": 0.06820000000000001,
+      "vFov": 62,
+      "arm": 0,
+      "body": false,
+      "gloves": true,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": -3.5167128468553225e-12,
+      "friendFace": {
+        "x": 525.2652760455252,
+        "y": 201.75772626272015,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 27,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": null,
+      "mark": null,
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "before": {
+      "frames": 611,
+      "mode": "follow",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0,
+        "z": 116,
+        "level": 2,
+        "yaw": 0
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        1.0120746655582202,
+        2.426981212637333,
+        119.16143411512546
+      ],
+      "yaw": -0.15999999999999998,
+      "tilt": 0.24484000000000003,
+      "vFov": 54,
+      "arm": 4.739999999999995,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.29806826287373706,
+      "friendFace": {
+        "x": 504.0933853552206,
+        "y": 175.00950536934997,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 25,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": null,
+      "mark": null,
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "plan": {
+      "frames": 773,
+      "mode": "map",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0.27942841376325356,
+        "z": 110.12153635826604,
+        "level": 2,
+        "yaw": -0.15999999999999998
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        7.06614591632901,
+        51.21692198267264,
+        152.1759432304101
+      ],
+      "yaw": -0.15999999999999998,
+      "tilt": 0.8726646259971648,
+      "vFov": 19,
+      "arm": 66.27151001314395,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 3,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.04435347194417876,
+      "friendFace": {
+        "x": 434.18998150787314,
+        "y": 223.8892110716343,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 2,
+      "corners": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "draft": {
+        "x": -4.431076307118619,
+        "z": 109.91185003383322,
+        "yaw": 0,
+        "draft": true,
+        "error": ""
+      },
+      "flag": null,
+      "mark": {
+        "x": 341.14179419845755,
+        "y": 176.99855030124178,
+        "inFront": true
+      },
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "movedFlag": {
+      "frames": 826,
+      "mode": "map",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0.27942841376325356,
+        "z": 110.12153635826604,
+        "level": 2,
+        "yaw": -0.15999999999999998
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        7.06614591632901,
+        51.21692198267264,
+        152.1759432304101
+      ],
+      "yaw": -0.15999999999999998,
+      "tilt": 0.8726646259971648,
+      "vFov": 19,
+      "arm": 66.27151001314395,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 3,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.04435347194417876,
+      "friendFace": {
+        "x": 434.18998150787314,
+        "y": 223.8892110716343,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 2,
+      "corners": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "draft": {
+        "x": -4.146879274437657,
+        "z": 105.91559677247864,
+        "yaw": 0,
+        "draft": true,
+        "error": ""
+      },
+      "flag": null,
+      "mark": {
+        "x": 359.55840542296414,
+        "y": 127.23017938096159,
+        "inFront": true
+      },
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "zoom": {
+      "frames": 978,
+      "mode": "map",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": -1.3564661903728137,
+        "z": 108.93562489911278,
+        "level": 2,
+        "yaw": 0.36359877559829884
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        -16.506199860914414,
+        51.21692198267264,
+        148.74916834275928
+      ],
+      "yaw": 0.36359877559829884,
+      "tilt": 0.8726646259971648,
+      "vFov": 19,
+      "arm": 66.27151001314395,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 1,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.04427755341797469,
+      "friendFace": {
+        "x": 492.46311046941895,
+        "y": 221.49468693405547,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 2,
+      "corners": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "draft": {
+        "x": -4.146879274437657,
+        "z": 105.91559677247864,
+        "yaw": 0,
+        "draft": true,
+        "error": ""
+      },
+      "flag": null,
+      "mark": {
+        "x": 358.05429989700116,
+        "y": 165.5383867148233,
+        "inFront": true
+      },
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "whole": {
+      "frames": 1116,
+      "mode": "map",
+      "changing": false,
+      "whole": true,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": -1.3564661903728137,
+        "z": 108.93562489911278,
+        "level": 5,
+        "yaw": 0.36359877559829884
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        0,
+        766.9792929229744,
+        567.0446825554199
+      ],
+      "yaw": 0,
+      "tilt": 0.9599310885968813,
+      "vFov": 22,
+      "arm": 936.3088309065964,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.002292237101836638,
+      "friendFace": {
+        "x": 423.54636103763966,
+        "y": 270.7410980627588,
+        "inFront": true
+      },
+      "streetM": 787.7333333333332,
+      "buildings": 30,
+      "corners": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "draft": {
+        "x": -4.146879274437657,
+        "z": 105.91559677247864,
+        "yaw": 1.5707963267948966,
+        "draft": true,
+        "error": ""
+      },
+      "flag": null,
+      "mark": {
+        "x": 417.3363242991789,
+        "y": 264.3505604341761,
+        "inFront": true
+      },
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "after": {
+      "frames": 1360,
+      "mode": "follow",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 66.0196004749627,
+        "z": 12.770244047212145,
+        "level": 2,
+        "yaw": 0.36359877559829884
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        1.0120746655582202,
+        2.426981212637333,
+        119.16143411512546
+      ],
+      "yaw": -0.15999999999999998,
+      "tilt": 0.24484000000000003,
+      "vFov": 54,
+      "arm": 4.739999999999995,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 0,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.29806826287373706,
+      "friendFace": {
+        "x": 504.0933853552206,
+        "y": 175.00950536934997,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 25,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": null,
+      "mark": null,
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "draft": {
+      "frames": 1542,
+      "mode": "map",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0.27942841376325356,
+        "z": 110.12153635826604,
+        "level": 2,
+        "yaw": -0.15999999999999998
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        7.06614591632901,
+        51.21692198267264,
+        152.1759432304101
+      ],
+      "yaw": -0.15999999999999998,
+      "tilt": 0.8726646259971648,
+      "vFov": 19,
+      "arm": 66.27151001314395,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 3,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.04435347194417876,
+      "friendFace": {
+        "x": 434.18998150787314,
+        "y": 223.8892110716343,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 2,
+      "corners": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "draft": {
+        "x": -2.0353778063244032,
+        "z": 108.23262492274185,
+        "yaw": 1.5707963267948966,
+        "draft": true,
+        "error": ""
+      },
+      "flag": null,
+      "mark": {
+        "x": 387.67132013954443,
+        "y": 160.3060609456732,
+        "inFront": true
+      },
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    },
+    "flag": {
+      "frames": 1646,
+      "mode": "follow",
+      "changing": false,
+      "whole": false,
+      "look": {
+        "yaw": -0.15999999999999998,
+        "first": 0.06820000000000001,
+        "follow": 0.24484000000000003,
+        "arm": 4.74
+      },
+      "plan": {
+        "x": 0.27942841376325356,
+        "z": 110.12153635826604,
+        "level": 2,
+        "yaw": -0.15999999999999998
+      },
+      "position": [
+        0.27942841376325356,
+        0.058,
+        114.62153635826604
+      ],
+      "other": [
+        1.368678294443381,
+        112.67032738451367
+      ],
+      "paired": false,
+      "waiting": false,
+      "pending": 0,
+      "agreed": true,
+      "camera": [
+        1.0120746655582202,
+        2.426981212637333,
+        119.16143411512546
+      ],
+      "yaw": -0.15999999999999998,
+      "tilt": 0.24484000000000003,
+      "vFov": 54,
+      "arm": 4.739999999999995,
+      "body": true,
+      "gloves": false,
+      "occluded": false,
+      "cutouts": 2,
+      "avatarM": 1.55,
+      "otherM": 1.55,
+      "heightFraction": 0.29806826287373706,
+      "friendFace": {
+        "x": 504.0933853552206,
+        "y": 175.00950536934997,
+        "inFront": true
+      },
+      "streetM": 48,
+      "buildings": 25,
+      "corners": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "draft": null,
+      "flag": {
+        "x": -2.0353778063244032,
+        "z": 108.23262492274185,
+        "yaw": 1.5707963267948966,
+        "draft": false,
+        "error": ""
+      },
+      "mark": null,
+      "sheet": "",
+      "photo": false,
+      "reduce": false,
+      "inside": false,
+      "moving": false
+    }
+  }
+}

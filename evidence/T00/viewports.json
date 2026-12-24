@@ -1,0 +1,467 @@
+[
+  {
+    "name": "home",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "两个人的水晶球"
+  },
+  {
+    "name": "progress",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "开发进度"
+  },
+  {
+    "name": "plan",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "开发计划"
+  },
+  {
+    "name": "decisions",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "决策与变更记录"
+  },
+  {
+    "name": "prd",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "产品需求"
+  },
+  {
+    "name": "design",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536
+    ],
+    "title": "总体体验设计"
+  },
+  {
+    "name": "gameplay",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "玩法规则与边界"
+  },
+  {
+    "name": "world",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1080
+    ],
+    "title": "世界布局与空间尺度"
+  },
+  {
+    "name": "art",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536
+    ],
+    "title": "游戏画面、打光与材质"
+  },
+  {
+    "name": "ui",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1672
+    ],
+    "title": "三种视角与游戏界面"
+  },
+  {
+    "name": "animation",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536,
+      1536
+    ],
+    "title": "动画、镜头与声音"
+  },
+  {
+    "name": "architecture",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "整体架构与数据边界"
+  },
+  {
+    "name": "code",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "代码与资产规范"
+  },
+  {
+    "name": "qa",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "验收与试玩"
+  },
+  {
+    "name": "workflow",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "文档持续维护"
+  },
+  {
+    "name": "sync",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "游戏文件变更核对"
+  },
+  {
+    "name": "agents",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "《两个人的水晶球》项目协作"
+  },
+  {
+    "name": "evidence",
+    "w": 1440,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "文档核对记录"
+  },
+  {
+    "name": "home",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "两个人的水晶球"
+  },
+  {
+    "name": "progress",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "开发进度"
+  },
+  {
+    "name": "plan",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "开发计划"
+  },
+  {
+    "name": "decisions",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "决策与变更记录"
+  },
+  {
+    "name": "prd",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "产品需求"
+  },
+  {
+    "name": "design",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536
+    ],
+    "title": "总体体验设计"
+  },
+  {
+    "name": "gameplay",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "玩法规则与边界"
+  },
+  {
+    "name": "world",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1080
+    ],
+    "title": "世界布局与空间尺度"
+  },
+  {
+    "name": "art",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536
+    ],
+    "title": "游戏画面、打光与材质"
+  },
+  {
+    "name": "ui",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1672
+    ],
+    "title": "三种视角与游戏界面"
+  },
+  {
+    "name": "animation",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536,
+      1536
+    ],
+    "title": "动画、镜头与声音"
+  },
+  {
+    "name": "architecture",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "整体架构与数据边界"
+  },
+  {
+    "name": "code",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "代码与资产规范"
+  },
+  {
+    "name": "qa",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "验收与试玩"
+  },
+  {
+    "name": "workflow",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "文档持续维护"
+  },
+  {
+    "name": "sync",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "游戏文件变更核对"
+  },
+  {
+    "name": "agents",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "《两个人的水晶球》项目协作"
+  },
+  {
+    "name": "evidence",
+    "w": 390,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "文档核对记录"
+  },
+  {
+    "name": "home",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "两个人的水晶球"
+  },
+  {
+    "name": "progress",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "开发进度"
+  },
+  {
+    "name": "plan",
+    "w": 844,
+    "over": 0,
+    "tables": 1,
+    "img": [],
+    "title": "开发计划"
+  },
+  {
+    "name": "decisions",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "决策与变更记录"
+  },
+  {
+    "name": "prd",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "产品需求"
+  },
+  {
+    "name": "design",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536
+    ],
+    "title": "总体体验设计"
+  },
+  {
+    "name": "gameplay",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "玩法规则与边界"
+  },
+  {
+    "name": "world",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1080
+    ],
+    "title": "世界布局与空间尺度"
+  },
+  {
+    "name": "art",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536
+    ],
+    "title": "游戏画面、打光与材质"
+  },
+  {
+    "name": "ui",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1672
+    ],
+    "title": "三种视角与游戏界面"
+  },
+  {
+    "name": "animation",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [
+      1536,
+      1536
+    ],
+    "title": "动画、镜头与声音"
+  },
+  {
+    "name": "architecture",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "整体架构与数据边界"
+  },
+  {
+    "name": "code",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "代码与资产规范"
+  },
+  {
+    "name": "qa",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "验收与试玩"
+  },
+  {
+    "name": "workflow",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "文档持续维护"
+  },
+  {
+    "name": "sync",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "游戏文件变更核对"
+  },
+  {
+    "name": "agents",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "《两个人的水晶球》项目协作"
+  },
+  {
+    "name": "evidence",
+    "w": 844,
+    "over": 0,
+    "tables": 0,
+    "img": [],
+    "title": "文档核对记录"
+  }
+]

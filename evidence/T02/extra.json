@@ -1,0 +1,187 @@
+{
+  "name": "extra",
+  "sha256": "69c7d81d6ec5612eca8f53932ff7b0512094b9fbcfb7f5a02d9d42d8a1e2d634",
+  "edge": "159.0.4402.55",
+  "offline": true,
+  "started": "2026-12-15T16:38:20.676Z",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "input": "touch-emulated",
+  "layout": {
+    "large": {
+      "count": 7,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "landscape": {
+      "count": 11,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "portrait": {
+      "count": 12,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    },
+    "follow": {
+      "count": 11,
+      "misses": [],
+      "overlap": false,
+      "overflow": 0
+    }
+  },
+  "video": {},
+  "errors": [],
+  "network": [],
+  "before": {
+    "frames": 26,
+    "mode": "first",
+    "changing": false,
+    "whole": false,
+    "look": {
+      "yaw": 0,
+      "first": 0.035,
+      "follow": 0.205,
+      "arm": 4.74
+    },
+    "plan": {
+      "x": 0,
+      "z": 116,
+      "level": 2,
+      "yaw": 0
+    },
+    "position": [
+      0,
+      0.058,
+      116
+    ],
+    "other": [
+      1.368678294443381,
+      112.67032738451367
+    ],
+    "paired": false,
+    "waiting": false,
+    "pending": 0,
+    "agreed": false,
+    "camera": [
+      0,
+      1.3780000000000001,
+      116
+    ],
+    "yaw": 0,
+    "tilt": 0.035,
+    "vFov": 62,
+    "arm": 0,
+    "body": false,
+    "gloves": true,
+    "occluded": false,
+    "cutouts": 0,
+    "avatarM": 1.55,
+    "otherM": 1.55,
+    "heightFraction": 1.4593891906910218e-11,
+    "friendFace": {
+      "x": 555.2170821549578,
+      "y": 202.14118804166986,
+      "inFront": true
+    },
+    "streetM": 48,
+    "buildings": 27,
+    "corners": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "draft": null,
+    "flag": null,
+    "mark": null,
+    "sheet": "",
+    "photo": false,
+    "reduce": false,
+    "inside": false,
+    "moving": false
+  },
+  "after": {
+    "frames": 264,
+    "mode": "first",
+    "changing": false,
+    "whole": false,
+    "look": {
+      "yaw": 0,
+      "first": 0.035,
+      "follow": 0.205,
+      "arm": 4.74
+    },
+    "plan": {
+      "x": 0,
+      "z": 111.5,
+      "level": 2,
+      "yaw": 0
+    },
+    "position": [
+      0,
+      0.058,
+      116
+    ],
+    "other": [
+      1.368678294443381,
+      112.67032738451367
+    ],
+    "paired": false,
+    "waiting": false,
+    "pending": 0,
+    "agreed": false,
+    "camera": [
+      0,
+      1.3780000000000001,
+      116
+    ],
+    "yaw": 0,
+    "tilt": 0.035,
+    "vFov": 72,
+    "arm": 0,
+    "body": false,
+    "gloves": true,
+    "occluded": false,
+    "cutouts": 0,
+    "avatarM": 1.55,
+    "otherM": 1.55,
+    "heightFraction": 1.2073434405999868e-11,
+    "friendFace": {
+      "x": 433.4242674020384,
+      "y": 434.78088740327485,
+      "inFront": true
+    },
+    "streetM": 30.72,
+    "buildings": 10,
+    "corners": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "draft": null,
+    "flag": null,
+    "mark": null,
+    "sheet": "",
+    "photo": false,
+    "reduce": false,
+    "inside": false,
+    "moving": false
+  },
+  "photo": {
+    "name": "雪松镇.png",
+    "bytes": 186255,
+    "width": 390,
+    "height": 844,
+    "type": "PNG",
+    "hudHidden": true,
+    "dpr": 1
+  },
+  "resume": "follow"
+}

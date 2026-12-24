@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 五处试镜</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153e37;--rust:#984323;--paper:#fff7e6;--line:#c6b490}
+body{margin:0;background:#f4efe3;color:var(--ink);font:16px/1.65 'Microsoft YaHei','PingFang SC',sans-serif}
+header{background:var(--ink);color:var(--paper);border-bottom:4px double #e2bd79}
+.wrap{width:min(1464px,94vw);margin:auto;padding:24px 0}
+header .wrap,.row,nav,dialog footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,2.8vw,40px);font-family:'SimSun',serif;letter-spacing:.06em}
+h2{font-size:22px}header small{color:#ffda9d;font-size:14px;letter-spacing:.14em}
+a,button{color:inherit;background:transparent;cursor:pointer;font:inherit;text-decoration:none;border:0;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #d87534;outline-offset:3px}
+header a,dialog button{border:1px solid #d2b06f;border-radius:8px;min-height:44px;padding:8px 16px}
+header a:hover,dialog button:hover{background:#ffffff16}
+nav{justify-content:flex-start;border-bottom:1px solid var(--line);padding-bottom:15px}
+nav button{min-height:44px;border-radius:24px;border:1px solid #b1b299;padding:7px 20px;font-weight:bold}
+nav button[aria-selected=true]{background:var(--ink);color:white;border-color:var(--ink)}
+nav span{margin-left:auto;color:#665d4c}
+article{padding:18px 0 23px;border-bottom:1px dashed var(--line)}
+.row{margin:0 0 12px;font-size:15px;color:#675d50}
+h2{color:var(--ink)}h2 i{font:italic 23px Georgia;color:var(--rust);margin-right:12px}
+.strip,.films{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip button{background:#fffcf4;box-shadow:0 2px 5px #5d4d3221;border-radius:11px;overflow:hidden;text-align:left}
+.strip button:hover{outline:2px solid #bd8544}
+.strip span{display:flex;justify-content:space-between;padding:11px 14px;gap:5px;flex-wrap:wrap}
+.strip small{font-size:14px;color:#6f5d47}
+img,video{display:block;width:100%;aspect-ratio:8/5;object-fit:contain}
+#videos p,.end{margin:18px 0}
+.films{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+video{background:#152925;max-height:72vh;border-radius:10px}
+.end{font-size:14px;color:#635b4e}.end a{text-decoration:underline}
+dialog{width:fit-content;max-width:98vw;max-height:98dvh;padding:9px;border:1px solid #a27b47;border-radius:12px;color:#fff6de;background:#163b34}
+dialog::backdrop{background:#0a1c20ec}
+dialog img{width:auto;max-width:94vw;max-height:calc(96dvh - 88px)}
+dialog footer{padding:9px 5px 2px}
+dialog b{font-size:16px}dialog a{text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-width:790px){
+ .wrap{width:92vw;padding:17px 0}nav{gap:7px}nav span{margin:4px 0 0;width:100%;font-size:14px}
+ .strip,.films{grid-template-columns:1fr}dialog b{width:100%}
+ dialog footer{gap:6px}dialog button{padding:6px 10px}dialog img{max-height:calc(96dvh - 134px)}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div><small>雪松镇　／　T02　·　2026.12.16</small><h1>在五个地方看同一座镇</h1></div>
+<a href="../../output/雪松镇-T02.html">进入试镜版　↗</a></div></header>
+<main class="wrap">
+<nav aria-label="选择查看内容"><button id="stillsTab" aria-selected="true">15 张同点视图</button><button id="filmTab" aria-selected="false">6 段操作录像</button><span id="hint">点图放大，按左右键对照机位</span></nav>
+<section id="stills"></section>
+<section id="videos" hidden><p>离线 Edge 实录，视频无声。横竖屏由浏览器模拟触摸。双窗使用同一台电脑，甲留在建造界面，乙穿巷进屋。</p><div class="films"></div></section>
+<p class="end">本地样板　·　1.55 m 静姿人偶　·　星顶尚未点亮　·　<a href="shots.json">查看相机参数和逐帧抽样</a>　·　<a href="town.png">全镇最大档</a>　·　<a href="../T01/station.png">T01 同站位对照</a></p>
+</main>
+<dialog aria-label="原图对照"><img alt=""><footer><b></b><button id="prev">上一张</button><button id="next">下一张</button><a href="station-first.png" target="_blank" rel="noopener">原图</a><button id="done">关闭</button></footer></dialog>
+<script>
+const places=[
+ ['station','车站出口','0, 116','街口上方能看见尚未点亮的星顶。',48],
+ ['plaza','广场南缘','0, 23','退后时保留树冠、树下环带与两侧空地。',64],
+ ['lake','湖畔长椅','60, −29','朝湖岸转身，近处是长椅，远处是对岸灯柱。',48],
+ ['forest','北坡松林','−8, −108','从跨线桥看回林道，镇中心被树冠遮住。',48],
+ ['tower','钟楼前','−13.67, −36','先抬头看表盘，拉远后看塔尖与路口。',64]
+];
+const films=[
+ ['cameras','五处连续切换','station-follow'],['desktop','桌面键鼠 · 1440 × 900','desktop-map'],
+ ['landscape','横屏触控模拟 · 844 × 390','landscape-first'],['portrait','竖屏触控模拟 · 390 × 844','portrait-first'],
+ ['pair-a','甲 · 保持俯视试摆','pair-map'],['pair-b','乙 · 穿巷、进屋和转身','pair-room']
+];
+const get=id=>document.getElementById(id),dialog=document.querySelector('dialog');
+const images=[];let index=0;
+for(const [i,[key,name,point,text,width]] of places.entries()){
+  const el=document.createElement('article');
+  el.innerHTML='<div class="row"><h2><i>0'+(i+1)+'</i>'+name+'</h2><span>'+text+'　（'+point+'）m</span></div><div class="strip"></div>';
+  for(const [mode,title,note] of [['first','第一人称','眼高 1.32 m'],['follow','近距离第三人称','画高 30.28%'],['map','斜俯视','中心视宽 '+width+' m']]){
+    const pic=document.createElement('button'),url=key+'-'+mode+'.png',alt=name+' · '+title;
+    const id=images.push({url,alt})-1;
+    pic.innerHTML='<img alt="'+alt+'" src="'+url+'"><span><strong>'+title+'</strong><small>'+note+'</small></span>';
+    pic.onclick=()=>show(id);el.lastElementChild.append(pic);
+  }
+  get('stills').append(el);
+}
+function show(id){
+  index=(id+images.length)%images.length;
+  const {url,alt}=images[index];
+  dialog.querySelector('img').src=dialog.querySelector('a').href=url;
+  dialog.querySelector('img').alt=alt;
+  dialog.querySelector('b').textContent=(index+1)+' / 15　'+alt;
+  if(!dialog.open)dialog.showModal();
+}
+get('prev').onclick=()=>show(index-1);get('next').onclick=()=>show(index+1);get('done').onclick=()=>dialog.close();
+dialog.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1);};
+function tab(videos){
+  get('videos').hidden=!videos;get('stills').hidden=videos;
+  get('filmTab').setAttribute('aria-selected',videos);get('stillsTab').setAttribute('aria-selected',!videos);
+  get('hint').textContent=videos?'录制帧可能短暂停留，时长按实际采集时间编码':'点图放大，按左右键对照机位';
+  if(videos&&!document.querySelector('video')){
+    for(const [key,title,poster] of films){
+      const tile=document.createElement('div');
+      tile.innerHTML='<div class="row"><h2>'+title+'</h2><a href="'+key+'.webm">单独打开 ↗</a></div><video controls playsinline preload="none" poster="'+poster+'.png" src="'+key+'.webm"></video>';
+      document.querySelector('.films').append(tile);
+    }
+  }else if(!videos)document.querySelectorAll('video').forEach(v=>v.pause());
+}
+get('stillsTab').onclick=()=>tab(false);get('filmTab').onclick=()=>tab(true);
+</script>
+</body></html>

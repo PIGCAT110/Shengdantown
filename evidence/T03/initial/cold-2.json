@@ -1,0 +1,214 @@
+{
+  "started": "2026-12-15T17:10:50.699Z",
+  "sha256": "c708675fc293e0ecf2a5dc4e3fd25052617000d3b95677141078a8494883bbe2",
+  "bytes": 650757,
+  "offline": true,
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "touch": false,
+  "network": [],
+  "errors": [],
+  "system": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "cpu": "AMD Ryzen 9 5900X 12-Core Processor            ",
+    "ramBytes": 68623847424,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.2147)"
+  },
+  "controlledMs": 3696.300000011921,
+  "firstWalk": {
+    "frames": 5,
+    "firstReady": 3031.699999988079,
+    "readyMs": 3044.800000011921,
+    "position": [
+      0,
+      0.058,
+      115.71525000000001
+    ],
+    "other": [
+      1.37,
+      112.67
+    ],
+    "mode": "first",
+    "camera": [
+      0,
+      1.3780000000000001,
+      115.71525000000001
+    ],
+    "yaw": 0,
+    "tilt": 0.035,
+    "arm": 0,
+    "vFov": 62,
+    "changing": false,
+    "exposure": 1,
+    "place": 0,
+    "time": "16:35",
+    "light": 0,
+    "low": false,
+    "reduce": false,
+    "steps": 0,
+    "contacts": 0,
+    "lastHit": null,
+    "active": false,
+    "i": -1,
+    "seconds": 0,
+    "strikes": 0,
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 0,
+      "live": 0,
+      "context": "running"
+    },
+    "memory": {
+      "geometries": 150,
+      "textures": 18,
+      "programs": 28
+    },
+    "render": {
+      "frame": 22,
+      "calls": 163,
+      "triangles": 1015458,
+      "points": 2520,
+      "lines": 3870
+    },
+    "trees": {
+      "tiles": 56,
+      "instances": 4704
+    },
+    "size": [
+      1280,
+      800
+    ],
+    "body": false,
+    "gloves": true,
+    "bells": [
+      {
+        "x": 1144.949510420623,
+        "y": 349.3028652728606,
+        "inFront": true
+      },
+      {
+        "x": 1211.5226754594669,
+        "y": 349.3028652728606,
+        "inFront": true
+      },
+      {
+        "x": 1278.0958404983112,
+        "y": 349.3028652728606,
+        "inFront": true
+      },
+      {
+        "x": 1344.6690055371553,
+        "y": 349.3028652728606,
+        "inFront": true
+      }
+    ]
+  },
+  "firstNote": {
+    "frames": 574,
+    "firstReady": 3031.699999988079,
+    "readyMs": 3044.800000011921,
+    "position": [
+      5.504,
+      0.058,
+      108.64
+    ],
+    "other": [
+      1.37,
+      112.67
+    ],
+    "mode": "first",
+    "camera": [
+      5.504,
+      1.3780000000000001,
+      108.64
+    ],
+    "yaw": 0.4184993873839019,
+    "tilt": 0.041184690426284,
+    "arm": 0,
+    "vFov": 62,
+    "changing": false,
+    "exposure": 1,
+    "place": 0,
+    "time": "16:35",
+    "light": 0,
+    "low": false,
+    "reduce": false,
+    "steps": 18,
+    "contacts": 9,
+    "lastHit": {
+      "i": 0,
+      "t": 0.39,
+      "gapM": 0.036000000000001364,
+      "palm": [
+        5.718999999999999,
+        1.24,
+        108.196
+      ],
+      "target": [
+        5.718999999999999,
+        1.24,
+        108.16
+      ]
+    },
+    "active": true,
+    "i": 0,
+    "seconds": 0.39,
+    "strikes": 1,
+    "audio": {
+      "enabled": true,
+      "level": 0.56,
+      "tones": 1,
+      "live": 10,
+      "context": "running"
+    },
+    "memory": {
+      "geometries": 162,
+      "textures": 18,
+      "programs": 28
+    },
+    "render": {
+      "frame": 591,
+      "calls": 106,
+      "triangles": 871298,
+      "points": 2520,
+      "lines": 0
+    },
+    "trees": {
+      "tiles": 56,
+      "instances": 4704
+    },
+    "size": [
+      1280,
+      800
+    ],
+    "body": false,
+    "gloves": true,
+    "bells": [
+      {
+        "x": 641.7895727390389,
+        "y": -30.26013927723401,
+        "inFront": true
+      },
+      {
+        "x": 1201.1762290054187,
+        "y": 120.3433148996063,
+        "inFront": true
+      },
+      {
+        "x": 1456.1145595887183,
+        "y": 188.98026352506392,
+        "inFront": true
+      },
+      {
+        "x": 1601.9826711500223,
+        "y": 228.25227906081383,
+        "inFront": true
+      }
+    ]
+  }
+}

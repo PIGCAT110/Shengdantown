@@ -1,0 +1,889 @@
+{
+  "started": "2026-12-15T18:34:52.109Z",
+  "sha256": "f1e59a86eb876e6e2c152ece4d4d7b9d4b83148f8c261aae7c2275360e65abfb",
+  "bytes": 728968,
+  "offline": true,
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 2560,
+    "height": 1440
+  },
+  "touch": false,
+  "network": [],
+  "errors": [],
+  "shots": {
+    "station-eyes": {
+      "sha256": "8b3daa03d73a325bf8610978b5d90f8f5810e82b4e11a5f201a44b8bd533447f",
+      "size": 4421824,
+      "screen": {
+        "frames": 73,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          20.16,
+          0.058,
+          123.65
+        ],
+        "other": [
+          23.59,
+          125.96
+        ],
+        "lightPreview": false,
+        "mode": "first",
+        "camera": [
+          20.16,
+          1.3780000000000001,
+          123.65
+        ],
+        "yaw": 1.5707963267948966,
+        "tilt": 0.014,
+        "arm": 0,
+        "vFov": 62,
+        "changing": false,
+        "exposure": 1,
+        "place": 10,
+        "time": "16:35",
+        "light": 0,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "idle"
+        },
+        "memory": {
+          "geometries": 230,
+          "textures": 21,
+          "programs": 38
+        },
+        "render": {
+          "frame": 384,
+          "calls": 223,
+          "triangles": 1082906,
+          "points": 678,
+          "lines": 2300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": false,
+        "head": false,
+        "gloves": true,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 925.711068292766,
+            "y": 606.1050772203794,
+            "inFront": true
+          },
+          {
+            "x": 1161.903689430928,
+            "y": 606.1050772203794,
+            "inFront": true
+          },
+          {
+            "x": 1398.096310569081,
+            "y": 606.1050772203794,
+            "inFront": true
+          },
+          {
+            "x": 1634.288931707234,
+            "y": 606.1050772203794,
+            "inFront": true
+          }
+        ]
+      },
+      "suggested": "雪松镇-雪松站台-暖阳.png"
+    },
+    "platform": {
+      "sha256": "067404323d8f6ce418bcf6ef22e04556e09be7614a1c2f3174f96154a106a766",
+      "size": 4452192,
+      "screen": {
+        "frames": 212,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          20.16,
+          0.058,
+          123.65
+        ],
+        "other": [
+          23.59,
+          125.96
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          16.247902085568498,
+          2.1915663608415414,
+          123.65
+        ],
+        "yaw": 1.5707963267948966,
+        "tilt": 0.171,
+        "arm": 3.9699999999999993,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 10,
+        "time": "16:35",
+        "light": 0,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 257,
+          "textures": 22,
+          "programs": 40
+        },
+        "render": {
+          "frame": 1079,
+          "calls": 254,
+          "triangles": 1260980,
+          "points": 678,
+          "lines": 2300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 1072.8425503128644,
+            "y": 569.5801994401646,
+            "inFront": true
+          },
+          {
+            "x": 1210.94751677096,
+            "y": 569.5801994401646,
+            "inFront": true
+          },
+          {
+            "x": 1349.0524832290503,
+            "y": 569.5801994401646,
+            "inFront": true
+          },
+          {
+            "x": 1487.1574496871406,
+            "y": 569.5801994401646,
+            "inFront": true
+          }
+        ]
+      },
+      "suggested": "雪松镇-雪松站台-暖阳.png"
+    },
+    "platform-dusk": {
+      "sha256": "d7e8290fb3be943c8345c79bfd0e579199020eee975c67b6755bc82f3aff0904",
+      "size": 4520368,
+      "screen": {
+        "frames": 453,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          20.16,
+          0.058,
+          123.65
+        ],
+        "other": [
+          23.59,
+          125.96
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          16.247902085568498,
+          2.1915663608415414,
+          123.65
+        ],
+        "yaw": 1.5707963267948966,
+        "tilt": 0.171,
+        "arm": 3.9699999999999993,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 10,
+        "time": "17:20",
+        "light": 1,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 257,
+          "textures": 22,
+          "programs": 40
+        },
+        "render": {
+          "frame": 2284,
+          "calls": 254,
+          "triangles": 1260980,
+          "points": 678,
+          "lines": 2300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 1072.8425503128644,
+            "y": 569.5801994401646,
+            "inFront": true
+          },
+          {
+            "x": 1210.94751677096,
+            "y": 569.5801994401646,
+            "inFront": true
+          },
+          {
+            "x": 1349.0524832290503,
+            "y": 569.5801994401646,
+            "inFront": true
+          },
+          {
+            "x": 1487.1574496871406,
+            "y": 569.5801994401646,
+            "inFront": true
+          }
+        ]
+      },
+      "suggested": "雪松镇-雪松站台-蓝调.png"
+    },
+    "bake": {
+      "sha256": "9c76e62ce5181e5be4978f4dea50db40dc37f0b6406bfe3eab0f9037adbc996e",
+      "size": 3947188,
+      "screen": {
+        "frames": 587,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          -66.455,
+          0.058,
+          82.28833333333333
+        ],
+        "other": [
+          -63.84,
+          83.56533333333333
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          -68.77901097470682,
+          2.120134935579016,
+          82.02695025933207
+        ],
+        "yaw": 1.6827963267948967,
+        "tilt": 0.26,
+        "arm": 2.420000000000002,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 15,
+        "time": "17:20",
+        "light": 1,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 327,
+          "textures": 31,
+          "programs": 45
+        },
+        "render": {
+          "frame": 2954,
+          "calls": 399,
+          "triangles": 1332036,
+          "points": 0,
+          "lines": 4600
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 1614.7476219593318,
+            "y": 352.57463209993773,
+            "inFront": true
+          },
+          {
+            "x": 1609.9408855041652,
+            "y": 352.49293924017235,
+            "inFront": true
+          },
+          {
+            "x": 1605.2258322839198,
+            "y": 352.4128045822603,
+            "inFront": true
+          },
+          {
+            "x": 1600.5998639430084,
+            "y": 352.3341839658653,
+            "inFront": true
+          }
+        ]
+      },
+      "suggested": "雪松镇-姜饼工坊-蓝调.png"
+    },
+    "ice": {
+      "sha256": "09e7c9b47aefd90649b882247ceee7adccd39b05589916ba6ed24555b6b4ec20",
+      "size": 3151935,
+      "screen": {
+        "frames": 863,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          60,
+          0.058,
+          -37
+        ],
+        "other": [
+          61.46,
+          -41.46
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          60.785132828521654,
+          2.242908337948648,
+          -32.426148412887144
+        ],
+        "yaw": -0.17,
+        "tilt": 0.205,
+        "arm": 4.740000000000002,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 11,
+        "time": "16:35",
+        "light": 0,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 378,
+          "textures": 32,
+          "programs": 46
+        },
+        "render": {
+          "frame": 4550,
+          "calls": 284,
+          "triangles": 1688800,
+          "points": 1356,
+          "lines": 3300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 2152.466180454958,
+            "y": 419.856321566715,
+            "inFront": false
+          },
+          {
+            "x": 2143.307142732584,
+            "y": 419.8625736577806,
+            "inFront": false
+          },
+          {
+            "x": 2134.166165465409,
+            "y": 419.8688134205195,
+            "inFront": false
+          },
+          {
+            "x": 2125.0431952866757,
+            "y": 419.87504089136013,
+            "inFront": false
+          }
+        ]
+      },
+      "suggested": "雪松镇-冰湖-暖阳.png"
+    },
+    "forest": {
+      "sha256": "97084fd6cd6fac5f8821d10b4b36fc045a535aa424a728feb070bf8cb6b571e9",
+      "size": 3342951,
+      "screen": {
+        "frames": 1125,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          -6.82,
+          0.058,
+          -97.2
+        ],
+        "other": [
+          -7.72,
+          -100.97
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          -6.495412796501428,
+          2.2429083379486485,
+          -92.5706161266663
+        ],
+        "yaw": -0.07,
+        "tilt": 0.205,
+        "arm": 4.7400000000000055,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 12,
+        "time": "17:20",
+        "light": 1,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 391,
+          "textures": 32,
+          "programs": 47
+        },
+        "render": {
+          "frame": 5910,
+          "calls": 204,
+          "triangles": 2148650,
+          "points": 678,
+          "lines": 2300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 1293.322705105459,
+            "y": 422.1211031242458,
+            "inFront": false
+          },
+          {
+            "x": 1287.919120773709,
+            "y": 422.12217088072805,
+            "inFront": false
+          },
+          {
+            "x": 1282.5183707711467,
+            "y": 422.1232380771425,
+            "inFront": false
+          },
+          {
+            "x": 1277.1204528683302,
+            "y": 422.12430471392975,
+            "inFront": false
+          }
+        ]
+      },
+      "suggested": "雪松镇-北坡松林-蓝调.png"
+    },
+    "garland": {
+      "sha256": "58cd781212f99912fc713aa1f7b3d386cd08101f551c12002fdd968989af55db",
+      "size": 4059249,
+      "screen": {
+        "frames": 1234,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          0.2,
+          0.058,
+          11.55
+        ],
+        "other": [
+          1.871,
+          9.23
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          -0.8122943344747933,
+          1.6955973516967533,
+          15.294949658364883
+        ],
+        "yaw": 0.264,
+        "tilt": 0.074,
+        "arm": 3.89,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 17,
+        "time": "17:20",
+        "light": 1,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 435,
+          "textures": 36,
+          "programs": 48
+        },
+        "render": {
+          "frame": 6455,
+          "calls": 320,
+          "triangles": 1744322,
+          "points": 678,
+          "lines": 2300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 787.9701755699579,
+            "y": 615.1180755217694,
+            "inFront": false
+          },
+          {
+            "x": 775.1128604101137,
+            "y": 615.117800288873,
+            "inFront": false
+          },
+          {
+            "x": 762.1977560768545,
+            "y": 615.1175238189004,
+            "inFront": false
+          },
+          {
+            "x": 749.2244720791748,
+            "y": 615.1172461034922,
+            "inFront": false
+          }
+        ]
+      },
+      "suggested": "雪松镇-广场灯串-蓝调.png"
+    },
+    "tower": {
+      "sha256": "62900d9261f1984d07cc73c6c8a57d6e2202b171e1b40d8e98fa5de62ecb7322",
+      "size": 4207085,
+      "screen": {
+        "frames": 1484,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          -12.76,
+          9.308,
+          -37.4
+        ],
+        "other": [
+          -14.39,
+          -36.64
+        ],
+        "lightPreview": true,
+        "mode": "follow",
+        "camera": [
+          -14.542214911454254,
+          10.968418188125305,
+          -40.84009506145868
+        ],
+        "yaw": 2.6635926535897934,
+        "tilt": 0.054,
+        "arm": 3.8800000000000017,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 16,
+        "time": "19:40",
+        "light": 2,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 450,
+          "textures": 36,
+          "programs": 48
+        },
+        "render": {
+          "frame": 7705,
+          "calls": 504,
+          "triangles": 2057458,
+          "points": 840,
+          "lines": 4600
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": 1783.3439526325117,
+            "y": 736.1619515630496,
+            "inFront": true
+          },
+          {
+            "x": 1775.4684939131496,
+            "y": 735.93665429429,
+            "inFront": true
+          },
+          {
+            "x": 1767.6312881071633,
+            "y": 735.712451346155,
+            "inFront": true
+          },
+          {
+            "x": 1759.8320571849886,
+            "y": 735.4893347649111,
+            "inFront": true
+          }
+        ]
+      },
+      "suggested": "雪松镇-钟楼试光-雪夜.png"
+    },
+    "bridge": {
+      "sha256": "10e6d111400d0bf30fbf8855f6b54e48f2cb2161d1c49a4d25080202d648af21",
+      "size": 4766771,
+      "screen": {
+        "frames": 1741,
+        "firstReady": 3364.199999988079,
+        "readyMs": 3868.300000011921,
+        "position": [
+          80,
+          0.058,
+          84
+        ],
+        "other": [
+          82.97,
+          87.25
+        ],
+        "lightPreview": false,
+        "mode": "follow",
+        "camera": [
+          77.68769274804349,
+          2.2429083379486485,
+          79.97634655171366
+        ],
+        "yaw": 2.62,
+        "tilt": 0.205,
+        "arm": 4.740000000000005,
+        "vFov": 54,
+        "changing": false,
+        "exposure": 1,
+        "place": 14,
+        "time": "17:20",
+        "light": 1,
+        "low": false,
+        "reduce": false,
+        "steps": 0,
+        "contacts": 0,
+        "lastHit": null,
+        "active": false,
+        "i": -1,
+        "seconds": 0,
+        "strikes": 0,
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 0,
+          "live": 0,
+          "context": "running"
+        },
+        "memory": {
+          "geometries": 463,
+          "textures": 36,
+          "programs": 49
+        },
+        "render": {
+          "frame": 8990,
+          "calls": 119,
+          "triangles": 930544,
+          "points": 678,
+          "lines": 2300
+        },
+        "trees": {
+          "tiles": 155,
+          "instances": 2402
+        },
+        "size": [
+          2560,
+          1440
+        ],
+        "body": true,
+        "head": true,
+        "gloves": false,
+        "hdr": true,
+        "bells": [
+          {
+            "x": -8476.756574461748,
+            "y": 353.84990525879937,
+            "inFront": false
+          },
+          {
+            "x": -8725.743051397028,
+            "y": 351.36386202068775,
+            "inFront": false
+          },
+          {
+            "x": -8992.451599961936,
+            "y": 348.7008700708127,
+            "inFront": false
+          },
+          {
+            "x": -9278.844143608145,
+            "y": 345.84134028694285,
+            "inFront": false
+          }
+        ]
+      },
+      "suggested": "雪松镇-林间溪桥-蓝调.png"
+    }
+  }
+}

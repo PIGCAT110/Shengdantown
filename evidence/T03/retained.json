@@ -1,0 +1,144 @@
+{
+  "started": "2026-12-15T17:25:12.252Z",
+  "sha256": "6813c021576ce442827a3f1e525cb30150f685fdba8911f3963098f47427e32f",
+  "bytes": 651323,
+  "offline": true,
+  "edge": "159.0.4402.55",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "touch": false,
+  "network": [],
+  "errors": [],
+  "returns": [
+    {
+      "round": 0,
+      "memory": {
+        "geometries": 232,
+        "textures": 22,
+        "programs": 29
+      },
+      "audio": {
+        "enabled": true,
+        "level": 0.56,
+        "tones": 1,
+        "live": 0,
+        "context": "running"
+      },
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "low": false,
+      "counters": {
+        "documents": 1,
+        "nodes": 328,
+        "jsEventListeners": 84
+      },
+      "heap": {
+        "usedSize": 13918100,
+        "totalSize": 16285696,
+        "embedderHeapUsedSize": 1685568,
+        "backingStorageSize": 28759850
+      }
+    },
+    {
+      "round": 1,
+      "memory": {
+        "geometries": 232,
+        "textures": 22,
+        "programs": 29
+      },
+      "audio": {
+        "enabled": true,
+        "level": 0.56,
+        "tones": 2,
+        "live": 0,
+        "context": "running"
+      },
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "low": false,
+      "counters": {
+        "documents": 1,
+        "nodes": 328,
+        "jsEventListeners": 84
+      },
+      "heap": {
+        "usedSize": 13113972,
+        "totalSize": 16023552,
+        "embedderHeapUsedSize": 1668096,
+        "backingStorageSize": 28759856
+      }
+    },
+    {
+      "round": 2,
+      "memory": {
+        "geometries": 232,
+        "textures": 22,
+        "programs": 29
+      },
+      "audio": {
+        "enabled": true,
+        "level": 0.56,
+        "tones": 3,
+        "live": 0,
+        "context": "running"
+      },
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "low": false,
+      "counters": {
+        "documents": 1,
+        "nodes": 328,
+        "jsEventListeners": 84
+      },
+      "heap": {
+        "usedSize": 13262692,
+        "totalSize": 16023552,
+        "embedderHeapUsedSize": 1642656,
+        "backingStorageSize": 28759856
+      }
+    },
+    {
+      "round": 3,
+      "memory": {
+        "geometries": 232,
+        "textures": 22,
+        "programs": 29
+      },
+      "audio": {
+        "enabled": true,
+        "level": 0.56,
+        "tones": 4,
+        "live": 0,
+        "context": "running"
+      },
+      "camera": [
+        0,
+        1.3780000000000001,
+        116
+      ],
+      "low": false,
+      "counters": {
+        "documents": 1,
+        "nodes": 328,
+        "jsEventListeners": 84
+      },
+      "heap": {
+        "usedSize": 13247312,
+        "totalSize": 16023552,
+        "embedderHeapUsedSize": 1647312,
+        "backingStorageSize": 28759856
+      }
+    }
+  ]
+}

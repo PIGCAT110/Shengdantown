@@ -1,0 +1,101 @@
+{
+  "edge": "159.0.4402.55",
+  "runs": {
+    "three": {
+      "bytes": 488096,
+      "gzip": 123307,
+      "trials": [
+        {
+          "meshes": 35,
+          "firstMs": 353,
+          "headY": 239.85,
+          "pixel": [
+            148,
+            68,
+            49,
+            255
+          ],
+          "medianMs": 6.9,
+          "p95Ms": 7,
+          "errors": 0
+        },
+        {
+          "meshes": 35,
+          "firstMs": 63.3,
+          "headY": 239.85,
+          "pixel": [
+            148,
+            68,
+            49,
+            255
+          ],
+          "medianMs": 6.9,
+          "p95Ms": 7,
+          "errors": 0
+        },
+        {
+          "meshes": 35,
+          "firstMs": 70.5,
+          "headY": 239.85,
+          "pixel": [
+            148,
+            68,
+            49,
+            255
+          ],
+          "medianMs": 6.9,
+          "p95Ms": 7,
+          "errors": 0
+        }
+      ]
+    },
+    "babylon": {
+      "bytes": 1807491,
+      "gzip": 423541,
+      "trials": [
+        {
+          "meshes": 35,
+          "firstMs": 473,
+          "headY": 239.85,
+          "pixel": [
+            144,
+            68,
+            49,
+            255
+          ],
+          "medianMs": 6.9,
+          "p95Ms": 7,
+          "errors": 0
+        },
+        {
+          "meshes": 35,
+          "firstMs": 437.1,
+          "headY": 239.85,
+          "pixel": [
+            144,
+            68,
+            49,
+            255
+          ],
+          "medianMs": 6.9,
+          "p95Ms": 7,
+          "errors": 0
+        },
+        {
+          "meshes": 35,
+          "firstMs": 423.7,
+          "headY": 239.85,
+          "pixel": [
+            144,
+            68,
+            49,
+            255
+          ],
+          "medianMs": 6.9,
+          "p95Ms": 7,
+          "errors": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 18 处取景点的光影对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f0e4;color:#243e34;font:15px/1.6 "Microsoft YaHei",sans-serif}
+header,footer{background:#153b34;color:#fff2d7}
+nav,main,footer div{width:min(1290px,94%);margin:auto}
+nav,footer div{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+nav b{font-family:Georgia,serif;color:#fed497;font-size:18px;letter-spacing:.12em}
+a{color:inherit;text-decoration:none}nav a{background:#f9d99c;color:#143c32;border-radius:30px;padding:8px 20px;font-weight:bold}
+main{padding:24px 0 50px}
+h1,h2{font-family:"Songti SC","SimSun",serif;line-height:1.28;letter-spacing:.05em;margin:.15em 0 .45em}
+h1{font-size:clamp(27px,3vw,41px)}h2{font-size:27px}
+small{color:#986635;font-weight:bold;letter-spacing:.07em}
+#desk{display:grid;grid-template-columns:1fr 254px;gap:28px;align-items:start}
+aside{padding:8px 0;display:grid;gap:16px}
+figure{margin:0;min-width:0}
+#frame{width:100%;display:block;position:relative;aspect-ratio:1.6;background:#2a3736;overflow:hidden;border-radius:13px;box-shadow:0 5px 20px #5847231c}
+#frame img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#split{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#frame:focus-within{outline:3px solid #b36a30}
+#bar{position:absolute;background:#fff9db;width:2px;left:var(--split);inset-block:0;box-shadow:0 1px 8px #42271696;pointer-events:none}
+#bar:after{content:'◀　▶';position:absolute;top:50%;width:59px;transform:translate(-50%,-50%);text-align:center;border:2px solid #edd293;border-radius:36px;background:#163e38;color:#fff0cf;font:14px/37px serif}
+[hidden]{display:none!important}
+figcaption{display:flex;gap:4px 14px;justify-content:space-between;color:#775a3f;margin:12px 0;flex-wrap:wrap;font-size:14px}
+button,select{display:block;border:1px solid #c9c0ad;color:inherit;border-radius:9px;background:#fffbf0;min-height:44px;font:inherit;cursor:pointer}
+select{width:100%;padding:6px 11px;font-weight:bold}
+aside b{display:block;margin-bottom:5px;font-size:14px;color:#856342}
+section{background:#fffaf0;border:1px solid #d6c9ac;border-radius:13px;padding:18px;margin-top:19px}
+.row{display:flex;gap:6px}.row button{padding:0 6px;flex:1}
+#light button{line-height:1.28;padding:8px 0}button span{font:13px Georgia,serif;display:block;margin-top:4px}
+button[aria-pressed=true]{background:#1b4b40;border-color:#1b4b40;color:#fff0c8}
+button:disabled{opacity:.36;cursor:default}button:hover:enabled{border-color:#9f602b}
+#roll{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px}
+#roll button{padding:3px;line-height:30px;font-size:14px}
+#roll img{display:block;width:100%;border-radius:6px;aspect-ratio:1.6}
+#film{display:grid;grid-template-columns:3fr 2fr;gap:30px;align-items:center;margin-top:38px;border-top:1px dashed #b19870;padding-top:30px}
+video{width:100%;border-radius:12px;background:#233f37}
+#film p{max-width:32em}#film a,figcaption a{color:#925426;border-bottom:1px solid #bc9b6b}
+footer{font-size:14px}footer div{flex-wrap:wrap}
+@media(max-width:930px){
+ #desk{grid-template-columns:1fr;gap:0}
+ aside{grid-template-columns:1fr 1fr;gap:10px 19px}
+ #roll{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #film{grid-template-columns:1fr;gap:15px}
+}
+@media(max-width:550px){
+ body{font-size:14px}nav b{font-size:15px}main{padding-top:16px}
+ nav a{padding:8px 13px}aside{gap:9px}
+ .row button{font-size:13px;padding:0 3px}
+ #roll{gap:6px}#roll button{font-size:12px}
+ #compare{grid-column:1/-1}#viewer{grid-column:1/-1}
+ #light button{padding:5px 0}#roll img{height:auto}
+ section{padding:10px}
+}
+</style>
+<header><nav><b>雪松镇 · T03</b><a href="../../output/雪松镇-T03-光影版.html">进入光影版　↗</a></nav></header>
+<main>
+<small>光影版　/　18 处取景点　/　离线实录</small>
+<h1>雪松镇的三种光</h1>
+<div id="desk">
+<figure>
+<div id="frame">
+<img id="after" alt="标准画质"><img id="before" alt="同机位对照" hidden><div id="bar" hidden></div>
+<input type="range" min="0" max="100" value="48" id="split" aria-label="左右拖动，比较两张图" hidden>
+</div>
+<figcaption><span id="caption" aria-live="polite"></span><a id="full" target="_blank">打开原图 ↗</a></figcaption>
+</figure>
+<aside>
+<div><b>地点</b><select id="site" aria-label="切换取景点"></select></div>
+<div id="light"><b>镇内时刻</b><div class="row"><button>暖阳<span>16:35</span></button><button>蓝调<span>17:20</span></button><button>雪夜<span>19:40</span></button></div></div>
+<div id="viewer"><b>机位</b><div class="row"><button>第一人称</button><button>近跟</button><button>斜俯视</button></div></div>
+<div id="compare"><b>画面对照</b><div class="row"><button>标准</button><button>比精简</button><button>比初版</button></div></div>
+<small id="tip"></small>
+</aside>
+</div>
+<section id="roll" aria-label="雪松镇取景册"></section>
+<div id="film">
+<video controls playsinline preload="metadata" poster="bells-follow-1.jpg" src="chimes.webm"></video>
+<article><small>连续镜头　/　含游戏原声</small><h2>从雪地走到铃架前</h2><p>小满沿着雪地走近铃架，依次敲响 C、D、E、G。听一听脚步声在哪里停下，看看切换视角时手套离铃绳还有多远。</p>
+<p>进入光影版后，在车票上选「四只铃」或「雪松站台」就能试铃。按 V 切换第一人称与近跟，按 B 从上空看街区。</p>
+<a href="chimes.webm">单独打开录像</a>　<a href="../T03/index.html">回看 T03 初版</a></article>
+</div>
+</main>
+<footer><div><span>137 张实景与 42 张初版对照　·　1440 × 900</span><a href="../../output/雪松镇项目手册.html">项目手册 ↗</a></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+// 机位按原取景册排列，前三处和新站台另有斜俯视。
+const sites=['station','bells','plaza','porch','shop','bench','yarn','snow',
+  'platform','ice','forest','bake','garland','tower','engine','bridge','clock','gate'];
+const names=['站前街','四只铃','星光树','车站门廊','面包房','松下长椅','围巾与手套','红锅雪人',
+  '雪松站台','冰湖','北坡松林','姜饼工坊','广场灯串','钟楼试光','蒸汽列车','林间溪桥','钟楼下','街口'];
+const cameras=['first','follow','map'];
+let site=0,view=0,clock=0,compare=2;
+const detail=()=>site>2&&site<8;
+const modes=()=>detail()?1:site<3||site===8?3:2;
+function pick(i){
+  site=i;
+  if(view>=modes())view=0;
+  if(site>=8||(compare===1&&detail()&&clock!==2))compare=0;
+}
+for(const [i,label] of names.entries()){
+  $('site').add(new Option(label,i));
+  const b=document.createElement('button');
+  b.innerHTML='<img alt="" src="'+sites[i]+'-first-1.jpg">'+label;
+  $('roll').append(b);
+}
+$('site').onchange=()=>{pick(+$('site').value);render();};
+function row(id,num,disable,action){
+  const bs=$(id).querySelectorAll('button');
+  bs.forEach((b,i)=>{
+    b.setAttribute('aria-pressed',String(num===i));
+    b.disabled=disable(i);
+    b.onclick=()=>{action(i);render();};
+  });
+}
+$('split').oninput=()=>$('frame').style.setProperty('--split',$('split').value+'%');
+function render(){
+  $('site').value=site;
+  row('roll',site,()=>false,pick);
+  row('light',clock,()=>false,i=>{
+    clock=i;
+    if(compare===1&&detail()&&clock!==2)compare=0;
+  });
+  row('viewer',view,i=>i>=modes(),i=>view=i);
+  row('compare',compare,i=>site>=8&&i!==0,i=>{
+    compare=i;
+    if(compare===1&&detail())clock=2;
+  });
+  const path=sites[site]+'-'+cameras[view]+'-'+clock;
+  const text=names[site]+' · '+['第一人称','近跟','斜俯视'][view]+' · '+['16:35','17:20','19:40'][clock];
+  $('after').src=$('full').href=path+'.jpg';
+  $('after').alt='光影版标准画质 · '+text;
+  for(const id of ['before','bar','split'])$(id).hidden=!compare;
+  if(compare){
+    const label=compare===1?'精简画质':'T03 初版';
+    $('before').src=compare===1?path+'-low.jpg':'../T03/'+path+'.jpg';
+    $('before').alt=label+' · '+text;
+    $('caption').textContent='左侧为'+label+'，右侧为光影版标准画质。拖动分界线对照。';
+  }else{
+    $('before').removeAttribute('src');
+    $('caption').textContent=text;
+  }
+  $('split').oninput();
+  $('tip').textContent=site>=8?'新增取景点只收录标准画质。切换时刻看看光线的变化。':
+    detail()?'细节取景只收录第一人称。选择精简对照时会切换到雪夜。':
+    '切换时刻或机位，左右两张图会同步更新。';
+}
+render();
+</script>
+</html>
