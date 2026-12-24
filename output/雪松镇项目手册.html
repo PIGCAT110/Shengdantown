@@ -105,17 +105,17 @@ span.updated{flex:0 0 auto;font-size:12px}
 </aside>
 <main>
 <header><button id="menu" aria-controls="sidebar" aria-expanded="false">目录</button><span id="crumb"></span><span class="updated">进度更新　2026-12-24</span><button id="print">打印本章</button></header>
-<article id="home"><div class="cover"><div><small>雪松镇　 /　项目手册</small><h1>两个人的水晶球</h1><p>从站台的六个音，到玻璃球里的一场雪。</p><a href="#design">阅读双人旅程　→</a></div></div><div class="stats"><a href="#progress"><small>游戏任务已完成</small><b>43 / 46</b></a><a href="#progress/T46"><small>进行中</small><b>T46 · GitHub 项目归档</b></a><a href="#sync"><small>文件待核对</small><b>0 项</b></a></div>
+<article id="home"><div class="cover"><div><small>雪松镇　 /　项目手册</small><h1>两个人的水晶球</h1><p>从站台的六个音，到玻璃球里的一场雪。</p><a href="#design">阅读双人旅程　→</a></div></div><div class="stats"><a href="#progress"><small>游戏任务已完成</small><b>44 / 46</b></a><a href="#progress/T13"><small>待验证</small><b>T13 · 性能与真机</b></a><a href="#sync"><small>文件待核对</small><b>0 项</b></a></div>
 <h2>从 GitHub 在本机运行</h2>
 <p>准备 Node.js 24、Git 和 Git LFS，使用支持 WebGL 2 的浏览器。下列命令会取回完整工程和历次实录。仅运行游戏时可跳过视频下载，见下方说明。</p>
 <pre><code class="language-sh">git lfs install
 git clone https://github.com/PIGCAT110/Shengdantown.git
 cd Shengdantown
 npm ci
-node scripts/build.cjs --t26
 node server/launch.js --t43 --no-open
 </code></pre>
-<p>打开 <a href="http://127.0.0.1:4245/">本机车站</a>，按 Ctrl+C 停服。Windows 安装依赖后也可双击 <a href="%E5%90%AF%E5%8A%A8%E9%9B%AA%E6%9D%BE%E9%95%87-T43.cmd">启动雪松镇 T43</a>。T43 沿用名为 T26 的客户端构建入口。存档在本机首次启动后创建，与公网车票分开。</p>
+<p>打开 <a href="http://127.0.0.1:4245/">本机车站</a>，按 Ctrl+C 停服。Windows 安装依赖后也可双击 <a href="%E5%90%AF%E5%8A%A8%E9%9B%AA%E6%9D%BE%E9%95%87-T43.cmd">启动雪松镇 T43</a>。存档在本机首次启动后创建，与公网车票分开。</p>
+<p>以上命令使用归档的 T43 本机页面。要从当前源码重新构建，先执行 <code>node scripts/build.cjs --t26</code> 再启动。T43 沿用 T26 的构建文件名。该命令会覆盖 <code>output/雪松镇-T26.html</code>，新页面对应 T44 上线时的客户端，未加线上标记，和归档的本机页面有差异。</p>
 <p>历次实录和宣传片约 3.7 GiB。只玩游戏时，可将上面的克隆命令换成 <code>git -c lfs.fetchexclude=&quot;*&quot; clone https://github.com/PIGCAT110/Shengdantown.git</code>，日后在仓库里执行 <code>git lfs pull</code> 补齐视频。下载 ZIP 可能只包含视频指针。</p>
 <p>运行 <code>npm test</code> 检查游戏规则，运行 <code>node scripts/docs.cjs --check</code> 校验手册与文件基线。工程结构见<a href="#architecture">整体架构</a>，协作流程见<a href="#workflow">维护说明</a>。</p>
 <h2>T45 · 平安夜的双人车票</h2>
@@ -659,14 +659,20 @@ node server/launch.js --t43 --no-open
 <tr>
 <td>T46</td>
 <td>GitHub 项目归档</td>
-<td>进行中</td>
+<td>已完成</td>
 <td>2026-12-24</td>
-<td>已核对公开空仓库 PIGCAT110/Shengdantown 与本机目录。正在整理工程、资料和大文件，排除玩家数据。</td>
+<td><a href="../evidence/T46/README.md">上传与独立副本核对</a> · <a href="https://github.com/PIGCAT110/Shengdantown">GitHub 仓库</a>。105 个 LFS 视频均可获取，独立副本 357 项测试通过。未改线上服务。</td>
 </tr>
 </tbody></table></div>
 <h2>工作日志</h2>
 <p><strong>2026-12-24 · T46 开始</strong>　按用户指定的 GitHub 地址归档项目。远端初查无引用，本地此前无 Git 历史。现有文档基线通过，换机需要补齐手册构建依赖。计划复查提交内容、远端分支和干净副本。</p>
 <p><strong>T46 · 归档前检查</strong>　系统 Node 直接执行手册检查时缺少 marked。核对原有运行环境的版本后，在 package.json 和 package-lock.json 显式锁定 marked 17.0.5 作为开发依赖。游戏运行依赖不变。检查源码与证据中可能的凭据字段，已辨明历史记录里的合作动作编号和结算编号。排除 data、tmp、运行日志和桌面快捷方式，保留 logs/docs-baseline.json 供跨机器校验。</p>
+<p><strong>T46 · 工程首次推送</strong>　手册依赖和锁文件分别核对后运行 --ack，手册检查通过。首批 623 个文件写入 <a href="https://github.com/PIGCAT110/Shengdantown/commit/1ae27800ba9c48aa33d892a9b76e0ce3ef8c8f19">GitHub main 初始提交</a>。ls-remote 回读默认分支及提交一致。历史交付和视频继续分批上传。</p>
+<p><strong>T46 · 归档版本与重建</strong>　已推送<a href="https://github.com/PIGCAT110/Shengdantown/commit/79e24548feda716b236dd336194e929bcc6f10ff">离线构建和原稿</a>。将首批内容导出到空目录，npm ci 后构建并通过 T43 启动自检。归档本机页为 6,730,464 字节，源码重建为 6,731,523 字节。将归档的 Railway 页面在内存中移除 26 字节线上标记后，逐字节对照重建页一致。保留原版，README 说明按原版启动和重建的区别。</p>
+<p><strong>T46 · 回读与测试</strong>　在独立目录从 GitHub 克隆 79e2454 并重新安装依赖，重建页与首个干净副本的 SHA-256 相同。原版与重建版均通过 T43 内存库启动检查，已核对本地 Railway 包的 7 个文件。本机 npm test 通过 357 项，失败与跳过均为 0。大文件和实测资料仍在上传。</p>
+<p><strong>T46 · 历史资料</strong>　非视频记录分八批推送，并逐批核对 main。回读 370df97 共 4,248 个文件。该中间提交缺少仍在传输的 T45 等视频，独立副本的 T00 手册测试报告链接缺失。视频传完后重跑全套检查。</p>
+<p><strong>T46 · 视频抽验</strong>　GitHub LFS 首次确认 65 个可下载对象，合计 2,166,024,242 字节。<a href="https://github.com/PIGCAT110/Shengdantown/commit/7d455368205de7fb0cb54d6135087ae8195fc9ea">首批实录</a>推送后，在独立副本里按路径下载 T04 的 bells.webm，与本地原件的 SHA-256 一致。</p>
+<p><strong>T46 · 完整归档复核</strong>　<a href="https://github.com/PIGCAT110/Shengdantown/commit/f1ddfcc3b3b1fc4b71ab120eb2a55ab2b92b6bed">全部游戏和历史资料</a>在本地、远端 main 和独立副本一致。105 个视频的原件、指针、远端下载元数据均已核对。Git 与 LFS 完整性检查通过。补齐所有录像路径后，独立副本手册检查与 357 项测试通过，前述链接缺失已解决。详见 <a href="../evidence/T46/README.md">T46 记录</a>。</p>
 <p><strong>2026-12-24 · T44 开始</strong>　用户授权操作 Railway 控制台直至上线。已建立独立 cedar-town 项目和同名空服务，选择新加坡单实例。试用额度由同工作区共享，未升级套餐，未改既有项目。待挂载新卷、隔离打包和真实域名验证。</p>
 <p><strong>T44 · 云端准备</strong>　核对专用目录的 CLI 项目、生产环境和服务，均指向新建 cedar-town。新卷挂在 /data，显示 Ready，容量 500 MB。已分配 cedar-town-production.up.railway.app，域名就绪不代表应用已启动。</p>
 <p><strong>2026-12-15 · T00</strong>　核对旧稿与四张概念图，整理 D01～D06、R01～R14、T00～T14 和 Q01～Q22。米制图中的长度和时间来自几何计算。没有进行游戏开发、真机测试或上线。</p>
@@ -6307,6 +6313,8 @@ node server/launch.js --t43 --no-open
 <p>2026-12-24　<a href="../evidence/T44/README.md">验收说明</a>区分公网 WSS 测试、ChatGPT 浏览器首页和本机双浏览器交互。公网第二次部署原票可回访，首个实例已退出。不等于备份恢复演练。手机实机、异地玩家体验与并发容量未测。</p>
 <h2>Q52 · 新版宣传片</h2>
 <p>2026-12-24　对照<a href="../evidence/T45/shoot.json">七组取材</a>和<a href="../evidence/T45/edit.json">53 个镜头</a>抽查玩法、印章、动字和转场。全片 2560 × 1440，6,171 帧，时长 102.850 秒。<a href="../evidence/T45/check.json">逐帧解码与时间戳</a>通过，未检出长黑场或冻结，约 0.98 秒静音只出现在尾奏结束后。<a href="../evidence/T45/offline.json">离线播放</a>通过 10 章跳转和窄屏抽查。素材有调速及光流补帧，快速遮挡处可能有插值痕迹。详见<a href="../evidence/T45/README.md">检测门限与边界</a>。未在手机实机或发布平台验证。</p>
+<h2>Q53 · GitHub 项目归档</h2>
+<p>2026-12-24　<a href="../evidence/T46/README.md">独立克隆核验</a>通过。核对远端 main、全部视频的 SHA-256 指针与下载元数据、实录抽样下载、两种本机启动方式、手册及 357 项测试。未重新部署 Railway。</p>
 <footer><a href="../docs/QA.md">查看原稿 ↗</a><a href="#workflow">更新流程　→</a></footer></article><article hidden id="workflow"><div class="eyebrow">维护　/　14</div><h1>文档持续维护</h1><h2>何时更新</h2>
 <div class="hscroll" tabindex="0"><table>
 <thead>

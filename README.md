@@ -15,11 +15,12 @@ git lfs install
 git clone https://github.com/PIGCAT110/Shengdantown.git
 cd Shengdantown
 npm ci
-node scripts/build.cjs --t26
 node server/launch.js --t43 --no-open
 ```
 
-打开 [本机车站](http://127.0.0.1:4245/)，按 Ctrl+C 停服。Windows 安装依赖后也可双击 [启动雪松镇 T43](output/启动雪松镇-T43.cmd)。T43 沿用名为 T26 的客户端构建入口。存档在本机首次启动后创建，与公网车票分开。
+打开 [本机车站](http://127.0.0.1:4245/)，按 Ctrl+C 停服。Windows 安装依赖后也可双击 [启动雪松镇 T43](output/启动雪松镇-T43.cmd)。存档在本机首次启动后创建，与公网车票分开。
+
+以上命令使用归档的 T43 本机页面。要从当前源码重新构建，先执行 `node scripts/build.cjs --t26` 再启动。T43 沿用 T26 的构建文件名。该命令会覆盖 `output/雪松镇-T26.html`，新页面对应 T44 上线时的客户端，未加线上标记，和归档的本机页面有差异。
 
 历次实录和宣传片约 3.7 GiB。只玩游戏时，可将上面的克隆命令换成 `git -c lfs.fetchexclude="*" clone https://github.com/PIGCAT110/Shengdantown.git`，日后在仓库里执行 `git lfs pull` 补齐视频。下载 ZIP 可能只包含视频指针。
 
