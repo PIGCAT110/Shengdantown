@@ -1,0 +1,21 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "mp4": "595116846c44b7799859dfad99bee6341d6d9416fbf2d50072cc6479c1541885",
+  "edge": "159.0.4402.55",
+  "id": "journey",
+  "frames": 2760,
+  "fps": 60,
+  "readback": {
+    "frames": 2760,
+    "halves": [
+      {
+        "minRange": 200,
+        "at": 702,
+        "blank": [],
+        "longest": 0,
+        "changed": 2759,
+        "meanChange": 29716.414280536424
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "webm": "27524ce8af23abbf14ed66805b405010b43df306ce278a641b683afbf01f495e",
+  "edge": "159.0.4402.55",
+  "errors": [],
+  "requests": [],
+  "windows": [
+    {
+      "start": {
+        "width": 1440,
+        "height": 960,
+        "overflow": 0,
+        "view": "platform-follow-0.jpg",
+        "before": "../T03-light/platform-follow-0.jpg"
+      },
+      "low": {
+        "width": 1440,
+        "height": 960,
+        "overflow": 0,
+        "view": "bells-follow-2.jpg",
+        "before": "bells-follow-2-low.jpg"
+      }
+    },
+    {
+      "start": {
+        "width": 844,
+        "height": 390,
+        "overflow": 0,
+        "view": "platform-follow-0.jpg",
+        "before": "../T03-light/platform-follow-0.jpg"
+      },
+      "low": {
+        "width": 844,
+        "height": 390,
+        "overflow": 0,
+        "view": "bells-follow-2.jpg",
+        "before": "bells-follow-2-low.jpg"
+      }
+    },
+    {
+      "start": {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "view": "platform-follow-0.jpg",
+        "before": "../T03-light/platform-follow-0.jpg"
+      },
+      "low": {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "view": "bells-follow-2.jpg",
+        "before": "bells-follow-2-low.jpg"
+      }
+    }
+  ],
+  "stills": 339,
+  "video": {
+    "width": 1280,
+    "height": 800,
+    "duration": 16.8093,
+    "advanced": 0.189071,
+    "samples": [
+      {
+        "at": 0.367953,
+        "shown": 0.361,
+        "bytes": 105667
+      },
+      {
+        "at": 3.909439,
+        "shown": 3.918,
+        "bytes": 103409
+      },
+      {
+        "at": 6.913145,
+        "shown": 6.917,
+        "bytes": 101169
+      },
+      {
+        "at": 8.907186,
+        "shown": 8.916,
+        "bytes": 89223
+      },
+      {
+        "at": 12.367155,
+        "shown": 12.371,
+        "bytes": 104480
+      },
+      {
+        "at": 14.789198,
+        "shown": 14.793,
+        "bytes": 85369
+      },
+      {
+        "at": 16.51419,
+        "shown": 16.523,
+        "bytes": 105543
+      }
+    ]
+  },
+  "sound": {
+    "sampleRate": 48000,
+    "duration": 16.8,
+    "channels": 2,
+    "peak": 0.25501397252082825,
+    "windows": [
+      {
+        "expected": 523.25,
+        "loudest": 523.25,
+        "levels": [
+          0.10590081549710019,
+          0.004485535011761638,
+          0.002206571832788715,
+          0.00145026403912076
+        ],
+        "prior": 0.0004494147979000119
+      },
+      {
+        "expected": 587.33,
+        "loudest": 587.33,
+        "levels": [
+          0.0039822744306317595,
+          0.10395275154636159,
+          0.004310137331938713,
+          0.0017996218996342306
+        ],
+        "prior": 0.0012429099462557438
+      },
+      {
+        "expected": 659.25,
+        "loudest": 659.25,
+        "levels": [
+          0.002037288762963904,
+          0.004198280149386373,
+          0.11293372195273689,
+          0.0012018782171372146
+        ],
+        "prior": 0.0008525188890743996
+      },
+      {
+        "expected": 783.99,
+        "loudest": 783.99,
+        "levels": [
+          0.001072316398249624,
+          0.0016316270938352886,
+          0.0012273892558871285,
+          0.10088084387833134
+        ],
+        "prior": 0.000556131632816955
+      }
+    ]
+  }
+}

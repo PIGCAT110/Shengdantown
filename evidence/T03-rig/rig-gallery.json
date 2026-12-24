@@ -1,0 +1,402 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "checked": [
+    "assets",
+    "rig-motion",
+    "steps-fine/positions",
+    "steps-light/positions",
+    "photographs",
+    "journey",
+    "stride",
+    "journey-decode",
+    "stride-decode",
+    "photographs-uhd",
+    "winter-cost-uhd",
+    "controls",
+    "actions",
+    "views",
+    "comparison",
+    "playback",
+    "cold-1",
+    "cold-2",
+    "cold-3",
+    "standard",
+    "economy",
+    "winter-cost",
+    "retained",
+    "onset"
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 960,
+      "seek": [
+        {
+          "name": "platform",
+          "at": 0,
+          "time": 0.0034,
+          "still": "photo-platform.png"
+        },
+        {
+          "name": "steps",
+          "at": 4.3,
+          "time": 4.3033,
+          "still": "photo-stitches.png"
+        },
+        {
+          "name": "paws",
+          "at": 9.7,
+          "time": 9.7037,
+          "still": "photo-hello.png"
+        },
+        {
+          "name": "ice",
+          "at": 19.1,
+          "time": 19.1025,
+          "still": "photo-ice.png"
+        },
+        {
+          "name": "ski",
+          "at": 23.5,
+          "time": 23.5021,
+          "still": "photo-slope.png"
+        },
+        {
+          "name": "wood",
+          "at": 32.7,
+          "time": 32.7021,
+          "still": "photo-forest.png"
+        },
+        {
+          "name": "bake",
+          "at": 36.2,
+          "time": 36.2025,
+          "still": "photo-pastry.png"
+        },
+        {
+          "name": "garland",
+          "at": 39.7,
+          "time": 39.7022,
+          "still": "photo-garland.png"
+        },
+        {
+          "name": "tower",
+          "at": 42.5,
+          "time": 42.5038,
+          "still": "photo-tower.png"
+        }
+      ],
+      "links": {
+        "motion": 13,
+        "photos": 20,
+        "index": 9
+      },
+      "comparisons": [
+        {
+          "name": "侧面起停",
+          "time": 0.0064
+        },
+        {
+          "name": "转身折返",
+          "time": 2.5033
+        },
+        {
+          "name": "向前行走",
+          "time": 6.6034
+        },
+        {
+          "name": "冰上蹬伸",
+          "time": 9.1038
+        }
+      ],
+      "nudgedAt": 2550,
+      "steps": 108,
+      "extra": 8
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "seek": [
+        {
+          "name": "platform",
+          "at": 0,
+          "time": 0.0065,
+          "still": "photo-platform.png"
+        },
+        {
+          "name": "steps",
+          "at": 4.3,
+          "time": 4.3042,
+          "still": "photo-stitches.png"
+        },
+        {
+          "name": "paws",
+          "at": 9.7,
+          "time": 9.7038,
+          "still": "photo-hello.png"
+        },
+        {
+          "name": "ice",
+          "at": 19.1,
+          "time": 19.1026,
+          "still": "photo-ice.png"
+        },
+        {
+          "name": "ski",
+          "at": 23.5,
+          "time": 23.5024,
+          "still": "photo-slope.png"
+        },
+        {
+          "name": "wood",
+          "at": 32.7,
+          "time": 32.7025,
+          "still": "photo-forest.png"
+        },
+        {
+          "name": "bake",
+          "at": 36.2,
+          "time": 36.2027,
+          "still": "photo-pastry.png"
+        },
+        {
+          "name": "garland",
+          "at": 39.7,
+          "time": 39.7021,
+          "still": "photo-garland.png"
+        },
+        {
+          "name": "tower",
+          "at": 42.5,
+          "time": 42.5038,
+          "still": "photo-tower.png"
+        }
+      ],
+      "links": {
+        "motion": 13,
+        "photos": 20,
+        "index": 9
+      },
+      "comparisons": [
+        {
+          "name": "侧面起停",
+          "time": 0.0073
+        },
+        {
+          "name": "转身折返",
+          "time": 2.5036
+        },
+        {
+          "name": "向前行走",
+          "time": 6.6036
+        },
+        {
+          "name": "冰上蹬伸",
+          "time": 9.1035
+        }
+      ],
+      "nudgedAt": 2550,
+      "steps": 27,
+      "extra": 8
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "seek": [
+        {
+          "name": "platform",
+          "at": 0,
+          "time": 0.0078,
+          "still": "photo-platform.png"
+        },
+        {
+          "name": "steps",
+          "at": 4.3,
+          "time": 4.3025,
+          "still": "photo-stitches.png"
+        },
+        {
+          "name": "paws",
+          "at": 9.7,
+          "time": 9.7033,
+          "still": "photo-hello.png"
+        },
+        {
+          "name": "ice",
+          "at": 19.1,
+          "time": 19.1024,
+          "still": "photo-ice.png"
+        },
+        {
+          "name": "ski",
+          "at": 23.5,
+          "time": 23.5025,
+          "still": "photo-slope.png"
+        },
+        {
+          "name": "wood",
+          "at": 32.7,
+          "time": 32.7022,
+          "still": "photo-forest.png"
+        },
+        {
+          "name": "bake",
+          "at": 36.2,
+          "time": 36.2022,
+          "still": "photo-pastry.png"
+        },
+        {
+          "name": "garland",
+          "at": 39.7,
+          "time": 39.7024,
+          "still": "photo-garland.png"
+        },
+        {
+          "name": "tower",
+          "at": 42.5,
+          "time": 42.5045,
+          "still": "photo-tower.png"
+        }
+      ],
+      "links": {
+        "motion": 13,
+        "photos": 20,
+        "index": 9
+      },
+      "comparisons": [
+        {
+          "name": "侧面起停",
+          "time": 0.0087
+        },
+        {
+          "name": "转身折返",
+          "time": 2.5037
+        },
+        {
+          "name": "向前行走",
+          "time": 6.6037
+        },
+        {
+          "name": "冰上蹬伸",
+          "time": 9.1037
+        }
+      ],
+      "nudgedAt": 2550,
+      "steps": 27,
+      "extra": 8
+    }
+  ],
+  "images": {
+    "steps-light/walk-0.jpg": "77f1c0b0aa29c04770901d4d7a0f944c7d876eb635a1379d774ca9e5a5f6e26f",
+    "steps-light/walk-1.jpg": "65ff9f8a4c1bb6b51c06079bb040df7dbfb7b3b47ff5ef63be1dc111931d7562",
+    "steps-light/walk-2.jpg": "a1f539966ea6b9f26fea680598221e4e6e483ed95da3448d42286479d8355318",
+    "steps-light/walk-3.jpg": "6c3a2300ba4e913c703e7877ebb51a4259368b0f1dac537556d8a28ef161d568",
+    "steps-light/walk-4.jpg": "97a5c561ef2091b2ce9b4e9db274e126c707bc2e2e69b8a2454144e24ea1c532",
+    "steps-light/walk-5.jpg": "40b44cff6a632a070560575023093c0c91fe7ba38766f800a6b9640bc4db642c",
+    "steps-light/walk-6.jpg": "c92eb79c96272ff742b1dbf8c4794c72b4fa069fc60b5a04011934082fb2d3db",
+    "steps-light/walk-7.jpg": "fdcd14db6f449f24a2d0e64bf9b342df00cd347554d8241e6427b820b3d07c82",
+    "steps-light/walk-8.jpg": "aa0e963bca3dbfe7cbd439d2dfa8ac2669b86f22ce4228c09952a5b8ea439294",
+    "steps-light/walk-9.jpg": "cf89090aadcec8e8869d18f07d4c881a079ee2d169c85d9aca3207d7ec39eb03",
+    "steps-light/walk-10.jpg": "f859f931e310cd61708bf6e963245af5711e02ff5ac29e017f400aa2644ac27f",
+    "steps-light/walk-11.jpg": "792bbd14e905769924cc808cc3a5ea886f7db676fc96f246c45e80d702744bba",
+    "steps-light/ice-0.jpg": "3b2bf1f69cac28f9da3bc16d0583d1fcd1ef78ee5453510144681c6cc16b0f71",
+    "steps-light/ice-1.jpg": "127512e1bc7ff6956d0c0d242c1bac4961d1687724abc52fc6732311bad183dc",
+    "steps-light/ice-2.jpg": "157463b3918d2a4b719a1bb901f454bb70575a7f85b8f0a7266859ec051429ab",
+    "steps-light/ice-3.jpg": "489575ff9f4677c95c42a38a80fb86562ece2e6b3513fc83173b0a44c5a49960",
+    "steps-light/ice-4.jpg": "a43b7ebd9739fd679536d418475d9465f5ef19f24899fe56ff536dc15ec7f7b8",
+    "steps-light/ice-5.jpg": "a525d9919648642a0fd6775228993ce1ccc9bb3adc60d8cccd7be51832540c58",
+    "steps-light/ice-6.jpg": "33897dedb6fcae6f4a84a42b8c8f17d26d7f082acd83bbd034e6eda617183a91",
+    "steps-light/ice-7.jpg": "6244b1095142dc759646068895072b131fe0b454d475b39ee839eb28e7672682",
+    "steps-light/ice-8.jpg": "cc9c7d96dafda24afe48f0ec64cc252b102a1a277e10c0d5e0970eb082071112",
+    "steps-light/ice-9.jpg": "5903e3031c6c51734699f0208b0c2391034a93a8ca41cf3f18090ce1a46557af",
+    "steps-light/ice-10.jpg": "0f3f0c06ba8b26f31a89b79cad65c0aacd86ef725e2231a8890858a55824cb84",
+    "steps-light/ice-11.jpg": "fb24afc78bdd810607fb9cf12914531558de2df65f6be0842f28a0de990f384b",
+    "steps-light/turn-0.jpg": "df3f0f44a8de5bcd35fadda6bcf15d8b810f6570bb977e09df469b3f52b78b73",
+    "steps-light/turn-1.jpg": "604bfaa11106d8ac14d4a15e413ee6ca8fda72cd9f8d1e76948c32ea765acd99",
+    "steps-light/turn-2.jpg": "f51d541d8de4e32344601b015f667f4e10a1f2f04db542a81062cded48da525b",
+    "steps-light/turn-3.jpg": "63ba3daabbe4b0f86cef723b81cf69935433fe95356e4e01bba23c34d5bddc59",
+    "steps-light/turn-4.jpg": "30e7b599635ca8642eaa479e55bbae1f77e6de33465782d1761ce71b7fa917a6",
+    "steps-light/turn-5.jpg": "cf30d9f62045e138ddaa213cf73c906b8575518ad8ac393ad1fbfcfc99f9b48e",
+    "steps-light/turn-6.jpg": "ea30f2ca0185d49c0eb24c6b97a1238969bee3f8f1e4bf14350a335c3f3b6414",
+    "steps-light/turn-7.jpg": "c90e5d094da4e6233a70e1ca203bc9ce7be70abebf263d47031315261f22240c",
+    "steps-light/turn-8.jpg": "3128fcf4ccf11640ce1b09b1f7ac1fec613aa54d4b638492bbe5dc729d1f9a8f",
+    "steps-light/turn-9.jpg": "34d26775e19f9e8164640ac39a5afa35e0d0ffc71cbea6e8fe01b438c9eabb24",
+    "steps-light/turn-10.jpg": "7bafa064595ceaef8ffd330598f953c7caf54dc031a18a4d9b5aaf1139ab0d55",
+    "steps-light/turn-11.jpg": "53ba567202840fe2cb0e984a38fd68a70561801e41df570a03e80f816d42b084",
+    "steps-fine/walk-0.jpg": "bc6fa3a5de3484c903f311463d12572bd4fb31338a5e27ce3dc01dba23720d23",
+    "steps-fine/walk-1.jpg": "f6b74fb2c013fa4d5f07c1abf344618e5f4750f05b2f8fcf0f24519c29da9eea",
+    "steps-fine/walk-2.jpg": "e5f856375e4c5e9d5b63b53c005994e1b41ceeb406c13af5ecae46ba3beabac9",
+    "steps-fine/walk-3.jpg": "bc8d5e2b81295b5d596dbdcf7f5650e9517d8c00c4751aa98912e589bc8285c6",
+    "steps-fine/walk-4.jpg": "bb672832f171a97f77e1d25b75836e1a31e5b3e433e786754c5b0f71c469d7df",
+    "steps-fine/walk-5.jpg": "b3cef25b505941cd36ee17967798960957399cf223686e8083b07b7a77d65c78",
+    "steps-fine/walk-6.jpg": "80a3e16e9c329b0a8c9841b9f4b69e03077174892c4a686ee1645d547046a82e",
+    "steps-fine/walk-7.jpg": "6e25089bab2343d23a57307b446fa625e705ab6c01cfbc3fc1549ef387c4f918",
+    "steps-fine/walk-8.jpg": "11078ff196c74bd2e7508a4a8746644b37664f466ee5139bba3a65e571f287c6",
+    "steps-fine/walk-9.jpg": "edf30e3f2031b43a8cab7eb6eaa8ec1a0ac1e969861b689642fe9b5472d5f074",
+    "steps-fine/walk-10.jpg": "3821998fd56bc7aebc188ff1913e87fc37618338930c0ce809f5c247999a03e6",
+    "steps-fine/walk-11.jpg": "756c93f412741a9e80a06cf0729c5c3b1d4d9fa363856bb442187897e6bdbfa2",
+    "steps-fine/ice-0.jpg": "b58aa06f74e19028575a668176433e4c39dae22de18b222c9ef314472a0a0416",
+    "steps-fine/ice-1.jpg": "2458f2b1f2be9d6299c1fcfb3b5bf46282d347c3d9decfdfce04ff9375dfe7b2",
+    "steps-fine/ice-2.jpg": "7aab0c89025d86e41e489e7ef6c9a24052afce5f000057e272ec50c145b5e8c2",
+    "steps-fine/ice-3.jpg": "a66d9ee68788ba554a2b5390ffa217501df1a24f779f42a1f21710a775a2618b",
+    "steps-fine/ice-4.jpg": "4116f59ceaf760e2c5acfdbe3fbc03a2d1a2fd13f11366ab9967081f54d86e49",
+    "steps-fine/ice-5.jpg": "1d572c3db23121ba13d491a99deb1b78193f958c83b76335066fcec442d72186",
+    "steps-fine/ice-6.jpg": "eb1acaa38e49dd2176d1742e260d35c49340669473b0468648cf59bc940a65d8",
+    "steps-fine/ice-7.jpg": "a3ea7fabff31ea42809ed4b38b4bfc880cd64388efbc558837b66ffcec686ce6",
+    "steps-fine/ice-8.jpg": "5eb7f2eb31c00d6888dc1cce013d9a322a0fa5c93a1e5db98ab623e2a6ed750d",
+    "steps-fine/ice-9.jpg": "729983eae9995d7593d47cbcae380dedc33dd446e4ac5f61a2a12c71e3b6c477",
+    "steps-fine/ice-10.jpg": "73f983016dc1215ca44c70af0d05c4dc70162e32abf0004df1d8b317a7992dec",
+    "steps-fine/ice-11.jpg": "1e7eadec98ccddbe2f986b90c2c19037a414a4e4258cb916f805741f9a02c993",
+    "steps-fine/turn-0.jpg": "edf430112a1f4965282c93ada20533a1c80c257ade5eb14c4f8b436d1dc523e4",
+    "steps-fine/turn-1.jpg": "1d9fe963f7f0ac36c5c1290db824eb4c939ffb1b614004df665c2c0a199b0f30",
+    "steps-fine/turn-2.jpg": "b614d5d747c8c3d59606693ddfb574e81b9c3a6ade4cd49e05e1b34dac9d9d9d",
+    "steps-fine/turn-3.jpg": "02ebd206f113fd5c2d380fd180dd564164f341660d4ffb8246a39f56122bd2ab",
+    "steps-fine/turn-4.jpg": "876f939a6f3ca08f170a88a8f6f83a6f0b16a9dfbfbeee3f9187bded42f6fe5f",
+    "steps-fine/turn-5.jpg": "07f66aa18a0636c78ef9cb44383c429ce28c86343aca48165757d53c2388b4aa",
+    "steps-fine/turn-6.jpg": "db9f0341ac72df2186d7145d3a4ceb2144f7c8707eeab8dbb0c05efa66bdcf77",
+    "steps-fine/turn-7.jpg": "6d3017a2dcd679a312926e0c39cb35f36f6e154f477d36879551d567c5f0c927",
+    "steps-fine/turn-8.jpg": "41d14bec3ad41b1d821891070c7bf82a86a523aa73c9de395d507d317f9714c6",
+    "steps-fine/turn-9.jpg": "3f01305b4434aeb36d7f14633df1b0058b70764903791678142346c6ed40aa14",
+    "steps-fine/turn-10.jpg": "c37fc08e8ffed26af434bc5fbf6f84fb3b9861210e93cddf84d9b500f6dad205",
+    "steps-fine/turn-11.jpg": "87e801dab00c29a72b79b63702130be9dd0da5a05e98fbfadfdaf748ce146546",
+    "steps-fine/run-0.jpg": "0398d79451974796701d5f97f9a02b3018d4d97a2cbb172808a759e57cf0edb5",
+    "steps-fine/run-1.jpg": "2cd3ad8b2a513d6d9e664f22f8746c11677781fef2ac67b8a568f0c858fdf3ae",
+    "steps-fine/run-2.jpg": "ac7601ea9f588bde89eb09ef15047c2444a1eff84c77917c6dbc91c99cdd56fa",
+    "steps-fine/run-3.jpg": "48c837afc89d74685599f8b57bec6481e1c9a04f84f2835330cc731176257ba8",
+    "steps-fine/run-4.jpg": "d3206b26bf2b2d10ceceae5d6f1ef6722e0048674ff6a1a771ecdab9212bb041",
+    "steps-fine/run-5.jpg": "97e765019036f9054a4d1fe97ed1a52e912b7b2c1e705f92b2afe5eb9ee90e05",
+    "steps-fine/run-6.jpg": "0fc33086929dbcc412545405e9bae56db26160498f0458eaf9c91399b9d5436b",
+    "steps-fine/run-7.jpg": "f1d27555343a05478672f85988477d344dc3f383e906612a4e31e991fe1c8e78",
+    "steps-fine/run-8.jpg": "3df33ea25b13bc3a66ff2896139098b9a62a29c30e2a296c1f3155e495023f81",
+    "steps-fine/run-9.jpg": "f3bba4cdd7de378a160289d44a4484328a76d991b32567450feff3f9730d7278",
+    "steps-fine/run-10.jpg": "ee8dedecf861e3e5d710449d9cac415ecea33ecb6f9fffa99382cdcb43ceff90",
+    "steps-fine/run-11.jpg": "78dbcab595567e2883c4e750112f97befe900f12b6ccaeb1e41bc786d11bce1e",
+    "steps-fine/ski-0.jpg": "e7da7884a6319a27f131acea72caaa9acb3bfaedf6567bac3765ab540256bd71",
+    "steps-fine/ski-1.jpg": "91163b8f3ca056adebb52facdb4ed1e66476a8c0325beba4f71ffc45e82763bd",
+    "steps-fine/ski-2.jpg": "392769cc902906a31bfc21b8315e9639bb2a8fd7201b54c8aa70cec6c0371c4d",
+    "steps-fine/ski-3.jpg": "5a4e18adf01c2ce3f5138c25abab537c58dcba4a1e2ab77ea04ab34810b07bed",
+    "steps-fine/ski-4.jpg": "e7e199171703d38d43c4d5b2f4ad53a053ed798a2775b99e19c7396075225603",
+    "steps-fine/ski-5.jpg": "758309f01b04334aec949b6ca5def62795a812ac7149a3592750693b4f429c99",
+    "steps-fine/ski-6.jpg": "1db55c7899087ce7fbde72a671f3ff8d08122e4cc6c94f2b529677af26d43ce9",
+    "steps-fine/ski-7.jpg": "9d441226da22d55b90170d3223dd6ca2389fef3f75fcfe0b15f8bdf7a8b2a254",
+    "steps-fine/ski-8.jpg": "8951d29ab046a83fb16d8c77831ec15c331705a45951cf2fa4d079b6dd20aa5d",
+    "steps-fine/ski-9.jpg": "4f8841e18b6cea04d3028af79ed422d2efb70a4e76db4f6228da32c148dc9509",
+    "steps-fine/ski-10.jpg": "f03b119b2a02f1a4e47342b509ed5d5d97fa64aa3e21a337e700219de828bf57",
+    "steps-fine/ski-11.jpg": "d09d01fb537aeb1fbb422e894585038a2c8c31066baf88133a8260f17053fbe7",
+    "steps-fine/kitten-0.jpg": "ff9d0f62272636002df32d791cc7aa2a1d3c69213f65dd67f3c033605deb1a7a",
+    "steps-fine/kitten-1.jpg": "149522e1a2140fe60a11e05588608d0169c4df9c8434cb641ca7bf98616fd953",
+    "steps-fine/kitten-2.jpg": "e39a940af01f1e3e89151a1c45a015809805b933b06c7e08fb18945bfd80a140",
+    "steps-fine/kitten-3.jpg": "a800c93dfe6c4d8ec1b2288931e158a6feeb739d29ea3d1d1cecee553f19f17d",
+    "steps-fine/kitten-4.jpg": "5c258c6579e238c09b0b66bad36c4c2bfed536e8deb73b9af5d7e7215cc311c3",
+    "steps-fine/kitten-5.jpg": "8cc746e8accdb24748b4435149adb59fdf63b15d0119de0a844fb0c5e0f5880f",
+    "steps-fine/kitten-6.jpg": "86d2f804952cc3c3cf47da0fee7118a5822e0fc31ed8369d94cf60bc02b9abbd",
+    "steps-fine/kitten-7.jpg": "d1dbd4ee27eec714682eb52fd8f7061f442f3192d5bbe756e028c7b2286cf724",
+    "steps-fine/kitten-8.jpg": "6e2ec4f9d85433a52e9fbb61f2235bfdfad00e953fb7c91c5d486689dd7cf9e3",
+    "steps-fine/kitten-9.jpg": "1455da45a1aff6f5090da6149286409eb2a75c5a4341f48c0f9c886e3b9893e4",
+    "steps-fine/kitten-10.jpg": "a43be6e69c1601c73921880bd4da2a0eca0a68602f2f7c597b82f78bf3b1d496",
+    "steps-fine/kitten-11.jpg": "5f9c3ace995626eea843acf4a256b7e5ffb35ab86b28d875ddf353884513971c"
+  },
+  "errors": [],
+  "network": [],
+  "edge": "159.0.4402.55"
+}

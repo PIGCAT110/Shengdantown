@@ -1,0 +1,119 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "edge": "159.0.4402.55",
+  "results": [
+    {
+      "mute": false,
+      "tones": 2,
+      "windows": [
+        {
+          "at": 10836.2,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        },
+        {
+          "at": 12155.6,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": true,
+      "tones": 0,
+      "windows": [
+        {
+          "at": 7379.2,
+          "deltas": [
+            [
+              270.6999999999998,
+              27.799999999999272
+            ]
+          ],
+          "peak": 27.799999999999272,
+          "longTasks": []
+        },
+        {
+          "at": 8698.6,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": true,
+      "tones": 0,
+      "windows": [
+        {
+          "at": 7221.9,
+          "deltas": [],
+          "peak": 20.899999999999636,
+          "longTasks": []
+        },
+        {
+          "at": 8527.4,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": false,
+      "tones": 2,
+      "windows": [
+        {
+          "at": 7205,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        },
+        {
+          "at": 8517.5,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": false,
+      "tones": 2,
+      "windows": [
+        {
+          "at": 7151.2,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        },
+        {
+          "at": 8470.6,
+          "deltas": [],
+          "peak": 7,
+          "longTasks": []
+        }
+      ]
+    },
+    {
+      "mute": true,
+      "tones": 0,
+      "windows": [
+        {
+          "at": 7693.5,
+          "deltas": [],
+          "peak": 7.099999999999454,
+          "longTasks": []
+        },
+        {
+          "at": 8999.2,
+          "deltas": [],
+          "peak": 7.100000000000364,
+          "longTasks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "edge": "159.0.4402.55",
+  "errors": [],
+  "network": [],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 960,
+      "shots": [
+        {
+          "photo": "photo-platform.png",
+          "art": "../../output/art/06-近跟视角/01.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-station-eyes.png",
+          "art": "../../output/art/05-站台上的四只铃-第一人称UE风格-v2.png",
+          "width": 2560,
+          "refWidth": 1671,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-bake.png",
+          "art": "../../output/art/06-近跟视角/02.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-ice.png",
+          "art": "../../output/art/06-近跟视角/03.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-forest.png",
+          "art": "../../output/art/06-近跟视角/04.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-garland.png",
+          "art": "../../output/art/06-近跟视角/05.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-tower.png",
+          "art": "../../output/art/06-近跟视角/06.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        }
+      ],
+      "uhd": [
+        "uhd-portrait.png",
+        "uhd-kitten.png",
+        "uhd-hello.png",
+        "uhd-slope.png",
+        "uhd-platform.png",
+        "uhd-station-eyes.png",
+        "uhd-bake.png",
+        "uhd-ice.png",
+        "uhd-forest.png",
+        "uhd-garland.png",
+        "uhd-tower.png"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "shots": [
+        {
+          "photo": "photo-platform.png",
+          "art": "../../output/art/06-近跟视角/01.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-station-eyes.png",
+          "art": "../../output/art/05-站台上的四只铃-第一人称UE风格-v2.png",
+          "width": 2560,
+          "refWidth": 1671,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-bake.png",
+          "art": "../../output/art/06-近跟视角/02.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-ice.png",
+          "art": "../../output/art/06-近跟视角/03.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-forest.png",
+          "art": "../../output/art/06-近跟视角/04.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-garland.png",
+          "art": "../../output/art/06-近跟视角/05.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-tower.png",
+          "art": "../../output/art/06-近跟视角/06.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        }
+      ],
+      "uhd": [
+        "uhd-portrait.png",
+        "uhd-kitten.png",
+        "uhd-hello.png",
+        "uhd-slope.png",
+        "uhd-platform.png",
+        "uhd-station-eyes.png",
+        "uhd-bake.png",
+        "uhd-ice.png",
+        "uhd-forest.png",
+        "uhd-garland.png",
+        "uhd-tower.png"
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "shots": [
+        {
+          "photo": "photo-platform.png",
+          "art": "../../output/art/06-近跟视角/01.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-station-eyes.png",
+          "art": "../../output/art/05-站台上的四只铃-第一人称UE风格-v2.png",
+          "width": 2560,
+          "refWidth": 1671,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-bake.png",
+          "art": "../../output/art/06-近跟视角/02.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-ice.png",
+          "art": "../../output/art/06-近跟视角/03.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-forest.png",
+          "art": "../../output/art/06-近跟视角/04.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-garland.png",
+          "art": "../../output/art/06-近跟视角/05.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        },
+        {
+          "photo": "photo-tower.png",
+          "art": "../../output/art/06-近跟视角/06.png",
+          "width": 2560,
+          "refWidth": 1672,
+          "visible": [
+            true,
+            true
+          ],
+          "overflow": 0,
+          "linked": true
+        }
+      ],
+      "uhd": [
+        "uhd-portrait.png",
+        "uhd-kitten.png",
+        "uhd-hello.png",
+        "uhd-slope.png",
+        "uhd-platform.png",
+        "uhd-station-eyes.png",
+        "uhd-bake.png",
+        "uhd-ice.png",
+        "uhd-forest.png",
+        "uhd-garland.png",
+        "uhd-tower.png"
+      ]
+    }
+  ]
+}

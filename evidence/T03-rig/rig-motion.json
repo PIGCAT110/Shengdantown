@@ -1,0 +1,2843 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "edge": "159.0.4402.55",
+  "tests": [
+    {
+      "id": "小满",
+      "mode": "walk",
+      "hz": 30,
+      "steps": 9,
+      "phase": 0.9618134,
+      "limits": {
+        "plants": 147,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          66.6031212
+        ],
+        "y": [
+          0.5245161,
+          0.5472379
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.3861447,
+        "maxElbow": 54.2699387,
+        "opposed": 52,
+        "together": 0,
+        "maxHipChange": 0.0086466,
+        "lockedPairs": 136,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -28.2378892,
+          9.6363584
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          66.6031212
+        ],
+        "bootClearance": [
+          0,
+          0.0247244
+        ],
+        "swingHeight": [
+          0,
+          0.0247244
+        ]
+      },
+      "peaks": {
+        "contact": [
+          22,
+          0.7333333,
+          0.1165253
+        ],
+        "maxHipChange": [
+          92,
+          3.0666667,
+          0.9840846
+        ],
+        "error": [
+          119,
+          3.9666667,
+          0.9868033
+        ]
+      },
+      "end": [
+        0,
+        112.4600941
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "walk",
+      "hz": 60,
+      "steps": 9,
+      "phase": 0.9575378,
+      "limits": {
+        "plants": 295,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          66.4684253
+        ],
+        "y": [
+          0.5239053,
+          0.5470234
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.3562114,
+        "maxElbow": 54.3572245,
+        "opposed": 107,
+        "together": 0,
+        "maxHipChange": 0.0064801,
+        "lockedPairs": 284,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -28.5479932,
+          9.8509101
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          66.0195582
+        ],
+        "bootClearance": [
+          0,
+          0.0231759
+        ],
+        "swingHeight": [
+          0,
+          0.0231759
+        ]
+      },
+      "peaks": {
+        "contact": [
+          111,
+          1.85,
+          0.5139724
+        ],
+        "maxHipChange": [
+          201,
+          3.35,
+          0.9903688
+        ],
+        "error": [
+          50,
+          0.8333333,
+          0.237777
+        ]
+      },
+      "end": [
+        0,
+        112.4609013
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "walk",
+      "hz": 144,
+      "steps": 9,
+      "phase": 0.9546493,
+      "limits": {
+        "plants": 704,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          66.7267531
+        ],
+        "y": [
+          0.5238858,
+          0.5472729
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.352982,
+        "maxElbow": 54.3570163,
+        "opposed": 258,
+        "together": 0,
+        "maxHipChange": 0.0029167,
+        "lockedPairs": 693,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -28.5887457,
+          9.8722572
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          65.932627
+        ],
+        "bootClearance": [
+          0,
+          0.0229989
+        ],
+        "swingHeight": [
+          0,
+          0.0229989
+        ]
+      },
+      "peaks": {
+        "contact": [
+          34,
+          0.2361111,
+          0.4859368
+        ],
+        "maxHipChange": [
+          94,
+          0.6527778,
+          0.0082427
+        ],
+        "error": [
+          136,
+          0.9444444,
+          0.3743633
+        ]
+      },
+      "end": [
+        0,
+        112.4609525
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "turn",
+      "hz": 30,
+      "steps": 13,
+      "phase": 0.5121265,
+      "limits": {
+        "plants": 157,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          78.3317217
+        ],
+        "y": [
+          0.5227331,
+          0.5472379
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 32.2512411,
+        "maxElbow": 54.2334593,
+        "opposed": 18,
+        "together": 3,
+        "maxHipChange": 0.014,
+        "lockedPairs": 140,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -38.1893248,
+          8.9350611
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          78.3317217
+        ],
+        "bootClearance": [
+          0,
+          0.0626659
+        ],
+        "swingHeight": [
+          0,
+          0.0626659
+        ]
+      },
+      "peaks": {
+        "contact": [
+          51,
+          1.7,
+          0.6173709
+        ],
+        "maxHipChange": [
+          72,
+          2.4,
+          0.1173709
+        ],
+        "error": [
+          68,
+          2.2666667,
+          0.6436782
+        ]
+      },
+      "end": [
+        0.1264663,
+        114.8724554
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "turn",
+      "hz": 60,
+      "steps": 15,
+      "phase": 0.5585781,
+      "limits": {
+        "plants": 294,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          87.54502
+        ],
+        "y": [
+          0.5190039,
+          0.5470234
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.8644681,
+        "maxElbow": 54.2156715,
+        "opposed": 42,
+        "together": 5,
+        "maxHipChange": 0.007,
+        "lockedPairs": 277,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -38.08675,
+          10.0909993
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          87.54502
+        ],
+        "bootClearance": [
+          0,
+          0.0703006
+        ],
+        "swingHeight": [
+          0,
+          0.0703006
+        ]
+      },
+      "peaks": {
+        "contact": [
+          31,
+          0.5166667,
+          0.8402832
+        ],
+        "maxHipChange": [
+          49,
+          0.8166667,
+          0.5586854
+        ],
+        "error": [
+          131,
+          2.1833333,
+          0.8710718
+        ]
+      },
+      "end": [
+        0.1197114,
+        114.8870082
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "turn",
+      "hz": 144,
+      "steps": 15,
+      "phase": 0.5641183,
+      "limits": {
+        "plants": 692,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          90.3367763
+        ],
+        "y": [
+          0.5183725,
+          0.5472729
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.3660361,
+        "maxElbow": 54.2243771,
+        "opposed": 104,
+        "together": 15,
+        "maxHipChange": 0.0077106,
+        "lockedPairs": 675,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -38.0409894,
+          14.4167134
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          90.3367763
+        ],
+        "bootClearance": [
+          0,
+          0.0728476
+        ],
+        "swingHeight": [
+          0,
+          0.0728476
+        ]
+      },
+      "peaks": {
+        "contact": [
+          335,
+          2.3263889,
+          0.8891284
+        ],
+        "maxHipChange": [
+          225,
+          1.5625,
+          0.029933
+        ],
+        "error": [
+          249,
+          1.7291667,
+          0.6956182
+        ]
+      },
+      "end": [
+        0.1116393,
+        114.8735997
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "run",
+      "hz": 30,
+      "steps": 11,
+      "phase": 0.2295989,
+      "limits": {
+        "plants": 110,
+        "air": 30,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          107.8028867
+        ],
+        "y": [
+          0.5110078,
+          0.5484422
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 34.6846452,
+        "maxElbow": 87.8798991,
+        "opposed": 52,
+        "together": 0,
+        "maxHipChange": 0.0155202,
+        "lockedPairs": 96,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -32.9996282,
+          13.8432796
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          106.7831871
+        ],
+        "bootClearance": [
+          0,
+          0.0669916
+        ],
+        "swingHeight": [
+          0,
+          0.0669916
+        ]
+      },
+      "peaks": {
+        "contact": [
+          16,
+          0.5333333,
+          0.1752366
+        ],
+        "maxHipChange": [
+          47,
+          1.5666667,
+          0.8736809
+        ],
+        "error": [
+          2,
+          0.0666667,
+          0.3344961
+        ]
+      },
+      "end": [
+        0,
+        108.2046581
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "run",
+      "hz": 60,
+      "steps": 11,
+      "phase": 0.2342038,
+      "limits": {
+        "plants": 217,
+        "air": 59,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          107.9058508
+        ],
+        "y": [
+          0.5110081,
+          0.5486757
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 33.594228,
+        "maxElbow": 87.8676274,
+        "opposed": 105,
+        "together": 0,
+        "maxHipChange": 0.0098639,
+        "lockedPairs": 203,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -33.0162379,
+          13.9075189
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          106.7994145
+        ],
+        "bootClearance": [
+          0,
+          0.0669998
+        ],
+        "swingHeight": [
+          0,
+          0.0669998
+        ]
+      },
+      "peaks": {
+        "contact": [
+          44,
+          0.7333333,
+          0.5085664
+        ],
+        "maxHipChange": [
+          21,
+          0.35,
+          0.8787129
+        ],
+        "error": [
+          190,
+          3.1666667,
+          0.2837509
+        ]
+      },
+      "end": [
+        0,
+        108.2067498
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "run",
+      "hz": 144,
+      "steps": 11,
+      "phase": 0.2365019,
+      "limits": {
+        "plants": 514,
+        "air": 144,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          107.8252545
+        ],
+        "y": [
+          0.511,
+          0.5488458
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 32.7451495,
+        "maxElbow": 87.8842204,
+        "opposed": 254,
+        "together": 0,
+        "maxHipChange": 0.0061371,
+        "lockedPairs": 500,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -33.0228396,
+          13.9044105
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          106.7993714
+        ],
+        "bootClearance": [
+          0,
+          0.0669997
+        ],
+        "swingHeight": [
+          0,
+          0.0669997
+        ]
+      },
+      "peaks": {
+        "contact": [
+          425,
+          2.9513889,
+          0.1566016
+        ],
+        "maxHipChange": [
+          442,
+          3.0694444,
+          0.2829973
+        ],
+        "error": [
+          14,
+          0.0972222,
+          0.3886759
+        ]
+      },
+      "end": [
+        0,
+        108.2074505
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "ice",
+      "hz": 30,
+      "steps": 0,
+      "phase": 0.3276783,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          44.3595565,
+          81.9274557
+        ],
+        "y": [
+          0.5274061,
+          0.56276
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 29.1227304,
+        "maxElbow": 61.5676352,
+        "opposed": 48,
+        "together": 0,
+        "maxHipChange": 0.0028983,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -31.4779187,
+          -19.5953613
+        ],
+        "kneeDegrees": [
+          53.8543918,
+          81.8804229
+        ],
+        "bootClearance": [
+          0.0434114,
+          0.0776698
+        ],
+        "swingHeight": [
+          0.053,
+          0.186
+        ]
+      },
+      "peaks": {
+        "maxHipChange": [
+          4,
+          0.1333333,
+          0.2557154
+        ],
+        "error": [
+          26,
+          0.8666667,
+          0.6958074
+        ]
+      },
+      "end": [
+        60,
+        -46.7280004
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "ice",
+      "hz": 60,
+      "steps": 0,
+      "phase": 0.321442,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          44.3595565,
+          81.9245302
+        ],
+        "y": [
+          0.5270133,
+          0.56276
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 29.1247102,
+        "maxElbow": 61.56763,
+        "opposed": 94,
+        "together": 0,
+        "maxHipChange": 0.0014498,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -31.5395803,
+          -19.5981417
+        ],
+        "kneeDegrees": [
+          53.8636617,
+          81.9245302
+        ],
+        "bootClearance": [
+          0.0434432,
+          0.0776698
+        ],
+        "swingHeight": [
+          0.053,
+          0.186
+        ]
+      },
+      "peaks": {
+        "maxHipChange": [
+          156,
+          2.6,
+          0.0133849
+        ],
+        "error": [
+          59,
+          0.9833333,
+          0.7759693
+        ]
+      },
+      "end": [
+        60,
+        -46.723783
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "ice",
+      "hz": 144,
+      "steps": 0,
+      "phase": 0.3177482,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          44.3595565,
+          81.9356797
+        ],
+        "y": [
+          0.5270245,
+          0.56276
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 29.1236287,
+        "maxElbow": 61.56768,
+        "opposed": 226,
+        "together": 0,
+        "maxHipChange": 0.0006045,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -31.5403956,
+          -19.595423
+        ],
+        "kneeDegrees": [
+          53.8545975,
+          81.9356797
+        ],
+        "bootClearance": [
+          0.0434152,
+          0.0776698
+        ],
+        "swingHeight": [
+          0.053,
+          0.186
+        ]
+      },
+      "peaks": {
+        "maxHipChange": [
+          374,
+          2.5972222,
+          0.0075523
+        ],
+        "error": [
+          30,
+          0.2083333,
+          0.2778387
+        ]
+      },
+      "end": [
+        60,
+        -46.7211919
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "ski",
+      "hz": 30,
+      "steps": 0,
+      "phase": 0.0814162,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          63.942196,
+          86.9004161
+        ],
+        "y": [
+          0.4616097,
+          0.511
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 24.7253258,
+        "maxElbow": 72.579149,
+        "opposed": 0,
+        "together": 0,
+        "maxHipChange": 0.0045706,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0.0059964,
+        "poleMin": 0.0030943,
+        "poleMax": 0.1206862
+      },
+      "range": {
+        "skiContact": [
+          0,
+          0
+        ],
+        "frontSnowGap": [
+          0,
+          0.0008579
+        ],
+        "rearSnowGap": [
+          0,
+          0.0003919
+        ],
+        "outsideExtension": [
+          7.7324173,
+          13.4447267
+        ],
+        "ankleDegrees": [
+          -14.2159296,
+          -6.1147234
+        ],
+        "kneeDegrees": [
+          73.0807906,
+          86.9004161
+        ],
+        "bootClearance": [
+          0.0454512,
+          0.0507652
+        ],
+        "swingHeight": [
+          0.0510066,
+          0.059538
+        ]
+      },
+      "peaks": {
+        "boardBase": [
+          0,
+          0,
+          0.231
+        ],
+        "maxHipChange": [
+          151,
+          5.0333333,
+          0.1112207
+        ],
+        "error": [
+          164,
+          5.4666667,
+          0.494406
+        ]
+      },
+      "end": [
+        -46.2284261,
+        -26.5351727
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "ski",
+      "hz": 60,
+      "steps": 0,
+      "phase": 0.0744762,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          63.942196,
+          86.8976648
+        ],
+        "y": [
+          0.461609,
+          0.511
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 24.6433233,
+        "maxElbow": 72.6217248,
+        "opposed": 0,
+        "together": 0,
+        "maxHipChange": 0.0024255,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0.0059964,
+        "poleMin": 0.0030943,
+        "poleMax": 0.1207027
+      },
+      "range": {
+        "skiContact": [
+          0,
+          0
+        ],
+        "frontSnowGap": [
+          0,
+          0.0008579
+        ],
+        "rearSnowGap": [
+          0,
+          0.0003907
+        ],
+        "outsideExtension": [
+          7.2518492,
+          13.4436087
+        ],
+        "ankleDegrees": [
+          -14.2123133,
+          -5.9901431
+        ],
+        "kneeDegrees": [
+          73.115322,
+          86.8976648
+        ],
+        "bootClearance": [
+          0.0454419,
+          0.0507581
+        ],
+        "swingHeight": [
+          0.0510967,
+          0.0595384
+        ]
+      },
+      "peaks": {
+        "boardBase": [
+          0,
+          0,
+          0.231
+        ],
+        "maxHipChange": [
+          301,
+          5.0166667,
+          0.0893926
+        ],
+        "error": [
+          287,
+          4.7833333,
+          0.8803789
+        ]
+      },
+      "end": [
+        -46.2515177,
+        -26.5643515
+      ]
+    },
+    {
+      "id": "小满",
+      "mode": "ski",
+      "hz": 144,
+      "steps": 0,
+      "phase": 0.0704043,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          63.942196,
+          86.8986394
+        ],
+        "y": [
+          0.4616093,
+          0.511
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 24.61906,
+        "maxElbow": 72.6404016,
+        "opposed": 0,
+        "together": 0,
+        "maxHipChange": 0.0010467,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0.0059964,
+        "poleMin": 0.0030943,
+        "poleMax": 0.1207394
+      },
+      "range": {
+        "skiContact": [
+          0,
+          0
+        ],
+        "frontSnowGap": [
+          0,
+          0.0008579
+        ],
+        "rearSnowGap": [
+          0,
+          0.00039
+        ],
+        "outsideExtension": [
+          7.0898429,
+          13.4471872
+        ],
+        "ankleDegrees": [
+          -14.3323704,
+          -5.9174115
+        ],
+        "kneeDegrees": [
+          73.1197689,
+          86.8986394
+        ],
+        "bootClearance": [
+          0.0454383,
+          0.0507536
+        ],
+        "swingHeight": [
+          0.0510087,
+          0.0595382
+        ]
+      },
+      "peaks": {
+        "boardBase": [
+          0,
+          0,
+          0.231
+        ],
+        "maxHipChange": [
+          721,
+          5.0069444,
+          0.0766229
+        ],
+        "error": [
+          405,
+          2.8125,
+          0.1107689
+        ]
+      },
+      "end": [
+        -46.265032,
+        -26.5816549
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "walk",
+      "hz": 30,
+      "steps": 9,
+      "phase": 0.9618134,
+      "limits": {
+        "plants": 147,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          66.6031212
+        ],
+        "y": [
+          0.5245161,
+          0.5472379
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.3861447,
+        "maxElbow": 54.2699387,
+        "opposed": 52,
+        "together": 0,
+        "maxHipChange": 0.0086466,
+        "lockedPairs": 136,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -28.2378892,
+          9.6363584
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          66.6031212
+        ],
+        "bootClearance": [
+          0,
+          0.0247244
+        ],
+        "swingHeight": [
+          0,
+          0.0247244
+        ]
+      },
+      "peaks": {
+        "contact": [
+          22,
+          0.7333333,
+          0.1165253
+        ],
+        "maxHipChange": [
+          92,
+          3.0666667,
+          0.9840846
+        ],
+        "error": [
+          119,
+          3.9666667,
+          0.9868033
+        ]
+      },
+      "end": [
+        0,
+        112.4600941
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "walk",
+      "hz": 60,
+      "steps": 9,
+      "phase": 0.9575378,
+      "limits": {
+        "plants": 295,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          66.4684253
+        ],
+        "y": [
+          0.5239053,
+          0.5470234
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.3562114,
+        "maxElbow": 54.3572245,
+        "opposed": 107,
+        "together": 0,
+        "maxHipChange": 0.0064801,
+        "lockedPairs": 284,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -28.5479932,
+          9.8509101
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          66.0195582
+        ],
+        "bootClearance": [
+          0,
+          0.0231759
+        ],
+        "swingHeight": [
+          0,
+          0.0231759
+        ]
+      },
+      "peaks": {
+        "contact": [
+          111,
+          1.85,
+          0.5139724
+        ],
+        "maxHipChange": [
+          201,
+          3.35,
+          0.9903688
+        ],
+        "error": [
+          50,
+          0.8333333,
+          0.237777
+        ]
+      },
+      "end": [
+        0,
+        112.4609013
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "walk",
+      "hz": 144,
+      "steps": 9,
+      "phase": 0.9546493,
+      "limits": {
+        "plants": 704,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          66.7267531
+        ],
+        "y": [
+          0.5238858,
+          0.5472729
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.352982,
+        "maxElbow": 54.3570163,
+        "opposed": 258,
+        "together": 0,
+        "maxHipChange": 0.0029167,
+        "lockedPairs": 693,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -28.5887457,
+          9.8722572
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          65.932627
+        ],
+        "bootClearance": [
+          0,
+          0.0229989
+        ],
+        "swingHeight": [
+          0,
+          0.0229989
+        ]
+      },
+      "peaks": {
+        "contact": [
+          34,
+          0.2361111,
+          0.4859368
+        ],
+        "maxHipChange": [
+          94,
+          0.6527778,
+          0.0082427
+        ],
+        "error": [
+          136,
+          0.9444444,
+          0.3743633
+        ]
+      },
+      "end": [
+        0,
+        112.4609525
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "turn",
+      "hz": 30,
+      "steps": 13,
+      "phase": 0.5121265,
+      "limits": {
+        "plants": 157,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          78.3317217
+        ],
+        "y": [
+          0.5227331,
+          0.5472379
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 32.2512411,
+        "maxElbow": 54.2334593,
+        "opposed": 18,
+        "together": 3,
+        "maxHipChange": 0.014,
+        "lockedPairs": 140,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -38.1893248,
+          8.9350611
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          78.3317217
+        ],
+        "bootClearance": [
+          0,
+          0.0626659
+        ],
+        "swingHeight": [
+          0,
+          0.0626659
+        ]
+      },
+      "peaks": {
+        "contact": [
+          51,
+          1.7,
+          0.6173709
+        ],
+        "maxHipChange": [
+          72,
+          2.4,
+          0.1173709
+        ],
+        "error": [
+          68,
+          2.2666667,
+          0.6436782
+        ]
+      },
+      "end": [
+        0.1264663,
+        114.8724554
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "turn",
+      "hz": 60,
+      "steps": 15,
+      "phase": 0.5585781,
+      "limits": {
+        "plants": 294,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          87.54502
+        ],
+        "y": [
+          0.5190039,
+          0.5470234
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.8644681,
+        "maxElbow": 54.2156715,
+        "opposed": 42,
+        "together": 5,
+        "maxHipChange": 0.007,
+        "lockedPairs": 277,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -38.08675,
+          10.0909993
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          87.54502
+        ],
+        "bootClearance": [
+          0,
+          0.0703006
+        ],
+        "swingHeight": [
+          0,
+          0.0703006
+        ]
+      },
+      "peaks": {
+        "contact": [
+          31,
+          0.5166667,
+          0.8402832
+        ],
+        "maxHipChange": [
+          49,
+          0.8166667,
+          0.5586854
+        ],
+        "error": [
+          131,
+          2.1833333,
+          0.8710718
+        ]
+      },
+      "end": [
+        0.1197114,
+        114.8870082
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "turn",
+      "hz": 144,
+      "steps": 15,
+      "phase": 0.5641183,
+      "limits": {
+        "plants": 692,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          90.3367763
+        ],
+        "y": [
+          0.5183725,
+          0.5472729
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 31.3660361,
+        "maxElbow": 54.2243771,
+        "opposed": 104,
+        "together": 15,
+        "maxHipChange": 0.0077106,
+        "lockedPairs": 675,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -38.0409894,
+          14.4167134
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          90.3367763
+        ],
+        "bootClearance": [
+          0,
+          0.0728476
+        ],
+        "swingHeight": [
+          0,
+          0.0728476
+        ]
+      },
+      "peaks": {
+        "contact": [
+          335,
+          2.3263889,
+          0.8891284
+        ],
+        "maxHipChange": [
+          225,
+          1.5625,
+          0.029933
+        ],
+        "error": [
+          249,
+          1.7291667,
+          0.6956182
+        ]
+      },
+      "end": [
+        0.1116393,
+        114.8735997
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "run",
+      "hz": 30,
+      "steps": 11,
+      "phase": 0.2295989,
+      "limits": {
+        "plants": 110,
+        "air": 30,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          107.8028867
+        ],
+        "y": [
+          0.5110078,
+          0.5484422
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 34.6846452,
+        "maxElbow": 87.8798991,
+        "opposed": 52,
+        "together": 0,
+        "maxHipChange": 0.0155202,
+        "lockedPairs": 96,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -32.9996282,
+          13.8432796
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          106.7831871
+        ],
+        "bootClearance": [
+          0,
+          0.0669916
+        ],
+        "swingHeight": [
+          0,
+          0.0669916
+        ]
+      },
+      "peaks": {
+        "contact": [
+          16,
+          0.5333333,
+          0.1752366
+        ],
+        "maxHipChange": [
+          47,
+          1.5666667,
+          0.8736809
+        ],
+        "error": [
+          2,
+          0.0666667,
+          0.3344961
+        ]
+      },
+      "end": [
+        0,
+        108.2046581
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "run",
+      "hz": 60,
+      "steps": 11,
+      "phase": 0.2342038,
+      "limits": {
+        "plants": 217,
+        "air": 59,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          107.9058508
+        ],
+        "y": [
+          0.5110081,
+          0.5486757
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 33.594228,
+        "maxElbow": 87.8676274,
+        "opposed": 105,
+        "together": 0,
+        "maxHipChange": 0.0098639,
+        "lockedPairs": 203,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -33.0162379,
+          13.9075189
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          106.7994145
+        ],
+        "bootClearance": [
+          0,
+          0.0669998
+        ],
+        "swingHeight": [
+          0,
+          0.0669998
+        ]
+      },
+      "peaks": {
+        "contact": [
+          44,
+          0.7333333,
+          0.5085664
+        ],
+        "maxHipChange": [
+          21,
+          0.35,
+          0.8787129
+        ],
+        "error": [
+          190,
+          3.1666667,
+          0.2837509
+        ]
+      },
+      "end": [
+        0,
+        108.2067498
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "run",
+      "hz": 144,
+      "steps": 11,
+      "phase": 0.2365019,
+      "limits": {
+        "plants": 514,
+        "air": 144,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          9.8809175,
+          107.8252545
+        ],
+        "y": [
+          0.511,
+          0.5488458
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 32.7451495,
+        "maxElbow": 87.8842204,
+        "opposed": 254,
+        "together": 0,
+        "maxHipChange": 0.0061371,
+        "lockedPairs": 500,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -33.0228396,
+          13.9044105
+        ],
+        "kneeDegrees": [
+          9.8809175,
+          106.7993714
+        ],
+        "bootClearance": [
+          0,
+          0.0669997
+        ],
+        "swingHeight": [
+          0,
+          0.0669997
+        ]
+      },
+      "peaks": {
+        "contact": [
+          425,
+          2.9513889,
+          0.1566016
+        ],
+        "maxHipChange": [
+          442,
+          3.0694444,
+          0.2829973
+        ],
+        "error": [
+          14,
+          0.0972222,
+          0.3886759
+        ]
+      },
+      "end": [
+        0,
+        108.2074505
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "ice",
+      "hz": 30,
+      "steps": 0,
+      "phase": 0.3276783,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          44.3595565,
+          81.9274557
+        ],
+        "y": [
+          0.5274061,
+          0.56276
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 29.1227304,
+        "maxElbow": 61.5676352,
+        "opposed": 48,
+        "together": 0,
+        "maxHipChange": 0.0028983,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -31.4779187,
+          -19.5953613
+        ],
+        "kneeDegrees": [
+          53.8543918,
+          81.8804229
+        ],
+        "bootClearance": [
+          0.0434114,
+          0.0776698
+        ],
+        "swingHeight": [
+          0.053,
+          0.186
+        ]
+      },
+      "peaks": {
+        "maxHipChange": [
+          4,
+          0.1333333,
+          0.2557154
+        ],
+        "error": [
+          26,
+          0.8666667,
+          0.6958074
+        ]
+      },
+      "end": [
+        60,
+        -46.7280004
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "ice",
+      "hz": 60,
+      "steps": 0,
+      "phase": 0.321442,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          44.3595565,
+          81.9245302
+        ],
+        "y": [
+          0.5270133,
+          0.56276
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 29.1247102,
+        "maxElbow": 61.56763,
+        "opposed": 94,
+        "together": 0,
+        "maxHipChange": 0.0014498,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -31.5395803,
+          -19.5981417
+        ],
+        "kneeDegrees": [
+          53.8636617,
+          81.9245302
+        ],
+        "bootClearance": [
+          0.0434432,
+          0.0776698
+        ],
+        "swingHeight": [
+          0.053,
+          0.186
+        ]
+      },
+      "peaks": {
+        "maxHipChange": [
+          156,
+          2.6,
+          0.0133849
+        ],
+        "error": [
+          59,
+          0.9833333,
+          0.7759693
+        ]
+      },
+      "end": [
+        60,
+        -46.723783
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "ice",
+      "hz": 144,
+      "steps": 0,
+      "phase": 0.3177482,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          44.3595565,
+          81.9356797
+        ],
+        "y": [
+          0.5270245,
+          0.56276
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 29.1236287,
+        "maxElbow": 61.56768,
+        "opposed": 226,
+        "together": 0,
+        "maxHipChange": 0.0006045,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0,
+        "poleMin": 1,
+        "poleMax": 0
+      },
+      "range": {
+        "ankleDegrees": [
+          -31.5403956,
+          -19.595423
+        ],
+        "kneeDegrees": [
+          53.8545975,
+          81.9356797
+        ],
+        "bootClearance": [
+          0.0434152,
+          0.0776698
+        ],
+        "swingHeight": [
+          0.053,
+          0.186
+        ]
+      },
+      "peaks": {
+        "maxHipChange": [
+          374,
+          2.5972222,
+          0.0075523
+        ],
+        "error": [
+          30,
+          0.2083333,
+          0.2778387
+        ]
+      },
+      "end": [
+        60,
+        -46.7211919
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "ski",
+      "hz": 30,
+      "steps": 0,
+      "phase": 0.0814162,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          63.942196,
+          86.9004161
+        ],
+        "y": [
+          0.4616097,
+          0.511
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 24.7253258,
+        "maxElbow": 72.579149,
+        "opposed": 0,
+        "together": 0,
+        "maxHipChange": 0.0045706,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0.0059964,
+        "poleMin": 0.0030943,
+        "poleMax": 0.1206862
+      },
+      "range": {
+        "skiContact": [
+          0,
+          0
+        ],
+        "frontSnowGap": [
+          0,
+          0.0008579
+        ],
+        "rearSnowGap": [
+          0,
+          0.0003919
+        ],
+        "outsideExtension": [
+          7.7324173,
+          13.4447267
+        ],
+        "ankleDegrees": [
+          -14.2159296,
+          -6.1147234
+        ],
+        "kneeDegrees": [
+          73.0807906,
+          86.9004161
+        ],
+        "bootClearance": [
+          0.0454512,
+          0.0507652
+        ],
+        "swingHeight": [
+          0.0510066,
+          0.059538
+        ]
+      },
+      "peaks": {
+        "boardBase": [
+          0,
+          0,
+          0.231
+        ],
+        "maxHipChange": [
+          151,
+          5.0333333,
+          0.1112207
+        ],
+        "error": [
+          164,
+          5.4666667,
+          0.494406
+        ]
+      },
+      "end": [
+        -46.2284261,
+        -26.5351727
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "ski",
+      "hz": 60,
+      "steps": 0,
+      "phase": 0.0744762,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          63.942196,
+          86.8976648
+        ],
+        "y": [
+          0.461609,
+          0.511
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 24.6433233,
+        "maxElbow": 72.6217248,
+        "opposed": 0,
+        "together": 0,
+        "maxHipChange": 0.0024255,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0.0059964,
+        "poleMin": 0.0030943,
+        "poleMax": 0.1207027
+      },
+      "range": {
+        "skiContact": [
+          0,
+          0
+        ],
+        "frontSnowGap": [
+          0,
+          0.0008579
+        ],
+        "rearSnowGap": [
+          0,
+          0.0003907
+        ],
+        "outsideExtension": [
+          7.2518492,
+          13.4436087
+        ],
+        "ankleDegrees": [
+          -14.2123133,
+          -5.9901431
+        ],
+        "kneeDegrees": [
+          73.115322,
+          86.8976648
+        ],
+        "bootClearance": [
+          0.0454419,
+          0.0507581
+        ],
+        "swingHeight": [
+          0.0510967,
+          0.0595384
+        ]
+      },
+      "peaks": {
+        "boardBase": [
+          0,
+          0,
+          0.231
+        ],
+        "maxHipChange": [
+          301,
+          5.0166667,
+          0.0893926
+        ],
+        "error": [
+          287,
+          4.7833333,
+          0.8803789
+        ]
+      },
+      "end": [
+        -46.2515177,
+        -26.5643515
+      ]
+    },
+    {
+      "id": "阿岚",
+      "mode": "ski",
+      "hz": 144,
+      "steps": 0,
+      "phase": 0.0704043,
+      "limits": {
+        "plants": 0,
+        "air": 0,
+        "footSlip": 0,
+        "ankleLimit": 0,
+        "knee": [
+          63.942196,
+          86.8986394
+        ],
+        "y": [
+          0.4616093,
+          0.511
+        ],
+        "error": 0,
+        "armErr": 0,
+        "minElbow": 24.61906,
+        "maxElbow": 72.6404016,
+        "opposed": 0,
+        "together": 0,
+        "maxHipChange": 0.0010467,
+        "lockedPairs": 0,
+        "contact": 0,
+        "boardBase": 0.0059964,
+        "poleMin": 0.0030943,
+        "poleMax": 0.1207394
+      },
+      "range": {
+        "skiContact": [
+          0,
+          0
+        ],
+        "frontSnowGap": [
+          0,
+          0.0008579
+        ],
+        "rearSnowGap": [
+          0,
+          0.00039
+        ],
+        "outsideExtension": [
+          7.0898429,
+          13.4471872
+        ],
+        "ankleDegrees": [
+          -14.3323704,
+          -5.9174115
+        ],
+        "kneeDegrees": [
+          73.1197689,
+          86.8986394
+        ],
+        "bootClearance": [
+          0.0454383,
+          0.0507536
+        ],
+        "swingHeight": [
+          0.0510087,
+          0.0595382
+        ]
+      },
+      "peaks": {
+        "boardBase": [
+          0,
+          0,
+          0.231
+        ],
+        "maxHipChange": [
+          721,
+          5.0069444,
+          0.0766229
+        ],
+        "error": [
+          405,
+          2.8125,
+          0.1107689
+        ]
+      },
+      "end": [
+        -46.265032,
+        -26.5816549
+      ]
+    }
+  ],
+  "paws": [
+    {
+      "seated": false,
+      "error": 0,
+      "floor": 0,
+      "peak": 548,
+      "flex": [
+        0.2336103,
+        2.1430987
+      ],
+      "slip": 0,
+      "frames": 1476,
+      "paws": [
+        [
+          4.8124479,
+          0.1,
+          108.4343232
+        ],
+        [
+          4.5336789,
+          0.1,
+          108.2922512
+        ],
+        [
+          4.6951137,
+          0.1181679,
+          108.4768673
+        ],
+        [
+          4.5480783,
+          0.1075027,
+          108.4571598
+        ]
+      ]
+    },
+    {
+      "seated": true,
+      "error": 0,
+      "floor": 0,
+      "peak": 52,
+      "flex": [
+        0.4756451,
+        2.3031007
+      ],
+      "slip": 0,
+      "frames": 2396,
+      "paws": [
+        [
+          23.1736261,
+          0.1,
+          122.1237682
+        ],
+        [
+          23.3118589,
+          0.1,
+          122.0897724
+        ],
+        [
+          23.0864742,
+          0.1,
+          122.0116586
+        ],
+        [
+          23.1535125,
+          0.1,
+          121.8860805
+        ]
+      ]
+    }
+  ],
+  "soles": {
+    "samples": 1760,
+    "lowest": 0.0002,
+    "highestPlant": 0.0002,
+    "lowestPlant": 0.0002,
+    "legs": {
+      "L.ForeFur": [
+        0.0002,
+        0.0002
+      ],
+      "L.HindFur": [
+        0.0002,
+        0.0002
+      ],
+      "R.ForeFur": [
+        0.0002,
+        0.0002
+      ],
+      "R.HindFur": [
+        0.0002,
+        0.0002
+      ]
+    }
+  },
+  "orbit": [
+    {
+      "hz": 30,
+      "limit": 0,
+      "lost": 0,
+      "above": 0.0000631,
+      "jump": 0.0479656,
+      "jumpAt": [
+        3.5666667,
+        0,
+        0
+      ],
+      "placeAt": [
+        0.0553963,
+        0.0852516
+      ],
+      "drift": 0,
+      "maxAir": 2,
+      "support": [
+        7,
+        6,
+        6,
+        7
+      ],
+      "range": 0.4239964,
+      "end": 1
+    },
+    {
+      "hz": 60,
+      "limit": 0,
+      "lost": 0,
+      "above": 0.0000631,
+      "jump": 0.0240629,
+      "jumpAt": [
+        3.5666667,
+        0,
+        0
+      ],
+      "placeAt": [
+        0.0703718,
+        0.0853195
+      ],
+      "drift": 0,
+      "maxAir": 2,
+      "support": [
+        7,
+        6,
+        6,
+        7
+      ],
+      "range": 0.4239993,
+      "end": 1
+    },
+    {
+      "hz": 144,
+      "limit": 0,
+      "lost": 0,
+      "above": 0.0000382,
+      "jump": 0.0100117,
+      "jumpAt": [
+        3.5625,
+        0,
+        0
+      ],
+      "placeAt": [
+        0.0753686,
+        0.0815975
+      ],
+      "drift": 0,
+      "maxAir": 2,
+      "support": [
+        7,
+        6,
+        6,
+        7
+      ],
+      "range": 0.4239999,
+      "end": 1
+    }
+  ],
+  "greeting": [
+    {
+      "hz": 30,
+      "pelvis": [
+        0.361,
+        0.547
+      ],
+      "knee": 100.1774179,
+      "glove": [
+        0.3780082,
+        0.5159817
+      ],
+      "reach": 0,
+      "ankle": 0,
+      "planted": 0,
+      "top": 0,
+      "shift": 0.014,
+      "end": 0.547
+    },
+    {
+      "hz": 60,
+      "pelvis": [
+        0.361,
+        0.547
+      ],
+      "knee": 100.1774179,
+      "glove": [
+        0.3780082,
+        0.5159817
+      ],
+      "reach": 0,
+      "ankle": 0,
+      "planted": 0,
+      "top": 0,
+      "shift": 0.007,
+      "end": 0.547
+    },
+    {
+      "hz": 144,
+      "pelvis": [
+        0.361,
+        0.547
+      ],
+      "knee": 100.1774179,
+      "glove": [
+        0.3780002,
+        0.5159991
+      ],
+      "reach": 0,
+      "ankle": 0,
+      "planted": 0,
+      "top": 0,
+      "shift": 0.0029167,
+      "end": 0.547
+    }
+  ],
+  "cloth": {
+    "小满.L.Knee.Fold": {
+      "min": 0.9566358,
+      "max": 1,
+      "samples": 23226,
+      "peak": 106.675935
+    },
+    "小满.R.Knee.Fold": {
+      "min": 0.9560771,
+      "max": 1,
+      "samples": 23226,
+      "peak": 107.368705
+    },
+    "小满.L.Elbow.Fold": {
+      "min": 0.9410305,
+      "max": 1,
+      "samples": 24332,
+      "peak": 102.3467005
+    },
+    "小满.R.Elbow.Fold": {
+      "min": 0.9396208,
+      "max": 1,
+      "samples": 24332,
+      "peak": 117.0763183
+    },
+    "阿岚.L.Knee.Fold": {
+      "min": 0.9566358,
+      "max": 1,
+      "samples": 18690,
+      "peak": 106.675935
+    },
+    "阿岚.R.Knee.Fold": {
+      "min": 0.9560771,
+      "max": 1,
+      "samples": 18690,
+      "peak": 107.368705
+    },
+    "阿岚.L.Elbow.Fold": {
+      "min": 0.952394,
+      "max": 1,
+      "samples": 19580,
+      "peak": 89.8763974
+    },
+    "阿岚.R.Elbow.Fold": {
+      "min": 0.9568754,
+      "max": 1,
+      "samples": 19580,
+      "peak": 89.884042
+    }
+  },
+  "baking": {
+    "error": 0,
+    "left": [
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736,
+      0.0002736
+    ],
+    "right": [
+      0.0083723,
+      0.01572,
+      0.0230347,
+      0.0282765,
+      0.0308125,
+      0.0315068,
+      0.0315572,
+      0.0315068,
+      0.0308125,
+      0.0282765,
+      0.0230347,
+      0.01572,
+      0.0083723,
+      0.0026259,
+      0.0003464,
+      0.000331,
+      0.000331,
+      0.000331,
+      0.000331,
+      0.000331,
+      0.000331,
+      0.000331,
+      0.0003464,
+      0.0026259,
+      0.0083723
+    ]
+  },
+  "grips": [
+    {
+      "east": false,
+      "i": 0,
+      "gap": 0.036
+    },
+    {
+      "east": false,
+      "i": 1,
+      "gap": 0.036
+    },
+    {
+      "east": false,
+      "i": 2,
+      "gap": 0.036
+    },
+    {
+      "east": false,
+      "i": 3,
+      "gap": 0.036
+    },
+    {
+      "east": true,
+      "i": 0,
+      "gap": 0.036
+    },
+    {
+      "east": true,
+      "i": 1,
+      "gap": 0.036
+    },
+    {
+      "east": true,
+      "i": 2,
+      "gap": 0.036
+    },
+    {
+      "east": true,
+      "i": 3,
+      "gap": 0.036
+    }
+  ],
+  "releases": [
+    {
+      "run": false,
+      "hz": 30,
+      "n": 1404,
+      "error": 0,
+      "dy": 0.014,
+      "highStep": [
+        0,
+        6,
+        21,
+        0.6173709
+      ],
+      "lowest": 0.519495,
+      "floor": 0
+    },
+    {
+      "run": false,
+      "hz": 60,
+      "n": 2805,
+      "error": 0,
+      "dy": 0.007,
+      "highStep": [
+        0,
+        10,
+        43,
+        0.5586854
+      ],
+      "lowest": 0.5239053,
+      "floor": 0
+    },
+    {
+      "run": false,
+      "hz": 144,
+      "n": 6733,
+      "error": 0,
+      "dy": 0.0031816,
+      "highStep": [
+        9,
+        139,
+        154,
+        0.962857
+      ],
+      "lowest": 0.5196914,
+      "floor": 0
+    },
+    {
+      "run": true,
+      "hz": 30,
+      "n": 1404,
+      "error": 0,
+      "dy": 0.0182816,
+      "highStep": [
+        0,
+        15,
+        21,
+        0.4779131
+      ],
+      "lowest": 0.5110041,
+      "floor": 0
+    },
+    {
+      "run": true,
+      "hz": 60,
+      "n": 2805,
+      "error": 0,
+      "dy": 0.0155536,
+      "highStep": [
+        14,
+        84,
+        76,
+        0.4073395
+      ],
+      "lowest": 0.5110011,
+      "floor": 0
+    },
+    {
+      "run": true,
+      "hz": 144,
+      "n": 6733,
+      "error": 0,
+      "dy": 0.0145778,
+      "highStep": [
+        14,
+        203,
+        182,
+        0.4273479
+      ],
+      "lowest": 0.5110065,
+      "floor": 0
+    }
+  ],
+  "pivots": [
+    {
+      "hz": 30,
+      "run": false,
+      "err": 0,
+      "low": 0.492319,
+      "floor": 0,
+      "height": 0.014,
+      "jump": [
+        2.9333333,
+        0
+      ],
+      "travel": 0.1697677,
+      "atFeet": [
+        3,
+        1,
+        0
+      ],
+      "minGap": 0.195428,
+      "atGap": [
+        3.0666667,
+        0
+      ]
+    },
+    {
+      "hz": 30,
+      "run": true,
+      "err": 0,
+      "low": 0.492319,
+      "floor": 0,
+      "height": 0.01963,
+      "jump": [
+        3.4,
+        1.5707963
+      ],
+      "travel": 0.2362293,
+      "atFeet": [
+        0.1,
+        1,
+        0
+      ],
+      "minGap": 0.195428,
+      "atGap": [
+        3.0666667,
+        3.1415927
+      ]
+    },
+    {
+      "hz": 60,
+      "run": false,
+      "err": 0,
+      "low": 0.4922676,
+      "floor": 0,
+      "height": 0.0098116,
+      "jump": [
+        0.8666667,
+        0
+      ],
+      "travel": 0.1127889,
+      "atFeet": [
+        1.05,
+        0,
+        3.1415927
+      ],
+      "minGap": 0.1888222,
+      "atGap": [
+        2.9333333,
+        1.5707963
+      ]
+    },
+    {
+      "hz": 60,
+      "run": true,
+      "err": 0,
+      "low": 0.4922676,
+      "floor": 0,
+      "height": 0.0160286,
+      "jump": [
+        0.7333333,
+        3.1415927
+      ],
+      "travel": 0.1286573,
+      "atFeet": [
+        0.6833333,
+        1,
+        3.1415927
+      ],
+      "minGap": 0.1888222,
+      "atGap": [
+        2.9333333,
+        0
+      ]
+    },
+    {
+      "hz": 144,
+      "run": false,
+      "err": 0,
+      "low": 0.4996256,
+      "floor": 0,
+      "height": 0.010366,
+      "jump": [
+        0.8611111,
+        0
+      ],
+      "travel": 0.0491487,
+      "atFeet": [
+        1.0486111,
+        0,
+        3.1415927
+      ],
+      "minGap": 0.2096655,
+      "atGap": [
+        3.0486111,
+        1.5707963
+      ]
+    },
+    {
+      "hz": 144,
+      "run": true,
+      "err": 0,
+      "low": 0.4996256,
+      "floor": 0,
+      "height": 0.0109678,
+      "jump": [
+        3.9166667,
+        1.5707963
+      ],
+      "travel": 0.0457323,
+      "atFeet": [
+        0.6736111,
+        1,
+        3.1415927
+      ],
+      "minGap": 0.2096655,
+      "atGap": [
+        3.0486111,
+        3.1415927
+      ]
+    }
+  ]
+}

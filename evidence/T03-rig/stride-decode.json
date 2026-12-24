@@ -1,0 +1,29 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "mp4": "4fafed80dde9d159571cd5cb2c8a5e88e3015af85c4296016c91548454d3317f",
+  "edge": "159.0.4402.55",
+  "id": "stride",
+  "frames": 750,
+  "fps": 60,
+  "readback": {
+    "frames": 750,
+    "halves": [
+      {
+        "minRange": 200,
+        "at": 465,
+        "blank": [],
+        "longest": 0,
+        "changed": 749,
+        "meanChange": 17490.59813084112
+      },
+      {
+        "minRange": 203,
+        "at": 96,
+        "blank": [],
+        "longest": 0,
+        "changed": 749,
+        "meanChange": 15738.389853137516
+      }
+    ]
+  }
+}

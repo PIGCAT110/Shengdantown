@@ -1,0 +1,4624 @@
+{
+  "sha256": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2",
+  "edge": "159.0.4402.55",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "inputHz": 60,
+  "codec": "avc1.64002A",
+  "chapters": [
+    {
+      "id": "platform",
+      "name": "暖阳下的四只铃",
+      "place": 10,
+      "mode": "follow",
+      "light": 0,
+      "at": 0,
+      "duration": 4.3,
+      "frames": 258,
+      "actions": [
+        "stand",
+        "walk"
+      ],
+      "least": 3.5739999999999954,
+      "contact": 258,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ],
+          "arm": 3.574000000000001,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 0
+        },
+        {
+          "i": 12,
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ],
+          "arm": 3.574000000000001,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 0
+        },
+        {
+          "i": 24,
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ],
+          "arm": 3.574000000000001,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 0
+        },
+        {
+          "i": 36,
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ],
+          "arm": 3.574000000000001,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 0
+        },
+        {
+          "i": 48,
+          "position": [
+            20.59696897203782,
+            0.058,
+            124.22236643525079
+          ],
+          "arm": 3.573999999999999,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05275807878118979,
+          "bank": -0.001219026322318059,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 1
+        },
+        {
+          "i": 60,
+          "position": [
+            20.84393794407564,
+            0.058,
+            124.09473287050159
+          ],
+          "arm": 3.573999999999999,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054908614349975425,
+          "bank": -0.00014057779769332057,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 1
+        },
+        {
+          "i": 72,
+          "position": [
+            21.090906916113468,
+            0.058,
+            123.96709930575238
+          ],
+          "arm": 3.573999999999998,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054996274919493,
+          "bank": -0.000015601331508910718,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 1,
+          "steps": 2
+        },
+        {
+          "i": 84,
+          "position": [
+            21.33787588815133,
+            0.058,
+            123.83946574100318
+          ],
+          "arm": 3.573999999999998,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499984815750853,
+          "bank": -0.0000017287891191846298,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 1,
+          "steps": 2
+        },
+        {
+          "i": 96,
+          "position": [
+            21.584844860189193,
+            0.058,
+            123.71183217625403
+          ],
+          "arm": 3.573999999999999,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999381056539,
+          "bank": -1.915558006535115e-7,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 3
+        },
+        {
+          "i": 108,
+          "position": [
+            21.831813832227056,
+            0.058,
+            123.5841986115049
+          ],
+          "arm": 3.573999999999998,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999747705,
+          "bank": -2.122499055147551e-8,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 1,
+          "steps": 4
+        },
+        {
+          "i": 120,
+          "position": [
+            22.078782804264918,
+            0.058,
+            123.45656504675578
+          ],
+          "arm": 3.573999999999997,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999998971591,
+          "bank": -2.351795247242311e-9,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 1,
+          "steps": 4
+        },
+        {
+          "i": 132,
+          "position": [
+            22.32575177630278,
+            0.058,
+            123.32893148200665
+          ],
+          "arm": 3.5739999999999976,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999580794,
+          "bank": -2.6058773171055134e-10,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 5
+        },
+        {
+          "i": 144,
+          "position": [
+            22.572720748340643,
+            0.058,
+            123.20129791725753
+          ],
+          "arm": 3.5739999999999985,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999999998291,
+          "bank": -2.8872512857942302e-11,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 5
+        },
+        {
+          "i": 156,
+          "position": [
+            22.819689720378506,
+            0.058,
+            123.0736643525084
+          ],
+          "arm": 3.5739999999999985,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999999306,
+          "bank": -3.215817729652468e-12,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 1,
+          "steps": 6
+        },
+        {
+          "i": 168,
+          "position": [
+            23.09388131025026,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.5739999999999985,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999999999997,
+          "bank": 0.0015265374239789916,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 7
+        },
+        {
+          "i": 180,
+          "position": [
+            23.37188131025028,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.5739999999999976,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999999986,
+          "bank": 0.00016914516793516682,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 7
+        },
+        {
+          "i": 192,
+          "position": [
+            23.51,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.5739999999999976,
+          "body": true,
+          "action": "stand",
+          "lean": 0.018307909603394013,
+          "bank": 0.000006238609544063242,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 1,
+          "steps": 8
+        },
+        {
+          "i": 204,
+          "position": [
+            23.51,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.5739999999999985,
+          "body": true,
+          "action": "stand",
+          "lean": 0.0020285742070680806,
+          "bank": 7.659352989498525e-8,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 1,
+          "steps": 9
+        },
+        {
+          "i": 216,
+          "position": [
+            23.51,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.5739999999999985,
+          "body": true,
+          "action": "stand",
+          "lean": 0.00022477242911550158,
+          "bank": 9.403648008964941e-10,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 10
+        },
+        {
+          "i": 228,
+          "position": [
+            23.51,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.573999999999998,
+          "body": true,
+          "action": "stand",
+          "lean": 0.000024905495058770412,
+          "bank": 1.1545178293486635e-11,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 10
+        },
+        {
+          "i": 240,
+          "position": [
+            23.51,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.5739999999999994,
+          "body": true,
+          "action": "stand",
+          "lean": 0.000002759607513089154,
+          "bank": 1.4174407815065193e-13,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 10
+        },
+        {
+          "i": 252,
+          "position": [
+            23.51,
+            0.058,
+            123.05800000000002
+          ],
+          "arm": 3.573999999999996,
+          "body": true,
+          "action": "stand",
+          "lean": 3.0577322829069194e-7,
+          "bank": 1.7402402267025147e-15,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 10
+        }
+      ],
+      "seat": 1,
+      "strikes": 1
+    },
+    {
+      "id": "steps",
+      "name": "起步、折返和小跑",
+      "place": 0,
+      "mode": "follow",
+      "light": 0,
+      "at": 4.3,
+      "duration": 5.4,
+      "frames": 324,
+      "actions": [
+        "stand",
+        "walk",
+        "run"
+      ],
+      "least": 3.870000000000006,
+      "contact": 302,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            0,
+            0.058,
+            116
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 10
+        },
+        {
+          "i": 12,
+          "position": [
+            0,
+            0.058,
+            116
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 10
+        },
+        {
+          "i": 24,
+          "position": [
+            0.012323249828427568,
+            0.058,
+            115.98375586595685
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.008417269116763958,
+          "bank": 0.007562287592287702,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 11
+        },
+        {
+          "i": 36,
+          "position": [
+            0.09580964349094788,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.04257831718334147,
+          "bank": 0.009528943196338461,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 12
+        },
+        {
+          "i": 48,
+          "position": [
+            0.3186321256336783,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054493664831272826,
+          "bank": 0.0013513081659900414,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 12
+        },
+        {
+          "i": 60,
+          "position": [
+            0.5561256022329042,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05497936066257092,
+          "bank": 0.0001510637321408295,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 13
+        },
+        {
+          "i": 72,
+          "position": [
+            0.7941086978907066,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499915869511774,
+          "bank": 0.000016744366100223393,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 13
+        },
+        {
+          "i": 84,
+          "position": [
+            1.0321081337375222,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499996570655878,
+          "bank": 0.000001855355872213728,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 14
+        },
+        {
+          "i": 96,
+          "position": [
+            1.2701081149098774,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999860212375,
+          "bank": 2.055794134846937e-7,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 14
+        },
+        {
+          "i": 108,
+          "position": [
+            1.5081081142815294,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999994301948,
+          "bank": 2.277884886372864e-8,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 15
+        },
+        {
+          "i": 120,
+          "position": [
+            1.746108114260551,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999999767735,
+          "bank": 2.523968400467866e-9,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 15
+        },
+        {
+          "i": 132,
+          "position": [
+            1.9841081142598427,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999905326,
+          "bank": 2.7966367038991894e-10,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 16
+        },
+        {
+          "i": 144,
+          "position": [
+            2.2221081142598105,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999999999614,
+          "bank": 3.098761795845941e-11,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 16
+        },
+        {
+          "i": 156,
+          "position": [
+            2.42437478092647,
+            0.058,
+            115.9827926999734
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.035940427053024714,
+          "bank": 2.24367979233596e-12,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 17
+        },
+        {
+          "i": 168,
+          "position": [
+            2.446238494336456,
+            0.058,
+            115.9767279419617
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.009993029232552754,
+          "bank": -0.007777721469063169,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 18
+        },
+        {
+          "i": 180,
+          "position": [
+            2.448001392748595,
+            0.058,
+            115.95481018801622
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.008935356109870415,
+          "bank": -0.009004792747132154,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 20
+        },
+        {
+          "i": 192,
+          "position": [
+            2.4185171461297275,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.017242395516709166,
+          "bank": -0.012329587741633747,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 21
+        },
+        {
+          "i": 204,
+          "position": [
+            2.076424772253648,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.095803835904358,
+          "bank": -0.004223102572687268,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 21
+        },
+        {
+          "i": 216,
+          "position": [
+            1.5598511353376694,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "run",
+          "lean": 0.1999307108992716,
+          "bank": -0.0004822480184092971,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 22
+        },
+        {
+          "i": 228,
+          "position": [
+            1.0360989773577143,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "run",
+          "lean": 0.19999717562354263,
+          "bank": -0.00005349925802722329,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 23
+        },
+        {
+          "i": 240,
+          "position": [
+            0.5121072486563754,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "run",
+          "lean": 0.19999988487219073,
+          "bank": -0.0000059281787766210915,
+          "feet": [
+            false,
+            false
+          ],
+          "seat": 0,
+          "steps": 23
+        },
+        {
+          "i": 252,
+          "position": [
+            -0.011892475303323088,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "run",
+          "lean": 0.19999999530713675,
+          "bank": -6.568622507053792e-7,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 24
+        },
+        {
+          "i": 264,
+          "position": [
+            -0.5358924660909371,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "run",
+          "lean": 0.19999999980870853,
+          "bank": -7.278241794415817e-8,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 25
+        },
+        {
+          "i": 276,
+          "position": [
+            -0.8195050639133997,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "walk",
+          "lean": 0.026237945914762396,
+          "bank": -3.847208855751443e-9,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 25
+        },
+        {
+          "i": 288,
+          "position": [
+            -0.8207899396596343,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "stand",
+          "lean": 0.002846163043127235,
+          "bank": -4.624106693964857e-11,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 25
+        },
+        {
+          "i": 300,
+          "position": [
+            -0.8207899396596343,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "stand",
+          "lean": 0.00031536385439267476,
+          "bank": -5.677172962986981e-13,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 26
+        },
+        {
+          "i": 312,
+          "position": [
+            -0.8207899396596343,
+            0.058,
+            115.9464238967653
+          ],
+          "arm": 3.870000000000006,
+          "body": true,
+          "action": "stand",
+          "lean": 0.00003494331110003037,
+          "bank": -6.970058215511264e-15,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 26
+        }
+      ],
+      "seat": 0,
+      "strikes": 1
+    },
+    {
+      "id": "paws",
+      "name": "小橘起身，绕一圈再坐好",
+      "place": 19,
+      "mode": "first",
+      "light": 0,
+      "at": 9.7,
+      "duration": 9.4,
+      "frames": 564,
+      "actions": [
+        "stand"
+      ],
+      "least": 0,
+      "contact": 564,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 28
+        },
+        {
+          "i": 12,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 28
+        },
+        {
+          "i": 24,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.9736512834416192,
+          "steps": 28
+        },
+        {
+          "i": 36,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.7458935598030517,
+          "steps": 28
+        },
+        {
+          "i": 48,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.4074537578569142,
+          "steps": 28
+        },
+        {
+          "i": 60,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.10926198438623147,
+          "steps": 28
+        },
+        {
+          "i": 72,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 84,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 96,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 108,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 120,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 132,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 144,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 156,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 168,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 180,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 192,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 204,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 216,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 228,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 240,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 252,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 264,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 276,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 288,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 300,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 312,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 0.5295708044425347,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 324,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.1518638737368496,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 336,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 348,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 360,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 372,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 384,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 396,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 408,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 420,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 432,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 444,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 456,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 468,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 480,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.0036832629323464428,
+          "steps": 28
+        },
+        {
+          "i": 492,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.1542600458553558,
+          "steps": 28
+        },
+        {
+          "i": 504,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.4416080644386331,
+          "steps": 28
+        },
+        {
+          "i": 516,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.7501459927716804,
+          "steps": 28
+        },
+        {
+          "i": 528,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0.9642925049439993,
+          "steps": 28
+        },
+        {
+          "i": 540,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 28
+        },
+        {
+          "i": 552,
+          "position": [
+            22.65,
+            0.058,
+            122.861
+          ],
+          "arm": 2.7050000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 28
+        }
+      ],
+      "seat": 1,
+      "strikes": 1
+    },
+    {
+      "id": "ice",
+      "name": "冰面交替蹬伸",
+      "place": 11,
+      "mode": "follow",
+      "light": 1,
+      "at": 19.1,
+      "duration": 4.4,
+      "frames": 264,
+      "actions": [
+        "ice"
+      ],
+      "least": 3.4300000000000033,
+      "contact": 264,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            60,
+            0.058,
+            -37
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.186,
+          "bank": 0.1394,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 12,
+          "position": [
+            60,
+            0.058,
+            -37
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.186,
+          "bank": 0.1394,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 24,
+          "position": [
+            59.97780851785243,
+            0.058,
+            -37.129278183453565
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.3041085474842129,
+          "bank": 0.15995299859406262,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 36,
+          "position": [
+            59.91590222487882,
+            0.058,
+            -37.48991804728757
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.35580326561986153,
+          "bank": 0.13339869183174158,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 48,
+          "position": [
+            59.83362171022903,
+            0.058,
+            -37.96924950414198
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.35791045626511053,
+          "bank": 0.022067150688472845,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 60,
+          "position": [
+            59.741019268671835,
+            0.058,
+            -38.50871213887147
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.3579963500000134,
+          "bank": -0.11445434730256615,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 72,
+          "position": [
+            59.626030012172535,
+            0.058,
+            -39.06781670935368
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.357999851217956,
+          "bank": -0.24865667206450354,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 84,
+          "position": [
+            59.3526564648338,
+            0.058,
+            -39.544130015530996
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.35799999393531595,
+          "bank": -0.19094563440223827,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 96,
+          "position": [
+            58.96841083320105,
+            0.058,
+            -39.95917982644691
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.35799999975279007,
+          "bank": -0.003484144303204463,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 108,
+          "position": [
+            58.55327239094804,
+            0.058,
+            -40.35913503465862
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.35799999998992316,
+          "bank": 0.22314481956608684,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 120,
+          "position": [
+            58.269523253823344,
+            0.058,
+            -40.84418360959612
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.3579999999995892,
+          "bank": 0.22314949749037283,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 132,
+          "position": [
+            58.103999899310104,
+            0.058,
+            -41.3799422539589
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.3579999999999832,
+          "bank": 0.15566465217523626,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 144,
+          "position": [
+            58.16792227782237,
+            0.058,
+            -41.90299588066301
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.3579999999999993,
+          "bank": 0.004618570404694794,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 156,
+          "position": [
+            58.37404783728577,
+            0.058,
+            -42.41373368315744
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": -0.1123562732573283,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 168,
+          "position": [
+            58.554302729771535,
+            0.058,
+            -42.940405035595184
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": -0.1884780368390917,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 180,
+          "position": [
+            58.59582598928436,
+            0.058,
+            -43.50359705425053
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": -0.021748676029413577,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 192,
+          "position": [
+            58.565944643436936,
+            0.058,
+            -44.08554487457769
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": 0.12495426800291734,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 204,
+          "position": [
+            58.50079983497311,
+            0.058,
+            -44.672783196706966
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": 0.13914759162879858,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 216,
+          "position": [
+            58.44290121286013,
+            0.058,
+            -45.141378789406005
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": 0.05417396609929938,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 228,
+          "position": [
+            58.401690691911256,
+            0.058,
+            -45.47491122566652
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.358,
+          "bank": -0.034144145330378954,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 240,
+          "position": [
+            58.372358266114276,
+            0.058,
+            -45.71230971547546
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.32322684728463336,
+          "bank": -0.046267195829963935,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 252,
+          "position": [
+            58.35148031593734,
+            0.058,
+            -45.881282915190134
+          ],
+          "arm": 3.4300000000000033,
+          "body": true,
+          "action": "ice",
+          "lean": 0.28427737386566254,
+          "bank": -0.013297167519007475,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        }
+      ],
+      "seat": 0,
+      "strikes": 1
+    },
+    {
+      "id": "ski",
+      "name": "侧跟起滑、换刃和制动",
+      "place": 18,
+      "mode": "follow",
+      "light": 0,
+      "at": 23.5,
+      "duration": 9.2,
+      "frames": 552,
+      "actions": [
+        "ski"
+      ],
+      "least": 3.629999999999996,
+      "contact": 552,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            -46,
+            5.91535418865222,
+            -48.3
+          ],
+          "arm": 3.6299999999999977,
+          "body": true,
+          "action": "ski",
+          "lean": 0.32,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 12,
+          "position": [
+            -46,
+            5.91535418865222,
+            -48.3
+          ],
+          "arm": 3.6299999999999977,
+          "body": true,
+          "action": "ski",
+          "lean": 0.32,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 24,
+          "position": [
+            -45.99999757523851,
+            5.9140498930810965,
+            -48.28587590564807
+          ],
+          "arm": 3.6299999999999994,
+          "body": true,
+          "action": "ski",
+          "lean": 0.3388156844066622,
+          "bank": 7.000973159831379e-7,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 36,
+          "position": [
+            -45.99998407631724,
+            5.90192129796401,
+            -48.15600463790699
+          ],
+          "arm": 3.629999999999997,
+          "body": true,
+          "action": "ski",
+          "lean": 0.41989715178269515,
+          "bank": 0.00000853776275190032,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 48,
+          "position": [
+            -45.999970011117206,
+            5.876425219347724,
+            -47.89104916235261
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.492183661842059,
+          "bank": 0.000014897911894570842,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 60,
+          "position": [
+            -45.99995953484891,
+            5.836145263858697,
+            -47.491935365848924
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4996813888296422,
+          "bank": 0.000014336301386259016,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 72,
+          "position": [
+            -45.999952838982274,
+            5.779055248899065,
+            -46.96007925378725
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4999870127064841,
+          "bank": 0.00000984266067849457,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 84,
+          "position": [
+            -45.999949076646026,
+            5.702651204752807,
+            -46.297384176552775
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.49999947060929256,
+          "bank": 0.000005746364639293997,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 96,
+          "position": [
+            -45.99994734786331,
+            5.604120120239849,
+            -45.50623646611857
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.49999997842086796,
+          "bank": 0.0000031304149895714188,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 108,
+          "position": [
+            -45.99994697009331,
+            5.488472013085216,
+            -44.646262305096435
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.499999999120387,
+          "bank": 0.0000016442504504996994,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 120,
+          "position": [
+            -45.99994735574076,
+            5.364470307734181,
+            -43.78626230509647
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.499999999964145,
+          "bank": 8.425541070407594e-7,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 132,
+          "position": [
+            -45.99994811633479,
+            5.232685214780385,
+            -42.92626230509675
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4999999999985385,
+          "bank": 4.2150627218685647e-7,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 144,
+          "position": [
+            -45.99994905489973,
+            5.093683601148476,
+            -42.066262305097204
+          ],
+          "arm": 3.6299999999999977,
+          "body": true,
+          "action": "ski",
+          "lean": 0.49999999999994044,
+          "bank": 2.0369833868641505e-7,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 156,
+          "position": [
+            -45.99995015608176,
+            4.935733420097007,
+            -41.135293137500135
+          ],
+          "arm": 3.6299999999999994,
+          "body": true,
+          "action": "ski",
+          "lean": 0.49999999999999756,
+          "bank": 9.179041519473687e-8,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 168,
+          "position": [
+            -45.99995144105027,
+            4.747509693547461,
+            -40.07633550068733
+          ],
+          "arm": 3.6299999999999977,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4999999999999999,
+          "bank": 3.3706989784795096e-8,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 180,
+          "position": [
+            -45.99995287431494,
+            4.5278745515878365,
+            -38.8941722549421
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 2.9058329515873366e-9,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 192,
+          "position": [
+            -45.79937180309204,
+            4.292543454782931,
+            -37.67594990741413
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.22149974289605848,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 204,
+          "position": [
+            -45.32295584903797,
+            4.06476560116321,
+            -36.53247841318899
+          ],
+          "arm": 3.6299999999999963,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.2178009030716096,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 216,
+          "position": [
+            -44.724455267158376,
+            3.8435613966505375,
+            -35.44677014404427
+          ],
+          "arm": 3.6299999999999972,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.1678092466484607,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 228,
+          "position": [
+            -44.179437767788485,
+            3.6137243869199573,
+            -34.33712956683889
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.07993277245415421,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 240,
+          "position": [
+            -43.91696793403351,
+            3.3601618590334668,
+            -33.1269891163494
+          ],
+          "arm": 3.63,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.12879014549656914,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 252,
+          "position": [
+            -43.852827411367144,
+            3.099745311402194,
+            -31.891466751931244
+          ],
+          "arm": 3.6299999999999972,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.18977454110234349,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 264,
+          "position": [
+            -44.18015228977427,
+            2.84867063234557,
+            -30.699826333894865
+          ],
+          "arm": 3.6299999999999977,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.2770624983483112,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 276,
+          "position": [
+            -44.743782968823524,
+            2.6175916483092365,
+            -29.59640032514154
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.2232998943597967,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 288,
+          "position": [
+            -45.409252429393874,
+            2.4008882541322563,
+            -28.550315710345064
+          ],
+          "arm": 3.6299999999999994,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.16333739011991916,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 300,
+          "position": [
+            -46.114567661024424,
+            2.1928315351155594,
+            -27.530475786676053
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.12309417726398536,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 312,
+          "position": [
+            -46.830309078277196,
+            1.9903327964228892,
+            -26.5178980849339
+          ],
+          "arm": 3.6299999999999994,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.09980761985506681,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 324,
+          "position": [
+            -47.36518195457424,
+            1.7736502342335858,
+            -25.405459240074816
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.1445703139799245,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 336,
+          "position": [
+            -47.617802291134765,
+            1.5457777944657474,
+            -24.192970388477047
+          ],
+          "arm": 3.6299999999999994,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.1404093497346056,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 348,
+          "position": [
+            -47.51750627933542,
+            1.3255162540357466,
+            -22.965671504394766
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.2839403563943868,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 360,
+          "position": [
+            -47.06316185292911,
+            1.1298168223917795,
+            -21.814104095419264
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.2614101202935522,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 372,
+          "position": [
+            -46.45128799728194,
+            0.9574757507329453,
+            -20.736083220478303
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.19324641390367717,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 384,
+          "position": [
+            -45.7735274155084,
+            0.8024800488286585,
+            -19.697786260471066
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": -0.14152365674437198,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 396,
+          "position": [
+            -45.15238148849693,
+            0.6552087456204065,
+            -18.628559859844128
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.08498165467171373,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 408,
+          "position": [
+            -44.83618571320794,
+            0.5066882831991012,
+            -17.432945451623947
+          ],
+          "arm": 3.6299999999999994,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.1836453645061598,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 420,
+          "position": [
+            -44.98146379735029,
+            0.3745901774597965,
+            -16.216335429797528
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5,
+          "bank": 0.3003460119940045,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 432,
+          "position": [
+            -45.40299158166558,
+            0.2784800492551396,
+            -15.180913026862582
+          ],
+          "arm": 3.63,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5068961848729427,
+          "bank": 0.25641825239624155,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 444,
+          "position": [
+            -45.886617118707626,
+            0.21133552818454351,
+            -14.328182690212488
+          ],
+          "arm": 3.629999999999998,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5308505989491479,
+          "bank": 0.18749071892203373,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 456,
+          "position": [
+            -46.2262859431366,
+            0.16049688061054118,
+            -13.557843274401815
+          ],
+          "arm": 3.6299999999999986,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5626080725179297,
+          "bank": -0.09317468251324083,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 468,
+          "position": [
+            -46.3555233519723,
+            0.12697333871373923,
+            -12.944657985387927
+          ],
+          "arm": 3.6299999999999977,
+          "body": true,
+          "action": "ski",
+          "lean": 0.6072022747200035,
+          "bank": -0.11124939745374109,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 480,
+          "position": [
+            -46.38591009817511,
+            0.11305704188339033,
+            -12.648579711837645
+          ],
+          "arm": 3.63,
+          "body": true,
+          "action": "ski",
+          "lean": 0.5795617827982158,
+          "bank": -0.057938943465180436,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 492,
+          "position": [
+            -46.387462269038735,
+            0.11184245105590251,
+            -12.621117811899023
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4647120615391822,
+          "bank": -0.017879887288067903,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 504,
+          "position": [
+            -46.387462269038735,
+            0.11184245105590251,
+            -12.621117811899023
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4512363831564483,
+          "bank": -0.005385318560809553,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 516,
+          "position": [
+            -46.387462269038735,
+            0.11184245105590251,
+            -12.621117811899023
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.4500183970076882,
+          "bank": -0.0016220267798194709,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 528,
+          "position": [
+            -46.387462269038735,
+            0.11184245105590251,
+            -12.621117811899023
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.449966317369934,
+          "bank": -0.0004885450776482978,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 540,
+          "position": [
+            -46.387462269038735,
+            0.11184245105590251,
+            -12.621117811899023
+          ],
+          "arm": 3.629999999999999,
+          "body": true,
+          "action": "ski",
+          "lean": 0.3678098362289793,
+          "bank": -0.00014714694964589032,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        }
+      ],
+      "seat": 0,
+      "strikes": 1
+    },
+    {
+      "id": "wood",
+      "name": "蓝调松林与提灯",
+      "place": 12,
+      "mode": "follow",
+      "light": 1,
+      "at": 32.7,
+      "duration": 3.5,
+      "frames": 210,
+      "actions": [
+        "stand",
+        "walk"
+      ],
+      "least": 2.7880000000000065,
+      "contact": 210,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            -6.518,
+            0.058,
+            -97.39
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 12,
+          "position": [
+            -6.518,
+            0.058,
+            -97.39
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 24,
+          "position": [
+            -6.5446421622887785,
+            0.058,
+            -97.56748126830537
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.052006984675640265,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 28
+        },
+        {
+          "i": 36,
+          "position": [
+            -6.5796831199576244,
+            0.058,
+            -97.80091253196527
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05487799809883802,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 29
+        },
+        {
+          "i": 48,
+          "position": [
+            -6.615004372892031,
+            0.058,
+            -98.0362110299244
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499502693361909,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 29
+        },
+        {
+          "i": 60,
+          "position": [
+            -6.650334980196005,
+            0.058,
+            -98.27157184359788
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499979728685379,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 30
+        },
+        {
+          "i": 72,
+          "position": [
+            -6.685665899685879,
+            0.058,
+            -98.50693473695054
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999173696539,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 30
+        },
+        {
+          "i": 84,
+          "position": [
+            -6.7209968295944185,
+            0.058,
+            -98.74229769970889
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.0549999996631805,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 31
+        },
+        {
+          "i": 96,
+          "position": [
+            -6.756327759850663,
+            0.058,
+            -98.97766066478353
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999998627049,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 31
+        },
+        {
+          "i": 108,
+          "position": [
+            -6.791658690118509,
+            0.058,
+            -99.21302362993545
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999999944036,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 32
+        },
+        {
+          "i": 120,
+          "position": [
+            -6.826989620386743,
+            0.058,
+            -99.44838659508997
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999977185,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 32
+        },
+        {
+          "i": 132,
+          "position": [
+            -6.862320550654988,
+            0.058,
+            -99.68374956024456
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.05499999999999907,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 33
+        },
+        {
+          "i": 144,
+          "position": [
+            -6.8976514809232325,
+            0.058,
+            -99.91911252539916
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999999966,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 33
+        },
+        {
+          "i": 156,
+          "position": [
+            -6.932982411191477,
+            0.058,
+            -100.15447549055375
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.054999999999999986,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 34
+        },
+        {
+          "i": 168,
+          "position": [
+            -6.963006459847324,
+            0.058,
+            -100.35448576664709
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "walk",
+          "lean": 0.04277637659613577,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 34
+        },
+        {
+          "i": 180,
+          "position": [
+            -6.963882092006162,
+            0.058,
+            -100.36031893831067
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "stand",
+          "lean": 0.004254542653149321,
+          "bank": 0,
+          "feet": [
+            false,
+            true
+          ],
+          "seat": 0,
+          "steps": 34
+        },
+        {
+          "i": 192,
+          "position": [
+            -6.963882092006162,
+            0.058,
+            -100.36031893831067
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "stand",
+          "lean": 0.0004714167633563596,
+          "bank": 0,
+          "feet": [
+            true,
+            false
+          ],
+          "seat": 0,
+          "steps": 35
+        },
+        {
+          "i": 204,
+          "position": [
+            -6.963882092006162,
+            0.058,
+            -100.36031893831067
+          ],
+          "arm": 2.7880000000000065,
+          "body": true,
+          "action": "stand",
+          "lean": 0.00005223446628485035,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        }
+      ],
+      "seat": 0,
+      "strikes": 1
+    },
+    {
+      "id": "bake",
+      "name": "看姜饼和炉火",
+      "place": 15,
+      "mode": "first",
+      "light": 1,
+      "at": 36.2,
+      "duration": 3.5,
+      "frames": 210,
+      "actions": [
+        "stand"
+      ],
+      "least": 0,
+      "contact": 210,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 12,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 24,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 36,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 48,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 60,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 72,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 84,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 96,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 108,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 120,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 0.5755778798744612,
+          "body": false,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 132,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.3388095337467,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 144,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.939999999999993,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 156,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.939999999999993,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 168,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.939999999999993,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 180,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.939999999999993,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 192,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.939999999999993,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 204,
+          "position": [
+            -66.105,
+            0.058,
+            82.28833333333333
+          ],
+          "arm": 2.939999999999993,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        }
+      ],
+      "seat": 0,
+      "strikes": 1
+    },
+    {
+      "id": "garland",
+      "name": "和阿岚牵住灯串",
+      "place": 17,
+      "mode": "follow",
+      "light": 1,
+      "at": 39.7,
+      "duration": 2.8,
+      "frames": 168,
+      "actions": [
+        "stand"
+      ],
+      "least": 3.7410000000000005,
+      "contact": 168,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 12,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 24,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 36,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 48,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 60,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 72,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 84,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 96,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 108,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 120,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 132,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 144,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        },
+        {
+          "i": 156,
+          "position": [
+            -2.847,
+            0.058,
+            9.278
+          ],
+          "arm": 3.7410000000000005,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 1,
+          "steps": 36
+        }
+      ],
+      "seat": 1,
+      "strikes": 1
+    },
+    {
+      "id": "tower",
+      "name": "钟楼试光",
+      "place": 16,
+      "mode": "follow",
+      "light": 2,
+      "at": 42.5,
+      "duration": 3.5,
+      "frames": 210,
+      "actions": [
+        "stand"
+      ],
+      "least": 3.5089999999999995,
+      "contact": 210,
+      "maxAnkle": 0,
+      "sample": [
+        {
+          "i": 0,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 12,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 24,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 36,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 48,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 60,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 72,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 84,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 96,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 108,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 120,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 132,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 144,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 156,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 168,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 180,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 192,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        },
+        {
+          "i": 204,
+          "position": [
+            -12.76,
+            9.308,
+            -37.4
+          ],
+          "arm": 3.5089999999999995,
+          "body": true,
+          "action": "stand",
+          "lean": 0,
+          "bank": 0,
+          "feet": [
+            true,
+            true
+          ],
+          "seat": 0,
+          "steps": 36
+        }
+      ],
+      "seat": 0,
+      "strikes": 1
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "decoded": {
+    "duration": 46,
+    "width": 1920,
+    "height": 1080,
+    "change": [
+      836664,
+      371824,
+      317365,
+      400560,
+      566458,
+      695333,
+      368666,
+      14240,
+      405919
+    ]
+  },
+  "mp4": "595116846c44b7799859dfad99bee6341d6d9416fbf2d50072cc6479c1541885",
+  "bytes": 97277689,
+  "frames": 2760
+}

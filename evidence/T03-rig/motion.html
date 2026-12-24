@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 行走、滑行与小橘</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1e5;color:#193e35;font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+main,nav,footer div{width:min(1360px,93vw);margin:auto}
+header,footer{background:#123b34;color:#fff2d3}nav,footer div,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 18px;padding:14px 0}
+nav b{color:#fed28a;letter-spacing:.12em;font:700 19px Georgia,serif}a{text-decoration:none;color:inherit}
+nav a{padding:.45em 1.2em;background:#f9d99c;color:#183d35;border-radius:28px;font-weight:bold}
+button,select{color:inherit;font:inherit;cursor:pointer;min-height:44px;padding:5px 13px;border:1px solid #c5b899;border-radius:8px;background:#fffdf6}
+button[aria-pressed=true]{background:#194b40;color:#fff3cd;border-color:#194b40}
+button:hover,a:hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid #ed9227;outline-offset:2px}
+.routes{display:flex;gap:20px;line-height:2.7;flex-wrap:wrap;border-bottom:1px solid #d7c6a8;font-weight:bold;color:#85522c;padding-top:9px}
+.routes a{border-bottom:3px solid transparent}.routes a:hover,.routes a[aria-current]{border-color:#ae652d;color:#153b34}
+h1,h2{font:700 clamp(26px,3.2vw,39px)/1.35 "Songti SC","SimSun",serif;margin:0;letter-spacing:.036em}
+h2{font-size:26px}small,.hint{color:#87613d;letter-spacing:.04em}small{font-size:13px}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,22%);gap:24px;align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;background:#142d2b;border-radius:12px;box-shadow:0 5px 25px #4027051f}
+#chapters{display:grid;gap:7px}
+#compare{scroll-margin-top:16px}
+#compare aside p{line-height:1.9;margin:.8em 0}
+#stridePlayer{min-width:0}#strideMoves{display:grid;gap:8px}
+#strideMoves button{text-align:left;font-weight:bold;padding-left:16px}
+#strideMoves small{font:14px/1.4 Consolas,monospace;display:inline-block;min-width:69px;letter-spacing:0}
+@media(max-width:950px){#strideMoves{grid-template-columns:1fr 1fr}#strideMoves button{padding:0 8px}}
+#chapters button{display:grid;min-height:48px;grid-template-columns:56px 1fr;align-items:center;text-align:left;font-weight:bold;gap:9px}
+#chapters small{font:14px Georgia,serif}button[aria-pressed=true] small{color:#ffc768}
+#detail{margin:15px 0 7px;font-size:15px;line-height:1.9}
+.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.buttons output{font-variant-numeric:tabular-nums}
+#player{min-width:0}#player .row{padding-bottom:8px}
+.textlink,.hint a{border-bottom:1px solid #a57843;color:#88532a}
+hr{border:none;border-top:1px solid #d7c6a8;margin:27px 0}
+#steps{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+#steps.solo{grid-template-columns:minmax(0,960px);justify-content:center}
+figure{margin:0;min-width:0}figure img{display:block;width:100%;height:auto;aspect-ratio:1.6;border-radius:10px;background:#dfd6c3}
+figcaption{color:#80522c;padding:6px 0;font-weight:bold}#seek{display:flex;align-items:center;gap:15px;padding:12px 0}
+#step{flex:1;min-width:30px;accent-color:#205c49;height:44px}
+#sample{min-width:67px;text-align:center}
+footer{font-size:14px;margin-top:30px}
+[hidden]{display:none!important}
+@media(max-width:950px){.film{grid-template-columns:1fr;gap:13px}#chapters{grid-template-columns:repeat(4,1fr)}#chapters button{display:flex;align-items:center;justify-content:center;gap:4px;padding:7px 2px}#detail{margin-top:8px}}
+@media(max-width:680px){
+ body{font-size:14px}.routes{gap:10px;font-size:13px}#chapters{gap:5px;grid-template-columns:repeat(2,1fr)}
+ #chapters button{gap:12px;justify-content:start;padding-left:12px}
+ #steps{grid-template-columns:1fr}#seek{gap:5px}#seek button,button,select{padding:4px 9px}
+ #sample{min-width:51px}h1{font-size:24px}.row{gap:7px}.buttons{gap:5px}
+}
+@media(max-height:540px) and (min-width:700px){
+ .film{grid-template-columns:1fr 189px;gap:12px}#chapters{grid-template-columns:1fr;gap:3px}#chapters button{padding:0 4px;min-height:43px}
+ #detail{font-size:13px;line-height:1.45}
+}
+</style>
+<header><nav><b>雪松镇 · 精细版</b><a href="../../output/雪松镇-T03-精细版.html">进入游戏 ↗</a></nav></header>
+<main>
+<div class="routes"><a aria-current="page" href="motion.html">动作回放</a><a href="#compare">步态对照</a><a href="photos.html">设定与实拍</a><a href="index.html">场景对照</a><a href="index.html#film">有声试铃</a></div>
+<div class="row"><h1>雪地里的脚步</h1><small>46 秒　/　1080p　/　60 帧　/　无声</small></div>
+<div class="film">
+<div id="player">
+<video id="journey" aria-label="小满、阿岚与小橘的九段游戏动作" src="journey.mp4" poster="photo-platform.png" playsinline preload="metadata" controls></video>
+<div class="row">
+ <div class="buttons">
+ <button id="back" title="暂停并后退一帧">‹ 上一帧</button>
+ <button id="next" title="暂停并前进一帧">下一帧 ›</button>
+ <select id="speed" aria-label="播放速度"><option value="1">原速</option><option value=".5">半速</option><option value=".25">四分之一速</option></select>
+ <output id="at"></output>
+ </div>
+ <a class="textlink" href="journey.mp4">打开 MP4 ↗</a>
+</div>
+</div>
+<aside><div id="chapters" aria-label="按场景跳转"></div><p id="detail" aria-live="polite"></p>
+<a class="textlink" id="still" href="photo-platform.png" target="_blank" rel="noopener">查看场景实拍 ↗</a></aside>
+</div>
+<p class="hint">使用实际游戏画布，按固定游戏时间逐帧导出。这里适合看姿势与重心，实时帧率另见<a href="README.md">实测记录</a>。按逗号和句号键可以逐帧检查。</p>
+<hr>
+<section id="compare" aria-labelledby="compareTitle">
+<div class="row"><h2 id="compareTitle">两版步态对照</h2><small>12.5 秒　/　1080p　/　60 帧　/　无声</small></div>
+<div class="film">
+<div id="stridePlayer">
+ <video id="stride" aria-label="左侧光影版，右侧精细版，四组同按键行走对照" src="stride.mp4" playsinline preload="metadata" controls></video>
+ <div class="row"><div class="buttons">
+  <button id="sBack">‹ 上一帧</button><button id="sNext">下一帧 ›</button>
+  <select id="sSpeed" aria-label="步态对照速度"><option value="1">原速</option><option value=".5">半速</option><option value=".25">四分之一速</option></select>
+  <output id="sTime"></output>
+ </div><a class="textlink" href="stride.mp4">打开对照视频 ↗</a></div>
+</div>
+<aside><div id="strideMoves" aria-label="选择对照动作"></div>
+<p id="sTip" aria-live="polite"></p>
+<p class="hint">左边是光影版，右边是精细版。两版同时按键、同时松开，保留各自步速和镜头距离。相同时间里走过的距离会有差别。</p></aside>
+</div>
+</section>
+<hr>
+<div class="row"><h2>脚步分解</h2><small>每组 12 个动作时点</small></div>
+<div class="buttons" id="takes" aria-label="选择动作"></div>
+<div id="seek"><button id="earlier">上一张</button><input type="range" min="0" max="11" value="3" id="step" aria-label="动作采样时点"><output id="sample"></output><button id="later">下一张</button></div>
+<div id="steps">
+ <figure id="old"><a target="_blank" rel="noopener"><img alt="光影版同一按键动作"></a><figcaption>上一版 · 光影版</figcaption></figure>
+ <figure id="new"><a target="_blank" rel="noopener"><img alt="精细版同一按键动作"></a><figcaption>本次 · 精细版</figcaption></figure>
+</div>
+<p id="note" class="hint"></p>
+</main>
+<footer><div><span>两个人的水晶球　·　雪松镇</span><a href="../../output/雪松镇项目手册.html">项目手册 ↗</a></div></footer>
+<script>
+const $=id=>document.getElementById(id),v=$('journey');
+const table=[
+ [0,'站台试铃','靴底先停稳，右肩向前送，手套随绳结摆动。','platform'],
+ [4.3,'走路与折返','看脚跟着地、前脚掌蹬地与对侧摆臂。快速反向时先收步，再转向小跑。','stitches'],
+ [9.7,'小橘绕行','看小橘的四爪轮流支撑，再从侧面看小满蹲下招手和小橘收爪。','hello'],
+ [19.1,'冰湖滑行','交替侧蹬，身体移到支撑腿上方，浮腿从一侧回到身下。','ice'],
+ [23.5,'双板下坡','侧面看膝踝弯曲和持杖，身后看换刃时内外侧腿的高低差，再看刹车收板。','slope'],
+ [32.7,'松林提灯','右手提灯，左臂配合步幅。留意灯光、辫子和皮包的细微摆动。','forest'],
+ [36.2,'姜饼工坊','阿岚左手扶住烤盘，右手压向铜模。换到小满身后，观察壁炉和木板上的光。','pastry'],
+ [39.7,'广场灯串','看两人手中的灯串随手臂起伏，以及雪上的暖光。','garland'],
+ [42.5,'钟楼试光','只在试光取景点预览树顶灯光。这里没有推进点灯剧情。','tower']
+];
+function stamp(t){return String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(1).padStart(4,'0');}
+let active=-1;
+function highlight(){
+ const i=table.findLastIndex(([t])=>v.currentTime+.001>=t);
+ $('at').textContent=stamp(v.currentTime);
+ if(i<0||i===active)return;
+ active=i;
+ Array.from($('chapters').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('detail').textContent=table[i][2];$('still').href='photo-'+table[i][3]+'.png';
+}
+for(const [at,label] of table){
+ const b=document.createElement('button'),s=document.createElement('small');
+ s.textContent=stamp(at);b.append(s,label);b.onclick=()=>{v.currentTime=at;v.play();};$('chapters').append(b);
+}
+highlight();v.ontimeupdate=v.onseeked=highlight;
+$('speed').onchange=e=>v.playbackRate=+e.target.value;
+const stride=$('stride');
+const comparison=[
+ [0,'侧面起停','看右边的靴子。前脚跟落下后，重心再向前移动，后脚从前掌离地。'],
+ [2.5,'转身折返','向反方向走时，小满会先收步、换脚，再向前迈。可以用四分之一速看膝盖和鞋尖转向的时机。'],
+ [6.6,'向前行走','从背后看两侧肩膀、手臂和迈出的脚，留意小皮包的滞后摆动。'],
+ [9.1,'冰上蹬伸','观察腰胯往哪边移动，蹬出的冰刀怎样回到身体下方。']
+];
+let chosen=-1,clip=v;
+function highlightComparison(){
+ const i=comparison.findLastIndex(([t])=>stride.currentTime+.001>=t);
+ $('sTime').textContent=stamp(stride.currentTime);
+ if(i===chosen||i<0)return;
+ chosen=i;
+ Array.from($('strideMoves').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('sTip').textContent=comparison[i][2];
+}
+for(const [at,label] of comparison){
+ const b=document.createElement('button'),t=document.createElement('small');
+ t.textContent=stamp(at);b.append(t,label);b.onclick=()=>{stride.currentTime=at;stride.play();};$('strideMoves').append(b);
+}
+highlightComparison();stride.ontimeupdate=stride.onseeked=highlightComparison;
+v.onplay=()=>{clip=v;stride.pause();};stride.onplay=()=>{clip=stride;v.pause();};
+$('sSpeed').onchange=e=>stride.playbackRate=+e.target.value;
+function nudge(d,player=v){
+ if(!Number.isFinite(player.duration))return;
+ clip=player;v.pause();stride.pause();
+ player.currentTime=Math.max(0,Math.min(player.duration-.001,(Math.floor(player.currentTime*60+.0001)+d)/60));
+}
+$('back').onclick=()=>nudge(-1);$('next').onclick=()=>nudge(1);
+$('sBack').onclick=()=>nudge(-1,stride);$('sNext').onclick=()=>nudge(1,stride);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('select,input'))return;
+ if(e.key===','||e.key==='.'){e.preventDefault();nudge(e.key===','?-1:1,e.target.closest('#compare')?stride:clip);}
+});
+const takes=[['walk','步行'],['turn','转向'],['ice','滑冰'],['run','跑步'],['ski','双板'],['kitten','小橘']];
+let action=0;
+function pick(i){
+ action=i;const j=+$('step').value;
+ Array.from($('takes').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+ $('old').hidden=i>2;$('steps').classList.toggle('solo',i>2);
+ for(const [target,dir] of [['old','light'],['new','fine']]){
+   if(target==='old'&&i>2)continue;
+   const a=$(target).querySelector('a');
+   a.href=a.firstElementChild.src='steps-'+dir+'/'+takes[i][0]+'-'+j+'.jpg';
+ }
+ $('sample').textContent=String(j+1).padStart(2,'0')+' / 12';
+ $('note').textContent=i>2?'本组只采集了精细版。点击图片可以打开原尺寸。':'相同步长、相同按键时序。两版的移动速度和镜头可能不同，建议比较关节和落脚顺序。';
+}
+takes.forEach(([,text],i)=>{const b=document.createElement('button');b.textContent=text;b.onclick=()=>pick(i);$('takes').append(b);});
+$('step').oninput=()=>pick(action);
+function move(n){$('step').value=(+$('step').value+n+12)%12;pick(action);}
+$('earlier').onclick=()=>move(-1);$('later').onclick=()=>move(1);pick(0);
+</script>
+</html>
