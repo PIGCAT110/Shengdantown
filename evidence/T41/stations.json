@@ -1,0 +1,23 @@
+{
+  "4216": {
+    "status": 200,
+    "sha256": "f80ea395b9262ed81180706d6436beceed178a628e289f2f165772a0ea6c8e0f",
+    "temporary": false
+  },
+  "4231": {
+    "status": 200,
+    "sha256": "a4f550cc95ec832613950e895e6f7631b71e747d629d32becce6cbc72d7a9cb1",
+    "temporary": false
+  },
+  "4241": {
+    "status": 200,
+    "sha256": "837e389ded1732b0e0ba17f9cd5ad7eccbefedac0d13882fa3a148a4214b217c",
+    "temporary": true
+  },
+  "4242": {
+    "status": 200,
+    "sha256": "9b8b594803c327a56dbdc51c32ab69455d5db41d7cc411ef14ed6ce9801e9c20",
+    "temporary": false
+  },
+  "previousFileSizesAndWrittenTimesUnchanged": true
+}

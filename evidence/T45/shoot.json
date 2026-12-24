@@ -1,0 +1,402 @@
+[
+  {
+    "take": "build",
+    "frames": 5702,
+    "elapsedSeconds": 87.1519,
+    "captureRate": 65.43,
+    "intervalMs": [
+      8.8,
+      12.8,
+      21.7
+    ],
+    "localCapturePosts": 0,
+    "otherErrors": [],
+    "htmlSha256": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+    "events": [
+      {
+        "t": 12.19,
+        "step": "摆放 snowman"
+      },
+      {
+        "t": 15.227,
+        "step": "摆放 snowman"
+      },
+      {
+        "t": 17.883,
+        "step": "摆放 snowman"
+      },
+      {
+        "t": 43.437,
+        "step": "街景",
+        "detail": [
+          0,
+          0,
+          6
+        ]
+      },
+      {
+        "t": 52.766,
+        "step": "近景"
+      },
+      {
+        "t": 59.863,
+        "step": "done"
+      },
+      {
+        "t": 59.973,
+        "step": "CUT build",
+        "detail": 5702
+      }
+    ]
+  },
+  {
+    "take": "ice",
+    "frames": 3978,
+    "elapsedSeconds": 127.187,
+    "captureRate": 31.28,
+    "intervalMs": [
+      19.2,
+      30.0,
+      46.8
+    ],
+    "localCapturePosts": 0,
+    "otherErrors": [],
+    "htmlSha256": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+    "events": [
+      {
+        "t": 20.243,
+        "step": "双人花滑"
+      },
+      {
+        "t": 71.849,
+        "step": "表演得分",
+        "detail": 1300
+      },
+      {
+        "t": 77.626,
+        "step": "心形"
+      },
+      {
+        "t": 86.483,
+        "step": "双人冰痕",
+        "detail": 4498
+      },
+      {
+        "t": 90.289,
+        "step": "done"
+      },
+      {
+        "t": 90.407,
+        "step": "CUT ice",
+        "detail": 3978
+      }
+    ]
+  },
+  {
+    "take": "locals",
+    "frames": 2680,
+    "elapsedSeconds": 86.9439,
+    "captureRate": 30.82,
+    "intervalMs": [
+      16.9,
+      25.8,
+      44.9
+    ],
+    "localCapturePosts": 0,
+    "otherErrors": [],
+    "htmlSha256": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+    "events": [
+      {
+        "t": 23.814,
+        "step": "滚雪"
+      },
+      {
+        "t": 34.064,
+        "step": "帽子"
+      },
+      {
+        "t": 37.763,
+        "step": "雪球"
+      },
+      {
+        "t": 42.76,
+        "step": "雪球"
+      },
+      {
+        "t": 47.714,
+        "step": "雪球"
+      },
+      {
+        "t": 50.097,
+        "step": "小狗"
+      },
+      {
+        "t": 57.29,
+        "step": "接力"
+      },
+      {
+        "t": 65.246,
+        "step": "问好"
+      },
+      {
+        "t": 68.804,
+        "step": "回复"
+      },
+      {
+        "t": 74.654,
+        "step": "done"
+      },
+      {
+        "t": 75.327,
+        "step": "CUT locals",
+        "detail": 2680
+      }
+    ]
+  },
+  {
+    "take": "market",
+    "frames": 2412,
+    "elapsedSeconds": 82.5216,
+    "captureRate": 29.23,
+    "intervalMs": [
+      20.4,
+      31.5,
+      49.0
+    ],
+    "localCapturePosts": 0,
+    "otherErrors": [],
+    "htmlSha256": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+    "events": [
+      "双席进入 stage",
+      "双席进入 stage",
+      "暂停后保留真实鼓点",
+      "定时接铃、换手、宽拍尾奏与双人和弦，欢乐印 +1",
+      "双席进入 cocoa",
+      "轮换完成第 1 杯",
+      "轮换完成第 2 杯",
+      "轮换完成第 3 杯",
+      "两印两卡，邮局开放",
+      "两席在 match",
+      "两席直接点击三维货架，12 对全清",
+      "两席在 roof",
+      "短跳落空、接棒挡风、九跳完成，均可离场",
+      "双席奖励一致，未发现页面异常或着色器报错"
+    ]
+  },
+  {
+    "take": "ski",
+    "frames": 3067,
+    "elapsedSeconds": 76.4302,
+    "captureRate": 40.13,
+    "intervalMs": [
+      9.9,
+      21.0,
+      38.0
+    ],
+    "localCapturePosts": 0,
+    "otherErrors": [],
+    "htmlSha256": "d81fbd68811ff6f2d9f771f5f2eacf070e6d23294992e121ea030a778ee47e4b",
+    "events": [
+      {
+        "t": 13.618,
+        "step": "竞速开始"
+      },
+      {
+        "t": 51.326,
+        "step": "竞速结束",
+        "detail": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "t": 53.832,
+        "step": "done"
+      },
+      {
+        "t": 54.492,
+        "step": "CUT ski",
+        "detail": 3067
+      }
+    ]
+  },
+  {
+    "take": "story",
+    "frames": 18691,
+    "elapsedSeconds": 585.0218,
+    "captureRate": 31.95,
+    "intervalMs": [
+      14.1,
+      25.9,
+      53.6
+    ],
+    "localCapturePosts": 18691,
+    "otherErrors": [],
+    "htmlSha256": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+    "events": [
+      {
+        "t": 34.819,
+        "step": "双座入镇"
+      },
+      {
+        "t": 51.846,
+        "step": "六音合奏",
+        "detail": [
+          0,
+          2,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "t": 57.864,
+        "step": "双签建店"
+      },
+      {
+        "t": 60.532,
+        "step": "开始烘焙"
+      },
+      {
+        "t": 84.922,
+        "step": "姜饼开店",
+        "detail": [
+          "bake"
+        ]
+      },
+      {
+        "t": 95.817,
+        "step": "过门",
+        "detail": 1
+      },
+      {
+        "t": 102.922,
+        "step": "过门",
+        "detail": 2
+      },
+      {
+        "t": 110.876,
+        "step": "过门",
+        "detail": 3
+      },
+      {
+        "t": 117.959,
+        "step": "过门",
+        "detail": 4
+      },
+      {
+        "t": 124.935,
+        "step": "雪橇抵达",
+        "detail": [
+          "bake",
+          "sled"
+        ]
+      },
+      {
+        "t": 131.854,
+        "step": "互寄带图信件"
+      },
+      {
+        "t": 160.279,
+        "step": "牵灯接合",
+        "detail": [
+          "bake",
+          "sled",
+          "wire"
+        ]
+      },
+      {
+        "t": 178.842,
+        "step": "钟楼点灯"
+      },
+      {
+        "t": 192.763,
+        "step": "按线索双向拆信"
+      },
+      {
+        "t": 195.313,
+        "step": "选照、检票与发车",
+        "detail": [
+          "station",
+          "shop",
+          "ice"
+        ]
+      },
+      {
+        "t": 286.952,
+        "step": "环镇回站",
+        "detail": {
+          "horn": 1,
+          "point": 0,
+          "photos": 1,
+          "fireworks": 7
+        }
+      },
+      {
+        "t": 326.25,
+        "step": "两席回奏一致并封存首夜",
+        "detail": [
+          0,
+          2,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "t": 332.213,
+        "step": "CUT story",
+        "detail": 18691
+      },
+      {
+        "t": 332.216,
+        "step": "end"
+      }
+    ]
+  },
+  {
+    "take": "us",
+    "frames": 1269,
+    "elapsedSeconds": 34.3719,
+    "captureRate": 36.92,
+    "intervalMs": [
+      14.6,
+      24.1,
+      41.9
+    ],
+    "localCapturePosts": 0,
+    "otherErrors": [],
+    "htmlSha256": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+    "events": [
+      {
+        "t": 20.649,
+        "step": "five"
+      },
+      {
+        "t": 25.064,
+        "step": "hug"
+      },
+      {
+        "t": 30.598,
+        "step": "carry"
+      },
+      {
+        "t": 37.937,
+        "step": "done"
+      },
+      {
+        "t": 38.047,
+        "step": "CUT us",
+        "detail": 1269
+      }
+    ]
+  }
+]

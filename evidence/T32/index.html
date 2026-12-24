@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 镇上亲手过圣诞</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 50% -30%,#254e49,#0d201f 70%);color:#fff1d6;margin:0;min-height:100vh;font:16px/1.55 "Microsoft Yahei",sans-serif}main{margin:auto;width:min(94%,1150px)}header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}header{padding:20px 0 12px}h1{font-size:clamp(20px,3vw,28px);margin:0}small,time{color:#efc476;font-weight:600;letter-spacing:.08em}video{display:block;width:100%;aspect-ratio:16/9;max-height:67vh;background:#061111;border:1px solid #ebc17770;border-radius:14px;box-shadow:0 11px 48px #080e0d44}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}button{cursor:pointer;color:inherit;background:#19332f;border-radius:12px;display:flex;align-items:center;text-align:left;gap:14px;padding:8px;border:1px solid #e5d3a52e;font:inherit}button[aria-current=true],button:hover{border-color:#e4b765;background:#285147}button img{width:35%;border-radius:7px;aspect-ratio:16/9;object-fit:cover}strong,time{display:block}time,footer{font-size:13px}footer{padding-bottom:24px;color:#ccccbb}a{color:#ffe4ac}a+a{margin-left:16px}
+@media(max-width:800px){nav{grid-template-columns:1fr}button img{width:94px}header{gap:4px}video{position:sticky;top:4px}}
+</style>
+<main>
+<header><h1>雪松镇 · 镇上亲手过圣诞</h1><small>三项主线实录　／　游戏原声</small></header>
+<video src="雪松镇-镇上亲手过圣诞.mp4" controls playsinline preload="metadata" poster="bakery.jpg"></video>
+<nav aria-label="跳到章节"></nav>
+<footer><span>本机双窗口配合录制，画面跟随小满。点章节可以单独看一段。</span><span><a href="雪松镇-镇上亲手过圣诞.mp4">直接看 MP4</a><a href="../T31/index.html">上一版全剧情</a></span></footer>
+</main>
+<script>
+const chapters=[
+  {
+    "title": "姜饼店前的早晨",
+    "note": "两人一起擀面，一人横移，一人纵移，听准节拍压下铜模。",
+    "start": 0.0,
+    "end": 28.1
+  },
+  {
+    "title": "一起冲下雪松坡",
+    "note": "穿过五道绿旗，在金色标线间刹车，每一弯都交换座位。",
+    "start": 28.1,
+    "end": 61.1
+  },
+  {
+    "title": "把星光挂上树",
+    "note": "跟着旅客手里的彩线，给松枝、灯柱和雪人挂灯，最后回树前接线。",
+    "start": 61.1,
+    "end": 96.53333333333333
+  }
+],film=document.querySelector('video'),list=document.querySelector('nav');
+const buttons=chapters.map(({title,start},i)=>{
+ const item=document.createElement('button');
+ const mmss=[Math.floor(start/60),Math.floor(start%60)].map(x=>String(x).padStart(2,'0')).join(':');
+ item.innerHTML='<img alt="" src="'+['stamp0','gate3','line3'][i]+'.jpg"><span><time>'+mmss+'</time><strong>'+title+'</strong></span>';
+ item.onclick=()=>{film.currentTime=start;film.play().catch(()=>{})};list.append(item);return item
+});
+function sync(){buttons.forEach((button,i)=>button.setAttribute('aria-current',film.currentTime>=chapters[i].start&&film.currentTime<chapters[i].end))}
+film.ontimeupdate=sync;sync();
+</script></html>

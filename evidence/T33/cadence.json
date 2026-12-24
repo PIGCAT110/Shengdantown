@@ -1,0 +1,58 @@
+{
+  "unit": "ms",
+  "browserDuringRecording": {
+    "samples": 2601,
+    "median": 14,
+    "p95": 14,
+    "p99": 21,
+    "max": 90,
+    "over50": 1
+  },
+  "longFrames": [
+    [
+      32036,
+      93,
+      [
+        [
+          "DOMWebSocket.onmessage",
+          "",
+          54
+        ],
+        [
+          "FrameRequestCallback",
+          "Ra",
+          29
+        ]
+      ]
+    ]
+  ],
+  "firstTakeCapture": {
+    "samples": 943,
+    "median": 34,
+    "p95": 35,
+    "p99": 153,
+    "max": 541,
+    "over50": 32
+  },
+  "deliveredTakeCapture": {
+    "samples": 2004,
+    "median": 14,
+    "p95": 21,
+    "p99": 84,
+    "max": 257,
+    "over50": 28
+  },
+  "T32Capture": {
+    "samples": 804,
+    "median": 34,
+    "p95": 35,
+    "p99": 132,
+    "max": 361,
+    "over50": 23
+  },
+  "activeSection": {
+    "from": 1000,
+    "until": 31600,
+    "max": 28
+  }
+}

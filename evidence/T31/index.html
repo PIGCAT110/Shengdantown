@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 从玻璃球到平安夜</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#fff2d8;--muted:#b8c9bc;--gold:#f0c47d}
+body{margin:0;color:var(--ink);background:radial-gradient(80% 75% at 11% 7%,#244d42,transparent),#0a1919;font:15px/1.6 "Microsoft YaHei UI",sans-serif;min-height:100vh}
+main{max-width:1730px;margin:auto;padding:clamp(15px,3vw,55px)}
+header,footer,.cap,.caption{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{margin-bottom:24px}
+h1{margin:4px 0 0;font:600 clamp(24px,2.5vw,46px)/1.35 "STZhongsong","Songti SC",serif;letter-spacing:.045em}
+small{color:var(--gold);letter-spacing:.23em;font-size:13px}
+a{color:var(--gold);text-underline-offset:4px}
+header a{display:inline-block;text-decoration:none;font-size:14px;padding:9px 16px;border:1px solid #f0c47d7a;border-radius:30px;white-space:nowrap}
+section{display:grid;grid-template-columns:minmax(0,1fr) clamp(292px,23vw,385px);gap:clamp(16px,2vw,34px);align-items:start}
+video{width:100%;aspect-ratio:16/9;background:#060a09;display:block;border-radius:14px;outline:1px solid #ffdfa240;box-shadow:0 18px 45px #0004}
+aside{padding:11px 10px;border:1px solid #ffdeaa29;background:#24443c55;border-radius:16px}
+.cap{color:var(--gold);margin:2px 12px 10px}
+.cap b{font-size:16px}.cap span{font-size:13px;color:var(--muted)}
+button{background:none;border:0;display:flex;align-items:center;gap:11px;text-align:left;width:100%;font:inherit;cursor:pointer;color:inherit;padding:clamp(8px,.75vw,14px) 11px;border-radius:9px}
+button span,button time,.caption span{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted)}
+button time{margin-left:auto}button span{color:#f2c478}
+button:hover{background:#ffffff10}button[aria-current=true]{color:#402510;background:linear-gradient(115deg,#ffe4ac,#e4b363);font-weight:bold}
+button[aria-current=true] :is(span,time){color:inherit}
+.caption{margin-top:22px;justify-content:flex-start}
+.caption b{font-size:20px}.caption span{color:var(--gold);letter-spacing:.05em}
+p,footer{color:var(--muted)}p{margin:4px 0}
+footer{font-size:13px;border-top:1px solid #ffe4ac30;margin-top:25px;padding-top:16px}
+@media(max-width:910px){section{grid-template-columns:1fr}nav{display:grid;grid-template-columns:1fr 1fr;gap:4px}article{position:sticky;top:0;background:#102822;z-index:1;padding-bottom:8px;border-radius:14px}.caption{margin:9px 8px 0}.caption b{font-size:17px}p{margin:4px 8px;font-size:13px}}
+@media(max-width:620px){nav{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column;gap:9px;margin-bottom:12px}header a{font-size:12px;padding:5px 11px}footer{display:block}footer a{display:block;margin-top:8px}}
+</style>
+<main>
+<header><div><small>雪松镇　✳　双人主线实录</small><h1>从玻璃球到平安夜</h1></div><a href="雪松镇-从玻璃球到平安夜.mp4">打开 MP4　↗</a></header>
+<section><article>
+<video id="movie" controls playsinline preload="metadata" src="雪松镇-从玻璃球到平安夜.mp4" poster="globe.jpg"></video>
+<div class="caption"><span id="num"></span><b id="name"></b></div><p id="note"></p>
+</article>
+<aside><div class="cap"><b>沿途章节</b><span>06:23　·　游戏原声</span></div><nav aria-label="播放章节"></nav></aside></section>
+<footer><span>小满与阿岚　/　本机双席自动操作　/　点章节可直接播放</span><a href="README.md">录制范围与验证记录</a></footer>
+</main>
+<script>
+const list=[
+  {
+    "title": "球外的圣诞夜",
+    "note": "从壁炉旁的水晶球，落到雪松镇站台。",
+    "start": 0.0,
+    "end": 13.1
+  },
+  {
+    "title": "两位旅客，六声铃",
+    "note": "小满和阿岚在车站相遇，每人接奏三个音。",
+    "start": 13.1,
+    "end": 43.1
+  },
+  {
+    "title": "合拍烤姜饼",
+    "note": "签下第一间店铺。两人各管一个方向，在金色区间一起压模。",
+    "start": 43.1,
+    "end": 86.03333333333333
+  },
+  {
+    "title": "五道雪弯",
+    "note": "每过一个弯就交换分工，选对岔路，刹车后再加速。",
+    "start": 86.03333333333333,
+    "end": 118.5
+  },
+  {
+    "title": "一封藏在车站的信",
+    "note": "小满把开张合照夹进了信里。",
+    "start": 118.5,
+    "end": 129.1
+  },
+  {
+    "title": "把灯牵到雪人身边",
+    "note": "按灯谱挂好五盏灯，接上两端，再挑选夜车烟花。",
+    "start": 129.1,
+    "end": 173.7
+  },
+  {
+    "title": "钟楼点灯",
+    "note": "两人共同拉绳，灯光穿过街道，回到星光树上。",
+    "start": 173.7,
+    "end": 198.7
+  },
+  {
+    "title": "广场的仙女棒",
+    "note": "收起引导，点一支仙女棒，再放一束爱心烟花。",
+    "start": 198.7,
+    "end": 214.63333333333333
+  },
+  {
+    "title": "邮差的线索",
+    "note": "跟着邮差找到雪人，读阿岚的回信。",
+    "start": 214.63333333333333,
+    "end": 231.2
+  },
+  {
+    "title": "平安夜末班车",
+    "note": "各自选一张照片，从车窗回望一起留下的记忆。",
+    "start": 231.2,
+    "end": 298.5
+  },
+  {
+    "title": "烟花照亮归途",
+    "note": "爱心、猫爪和雪花在树顶绽开，夜车缓缓靠站。",
+    "start": 298.5,
+    "end": 329.2
+  },
+  {
+    "title": "我们的小镇",
+    "note": "触碰雪珠，回到玻璃球外，听发条奏出最初的六声铃。",
+    "start": 329.2,
+    "end": 382.8
+  }
+],v=document.querySelector('video');
+const pad=t=>String(Math.floor(t)).padStart(2,'0');
+const buttons=list.map(({title,start},i)=>{
+ const b=document.createElement('button');
+ b.innerHTML='<span>'+pad(i+1)+'</span>'+title+'<time>'+pad(start/60)+':'+pad(start%60)+'</time>';
+ b.onclick=()=>{v.currentTime=start;v.play().catch(()=>{});select(i)};
+ document.querySelector('nav').append(b);return b;
+});
+let current=-1;
+function select(i){
+ if(i===current)return;current=i;
+ buttons.forEach((b,k)=>b.setAttribute('aria-current',String(k===i)));
+ document.getElementById('num').textContent=pad(i+1)+' / 12';
+ document.getElementById('name').textContent=list[i].title;
+ document.getElementById('note').textContent=list[i].note;
+}
+v.ontimeupdate=()=>select(Math.max(0,list.filter(q=>v.currentTime+.01>=q.start).length-1));
+select(0);
+</script></html>

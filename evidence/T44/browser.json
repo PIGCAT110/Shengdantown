@@ -1,0 +1,9 @@
+{
+  "scope": "Packaged client on loopback, isolated Edge profiles",
+  "steps": [
+    "Both layouts expose all three start buttons",
+    "No LAN toggle, same-origin invitation opens reserved second seat and shows fir",
+    "Second player returns using browser ticket"
+  ],
+  "errors": []
+}

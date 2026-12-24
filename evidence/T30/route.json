@@ -1,0 +1,215 @@
+{
+  "ticket": [
+    0,
+    2,
+    3,
+    2,
+    1,
+    0
+  ],
+  "stamp2": [
+    "bake",
+    "sled"
+  ],
+  "scores": [
+    {
+      "hits": 13,
+      "score": 1300,
+      "stars": 3
+    },
+    {
+      "hits": 13,
+      "score": 1300,
+      "stars": 3
+    }
+  ],
+  "stamp3": [
+    "pine",
+    "cone",
+    "left",
+    "right",
+    "snow"
+  ],
+  "photo snow": [
+    "station",
+    "opening",
+    "cat",
+    "ice",
+    "snow"
+  ],
+  "read findA": "read",
+  "read findB": "read",
+  "departure": [
+    "cat",
+    "ice",
+    "shop"
+  ],
+  "saved": [
+    {
+      "heard": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "atStart": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "saved": true
+    },
+    {
+      "heard": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "atStart": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "saved": true
+    }
+  ],
+  "name": "铃雪镇",
+  "final": [
+    {
+      "name": "铃雪镇",
+      "notes": [
+        {
+          "bell": 0,
+          "seat": 0,
+          "enabled": true,
+          "ms": 1783,
+          "scheduled": true
+        },
+        {
+          "bell": 2,
+          "seat": 0,
+          "enabled": true,
+          "ms": 2616,
+          "scheduled": true
+        },
+        {
+          "bell": 3,
+          "seat": 0,
+          "enabled": true,
+          "ms": 3429,
+          "scheduled": true
+        },
+        {
+          "bell": 2,
+          "seat": 1,
+          "enabled": true,
+          "ms": 4568,
+          "scheduled": true
+        },
+        {
+          "bell": 1,
+          "seat": 1,
+          "enabled": true,
+          "ms": 5373,
+          "scheduled": true
+        },
+        {
+          "bell": 0,
+          "seat": 1,
+          "enabled": true,
+          "ms": 6200,
+          "scheduled": true
+        }
+      ],
+      "opened": true,
+      "saved": true
+    },
+    {
+      "name": "铃雪镇",
+      "notes": [
+        {
+          "bell": 0,
+          "seat": 0,
+          "enabled": true,
+          "ms": 1786,
+          "scheduled": true
+        },
+        {
+          "bell": 2,
+          "seat": 0,
+          "enabled": true,
+          "ms": 2619,
+          "scheduled": true
+        },
+        {
+          "bell": 3,
+          "seat": 0,
+          "enabled": true,
+          "ms": 3439,
+          "scheduled": true
+        },
+        {
+          "bell": 2,
+          "seat": 1,
+          "enabled": true,
+          "ms": 4557,
+          "scheduled": true
+        },
+        {
+          "bell": 1,
+          "seat": 1,
+          "enabled": true,
+          "ms": 5390,
+          "scheduled": true
+        },
+        {
+          "bell": 0,
+          "seat": 1,
+          "enabled": true,
+          "ms": 6210,
+          "scheduled": true
+        }
+      ],
+      "opened": true,
+      "saved": true
+    }
+  ],
+  "notesCheck": "both",
+  "gameErrors": [],
+  "decodedCaptionCount": 30,
+  "samplesSeconds": [
+    2.5,
+    14.4,
+    37,
+    68,
+    107,
+    126,
+    155,
+    187,
+    208,
+    230,
+    265,
+    308,
+    326,
+    343,
+    381,
+    404,
+    422,
+    450,
+    466,
+    484.7,
+    510,
+    523
+  ]
+}

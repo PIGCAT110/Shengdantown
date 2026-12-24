@@ -1,0 +1,161 @@
+{
+  "media": {
+    "short": {
+      "file": "雪松镇-一起去玩雪-竖版.mp4",
+      "bytes": 64575228,
+      "sha256": "2f74f37001bfd20193ed0a217eafb6027a470f80490368adfb0d99770f4d7f95",
+      "size": "1080x1440",
+      "duration": 44.2,
+      "frames": 1326,
+      "fps": 30,
+      "codec": "AVC / AAC stereo 48kHz",
+      "chapters": 1,
+      "integratedLUFS": -14.7,
+      "peakDBTP": -1.6,
+      "flags": [],
+      "decoded": true
+    },
+    "full": {
+      "file": "雪松镇-两个人的平安夜-横版.mp4",
+      "bytes": 226807301,
+      "sha256": "ccd7c8209313aeff86f4dcde30db9bf0768c42673f91ab6e4c779ebeb12d0934",
+      "size": "1920x1080",
+      "duration": 137.2,
+      "frames": 4116,
+      "fps": 30,
+      "codec": "AVC / AAC stereo 48kHz",
+      "chapters": 10,
+      "integratedLUFS": -15.2,
+      "peakDBTP": -2.1,
+      "flags": [],
+      "decoded": true
+    }
+  },
+  "playback": {
+    "browser": "159.0.4402.78",
+    "errors": [],
+    "checks": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "duration": 137.2,
+        "client": 1440,
+        "scroll": 1440,
+        "chapterLinks": 10,
+        "poster": [
+          1920,
+          1080
+        ],
+        "target": true,
+        "tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "ended": true
+      },
+      {
+        "width": 1080,
+        "height": 1440,
+        "duration": 44.2,
+        "client": 1440,
+        "scroll": 1440,
+        "chapterLinks": 7,
+        "poster": [
+          1080,
+          1440
+        ],
+        "target": true,
+        "tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ended": true
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "duration": 137.2,
+        "client": 390,
+        "scroll": 390,
+        "chapterLinks": 10,
+        "poster": [
+          1920,
+          1080
+        ],
+        "target": true,
+        "tested": [
+          2,
+          10
+        ],
+        "ended": true
+      },
+      {
+        "width": 1080,
+        "height": 1440,
+        "duration": 44.2,
+        "client": 390,
+        "scroll": 390,
+        "chapterLinks": 7,
+        "poster": [
+          1080,
+          1440
+        ],
+        "target": true,
+        "tested": [
+          2,
+          7
+        ],
+        "ended": true
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "duration": 137.2,
+        "client": 820,
+        "scroll": 820,
+        "chapterLinks": 10,
+        "poster": [
+          1920,
+          1080
+        ],
+        "target": true,
+        "tested": [
+          2,
+          10
+        ],
+        "ended": true
+      },
+      {
+        "width": 1080,
+        "height": 1440,
+        "duration": 44.2,
+        "client": 820,
+        "scroll": 820,
+        "chapterLinks": 7,
+        "poster": [
+          1080,
+          1440
+        ],
+        "target": true,
+        "tested": [
+          2,
+          7
+        ],
+        "ended": true
+      }
+    ]
+  }
+}

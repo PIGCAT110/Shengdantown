@@ -1,0 +1,17 @@
+2.09 ready 7caef5599fc3de391e502fa2793c2c713d4e7a823c5b5a70b5f840cbaf33cc25
+3.29 REC entry 
+7.34 enter 
+19.77 loaded [ [ 1440, 810 ], false, 'running' ]
+19.79 AUDIO entry [ 1797925501577, 12.32 ]
+29.50 CUT entry 711
+29.52 SOUNDEND entry [ 1797925511294, 22.032 ]
+52.74 playing [ 1, -1, -1, -1, -1 ]
+52.75 downhill 
+57.63 bend 1
+62.51 bend 2
+67.39 bend 3
+72.28 bend 4
+77.27 bend 5
+free [ true, true, false, true ]
+106.09 passed []
+107.22 closed 

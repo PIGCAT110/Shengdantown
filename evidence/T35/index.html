@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 双人雪橇林间长坡</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 50% -30%,#254e49,#0d201f 70%);color:#fff1d6;margin:0;min-height:100vh;font:16px/1.55 "Microsoft Yahei",sans-serif}main{margin:auto;width:min(94%,1150px)}header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}header{padding:20px 0 12px}h1{font-size:clamp(20px,3vw,28px);margin:0}small,time{color:#efc476;font-weight:600;letter-spacing:.08em}video{display:block;width:100%;aspect-ratio:16/9;max-height:67vh;background:#061111;border:1px solid #ebc17770;border-radius:14px;box-shadow:0 11px 48px #080e0d44}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}button{cursor:pointer;color:inherit;background:#19332f;border-radius:12px;display:flex;align-items:center;text-align:left;gap:14px;padding:8px;border:1px solid #e5d3a52e;font:inherit}button[aria-current=true],button:hover{border-color:#e4b765;background:#285147}button img{width:35%;border-radius:7px;aspect-ratio:16/9;object-fit:cover}strong,time{display:block}time,footer{font-size:13px}footer{padding-bottom:24px;color:#ccccbb}a{color:#ffe4ac}a+a{margin-left:16px}
+@media(max-width:800px){nav{grid-template-columns:1fr}button img{width:94px}header{gap:4px}video{position:sticky;top:4px}}
+</style>
+<main>
+<header><h1>雪松镇 · 双人雪橇林间长坡</h1><small>420 米　·　五道旗门　·　全程跟随</small></header>
+<video src="雪松镇-双人雪橇林间长坡.mp4" controls playsinline preload="metadata" poster="hill78.jpg"></video>
+<nav aria-label="跳到章节"></nav>
+<footer><span>小满掌舵，阿岚控速。一次连续滑完，点击片段可跳转。</span><span><a href="雪松镇-双人雪橇林间长坡.mp4">直接看 MP4</a><a href="../T33/index.html">T33 上版实录</a></span></footer>
+</main>
+<script>
+const chapters=[{"start":0,"end":7.2,"title":"发车与绕箱"},{"start":7.2,"end":16.1,"title":"穿旗门 · 躲雪球"},{"start":16.1,"end":41,"title":"点刹让行 · 冲线"}],film=document.querySelector('video'),list=document.querySelector('nav');
+const buttons=chapters.map(({title,start},i)=>{
+ const item=document.createElement('button');
+ const mmss=[Math.floor(start/60),Math.round(start%60)].map(x=>String(x).padStart(2,'0')).join(':');
+ item.innerHTML='<img alt="" src="'+['hill20','hill101','hill190'][i]+'.jpg"><span><time>'+mmss+'</time><strong>'+title+'</strong></span>';
+ item.onclick=()=>{film.currentTime=start;film.play().catch(()=>{})};list.append(item);return item
+});
+function sync(){buttons.forEach((button,i)=>button.setAttribute('aria-current',film.currentTime>=chapters[i].start&&film.currentTime<chapters[i].end))}
+film.ontimeupdate=sync;sync();
+</script></html>

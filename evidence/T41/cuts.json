@@ -1,0 +1,36 @@
+{
+  "fps": 30,
+  "frames": 1510,
+  "summary": [
+    {
+      "scene": "stage",
+      "start": 0,
+      "frames": 59
+    },
+    {
+      "scene": "echo",
+      "start": 1.9666666666666666,
+      "frames": 86
+    },
+    {
+      "scene": "coda",
+      "start": 4.833333333333333,
+      "frames": 103
+    },
+    {
+      "scene": "cocoa",
+      "start": 8.266666666666667,
+      "frames": 240
+    },
+    {
+      "scene": "shelf",
+      "start": 16.266666666666666,
+      "frames": 270
+    },
+    {
+      "scene": "roof",
+      "start": 25.266666666666666,
+      "frames": 752
+    }
+  ]
+}

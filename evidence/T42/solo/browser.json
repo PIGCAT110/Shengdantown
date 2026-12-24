@@ -1,0 +1,238 @@
+{
+  "browser": "159.0.4402.78",
+  "sha256": "5c3c14acb8a4c9ce68c30c2802658e33d20bb7d1f0836426697bf2b3ec1cceb7",
+  "checks": [
+    "新车票 · 无同伴、无店铺、零音符",
+    "单人进入 stage",
+    "乐台接拍　·　挑战 · 最佳 1705 分\n★★★　1705 分\n精准 9 次 · 最长 16 连 · 失误 0",
+    "单人进入 cocoa",
+    "可可亭配杯　·　挑战 · 最佳 1400 分\n★★　1400 分\n精准 4 次 · 最长 14 连 · 失误 1",
+    "单人进入 match",
+    "集市连连看　·　挑战 · 最佳 1500 分\n★★★　1500 分\n12 对 · 交单 12 次 · 最长 12 连",
+    "单人进入 roof",
+    "屋顶跳一跳　·　挑战 · 最佳 1520 分\n★★★　1520 分\n正中 6 · 摘星 3/3 · 落空 1",
+    "单人进入 roof",
+    "单人进入 cocoa",
+    "建造入口、触屏悠闲三杯、原地重玩、退出回镇",
+    "无共享游戏指令，合作记录与建造清单不变",
+    "原票刷新后保留个人成绩"
+  ],
+  "shots": [
+    {
+      "name": "station",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": []
+    },
+    {
+      "name": "menu",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": ""
+    },
+    {
+      "name": "drum",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "领奏 · 选两个不同的鼓点"
+    },
+    {
+      "name": "bell",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "你来敲 1 号铃"
+    },
+    {
+      "name": "coda",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "敲 3 号铃　›　2 › 1 › 4"
+    },
+    {
+      "name": "stage-score",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "★★★　1705 分"
+    },
+    {
+      "name": "cups",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "选 莓红圆杯"
+    },
+    {
+      "name": "pour",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "倒入热可可"
+    },
+    {
+      "name": "phone-cups",
+      "size": [
+        390,
+        844
+      ],
+      "collisions": [],
+      "title": "选 松绿星糖"
+    },
+    {
+      "name": "double",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "瞄准杯口 · 第二层糖"
+    },
+    {
+      "name": "cocoa-score",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "★★　1400 分"
+    },
+    {
+      "name": "phone-menu",
+      "size": [
+        390,
+        844
+      ],
+      "collisions": [],
+      "title": "★★　1400 分"
+    },
+    {
+      "name": "phone-match",
+      "size": [
+        390,
+        844
+      ],
+      "collisions": [],
+      "title": "订单「心」 · 优先配对"
+    },
+    {
+      "name": "match",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "订单「雪」 · 已送 3 单"
+    },
+    {
+      "name": "path",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "订单「雪」 · 已送 5 单"
+    },
+    {
+      "name": "match-score",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "★★★　1500 分"
+    },
+    {
+      "name": "roof",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "瞄准金星 · 稍远一点"
+    },
+    {
+      "name": "air",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "飞跃屋脊"
+    },
+    {
+      "name": "roof-score",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "★★★　1520 分"
+    },
+    {
+      "name": "records",
+      "size": [
+        1280,
+        720
+      ],
+      "collisions": [],
+      "title": "★★★　1520 分"
+    },
+    {
+      "name": "build",
+      "size": [
+        390,
+        844
+      ],
+      "collisions": [],
+      "title": "按住蓄力，松开起跳"
+    },
+    {
+      "name": "touch-score",
+      "size": [
+        390,
+        844
+      ],
+      "collisions": [],
+      "title": "★★　1250 分"
+    }
+  ],
+  "results": [
+    {
+      "kind": "stage",
+      "summary": "乐台接拍　·　挑战 · 最佳 1705 分\n★★★　1705 分\n精准 9 次 · 最长 16 连 · 失误 0"
+    },
+    {
+      "kind": "cocoa",
+      "summary": "可可亭配杯　·　挑战 · 最佳 1400 分\n★★　1400 分\n精准 4 次 · 最长 14 连 · 失误 1"
+    },
+    {
+      "kind": "match",
+      "summary": "集市连连看　·　挑战 · 最佳 1500 分\n★★★　1500 分\n12 对 · 交单 12 次 · 最长 12 连"
+    },
+    {
+      "kind": "roof",
+      "summary": "屋顶跳一跳　·　挑战 · 最佳 1520 分\n★★★　1520 分\n正中 6 · 摘星 3/3 · 落空 1"
+    }
+  ],
+  "errors": []
+}

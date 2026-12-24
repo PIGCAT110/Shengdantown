@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>踏雪同行 · 雪松镇</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c242b;color:#fff3d7;font-family:"Microsoft YaHei UI",system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:clamp(16px,3vw,38px)}
+header,footer,.control{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,time{letter-spacing:.1em;color:#efc578;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(26px,4vw,40px);font-weight:600;letter-spacing:.07em;margin:4px 0}
+p,footer{color:#c4d6d1;font-size:14px;line-height:1.8}
+video{width:100%;aspect-ratio:16/9;background:#091620;border-radius:10px;display:block;box-shadow:0 16px 42px #0011166e}
+nav{margin:18px 0;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px}
+button{font:inherit;cursor:pointer;color:inherit;border:1px solid #466560;background:#14323a;border-radius:9px;padding:10px 16px}
+nav button{text-align:left;display:grid;gap:5px}
+button:hover{border-color:#e6c896}
+button[aria-pressed=true]{background:#275448;border-color:#d2b373}
+button:focus-visible,a:focus-visible{outline:3px solid #fff5bc;outline-offset:3px}
+a{color:#f4d79b}
+footer{border-top:1px solid #3c5551;padding-top:12px}
+.control button{font-size:14px;padding:8px 13px}
+@media(max-width:640px){main{padding:20px 12px}nav{grid-template-columns:1fr}nav button{display:flex;gap:18px;align-items:center}p{font-size:13px}.control{gap:6px}}
+</style>
+<main>
+<header><div><small>雪松镇　/　动作实录</small><h1>踏雪同行</h1></div>
+<div class="control"><button data-rate="1" aria-pressed="true">原速</button><button data-rate=".5" aria-pressed="false">半速看落脚</button></div></header>
+<p>小满先沿广场走一段，转身跑回来。等阿岚靠近，两人击掌，再牵手散步。</p>
+<video playsinline controls preload="metadata" poster="side.jpg" src="雪松镇-踏雪同行.mp4" aria-label="雪松镇步态和双人动作实录"></video>
+<nav aria-label="选择片段">
+<button data-start="0"><time>00:00</time>起步、折返与跑走切换</button>
+<button data-start="13.717"><time>00:14</time>走近击掌</button>
+<button data-start="17.784"><time>00:18</time>牵手同行与松手</button>
+</nav>
+<footer><span>本机双席实录　·　游戏原声　·　24 秒</span><a href="雪松镇-踏雪同行.mp4">单独打开视频</a></footer>
+</main>
+<script>
+const movie=document.querySelector('video'),sections=[...document.querySelectorAll('[data-start]')];
+const rates=document.querySelectorAll('[data-rate]');
+for(const b of sections)b.onclick=()=>{movie.currentTime=Number(b.dataset.start);movie.play()};
+for(const b of rates)b.onclick=()=>{movie.playbackRate=Number(b.dataset.rate);if(movie.paused)movie.play()};
+function refresh(){
+ const active=sections.filter(b=>movie.currentTime+.001>=Number(b.dataset.start)).at(-1);
+ for(const b of sections)b.setAttribute('aria-pressed',b===active);
+ for(const b of rates)b.setAttribute('aria-pressed',movie.playbackRate===Number(b.dataset.rate));
+}
+movie.onratechange=movie.ontimeupdate=refresh;refresh();
+</script>
+</html>

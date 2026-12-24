@@ -1,0 +1,34 @@
+{
+  "errors": [],
+  "report": [
+    {
+      "width": 1280,
+      "height": 720,
+      "overflow": false,
+      "images": 8,
+      "video": 64.033354
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "images": 8,
+      "video": 64.033354
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "images": 8,
+      "video": 64.033354
+    },
+    {
+      "port": 4244,
+      "station": "自由建造可单人开始，随时邀请好友。"
+    },
+    {
+      "port": 4243,
+      "station": "单人打开甲座，点「小游戏」。合作请分别打开甲、乙座并点「筹备」。已合奏、已选址，停服清空。"
+    }
+  ]
+}

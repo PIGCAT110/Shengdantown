@@ -1,0 +1,553 @@
+{
+  "edge": "159.0.4402.78",
+  "at": "2026-12-23T13:40:02.544Z",
+  "errors": [],
+  "checks": [
+    "自由票抵达湖岸、走近柜台均未弹窗，回车后四种尺寸可点击",
+    "skill · 2140 分 · 3 星",
+    "trail · 3289 分 · 3 星",
+    "encore · 1300 分 · 3 星",
+    "镜像重开、自由滑行、返回木箱、刷新无在途挑战和新增印章"
+  ],
+  "sha256": "f80ea395b9262ed81180706d6436beceed178a628e289f2f165772a0ea6c8e0f",
+  "skillScene": {
+    "residents": [
+      [
+        "skate",
+        61.20559251324395,
+        -41.358814700205826
+      ],
+      [
+        "lake0",
+        56.5579854138952,
+        -56.263109003442054
+      ],
+      [
+        "lake1",
+        53.117518225623236,
+        -54.78669337547239
+      ],
+      [
+        "lake2",
+        71.05025889696036,
+        -40.47771640572767
+      ],
+      [
+        "lake3",
+        79.23827428338456,
+        -44.470884657425884
+      ],
+      [
+        "lake4",
+        40.64085283439853,
+        -51.19547920415048
+      ],
+      [
+        "lake5",
+        61.24,
+        -29.41
+      ]
+    ],
+    "contact": {
+      "ids": [
+        0
+      ],
+      "positions": [
+        [
+          60,
+          -37.739999999999995
+        ],
+        null
+      ],
+      "gap": null,
+      "heights": [
+        0,
+        null
+      ],
+      "support": [],
+      "blades": [
+        [
+          0.18197839713990335,
+          0.052999999999999985
+        ],
+        null
+      ]
+    },
+    "world": true,
+    "local": false
+  },
+  "skill": {
+    "id": 1,
+    "kind": "ice",
+    "ids": [
+      0
+    ],
+    "duo": false,
+    "start": 10.607000000000001,
+    "score": 2140,
+    "sync": 0,
+    "mirrors": 0,
+    "people": [
+      {
+        "x": 9.374834626938204,
+        "z": 10.605689355777484,
+        "vx": 1.9598247112704623e-8,
+        "vz": 4.520103240807732e-7,
+        "face": 3.2259654663569544,
+        "spin": null,
+        "solos": 0,
+        "leads": 0,
+        "flights": 0
+      },
+      null
+    ],
+    "variant": 0,
+    "best": 2140,
+    "limit": 150,
+    "total": 7,
+    "route": "skill",
+    "elapsed": 24.43,
+    "index": 7,
+    "linked": false,
+    "pending": null,
+    "move": null,
+    "serial": 13,
+    "turns": 2,
+    "jumps": 2,
+    "lifts": 0,
+    "perfect": 2,
+    "history": [
+      {
+        "kind": "gate",
+        "t": 1.35,
+        "base": null,
+        "points": 180
+      },
+      {
+        "kind": "gate",
+        "t": 3.6,
+        "base": null,
+        "points": 180
+      },
+      {
+        "kind": "gate",
+        "t": 5.68,
+        "base": null,
+        "points": 180
+      },
+      {
+        "kind": "turn",
+        "t": 9.82,
+        "base": null,
+        "points": 300
+      },
+      {
+        "kind": "turn",
+        "t": 14.87,
+        "base": null,
+        "points": 300
+      },
+      {
+        "kind": "jump",
+        "t": 19.25,
+        "base": null,
+        "points": 500
+      },
+      {
+        "kind": "jump",
+        "t": 23.65,
+        "base": null,
+        "points": 500
+      }
+    ],
+    "note": "完美落冰  +500",
+    "sound": "sync",
+    "at": 23.65,
+    "complete": true,
+    "stars": 3,
+    "record": true
+  },
+  "trailScene": {
+    "residents": [
+      [
+        "skate",
+        60.52847656329513,
+        -41.046864840232466
+      ],
+      [
+        "lake0",
+        60.336935775278484,
+        -56.69591774582745
+      ],
+      [
+        "lake1",
+        55.0943320929706,
+        -55.7869176316169
+      ],
+      [
+        "lake2",
+        50.24244899113272,
+        -39.644527071553725
+      ],
+      [
+        "lake3",
+        46.235463860698125,
+        -38.033652436929444
+      ],
+      [
+        "lake4",
+        73.61862230287106,
+        -58.06228337853976
+      ],
+      [
+        "lake5",
+        61.24,
+        -29.41
+      ]
+    ],
+    "contact": null,
+    "world": true,
+    "local": false
+  },
+  "trail": {
+    "id": 3,
+    "kind": "ice",
+    "ids": [
+      0
+    ],
+    "duo": false,
+    "start": 42.306,
+    "score": 3289,
+    "sync": 0,
+    "mirrors": 0,
+    "people": [
+      {
+        "index": 11,
+        "hits": 11,
+        "chain": 11,
+        "max": 11,
+        "points": 3015,
+        "marks": [
+          {
+            "lane": 0,
+            "t": 43.536,
+            "turn": 0
+          },
+          {
+            "lane": 0,
+            "t": 45.268,
+            "turn": -1
+          },
+          {
+            "lane": 0,
+            "t": 46.697,
+            "turn": 0
+          },
+          {
+            "lane": 0,
+            "t": 47.892,
+            "turn": 1
+          },
+          {
+            "lane": 0,
+            "t": 48.885,
+            "turn": 0
+          },
+          {
+            "lane": 0,
+            "t": 49.556000000000004,
+            "turn": -1
+          },
+          {
+            "lane": 0,
+            "t": 50.735,
+            "turn": 0
+          },
+          {
+            "lane": 0,
+            "t": 52.103,
+            "turn": 1
+          },
+          {
+            "lane": 0,
+            "t": 53.571,
+            "turn": 0
+          },
+          {
+            "lane": 0,
+            "t": 55.139,
+            "turn": -1
+          },
+          {
+            "lane": 0,
+            "t": 56.67,
+            "turn": -1
+          }
+        ],
+        "done": true,
+        "spins": 6,
+        "perfect": 0
+      },
+      null
+    ],
+    "variant": 0,
+    "best": 3289,
+    "limit": 60,
+    "total": 11,
+    "elapsed": 14.36,
+    "timeBonus": 274,
+    "stars": 3,
+    "record": true
+  },
+  "encoreScene": {
+    "residents": [
+      [
+        "skate",
+        61.44839097159456,
+        -50.39900117199285
+      ],
+      [
+        "lake0",
+        68.56501778832008,
+        -42.54098123132275
+      ],
+      [
+        "lake1",
+        70.43218941206884,
+        -45.24093723555959
+      ],
+      [
+        "lake2",
+        67.94900638080188,
+        -57.250055368353145
+      ],
+      [
+        "lake3",
+        76.14962910253253,
+        -56.063313035129184
+      ],
+      [
+        "lake4",
+        44.01327578158505,
+        -39.78205659240939
+      ],
+      [
+        "lake5",
+        61.24,
+        -29.41
+      ]
+    ],
+    "contact": {
+      "ids": [
+        0
+      ],
+      "positions": [
+        [
+          60,
+          -53.4
+        ],
+        null
+      ],
+      "gap": null,
+      "heights": [
+        0,
+        null
+      ],
+      "support": [],
+      "blades": [
+        [
+          0.18197839713990335,
+          0.052999999999999985
+        ],
+        null
+      ]
+    },
+    "world": true,
+    "local": false
+  },
+  "encore": {
+    "id": 5,
+    "kind": "ice",
+    "ids": [
+      0
+    ],
+    "duo": false,
+    "start": 65.209,
+    "score": 1300,
+    "sync": 0,
+    "mirrors": 0,
+    "people": [
+      {
+        "x": -0.052359711416958526,
+        "z": -9.999619230641713,
+        "vx": 1.5707813739459926,
+        "vz": -0.022846016510818273,
+        "face": 3.137142191095536,
+        "spin": null,
+        "solos": 0,
+        "leads": 0,
+        "flights": 0
+      },
+      null
+    ],
+    "variant": 0,
+    "best": 1300,
+    "limit": 48,
+    "total": 13,
+    "route": "recital",
+    "elapsed": 48,
+    "index": 13,
+    "linked": false,
+    "move": null,
+    "serial": 13,
+    "tech": 780,
+    "harmony": 520,
+    "hits": 13,
+    "combo": 13,
+    "streak": 13,
+    "perfect": 13,
+    "history": [
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 2,
+        "label": "完美",
+        "kind": "join",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 1,
+        "label": "完美",
+        "kind": "turn",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 8,
+        "label": "完美",
+        "kind": "lift",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 3,
+        "label": "完美",
+        "kind": "steady",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 6,
+        "label": "完美",
+        "kind": "join",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 4,
+        "label": "完美",
+        "kind": "lift",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 11,
+        "label": "完美",
+        "kind": "steady",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 10,
+        "label": "完美",
+        "kind": "turn",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 10,
+        "label": "完美",
+        "kind": "join",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 12,
+        "label": "完美",
+        "kind": "turn",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 9,
+        "label": "完美",
+        "kind": "lift",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 1,
+        "label": "完美",
+        "kind": "steady",
+        "base": null
+      },
+      {
+        "done": true,
+        "tech": 60,
+        "harmony": 40,
+        "points": 100,
+        "gap": 7,
+        "label": "完美",
+        "kind": "bow",
+        "base": null
+      }
+    ],
+    "pressed": [
+      null,
+      null
+    ],
+    "at": 45.607,
+    "sound": "sync",
+    "note": "完美",
+    "openAt": 43.8,
+    "complete": true,
+    "stars": 3,
+    "record": true
+  }
+}

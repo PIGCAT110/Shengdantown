@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪松镇 · 平安夜末班车</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f8eddb;background:radial-gradient(ellipse at 12% 0%,#183737,transparent 58%),#0a181a;font:15px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;min-height:100vh}
+main{width:min(1560px,95vw);margin:auto;padding:clamp(14px,3.4vh,42px) 0}header,aside h2,footer,.caption{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header{margin:0 0 2.4vh}h1{font:700 clamp(21px,2.05vw,35px)/1.3 'STSong','SimSun',serif;letter-spacing:2px;margin:0}h1 span{color:#e7bc79}
+header small,footer{font-size:13px;color:#acc1bc;letter-spacing:.6px}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(261px,20.5%);gap:clamp(12px,1.65vw,30px)}
+video{background:#020809;aspect-ratio:16/9;width:100%;max-height:74vh;display:block;border-radius:10px;box-shadow:0 20px 65px #01080950;outline-offset:5px}
+aside{background:#112628;border:1px solid #a6ccb61f;border-radius:10px;position:relative;min-width:0}aside h2{margin:0;padding:17px 19px;font-size:16px;letter-spacing:2px;border-bottom:1px solid #f7e2b41a}time{font:13px monospace;letter-spacing:.5px;color:#b3c7c3}
+nav{position:absolute;inset:64px 3px 6px;overflow:auto;scrollbar-color:#395556 transparent;scrollbar-width:thin}
+button{cursor:pointer;border:0;background:none;color:#d0deda;font:inherit;text-align:left;min-height:44px;padding:0 13px;width:100%;display:grid;align-items:center;grid-template-columns:21px 1fr auto;gap:9px;border-radius:6px}
+button:hover{background:#ffffff09}button[aria-current=true]{background:#2d4644;color:#ffebc9}button span,button[aria-current=true] time{color:#e7bc79}button span{font:13px monospace}button[aria-current=true] span{font-size:0}button[aria-current=true] span:after{content:'▶';font-size:13px}
+.caption{justify-content:flex-start;padding:20px 2px 5px;flex-wrap:wrap;gap:8px 18px}.caption strong{color:#eac28b;letter-spacing:1px;font-size:17px}.caption div{color:#ccdad6}
+footer{margin-top:26px;padding:14px 0;border-top:1px solid #cde6d01a}a{color:#edcb9d;text-underline-offset:5px;white-space:nowrap}button:focus-visible,a:focus-visible{outline:2px solid #edcb9d}
+@media(max-width:880px){main{width:94vw}header{flex-wrap:wrap;gap:5px}header small{font-size:12px}article{display:block}.caption{margin-bottom:16px;gap:4px}.caption div{width:100%;min-height:48px}nav{position:static;padding:5px;max-height:338px}aside h2{padding:12px 16px}footer{flex-wrap:wrap;margin-top:15px}button{min-height:46px}}
+</style>
+<main>
+<header><h1><span>雪松镇</span> · 平安夜末班车</h1><small>小满 × 阿岚　 /　双人主线实录</small></header>
+<article>
+<section>
+<video controls playsinline preload="metadata" poster="站台.jpg" src="雪松镇-平安夜末班车.mp4" aria-label="雪松镇双人剧情全片"></video>
+<div class="caption"><strong id="where"></strong><div id="note"></div></div>
+</section>
+<aside><h2>旅程目录 <time id="duration"></time></h2><nav aria-label="按章节播放"></nav></aside>
+</article>
+<footer><span>本机双座自动操作 · 游戏原声　　点目录可从任意一章开始播放</span><a href="雪松镇-平安夜末班车.mp4" download>保存完整 MP4 ↓</a></footer>
+</main>
+<script>
+const chapters=[{"title": "站台相遇", "line": "小满和阿岚各拿了一张车票。四只铜铃，每人敲三下。", "at": 0.0, "end": 44.8}, {"title": "姜饼店开张", "line": "两人选定店址。一个人移动烤盘，另一个人把模具对准面团。", "at": 44.8, "end": 86.66666666666667}, {"title": "小橘的座位", "line": "猫窝和长椅挨着姜饼店。小橘挑了最好的位置。", "at": 86.66666666666667, "end": 112.63333333333334}, {"title": "雪橇送冰鞋", "line": "小满在岔路口指方向，阿岚负责加速和刹车。", "at": 112.63333333333334, "end": 138.0}, {"title": "雪落时的约定", "line": "把节拍交给两个人。牵手、旋转、交换托举，最后一起谢幕。", "at": 138.0, "end": 195.66666666666666}, {"title": "冰上的两道线", "line": "回到湖面。朱红和湖蓝两道冰痕，留在同一张照片里。", "at": 195.66666666666666, "end": 215.96666666666667}, {"title": "秘密邮局", "line": "小满把信藏在长椅，阿岚挑了戴红锅的雪人。灯亮后才能收到线索。", "at": 215.96666666666667, "end": 245.43333333333334}, {"title": "给雪人绕上灯串", "line": "两人各牵一端，沿松枝和铜柱把灯串绕到雪人身上。", "at": 245.43333333333334, "end": 287.76666666666665}, {"title": "一起拉响钟声", "line": "钟楼上有两根绳子。听到钟声，沿街的灯就会一盏盏亮起。", "at": 287.76666666666665, "end": 314.03333333333336}, {"title": "两封回信", "line": "先跟着小满去找一口倒扣的锅，再陪阿岚去找一枚猫爪。", "at": 314.03333333333336, "end": 349.03333333333336}, {"title": "平安夜末班车", "line": "两张相片，两扇车窗。小满选了小橘，阿岚选了冰湖。", "at": 349.03333333333336, "end": 447.3}, {"title": "回到四只铃前", "line": "下车后，留意那片悬在半空的雪。", "at": 447.3, "end": 490.9}, {"title": "首夜留影", "line": "两个人一起给小镇取名。最后，再听一遍站台上的旋律。", "at": 490.9, "end": 526.3666666666667}], v=document.querySelector('video'), nav=document.querySelector('nav'),fmt=s=>[Math.floor(s/60),Math.floor(s%60)].map(v=>String(v).padStart(2,'0')).join(':');
+document.querySelector('#duration').textContent=fmt(Math.round(chapters.at(-1).end));
+const buttons=chapters.map(({at,title},i)=>{
+ const b=document.createElement('button');b.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span>'+title+'<time>'+fmt(at)+'</time>';
+ b.onclick=()=>{v.currentTime=at+.012;v.play().catch(()=>{});if(innerWidth<=880)v.scrollIntoView({block:'start'})};
+ nav.append(b);return b
+});
+const cues=[
+["站台相遇","小满和阿岚各拿了一张车票。四只铜铃，每人敲三下。",[[0,3.9,"12 月 24 日　雪松镇"],[7.7,12.6,"红莓帽是小满，松针帽是阿岚。"],[18.6,23,"先由小满敲三下。"],[27.6,32.5,"轮到阿岚接上后三个音。"],[35.5,39.9,"六个音，换来一张空着三枚印章的车票。"]]],
+["姜饼店开张","两人选定店址。一个人移动烤盘，另一个人把模具对准面团。",[[4.2,8.5,"两个人都点头，这间店才落地。"],[18,23.5,"小满左右挪烤盘，阿岚上下移模具。"],[28,32,"一人点一只糖霜眼睛。"],[35,40,"星糖姜饼开张了。店主送了他们一张开业照。"]]],
+["小橘的座位","猫窝和长椅挨着姜饼店。小橘挑了最好的位置。",[[2,6.5,"给小橘安个家，再摆一张长椅。"],[11.6,16,"小橘先坐了上去。"]]],
+["雪橇送冰鞋","小满在岔路口指方向，阿岚负责加速和刹车。",[[4.4,8.4,"小满认路，阿岚掌舵。"],[18.8,22.5,"冰鞋到岸。第二枚印章也有了。"]]],
+["雪落时的约定","把节拍交给两个人。牵手、旋转、交换托举，最后一起谢幕。",[[0.2,4.6,"星光冰场　双人花滑《雪落时的约定》"]]],
+["冰上的两道线","回到湖面。朱红和湖蓝两道冰痕，留在同一张照片里。",[[3.5,7.6,"朱红是小满，湖蓝是阿岚。"],[14.5,18.5,"他们给冰上的两条线拍了张照。"]]],
+["秘密邮局","小满把信藏在长椅，阿岚挑了戴红锅的雪人。灯亮后才能收到线索。",[[1,5.5,"给雪人戴上一口歪歪的红锅。"],[8.3,13.1,"小满寄给阿岚，藏在小橘坐过的长椅。"],[18.6,23.8,"换到阿岚这一边。给小满的信，藏在红锅雪人那里。"]]],
+["给雪人绕上灯串","两人各牵一端，沿松枝和铜柱把灯串绕到雪人身上。",[[4.7,9.5,"每人牵住一端，先绕过两边的松枝。"],[15.5,19.9,"再把雪人的围巾也绕进去。"],[25.3,29.8,"三印集齐，换一束夜车上看的猫爪烟花。"]]],
+["一起拉响钟声","钟楼上有两根绳子。听到钟声，沿街的灯就会一盏盏亮起。",[[1,5.8,"两人同时拉住钟绳。"]]],
+["两封回信","先跟着小满去找一口倒扣的锅，再陪阿岚去找一枚猫爪。",[[0.8,5.4,"小满的线索是一口倒扣的锅。"],[9.5,15.6,"阿岚写道，『你问我在冰上画了什么。其实我只顾着追你，忘了看。』"],[17.4,22.5,"阿岚的线索是一枚猫爪。"],[26.6,33.6,"小满写道，『小橘把中间的位置占了。下次再来，我们还坐它两边吧。』"]]],
+["平安夜末班车","两张相片，两扇车窗。小满选了小橘，阿岚选了冰湖。",[[0.3,5.5,"小满选了长椅合影，阿岚选了冰痕。"],[12.2,16.7,"末班车沿着镇外的铁轨，绕行一圈。"]]],
+["回到四只铃前","下车后，留意那片悬在半空的雪。",[]],
+["首夜留影","两个人一起给小镇取名。最后，再听一遍站台上的旋律。",[[0.5,5.8,"小满提了一个名字，等阿岚点头。"]]]
+]
+.map(c=>c[2]);let active=-1;
+function show(){
+ const i=Math.max(0,chapters.findLastIndex(a=>a.at<=v.currentTime+.001));
+ const seconds=v.currentTime-chapters[i].at;
+ const row=cues[i].find(r=>seconds>=r[0]&&seconds<r[1]);
+ const line=row?row[2]:chapters[i].line;
+ const note=document.querySelector('#note');
+ if(note.textContent!==line)note.textContent=line;
+ if(active===i)return;
+ if(active>=0)buttons[active].removeAttribute('aria-current');
+ active=i;const b=buttons[i];b.setAttribute('aria-current','true');
+ if(b.offsetTop<nav.scrollTop||b.offsetTop+b.offsetHeight>nav.scrollTop+nav.clientHeight)nav.scrollTop=Math.max(0,b.offsetTop-nav.clientHeight/2);
+ document.querySelector('#where').textContent=chapters[i].title;
+}
+v.addEventListener('timeupdate',show);v.addEventListener('seeked',show);show();
+</script>
+</html>

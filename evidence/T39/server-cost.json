@@ -1,0 +1,219 @@
+{
+  "items": 96,
+  "ticks": 500,
+  "interval": 40,
+  "before": [
+    {
+      "ms": 22.499400000000037,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 26.07619999999997,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 28.8202,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 19.535000000000082,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 19.211900000000014,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 23.94529999999986,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 21.416299999999865,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 32.48000000000002,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 18.339099999999917,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 22.470100000000002,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 27.74739999999997,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 27.40449999999987,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    },
+    {
+      "ms": 17.577299999999923,
+      "count": {
+        "yard": 500,
+        "memories": 500,
+        "festival": 500
+      }
+    }
+  ],
+  "after": [
+    {
+      "ms": 3.9645000000000437,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 3.052699999999959,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.0254999999999654,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.251199999999926,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 3.682600000000093,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 4.0004999999998745,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 3.3460000000000036,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 3.3016000000000076,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.8056000000001404,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.055900000000065,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.9512999999999465,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.7820999999999003,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    },
+    {
+      "ms": 2.9088999999999032,
+      "count": {
+        "yard": 0,
+        "memories": 0,
+        "festival": 0
+      }
+    }
+  ],
+  "beforeMedianMs": 22.499400000000037,
+  "afterMedianMs": 2.9512999999999465
+}

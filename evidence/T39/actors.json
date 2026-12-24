@@ -1,0 +1,26 @@
+[
+  {
+    "actor": "小满",
+    "meshes": 45,
+    "skin": 6,
+    "triangles": 180354,
+    "values": 6955746,
+    "fail": []
+  },
+  {
+    "actor": "阿岚",
+    "meshes": 41,
+    "skin": 6,
+    "triangles": 125228,
+    "values": 4753068,
+    "fail": []
+  },
+  {
+    "actor": "猫",
+    "meshes": 21,
+    "skin": 6,
+    "triangles": 52704,
+    "values": 2425440,
+    "fail": []
+  }
+]

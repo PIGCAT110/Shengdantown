@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>雪松镇 · 两个人的平安夜</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff4db;background:radial-gradient(ellipse at 25% 0,#19524b66,transparent 55%),linear-gradient(130deg,#0c2928,#0c1c25 85%);min-height:100vh;font:15px/1.5 "Microsoft YaHei",sans-serif}main{width:min(94%,1470px);margin:auto;padding:clamp(22px,5vh,78px) 0}header,footer,section,nav,button{display:flex;align-items:center}header,footer{justify-content:space-between;gap:18px;flex-wrap:wrap}h1{margin:0;font:700 clamp(24px,2.7vw,43px)/1.45 "Noto Serif SC",STZhongsong,serif;letter-spacing:.04em}h1 em{font-style:normal;color:#ffda91;font-size:.61em;vertical-align:middle}small{color:#ddc698;font-size:13px;letter-spacing:.2em}section{align-items:stretch;gap:clamp(18px,2.5vw,42px);margin:28px 0 20px}.stage{display:grid;place-items:center;flex:1;min-width:0;position:relative;border:1px solid #ffdd875e;background:#071519;border-radius:16px;overflow:hidden;box-shadow:0 14px 40px #00131775}video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:76vh;object-fit:contain;background:#051116}body.portrait video{aspect-ratio:3/4;width:auto;max-width:100%;height:min(70vh,900px)}nav{gap:3px;background:#051819aa;border:1px solid #eadbbc36;padding:4px;border-radius:35px}button,a{font:inherit;cursor:pointer;color:inherit;background:none;border:0;text-decoration:none}nav button{border-radius:28px;padding:11px 23px;gap:12px;color:#b5cfc5;font-weight:700}nav button[aria-pressed=true]{background:#f5d798;color:#143432}nav span{font:14px Georgia,serif}aside{width:clamp(232px,21vw,308px);display:flex;flex-direction:column;padding:4px 0 0}aside small{margin:0 0 13px 5px}#list{display:grid;flex:1;grid-auto-rows:1fr}#list button{border-bottom:1px solid #ffedc817;min-height:39px;font-size:clamp(13px,1.05vw,17px);text-align:left;gap:16px}button:hover,a:hover,#list button[aria-current]{color:#ffd991}#list button[aria-current]::after{content:"✦";margin-left:auto}time{font:15px Georgia,serif;color:#93b6af;font-variant-numeric:tabular-nums}#list button[aria-current] time{color:#ffd991}footer{font-size:14px;color:#adc3bc}footer a{border-bottom:1px solid #c5a566;color:#fee0aa;padding-bottom:3px}button:focus-visible,a:focus-visible{outline:2px solid #ffd991;outline-offset:3px}
+@media(max-width:940px){main{width:min(92%,810px)}section{flex-direction:column;margin:20px 0}aside{width:100%}#list{grid-template-columns:1fr 1fr;column-gap:22px}nav button{padding:9px 15px}#list button{gap:8px;font-size:14px}body.portrait video{height:auto;width:min(100%,52vh)}aside small{margin-bottom:5px}footer{font-size:12px}time{font-size:13px}}
+@media(max-width:550px){main{padding-top:22px}#list{grid-template-columns:1fr}#list button{font-size:15px;min-height:43px;gap:24px}nav{width:100%}nav button{flex:1;justify-content:center;white-space:nowrap;padding:8px}small{font-size:12px}footer{gap:10px}}
+</style>
+<main><header><div><small>雪松镇　·　双人游戏实录</small><h1>两个人的平安夜 <em>✦</em></h1></div>
+<nav aria-label="切换影片"><button aria-pressed="true">横版全片<span>02:17</span></button><button aria-pressed="false">竖版短片<span>00:44</span></button></nav></header>
+<section><div class="stage"><video playsinline controls preload="metadata" poster="cover.jpg" src="雪松镇-两个人的平安夜-横版.mp4" aria-label="雪松镇玩法宣传片"></video></div>
+<aside><small>选一幕开始看</small><div id="list"></div></aside></section>
+<footer><span>小满和阿岚的圣诞夜　·　含结局画面</span><a id="open" href="雪松镇-两个人的平安夜-横版.mp4">单独打开 MP4　↗</a></footer></main>
+<script>
+const tracks=[
+ ['雪松镇-两个人的平安夜-横版.mp4','cover.jpg',[[0,'两张车票与六声铃'],[13.2,'选址与自由建造'],[21.267,'第一炉姜饼'],[28.7,'乐台、可可与冬夜集市'],[38,'雪橇送鞋与分屏竞速'],[49.767,'花滑与心形冰痕'],[63.4,'寄信、挂灯与钟楼'],[82,'街坊、雪仗与小狗'],[100.6,'回信与平安夜末班车'],[116.733,'六声铃的秘密']]],
+ ['雪松镇-一起去玩雪-竖版.mp4','cover-portrait.jpg',[[0,'一起去雪松镇吗？'],[5.133,'车站合奏与自由建造'],[12.567,'双人雪橇'],[16.9,'冰湖约会'],[23.733,'雪球接力'],[28.067,'钟楼点灯'],[33.633,'夜车、烟花与尾声']]]];
+const v=document.querySelector('video'),nav=[...document.querySelectorAll('nav button')],list=document.querySelector('#list');
+let at=0;
+function show(k){
+ at=k;let [file,poster,parts]=tracks[k];
+ document.body.classList.toggle('portrait',!!k);
+ if(v.getAttribute('src')!==file){v.pause();v.poster=poster;v.src=file;v.load()}
+ document.getElementById('open').href=file;
+ nav.forEach((b,j)=>b.setAttribute('aria-pressed',k===j));
+ list.replaceChildren(...parts.map(([sec,desc])=>{
+ const b=document.createElement('button'),tm=document.createElement('time');
+ tm.textContent=[Math.floor(sec/60),Math.floor(sec%60)].map(n=>String(n).padStart(2,'0')).join(':');
+ b.append(tm,desc);b.onclick=()=>{v.currentTime=sec;v.play().catch(()=>{});if(innerWidth<940)v.scrollIntoView({block:'nearest'})};return b
+ }));highlight()
+}
+function highlight(){const j=tracks[at][2].filter(([s])=>s<=v.currentTime+.03).length-1;[...list.children].forEach((b,i)=>{if(i===j)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
+nav.forEach((b,k)=>b.onclick=()=>show(k));v.ontimeupdate=highlight;show(location.hash==='#short'?1:0)
+</script></html>

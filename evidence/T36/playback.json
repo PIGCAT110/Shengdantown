@@ -1,0 +1,26 @@
+{
+  "build": "0af1c8db864407b4eee003ac4a283183255c90917b119c4f40ffcbfb85e114b6",
+  "video": "b0bcfe7a01a8612ef1bda24b8a23de41b86624c7801f6f7fa074f3777c48b9da",
+  "edge": "159.0.4402.78",
+  "errors": [],
+  "views": [
+    {
+      "width": 1280,
+      "overflow": 0,
+      "duration": 24.383333,
+      "slow": true,
+      "chapters": 3,
+      "quality": [
+        1716,
+        7
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "duration": 24.383333,
+      "slow": true,
+      "chapters": 3
+    }
+  ]
+}

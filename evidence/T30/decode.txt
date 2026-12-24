@@ -1,0 +1,133 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'evidence/T30/雪松镇-平安夜末班车.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : 雪松镇 · 平安夜末班车
+    encoder         : Lavf63.1.102
+    comment         : 小满与阿岚的双人主线实录  |  本机双席  |  游戏原声
+  Duration: 00:08:46.37, start: 0.000000, bitrate: 5374 kb/s
+  Chapters:
+    Chapter #0:0: start 0.000000, end 44.800000
+      Metadata:
+        title           : 站台相遇
+    Chapter #0:1: start 44.800000, end 86.667000
+      Metadata:
+        title           : 姜饼店开张
+    Chapter #0:2: start 86.667000, end 112.633000
+      Metadata:
+        title           : 小橘的座位
+    Chapter #0:3: start 112.633000, end 138.000000
+      Metadata:
+        title           : 雪橇送冰鞋
+    Chapter #0:4: start 138.000000, end 195.667000
+      Metadata:
+        title           : 雪落时的约定
+    Chapter #0:5: start 195.667000, end 215.967000
+      Metadata:
+        title           : 冰上的两道线
+    Chapter #0:6: start 215.967000, end 245.433000
+      Metadata:
+        title           : 秘密邮局
+    Chapter #0:7: start 245.433000, end 287.767000
+      Metadata:
+        title           : 给雪人绕上灯串
+    Chapter #0:8: start 287.767000, end 314.033000
+      Metadata:
+        title           : 一起拉响钟声
+    Chapter #0:9: start 314.033000, end 349.033000
+      Metadata:
+        title           : 两封回信
+    Chapter #0:10: start 349.033000, end 447.300000
+      Metadata:
+        title           : 平安夜末班车
+    Chapter #0:11: start 447.300000, end 490.900000
+      Metadata:
+        title           : 回到四只铃前
+    Chapter #0:12: start 490.900000, end 526.367000
+      Metadata:
+        title           : 首夜留影
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709/unknown/unknown, progressive), 1600x900 [SAR 1:1 DAR 16:9], 5173 kb/s, 30 fps, 30 tbr, 30k tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](zho): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
+    Metadata:
+      handler_name    : 游戏原声
+  Stream #0:2[0x3](zho): Subtitle: mov_text (tx3g / 0x67337874), 0 kb/s (default)
+    Metadata:
+      handler_name    : 剧情提示
+  Stream #0:3[0x4](eng): Data: bin_data (text / 0x74786574), 0 kb/s
+    Metadata:
+      handler_name    : SubtitleHandler
+[Parsed_volumedetect_0 @ 000001ebc3de5a40] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : 雪松镇 · 平安夜末班车
+    comment         : 小满与阿岚的双人主线实录  |  本机双席  |  游戏原声
+    encoder         : Lavf63.1.102
+  Chapters:
+    Chapter #0:0: start 0.000000, end 44.800000
+      Metadata:
+        title           : 站台相遇
+    Chapter #0:1: start 44.800000, end 86.667000
+      Metadata:
+        title           : 姜饼店开张
+    Chapter #0:2: start 86.667000, end 112.633000
+      Metadata:
+        title           : 小橘的座位
+    Chapter #0:3: start 112.633000, end 138.000000
+      Metadata:
+        title           : 雪橇送冰鞋
+    Chapter #0:4: start 138.000000, end 195.667000
+      Metadata:
+        title           : 雪落时的约定
+    Chapter #0:5: start 195.667000, end 215.967000
+      Metadata:
+        title           : 冰上的两道线
+    Chapter #0:6: start 215.967000, end 245.433000
+      Metadata:
+        title           : 秘密邮局
+    Chapter #0:7: start 245.433000, end 287.767000
+      Metadata:
+        title           : 给雪人绕上灯串
+    Chapter #0:8: start 287.767000, end 314.033000
+      Metadata:
+        title           : 一起拉响钟声
+    Chapter #0:9: start 314.033000, end 349.033000
+      Metadata:
+        title           : 两封回信
+    Chapter #0:10: start 349.033000, end 447.300000
+      Metadata:
+        title           : 平安夜末班车
+    Chapter #0:11: start 447.300000, end 490.900000
+      Metadata:
+        title           : 回到四只铃前
+    Chapter #0:12: start 490.900000, end 526.367000
+      Metadata:
+        title           : 首夜留影
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709/unknown/unknown, progressive), 1600x900 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+  Stream #0:1(zho): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : 游戏原声
+[Parsed_volumedetect_0 @ 000001ebc4085500] n_samples: 50531200
+[Parsed_volumedetect_0 @ 000001ebc4085500] mean_volume: -26.6 dB
+[Parsed_volumedetect_0 @ 000001ebc4085500] max_volume: -1.6 dB
+[Parsed_volumedetect_0 @ 000001ebc4085500] histogram_1db: 196
+[Parsed_volumedetect_0 @ 000001ebc4085500] histogram_2db: 2182
+[Parsed_volumedetect_0 @ 000001ebc4085500] histogram_3db: 6502
+[Parsed_volumedetect_0 @ 000001ebc4085500] histogram_4db: 11666
+[Parsed_volumedetect_0 @ 000001ebc4085500] histogram_5db: 17012
+[Parsed_volumedetect_0 @ 000001ebc4085500] histogram_6db: 25541
+[out#0/null @ 000001ebc1df71c0] video:6538KiB audio:98694KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=15791 fps=1390 q=-0.0 Lsize=N/A time=00:08:46.36 bitrate=N/A speed=46.3x elapsed=0:00:11.35    

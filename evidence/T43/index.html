@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 听雪和烟花</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c192a;color:#fff3da;font:16px/1.65 "Microsoft YaHei",sans-serif}main{margin:4vh auto 40px;width:min(850px,94%)}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}small{color:#fdce83;letter-spacing:.18em}h1{font-family:Georgia,"SimSun",serif;font-size:clamp(25px,4.8vw,38px);margin:3px 0;line-height:1.3}figure{margin:0;position:relative;overflow:hidden;border-radius:20px 20px 0 0}img{width:100%;display:block;aspect-ratio:16/8;object-fit:cover}figcaption{position:absolute;inset:auto 0 0;padding:45px 22px 12px;font-size:19px;background:linear-gradient(transparent,#0c1c30ed);font-weight:bold}section{background:#192c44;border:1px solid #2f4663;padding:18px 21px;border-radius:0 0 20px 20px}button,a{color:inherit;font:inherit;text-decoration:none;display:inline-block;font-size:15px;border:1px solid #657281;border-radius:24px;padding:8px 17px;background:none;cursor:pointer}button:hover{background:#38506a}a,button[aria-pressed=true]{border-color:#ffdf9c;background:#ffdb9a;color:#342219;font-weight:700}audio{width:100%;display:block;margin:14px 0 4px}p{margin:10px 0;color:#dfebf9;font-size:15px}footer{margin-top:15px;color:#afbdd2;font-size:13px}
+@media(max-width:500px){section{padding:14px 12px}nav{gap:6px}a,button{font-size:14px;padding:7px 11px}figcaption{font-size:16px;padding-left:14px}main{margin-top:20px}}
+</style>
+<main>
+<header><div><small>雪松镇　/　游戏原声</small><h1>听雪和烟花</h1></div><a href="http://127.0.0.1:4245/">进镇走一走　›</a></header>
+<figure><img src="plaza.jpg" alt="星光广场的烟花"><figcaption>关掉配乐，听听脚下的雪</figcaption></figure>
+<section>
+<nav><button data-track="effects" aria-pressed="true">踩雪与烟花</button><button data-track="mix" aria-pressed="false">搭配圣诞音乐</button><button data-track="night" aria-pressed="false">夜车窗外</button></nav>
+<audio controls preload="metadata" src="effects.mp3"></audio>
+<p id="note">先慢走，再小跑。约第 6 秒点燃仙女棒，第 9 秒开始放烟花。</p>
+</section>
+<footer>录自本机游戏。试听文件统一提高 8 dB，保留脚步、烟花与配乐的相对音量。游戏中可使用设置里的总音量和音乐音量调节。</footer>
+</main>
+<script>
+const tracks={
+effects:['关掉配乐，听听脚下的雪','先慢走，再小跑。约第 6 秒点燃仙女棒，第 9 秒开始放烟花。'],
+mix:['在圣诞音乐里走向广场','使用默认音乐音量。约第 6 秒升空，接着是左右散开的烟花和余响。'],
+night:['列车驶过星光树','隔着车窗，七组烟花的声音落在车轮声和弦乐之间。']
+};
+const player=document.querySelector('audio');
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{
+ const key=b.dataset.track;
+ for(const el of document.querySelectorAll('button'))el.setAttribute('aria-pressed',String(el===b));
+ const train=key==='night',image=document.querySelector('img');
+ image.src=train?'train.jpg':'plaza.jpg';image.alt=train?'夜车窗外的烟花':'星光广场的烟花';
+ document.querySelector('figcaption').textContent=tracks[key][0];document.querySelector('#note').textContent=tracks[key][1];
+ player.src=key+'.mp3';player.play();
+};
+</script></html>

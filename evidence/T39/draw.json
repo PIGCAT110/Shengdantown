@@ -1,0 +1,248 @@
+[
+  {
+    "sha256": "a4f550cc95ec832613950e895e6f7631b71e747d629d32becce6cbc72d7a9cb1",
+    "views": [
+      {
+        "mode": "first",
+        "camera": [
+          20.35,
+          1.3780000000000001,
+          124.35
+        ],
+        "sampling": {
+          "views": 1,
+          "time": null,
+          "width": 2560,
+          "height": 1440,
+          "scale": 2,
+          "msaa": 4,
+          "indirect": [
+            1280,
+            720
+          ],
+          "focus": null
+        },
+        "light": 0,
+        "shadowSize": 3072,
+        "hdr": true,
+        "frames": 480,
+        "triangles": {
+          "min": 5090078,
+          "p50": 5092296,
+          "p95": 9387922,
+          "max": 9387922,
+          "mean": 6201689
+        },
+        "calls": {
+          "min": 311,
+          "p50": 313,
+          "p95": 662,
+          "max": 662,
+          "mean": 403
+        }
+      },
+      {
+        "mode": "follow",
+        "camera": [
+          16.863097280617993,
+          1.8069471645460458,
+          125.00253842003342
+        ],
+        "sampling": {
+          "views": 1,
+          "time": null,
+          "width": 2560,
+          "height": 1440,
+          "scale": 2,
+          "msaa": 4,
+          "indirect": [
+            1280,
+            720
+          ],
+          "focus": null
+        },
+        "light": 0,
+        "shadowSize": 3072,
+        "hdr": true,
+        "frames": 480,
+        "triangles": {
+          "min": 5071928,
+          "p50": 5079190,
+          "p95": 9528992,
+          "max": 9530180,
+          "mean": 6282764
+        },
+        "calls": {
+          "min": 343,
+          "p50": 345,
+          "p95": 718,
+          "max": 718,
+          "mean": 445
+        }
+      },
+      {
+        "mode": "map",
+        "camera": [
+          21.91016376647742,
+          41.54767253049376,
+          72.81167526202829
+        ],
+        "sampling": {
+          "views": 1,
+          "time": null,
+          "width": 2560,
+          "height": 1440,
+          "scale": 2,
+          "msaa": 4,
+          "indirect": [
+            1280,
+            720
+          ],
+          "focus": null
+        },
+        "light": 0,
+        "shadowSize": 3072,
+        "hdr": true,
+        "frames": 480,
+        "triangles": {
+          "min": 2195960,
+          "p50": 2195960,
+          "p95": 4693634,
+          "max": 4693634,
+          "mean": 2820379
+        },
+        "calls": {
+          "min": 97,
+          "p50": 97,
+          "p95": 228,
+          "max": 228,
+          "mean": 130
+        }
+      }
+    ],
+    "errors": []
+  },
+  {
+    "sha256": "f80ea395b9262ed81180706d6436beceed178a628e289f2f165772a0ea6c8e0f",
+    "views": [
+      {
+        "mode": "first",
+        "camera": [
+          20.35,
+          1.3780000000000001,
+          124.35
+        ],
+        "sampling": {
+          "views": 1,
+          "time": null,
+          "width": 2560,
+          "height": 1440,
+          "scale": 2,
+          "msaa": 4,
+          "indirect": [
+            1280,
+            720
+          ],
+          "focus": null
+        },
+        "light": 0,
+        "shadowSize": 3072,
+        "hdr": true,
+        "frames": 480,
+        "triangles": {
+          "min": 4416714,
+          "p50": 4418932,
+          "p95": 8514266,
+          "max": 8514420,
+          "mean": 5527731
+        },
+        "calls": {
+          "min": 309,
+          "p50": 311,
+          "p95": 676,
+          "max": 676,
+          "mean": 409
+        }
+      },
+      {
+        "mode": "follow",
+        "camera": [
+          16.863097280617993,
+          1.8069471645460458,
+          125.00253842003342
+        ],
+        "sampling": {
+          "views": 1,
+          "time": null,
+          "width": 2560,
+          "height": 1440,
+          "scale": 2,
+          "msaa": 4,
+          "indirect": [
+            1280,
+            720
+          ],
+          "focus": null
+        },
+        "light": 0,
+        "shadowSize": 3072,
+        "hdr": true,
+        "frames": 480,
+        "triangles": {
+          "min": 4436048,
+          "p50": 4441972,
+          "p95": 8691642,
+          "max": 8691642,
+          "mean": 5600351
+        },
+        "calls": {
+          "min": 343,
+          "p50": 345,
+          "p95": 734,
+          "max": 734,
+          "mean": 450
+        }
+      },
+      {
+        "mode": "map",
+        "camera": [
+          21.91016376647742,
+          41.54767253049376,
+          72.81167526202829
+        ],
+        "sampling": {
+          "views": 1,
+          "time": null,
+          "width": 2560,
+          "height": 1440,
+          "scale": 2,
+          "msaa": 4,
+          "indirect": [
+            1280,
+            720
+          ],
+          "focus": null
+        },
+        "light": 0,
+        "shadowSize": 3072,
+        "hdr": true,
+        "frames": 480,
+        "triangles": {
+          "min": 1848324,
+          "p50": 1848324,
+          "p95": 4261158,
+          "max": 4261158,
+          "mean": 2451533
+        },
+        "calls": {
+          "min": 121,
+          "p50": 121,
+          "p95": 281,
+          "max": 281,
+          "mean": 161
+        }
+      }
+    ],
+    "errors": []
+  }
+]

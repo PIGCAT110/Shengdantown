@@ -1,0 +1,10 @@
+{
+  "node": "v24.24.0",
+  "parsed": {
+    "src": 245,
+    "server": 22,
+    "scripts": 19,
+    "tests": 179
+  },
+  "fail": 0
+}

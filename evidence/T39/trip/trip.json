@@ -1,0 +1,361 @@
+{
+  "sha256": "f80ea395b9262ed81180706d6436beceed178a628e289f2f165772a0ea6c8e0f",
+  "browser": "159.0.4402.78",
+  "events": [
+    {
+      "t": 36.6,
+      "step": "双座入镇"
+    },
+    {
+      "t": 52.3,
+      "step": "六音合奏",
+      "detail": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 58.4,
+      "step": "双签建店"
+    },
+    {
+      "t": 85.5,
+      "step": "姜饼开店",
+      "detail": [
+        "bake"
+      ]
+    },
+    {
+      "t": 96.5,
+      "step": "过门",
+      "detail": 1
+    },
+    {
+      "t": 103.6,
+      "step": "过门",
+      "detail": 2
+    },
+    {
+      "t": 111.5,
+      "step": "过门",
+      "detail": 3
+    },
+    {
+      "t": 118.6,
+      "step": "过门",
+      "detail": 4
+    },
+    {
+      "t": 125.6,
+      "step": "雪橇抵达",
+      "detail": [
+        "bake",
+        "sled"
+      ]
+    },
+    {
+      "t": 133.4,
+      "step": "互寄带图信件"
+    },
+    {
+      "t": 161.9,
+      "step": "牵灯接合",
+      "detail": [
+        "bake",
+        "sled",
+        "wire"
+      ]
+    },
+    {
+      "t": 180.6,
+      "step": "钟楼点灯"
+    },
+    {
+      "t": 192,
+      "step": "按线索双向拆信"
+    },
+    {
+      "t": 194.6,
+      "step": "选照、检票与发车",
+      "detail": [
+        "station",
+        "shop",
+        "ice"
+      ]
+    },
+    {
+      "t": 286.4,
+      "step": "环镇回站",
+      "detail": {
+        "horn": 1,
+        "point": 0,
+        "photos": 1,
+        "fireworks": 7
+      }
+    },
+    {
+      "t": 324.4,
+      "step": "两席回奏一致并封存首夜",
+      "detail": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "t": 327.5,
+      "step": "完整水晶球明信片导出"
+    },
+    {
+      "t": 330.5,
+      "step": "回镇",
+      "detail": 0
+    },
+    {
+      "t": 334.8,
+      "step": "回镇",
+      "detail": 1
+    },
+    {
+      "t": 338.9,
+      "step": "回镇",
+      "detail": 2
+    },
+    {
+      "t": 343.1,
+      "step": "回镇",
+      "detail": 3
+    },
+    {
+      "t": 345.7,
+      "step": "原票刷新重见首夜"
+    }
+  ],
+  "errors": [],
+  "returns": [
+    [
+      {
+        "memory": {
+          "geometries": 1616,
+          "textures": 96,
+          "programs": 151
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 46087552,
+          "totalSize": 47894528,
+          "embedderHeapUsedSize": 6631584,
+          "backingStorageSize": 201496827
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2403,
+          "jsEventListeners": 411
+        }
+      },
+      {
+        "memory": {
+          "geometries": 1614,
+          "textures": 96,
+          "programs": 143
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 45846716,
+          "totalSize": 48418816,
+          "embedderHeapUsedSize": 6750376,
+          "backingStorageSize": 201318368
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2349,
+          "jsEventListeners": 410
+        }
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1616,
+          "textures": 96,
+          "programs": 151
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 46112568,
+          "totalSize": 47632384,
+          "embedderHeapUsedSize": 6785256,
+          "backingStorageSize": 201496846
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2406,
+          "jsEventListeners": 411
+        }
+      },
+      {
+        "memory": {
+          "geometries": 1614,
+          "textures": 96,
+          "programs": 143
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 45053668,
+          "totalSize": 47370240,
+          "embedderHeapUsedSize": 6669872,
+          "backingStorageSize": 201318376
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2354,
+          "jsEventListeners": 410
+        }
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1616,
+          "textures": 96,
+          "programs": 151
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 46189428,
+          "totalSize": 47370240,
+          "embedderHeapUsedSize": 6709160,
+          "backingStorageSize": 201496846
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2406,
+          "jsEventListeners": 411
+        }
+      },
+      {
+        "memory": {
+          "geometries": 1614,
+          "textures": 96,
+          "programs": 143
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 45186204,
+          "totalSize": 47370240,
+          "embedderHeapUsedSize": 6643480,
+          "backingStorageSize": 201318376
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2354,
+          "jsEventListeners": 410
+        }
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1616,
+          "textures": 96,
+          "programs": 151
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 46202280,
+          "totalSize": 47632384,
+          "embedderHeapUsedSize": 6755864,
+          "backingStorageSize": 201496846
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2406,
+          "jsEventListeners": 411
+        }
+      },
+      {
+        "memory": {
+          "geometries": 1614,
+          "textures": 96,
+          "programs": 143
+        },
+        "voices": 0,
+        "scenes": 4,
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "mode": "follow",
+        "heap": {
+          "usedSize": 45194540,
+          "totalSize": 47632384,
+          "embedderHeapUsedSize": 6734648,
+          "backingStorageSize": 201318376
+        },
+        "dom": {
+          "documents": 3,
+          "nodes": 2354,
+          "jsEventListeners": 410
+        }
+      }
+    ]
+  ],
+  "pass": true
+}

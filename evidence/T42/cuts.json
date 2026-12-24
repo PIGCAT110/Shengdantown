@@ -1,0 +1,31 @@
+{
+  "fps": 30,
+  "frames": 1921,
+  "summary": [
+    {
+      "scene": "stage",
+      "start": 0,
+      "frames": 452
+    },
+    {
+      "scene": "cocoa",
+      "start": 15.066666666666666,
+      "frames": 394
+    },
+    {
+      "scene": "match",
+      "start": 28.2,
+      "frames": 323
+    },
+    {
+      "scene": "roof",
+      "start": 38.96666666666667,
+      "frames": 703
+    },
+    {
+      "scene": "records",
+      "start": 62.4,
+      "frames": 49
+    }
+  ]
+}

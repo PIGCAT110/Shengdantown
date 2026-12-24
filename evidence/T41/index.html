@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 从乐台到屋顶</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7efdf;color:#3f2a24;font:16px/1.65 "Microsoft YaHei",sans-serif}main{width:min(1110px,93%);margin:0 auto}
+header{background:#103938;color:#fff8e6;padding:32px 0 38px;border-bottom:5px solid #e7b35c}h1,h2,p,figure{margin:0}a{color:inherit}
+.top,nav,.strip{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.top{justify-content:space-between;margin-bottom:20px}
+h1{font:700 clamp(26px,4vw,44px)/1.5 "Songti SC","SimSun",serif}small{letter-spacing:.17em;color:#f5c271}
+nav a,button{border:1px solid #dbbd7a;border-radius:32px;padding:8px 16px;font:inherit;color:#fff8e6;background:#153331;text-decoration:none;cursor:pointer}
+nav a:first-child,button:hover,button[aria-current=true]{color:#39291e;background:#ffda91}
+video{background:#122b2a;display:block;width:100%;max-height:64vh;border-radius:16px;object-fit:contain;aspect-ratio:16/9}
+.strip{margin-top:18px;justify-content:center}.intro{padding:24px 0;font-size:16px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+article{background:#fffcf4;overflow:hidden;border:1px solid #d8bc83;border-radius:18px}img{display:block;width:100%;height:auto}
+article div{padding:16px 22px 22px}h2{font-size:21px;color:#184a3b}article a{color:#984023}article p{margin:5px 0 10px}footer{padding:30px 0;color:#6d5e53}
+@media(max-width:700px){.cards{grid-template-columns:1fr}header{padding:20px 0}.strip{display:grid;grid-template-columns:1fr 1fr;gap:7px}button,nav a{font-size:14px;padding:9px 11px}body{font-size:15px}}
+</style>
+<header><main>
+<div class="top"><div><small>雪 松 镇　/　冬 夜 集 市</small><h1>从乐台到屋顶</h1></div>
+<nav><a href="http://127.0.0.1:4241/">直接试玩四项</a><a href="http://127.0.0.1:4242/">从车站出发</a></nav></div>
+<video controls playsinline preload="metadata" poster="flight.jpg" src="雪松镇-乐台与冬夜集市.mp4"></video>
+<div class="strip"><button data-time="0">00:00　乐台接拍</button><button data-time="8.27">00:08　可可亭配杯</button><button data-time="16.27">00:16　集市连连看</button><button data-time="25.27">00:25　屋顶跳一跳</button></div>
+</main></header>
+<main><p class="intro">在临时试玩页分别打开甲、乙座，点「筹备」选项目。乐台和可可亭由一人邀请，另一人点「一起去」。两摊各自进入，同局共享进度。按 V 换视角，Esc 离场。</p>
+<section class="cards">
+<article><a href="bells.jpg"><img src="bells.jpg" alt="小熊鼓手和两位旅客在同一座乐台"></a><div><h2>先选鼓点，再接同伴的铃</h2><p>点鼓面或按 1～4。另一人等金圈走到星标时接铃。第二段交换，再把两段编成八音尾奏，第 3 和第 8 音一起敲。</p><a href="coda.jpg">八音尾奏</a>　<a href="bells-over.jpg">俯视</a>　<a href="bells-phone.jpg">竖屏</a></div></article>
+<article><a href="pour.jpg"><img src="pour.jpg" alt="按住倒壶，控制热可可液面"></a><div><h2>把糖落进热可可</h2><p>一人按花纹挑杯，按住 E 或倒壶键控制水位，金珠进亮区时松开。另一人挑对应的糖，等勺子摆到杯口再按 E。下一杯换手。</p><a href="sugar.jpg">托糖勺</a>　<a href="cups-landscape.jpg">横屏</a>　<a href="sugar-phone.jpg">竖屏</a></div></article>
+<article><a href="connected.jpg"><img src="connected.jpg" alt="在同一座货架上连线"></a><div><h2>两人接力多赢三秒</h2><p>两件相同的摆件最多拐两次，可绕货架外圈。每三对货物往下落。看不出下一对时，点「照亮一对」。连成两对就有花环。</p><a href="wreath.jpg">清空货架</a>　<a href="shelf-landscape.jpg">横屏</a>　<a href="shelf-phone.jpg">竖屏</a></div></article>
+<article><a href="flight.jpg"><img src="flight.jpg" alt="一起跃过雪夜屋顶"></a><div><h2>看风向，松手跨过九道屋脊</h2><p>按住 E 或蓄力键，看弧线落向星标时松手。落稳换人，有风时另一人可以挡风。跳空退回上一处屋顶，到终点领雪狐。</p><a href="charge.jpg">蓄力弧线</a>　<a href="wind-phone.jpg">竖屏风向</a>　<a href="fox.jpg">抵达终点</a></div></article>
+</section>
+<footer>本机双窗自动操作 · 甲座游戏原声剪辑 · 竖屏为浏览器模拟。<a href="README.md">查看核验记录</a>　<a href="雪松镇-乐台与冬夜集市.mp4">打开原片</a></footer></main>
+<script>
+const v=document.querySelector('video'),buttons=[...document.querySelectorAll('[data-time]')];
+for(const b of buttons)b.onclick=()=>{v.currentTime=+b.dataset.time;v.play()};
+function mark(){const active=buttons.filter(b=>+b.dataset.time<=v.currentTime+.02).pop();buttons.forEach(b=>b.setAttribute('aria-current',String(active===b)));}
+mark();v.ontimeupdate=mark;
+</script></html>

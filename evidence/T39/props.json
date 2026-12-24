@@ -1,0 +1,1631 @@
+{
+  "summary": {
+    "cases": 162,
+    "failed": 0,
+    "triangles": 2233746,
+    "before": 294854472,
+    "after": 98273088
+  },
+  "cases": [
+    {
+      "kind": "hearth",
+      "far": false,
+      "variant": 0,
+      "triangles": 8372,
+      "before": 1105104,
+      "after": 499972,
+      "match": true,
+      "hash": "749017aa81dd898f9859060ba209e514581af3436b35b72797d340b418ef2d66"
+    },
+    {
+      "kind": "hearth",
+      "far": false,
+      "variant": 1,
+      "triangles": 8372,
+      "before": 1105104,
+      "after": 499972,
+      "match": true,
+      "hash": "749017aa81dd898f9859060ba209e514581af3436b35b72797d340b418ef2d66"
+    },
+    {
+      "kind": "hearth",
+      "far": false,
+      "variant": 2,
+      "triangles": 8372,
+      "before": 1105104,
+      "after": 499972,
+      "match": true,
+      "hash": "749017aa81dd898f9859060ba209e514581af3436b35b72797d340b418ef2d66"
+    },
+    {
+      "kind": "hearth",
+      "far": true,
+      "variant": 0,
+      "triangles": 8372,
+      "before": 1105104,
+      "after": 499972,
+      "match": true,
+      "hash": "749017aa81dd898f9859060ba209e514581af3436b35b72797d340b418ef2d66"
+    },
+    {
+      "kind": "hearth",
+      "far": true,
+      "variant": 1,
+      "triangles": 8372,
+      "before": 1105104,
+      "after": 499972,
+      "match": true,
+      "hash": "749017aa81dd898f9859060ba209e514581af3436b35b72797d340b418ef2d66"
+    },
+    {
+      "kind": "hearth",
+      "far": true,
+      "variant": 2,
+      "triangles": 8372,
+      "before": 1105104,
+      "after": 499972,
+      "match": true,
+      "hash": "749017aa81dd898f9859060ba209e514581af3436b35b72797d340b418ef2d66"
+    },
+    {
+      "kind": "lounger",
+      "far": false,
+      "variant": 0,
+      "triangles": 2490,
+      "before": 328680,
+      "after": 255644,
+      "match": true,
+      "hash": "eab8d7ca6159394e8d3b150e5ae649420e4e8124c43b38ab90f668cdd00ecddb"
+    },
+    {
+      "kind": "lounger",
+      "far": false,
+      "variant": 1,
+      "triangles": 2490,
+      "before": 328680,
+      "after": 255644,
+      "match": true,
+      "hash": "eab8d7ca6159394e8d3b150e5ae649420e4e8124c43b38ab90f668cdd00ecddb"
+    },
+    {
+      "kind": "lounger",
+      "far": false,
+      "variant": 2,
+      "triangles": 2490,
+      "before": 328680,
+      "after": 255644,
+      "match": true,
+      "hash": "eab8d7ca6159394e8d3b150e5ae649420e4e8124c43b38ab90f668cdd00ecddb"
+    },
+    {
+      "kind": "lounger",
+      "far": true,
+      "variant": 0,
+      "triangles": 2490,
+      "before": 328680,
+      "after": 255644,
+      "match": true,
+      "hash": "eab8d7ca6159394e8d3b150e5ae649420e4e8124c43b38ab90f668cdd00ecddb"
+    },
+    {
+      "kind": "lounger",
+      "far": true,
+      "variant": 1,
+      "triangles": 2490,
+      "before": 328680,
+      "after": 255644,
+      "match": true,
+      "hash": "eab8d7ca6159394e8d3b150e5ae649420e4e8124c43b38ab90f668cdd00ecddb"
+    },
+    {
+      "kind": "lounger",
+      "far": true,
+      "variant": 2,
+      "triangles": 2490,
+      "before": 328680,
+      "after": 255644,
+      "match": true,
+      "hash": "eab8d7ca6159394e8d3b150e5ae649420e4e8124c43b38ab90f668cdd00ecddb"
+    },
+    {
+      "kind": "wreath",
+      "far": false,
+      "variant": 0,
+      "triangles": 8786,
+      "before": 1159752,
+      "after": 369924,
+      "match": true,
+      "hash": "09f2e7e5fe1af0581aa04b7d0d2f903ddf6ed053398f77e72d43bf68b80b39ad"
+    },
+    {
+      "kind": "wreath",
+      "far": false,
+      "variant": 1,
+      "triangles": 8786,
+      "before": 1159752,
+      "after": 369924,
+      "match": true,
+      "hash": "09f2e7e5fe1af0581aa04b7d0d2f903ddf6ed053398f77e72d43bf68b80b39ad"
+    },
+    {
+      "kind": "wreath",
+      "far": false,
+      "variant": 2,
+      "triangles": 8786,
+      "before": 1159752,
+      "after": 369924,
+      "match": true,
+      "hash": "09f2e7e5fe1af0581aa04b7d0d2f903ddf6ed053398f77e72d43bf68b80b39ad"
+    },
+    {
+      "kind": "wreath",
+      "far": true,
+      "variant": 0,
+      "triangles": 8786,
+      "before": 1159752,
+      "after": 369924,
+      "match": true,
+      "hash": "09f2e7e5fe1af0581aa04b7d0d2f903ddf6ed053398f77e72d43bf68b80b39ad"
+    },
+    {
+      "kind": "wreath",
+      "far": true,
+      "variant": 1,
+      "triangles": 8786,
+      "before": 1159752,
+      "after": 369924,
+      "match": true,
+      "hash": "09f2e7e5fe1af0581aa04b7d0d2f903ddf6ed053398f77e72d43bf68b80b39ad"
+    },
+    {
+      "kind": "wreath",
+      "far": true,
+      "variant": 2,
+      "triangles": 8786,
+      "before": 1159752,
+      "after": 369924,
+      "match": true,
+      "hash": "09f2e7e5fe1af0581aa04b7d0d2f903ddf6ed053398f77e72d43bf68b80b39ad"
+    },
+    {
+      "kind": "fox",
+      "far": false,
+      "variant": 0,
+      "triangles": 3898,
+      "before": 514536,
+      "after": 136248,
+      "match": true,
+      "hash": "c906ccaafcf20d5bcea2d648b8a45c422dfaec94b6122c2ff964157a5be52ddd"
+    },
+    {
+      "kind": "fox",
+      "far": false,
+      "variant": 1,
+      "triangles": 3898,
+      "before": 514536,
+      "after": 136248,
+      "match": true,
+      "hash": "c906ccaafcf20d5bcea2d648b8a45c422dfaec94b6122c2ff964157a5be52ddd"
+    },
+    {
+      "kind": "fox",
+      "far": false,
+      "variant": 2,
+      "triangles": 3898,
+      "before": 514536,
+      "after": 136248,
+      "match": true,
+      "hash": "c906ccaafcf20d5bcea2d648b8a45c422dfaec94b6122c2ff964157a5be52ddd"
+    },
+    {
+      "kind": "fox",
+      "far": true,
+      "variant": 0,
+      "triangles": 3898,
+      "before": 514536,
+      "after": 136248,
+      "match": true,
+      "hash": "c906ccaafcf20d5bcea2d648b8a45c422dfaec94b6122c2ff964157a5be52ddd"
+    },
+    {
+      "kind": "fox",
+      "far": true,
+      "variant": 1,
+      "triangles": 3898,
+      "before": 514536,
+      "after": 136248,
+      "match": true,
+      "hash": "c906ccaafcf20d5bcea2d648b8a45c422dfaec94b6122c2ff964157a5be52ddd"
+    },
+    {
+      "kind": "fox",
+      "far": true,
+      "variant": 2,
+      "triangles": 3898,
+      "before": 514536,
+      "after": 136248,
+      "match": true,
+      "hash": "c906ccaafcf20d5bcea2d648b8a45c422dfaec94b6122c2ff964157a5be52ddd"
+    },
+    {
+      "kind": "fir",
+      "far": false,
+      "variant": 0,
+      "triangles": 41862,
+      "before": 5525784,
+      "after": 1443176,
+      "match": true,
+      "hash": "b8691b0427b428837734b23288289a3c72e020d985cd3133bef41869454de965"
+    },
+    {
+      "kind": "fir",
+      "far": false,
+      "variant": 1,
+      "triangles": 41862,
+      "before": 5525784,
+      "after": 1443176,
+      "match": true,
+      "hash": "b8691b0427b428837734b23288289a3c72e020d985cd3133bef41869454de965"
+    },
+    {
+      "kind": "fir",
+      "far": false,
+      "variant": 2,
+      "triangles": 41862,
+      "before": 5525784,
+      "after": 1443176,
+      "match": true,
+      "hash": "b8691b0427b428837734b23288289a3c72e020d985cd3133bef41869454de965"
+    },
+    {
+      "kind": "fir",
+      "far": true,
+      "variant": 0,
+      "triangles": 2502,
+      "before": 330264,
+      "after": 93992,
+      "match": true,
+      "hash": "3609c20a417878d10b26ff5d1ee1357978df4fa9489d35d4faf8b6e4890d2dd4"
+    },
+    {
+      "kind": "fir",
+      "far": true,
+      "variant": 1,
+      "triangles": 2502,
+      "before": 330264,
+      "after": 93992,
+      "match": true,
+      "hash": "3609c20a417878d10b26ff5d1ee1357978df4fa9489d35d4faf8b6e4890d2dd4"
+    },
+    {
+      "kind": "fir",
+      "far": true,
+      "variant": 2,
+      "triangles": 2502,
+      "before": 330264,
+      "after": 93992,
+      "match": true,
+      "hash": "3609c20a417878d10b26ff5d1ee1357978df4fa9489d35d4faf8b6e4890d2dd4"
+    },
+    {
+      "kind": "lamp",
+      "far": false,
+      "variant": 0,
+      "triangles": 9650,
+      "before": 1273800,
+      "after": 364624,
+      "match": true,
+      "hash": "f604e094d156dc79c41c123f94255d63138c1277239e775dbd0c83d27f72fb2d"
+    },
+    {
+      "kind": "lamp",
+      "far": false,
+      "variant": 1,
+      "triangles": 9650,
+      "before": 1273800,
+      "after": 364624,
+      "match": true,
+      "hash": "f604e094d156dc79c41c123f94255d63138c1277239e775dbd0c83d27f72fb2d"
+    },
+    {
+      "kind": "lamp",
+      "far": false,
+      "variant": 2,
+      "triangles": 9650,
+      "before": 1273800,
+      "after": 364624,
+      "match": true,
+      "hash": "f604e094d156dc79c41c123f94255d63138c1277239e775dbd0c83d27f72fb2d"
+    },
+    {
+      "kind": "lamp",
+      "far": true,
+      "variant": 0,
+      "triangles": 9650,
+      "before": 1273800,
+      "after": 364624,
+      "match": true,
+      "hash": "f604e094d156dc79c41c123f94255d63138c1277239e775dbd0c83d27f72fb2d"
+    },
+    {
+      "kind": "lamp",
+      "far": true,
+      "variant": 1,
+      "triangles": 9650,
+      "before": 1273800,
+      "after": 364624,
+      "match": true,
+      "hash": "f604e094d156dc79c41c123f94255d63138c1277239e775dbd0c83d27f72fb2d"
+    },
+    {
+      "kind": "lamp",
+      "far": true,
+      "variant": 2,
+      "triangles": 9650,
+      "before": 1273800,
+      "after": 364624,
+      "match": true,
+      "hash": "f604e094d156dc79c41c123f94255d63138c1277239e775dbd0c83d27f72fb2d"
+    },
+    {
+      "kind": "bench",
+      "far": false,
+      "variant": 0,
+      "triangles": 7430,
+      "before": 980760,
+      "after": 501120,
+      "match": true,
+      "hash": "92dde30861a8903e0106d134a686cd3d2aae42a3f4b0422ee0db0d8d90d2f380"
+    },
+    {
+      "kind": "bench",
+      "far": false,
+      "variant": 1,
+      "triangles": 7430,
+      "before": 980760,
+      "after": 501120,
+      "match": true,
+      "hash": "92dde30861a8903e0106d134a686cd3d2aae42a3f4b0422ee0db0d8d90d2f380"
+    },
+    {
+      "kind": "bench",
+      "far": false,
+      "variant": 2,
+      "triangles": 7430,
+      "before": 980760,
+      "after": 501120,
+      "match": true,
+      "hash": "92dde30861a8903e0106d134a686cd3d2aae42a3f4b0422ee0db0d8d90d2f380"
+    },
+    {
+      "kind": "bench",
+      "far": true,
+      "variant": 0,
+      "triangles": 7430,
+      "before": 980760,
+      "after": 501120,
+      "match": true,
+      "hash": "92dde30861a8903e0106d134a686cd3d2aae42a3f4b0422ee0db0d8d90d2f380"
+    },
+    {
+      "kind": "bench",
+      "far": true,
+      "variant": 1,
+      "triangles": 7430,
+      "before": 980760,
+      "after": 501120,
+      "match": true,
+      "hash": "92dde30861a8903e0106d134a686cd3d2aae42a3f4b0422ee0db0d8d90d2f380"
+    },
+    {
+      "kind": "bench",
+      "far": true,
+      "variant": 2,
+      "triangles": 7430,
+      "before": 980760,
+      "after": 501120,
+      "match": true,
+      "hash": "92dde30861a8903e0106d134a686cd3d2aae42a3f4b0422ee0db0d8d90d2f380"
+    },
+    {
+      "kind": "den",
+      "far": false,
+      "variant": 0,
+      "triangles": 3524,
+      "before": 465168,
+      "after": 198304,
+      "match": true,
+      "hash": "69f07ba01ae363371ac4c2c6646497b6c85a397e00b5edff56acb4c99f59b8b6"
+    },
+    {
+      "kind": "den",
+      "far": false,
+      "variant": 1,
+      "triangles": 3524,
+      "before": 465168,
+      "after": 198304,
+      "match": true,
+      "hash": "69f07ba01ae363371ac4c2c6646497b6c85a397e00b5edff56acb4c99f59b8b6"
+    },
+    {
+      "kind": "den",
+      "far": false,
+      "variant": 2,
+      "triangles": 3524,
+      "before": 465168,
+      "after": 198304,
+      "match": true,
+      "hash": "69f07ba01ae363371ac4c2c6646497b6c85a397e00b5edff56acb4c99f59b8b6"
+    },
+    {
+      "kind": "den",
+      "far": true,
+      "variant": 0,
+      "triangles": 3524,
+      "before": 465168,
+      "after": 198304,
+      "match": true,
+      "hash": "69f07ba01ae363371ac4c2c6646497b6c85a397e00b5edff56acb4c99f59b8b6"
+    },
+    {
+      "kind": "den",
+      "far": true,
+      "variant": 1,
+      "triangles": 3524,
+      "before": 465168,
+      "after": 198304,
+      "match": true,
+      "hash": "69f07ba01ae363371ac4c2c6646497b6c85a397e00b5edff56acb4c99f59b8b6"
+    },
+    {
+      "kind": "den",
+      "far": true,
+      "variant": 2,
+      "triangles": 3524,
+      "before": 465168,
+      "after": 198304,
+      "match": true,
+      "hash": "69f07ba01ae363371ac4c2c6646497b6c85a397e00b5edff56acb4c99f59b8b6"
+    },
+    {
+      "kind": "gifts",
+      "far": false,
+      "variant": 0,
+      "triangles": 6302,
+      "before": 831864,
+      "after": 321788,
+      "match": true,
+      "hash": "9aea067c3fca64418a1180a5f112f0b5ecf8c7be89f3fe001e805f2454321fd7"
+    },
+    {
+      "kind": "gifts",
+      "far": false,
+      "variant": 1,
+      "triangles": 6302,
+      "before": 831864,
+      "after": 321788,
+      "match": true,
+      "hash": "9aea067c3fca64418a1180a5f112f0b5ecf8c7be89f3fe001e805f2454321fd7"
+    },
+    {
+      "kind": "gifts",
+      "far": false,
+      "variant": 2,
+      "triangles": 6302,
+      "before": 831864,
+      "after": 321788,
+      "match": true,
+      "hash": "9aea067c3fca64418a1180a5f112f0b5ecf8c7be89f3fe001e805f2454321fd7"
+    },
+    {
+      "kind": "gifts",
+      "far": true,
+      "variant": 0,
+      "triangles": 6302,
+      "before": 831864,
+      "after": 321788,
+      "match": true,
+      "hash": "9aea067c3fca64418a1180a5f112f0b5ecf8c7be89f3fe001e805f2454321fd7"
+    },
+    {
+      "kind": "gifts",
+      "far": true,
+      "variant": 1,
+      "triangles": 6302,
+      "before": 831864,
+      "after": 321788,
+      "match": true,
+      "hash": "9aea067c3fca64418a1180a5f112f0b5ecf8c7be89f3fe001e805f2454321fd7"
+    },
+    {
+      "kind": "gifts",
+      "far": true,
+      "variant": 2,
+      "triangles": 6302,
+      "before": 831864,
+      "after": 321788,
+      "match": true,
+      "hash": "9aea067c3fca64418a1180a5f112f0b5ecf8c7be89f3fe001e805f2454321fd7"
+    },
+    {
+      "kind": "avenue",
+      "far": false,
+      "variant": 0,
+      "triangles": 17854,
+      "before": 2356728,
+      "after": 697252,
+      "match": true,
+      "hash": "358640db20fcbda03f56d4496cd95921138696008b189fc929f0e74768252797"
+    },
+    {
+      "kind": "avenue",
+      "far": false,
+      "variant": 1,
+      "triangles": 17854,
+      "before": 2356728,
+      "after": 697252,
+      "match": true,
+      "hash": "358640db20fcbda03f56d4496cd95921138696008b189fc929f0e74768252797"
+    },
+    {
+      "kind": "avenue",
+      "far": false,
+      "variant": 2,
+      "triangles": 17854,
+      "before": 2356728,
+      "after": 697252,
+      "match": true,
+      "hash": "358640db20fcbda03f56d4496cd95921138696008b189fc929f0e74768252797"
+    },
+    {
+      "kind": "avenue",
+      "far": true,
+      "variant": 0,
+      "triangles": 17854,
+      "before": 2356728,
+      "after": 697252,
+      "match": true,
+      "hash": "358640db20fcbda03f56d4496cd95921138696008b189fc929f0e74768252797"
+    },
+    {
+      "kind": "avenue",
+      "far": true,
+      "variant": 1,
+      "triangles": 17854,
+      "before": 2356728,
+      "after": 697252,
+      "match": true,
+      "hash": "358640db20fcbda03f56d4496cd95921138696008b189fc929f0e74768252797"
+    },
+    {
+      "kind": "avenue",
+      "far": true,
+      "variant": 2,
+      "triangles": 17854,
+      "before": 2356728,
+      "after": 697252,
+      "match": true,
+      "hash": "358640db20fcbda03f56d4496cd95921138696008b189fc929f0e74768252797"
+    },
+    {
+      "kind": "festoon",
+      "far": false,
+      "variant": 0,
+      "triangles": 22562,
+      "before": 2978184,
+      "after": 893448,
+      "match": true,
+      "hash": "e1bf6bb6e6ab306355f91ff28c1c6b3f986190f0152c55e6c40a446de0997883"
+    },
+    {
+      "kind": "festoon",
+      "far": false,
+      "variant": 1,
+      "triangles": 22562,
+      "before": 2978184,
+      "after": 893448,
+      "match": true,
+      "hash": "e1bf6bb6e6ab306355f91ff28c1c6b3f986190f0152c55e6c40a446de0997883"
+    },
+    {
+      "kind": "festoon",
+      "far": false,
+      "variant": 2,
+      "triangles": 22562,
+      "before": 2978184,
+      "after": 893448,
+      "match": true,
+      "hash": "e1bf6bb6e6ab306355f91ff28c1c6b3f986190f0152c55e6c40a446de0997883"
+    },
+    {
+      "kind": "festoon",
+      "far": true,
+      "variant": 0,
+      "triangles": 22562,
+      "before": 2978184,
+      "after": 893448,
+      "match": true,
+      "hash": "e1bf6bb6e6ab306355f91ff28c1c6b3f986190f0152c55e6c40a446de0997883"
+    },
+    {
+      "kind": "festoon",
+      "far": true,
+      "variant": 1,
+      "triangles": 22562,
+      "before": 2978184,
+      "after": 893448,
+      "match": true,
+      "hash": "e1bf6bb6e6ab306355f91ff28c1c6b3f986190f0152c55e6c40a446de0997883"
+    },
+    {
+      "kind": "festoon",
+      "far": true,
+      "variant": 2,
+      "triangles": 22562,
+      "before": 2978184,
+      "after": 893448,
+      "match": true,
+      "hash": "e1bf6bb6e6ab306355f91ff28c1c6b3f986190f0152c55e6c40a446de0997883"
+    },
+    {
+      "kind": "rainbow",
+      "far": false,
+      "variant": 0,
+      "triangles": 24230,
+      "before": 3198360,
+      "after": 934344,
+      "match": true,
+      "hash": "14f22f12ef9d01adbf2da448266f142d6d77a342150895271de6fc1fa0e8ec77"
+    },
+    {
+      "kind": "rainbow",
+      "far": false,
+      "variant": 1,
+      "triangles": 24230,
+      "before": 3198360,
+      "after": 934344,
+      "match": true,
+      "hash": "14f22f12ef9d01adbf2da448266f142d6d77a342150895271de6fc1fa0e8ec77"
+    },
+    {
+      "kind": "rainbow",
+      "far": false,
+      "variant": 2,
+      "triangles": 24230,
+      "before": 3198360,
+      "after": 934344,
+      "match": true,
+      "hash": "14f22f12ef9d01adbf2da448266f142d6d77a342150895271de6fc1fa0e8ec77"
+    },
+    {
+      "kind": "rainbow",
+      "far": true,
+      "variant": 0,
+      "triangles": 24230,
+      "before": 3198360,
+      "after": 934344,
+      "match": true,
+      "hash": "14f22f12ef9d01adbf2da448266f142d6d77a342150895271de6fc1fa0e8ec77"
+    },
+    {
+      "kind": "rainbow",
+      "far": true,
+      "variant": 1,
+      "triangles": 24230,
+      "before": 3198360,
+      "after": 934344,
+      "match": true,
+      "hash": "14f22f12ef9d01adbf2da448266f142d6d77a342150895271de6fc1fa0e8ec77"
+    },
+    {
+      "kind": "rainbow",
+      "far": true,
+      "variant": 2,
+      "triangles": 24230,
+      "before": 3198360,
+      "after": 934344,
+      "match": true,
+      "hash": "14f22f12ef9d01adbf2da448266f142d6d77a342150895271de6fc1fa0e8ec77"
+    },
+    {
+      "kind": "lantern",
+      "far": false,
+      "variant": 0,
+      "triangles": 8134,
+      "before": 1073688,
+      "after": 301056,
+      "match": true,
+      "hash": "acc282bdd74967995b2fc65e67c4b95e0f52e41c7e4819573655201fc3cfe284"
+    },
+    {
+      "kind": "lantern",
+      "far": false,
+      "variant": 1,
+      "triangles": 8134,
+      "before": 1073688,
+      "after": 301056,
+      "match": true,
+      "hash": "acc282bdd74967995b2fc65e67c4b95e0f52e41c7e4819573655201fc3cfe284"
+    },
+    {
+      "kind": "lantern",
+      "far": false,
+      "variant": 2,
+      "triangles": 8134,
+      "before": 1073688,
+      "after": 301056,
+      "match": true,
+      "hash": "acc282bdd74967995b2fc65e67c4b95e0f52e41c7e4819573655201fc3cfe284"
+    },
+    {
+      "kind": "lantern",
+      "far": true,
+      "variant": 0,
+      "triangles": 8134,
+      "before": 1073688,
+      "after": 301056,
+      "match": true,
+      "hash": "acc282bdd74967995b2fc65e67c4b95e0f52e41c7e4819573655201fc3cfe284"
+    },
+    {
+      "kind": "lantern",
+      "far": true,
+      "variant": 1,
+      "triangles": 8134,
+      "before": 1073688,
+      "after": 301056,
+      "match": true,
+      "hash": "acc282bdd74967995b2fc65e67c4b95e0f52e41c7e4819573655201fc3cfe284"
+    },
+    {
+      "kind": "lantern",
+      "far": true,
+      "variant": 2,
+      "triangles": 8134,
+      "before": 1073688,
+      "after": 301056,
+      "match": true,
+      "hash": "acc282bdd74967995b2fc65e67c4b95e0f52e41c7e4819573655201fc3cfe284"
+    },
+    {
+      "kind": "starTree",
+      "far": false,
+      "variant": 0,
+      "triangles": 51224,
+      "before": 6761568,
+      "after": 1959544,
+      "match": true,
+      "hash": "1c900d38f1d2ef2df03e23ba90ca535fa1aaab6deb0cc2aa95e8304edf147c30"
+    },
+    {
+      "kind": "starTree",
+      "far": false,
+      "variant": 1,
+      "triangles": 51224,
+      "before": 6761568,
+      "after": 1959544,
+      "match": true,
+      "hash": "1c900d38f1d2ef2df03e23ba90ca535fa1aaab6deb0cc2aa95e8304edf147c30"
+    },
+    {
+      "kind": "starTree",
+      "far": false,
+      "variant": 2,
+      "triangles": 51224,
+      "before": 6761568,
+      "after": 1959544,
+      "match": true,
+      "hash": "1c900d38f1d2ef2df03e23ba90ca535fa1aaab6deb0cc2aa95e8304edf147c30"
+    },
+    {
+      "kind": "starTree",
+      "far": true,
+      "variant": 0,
+      "triangles": 11864,
+      "before": 1566048,
+      "after": 610360,
+      "match": true,
+      "hash": "3cf75eab1d0cb9384f254f5743b7d7ca7379b4745427133d9131085713bfdd36"
+    },
+    {
+      "kind": "starTree",
+      "far": true,
+      "variant": 1,
+      "triangles": 11864,
+      "before": 1566048,
+      "after": 610360,
+      "match": true,
+      "hash": "3cf75eab1d0cb9384f254f5743b7d7ca7379b4745427133d9131085713bfdd36"
+    },
+    {
+      "kind": "starTree",
+      "far": true,
+      "variant": 2,
+      "triangles": 11864,
+      "before": 1566048,
+      "after": 610360,
+      "match": true,
+      "hash": "3cf75eab1d0cb9384f254f5743b7d7ca7379b4745427133d9131085713bfdd36"
+    },
+    {
+      "kind": "roses",
+      "far": false,
+      "variant": 0,
+      "triangles": 38474,
+      "before": 5078568,
+      "after": 1371588,
+      "match": true,
+      "hash": "da1c5aa5e8cd302d89cc50800b84e7aeee331b3beec39984d6168f103d3884e9"
+    },
+    {
+      "kind": "roses",
+      "far": false,
+      "variant": 1,
+      "triangles": 38474,
+      "before": 5078568,
+      "after": 1371588,
+      "match": true,
+      "hash": "da1c5aa5e8cd302d89cc50800b84e7aeee331b3beec39984d6168f103d3884e9"
+    },
+    {
+      "kind": "roses",
+      "far": false,
+      "variant": 2,
+      "triangles": 38474,
+      "before": 5078568,
+      "after": 1371588,
+      "match": true,
+      "hash": "da1c5aa5e8cd302d89cc50800b84e7aeee331b3beec39984d6168f103d3884e9"
+    },
+    {
+      "kind": "roses",
+      "far": true,
+      "variant": 0,
+      "triangles": 4454,
+      "before": 587928,
+      "after": 175268,
+      "match": true,
+      "hash": "ebcdfff8c6910eec2a3848218788b4c93891642fadce124ee466fc04ef15e194"
+    },
+    {
+      "kind": "roses",
+      "far": true,
+      "variant": 1,
+      "triangles": 4454,
+      "before": 587928,
+      "after": 175268,
+      "match": true,
+      "hash": "ebcdfff8c6910eec2a3848218788b4c93891642fadce124ee466fc04ef15e194"
+    },
+    {
+      "kind": "roses",
+      "far": true,
+      "variant": 2,
+      "triangles": 4454,
+      "before": 587928,
+      "after": 175268,
+      "match": true,
+      "hash": "ebcdfff8c6910eec2a3848218788b4c93891642fadce124ee466fc04ef15e194"
+    },
+    {
+      "kind": "snowdrop",
+      "far": false,
+      "variant": 0,
+      "triangles": 26554,
+      "before": 3505128,
+      "after": 946308,
+      "match": true,
+      "hash": "2ed91876c8342090be874984c2bcf5a4620183d9e80b1d82cb15887ce98e95e6"
+    },
+    {
+      "kind": "snowdrop",
+      "far": false,
+      "variant": 1,
+      "triangles": 26554,
+      "before": 3505128,
+      "after": 946308,
+      "match": true,
+      "hash": "2ed91876c8342090be874984c2bcf5a4620183d9e80b1d82cb15887ce98e95e6"
+    },
+    {
+      "kind": "snowdrop",
+      "far": false,
+      "variant": 2,
+      "triangles": 26554,
+      "before": 3505128,
+      "after": 946308,
+      "match": true,
+      "hash": "2ed91876c8342090be874984c2bcf5a4620183d9e80b1d82cb15887ce98e95e6"
+    },
+    {
+      "kind": "snowdrop",
+      "far": true,
+      "variant": 0,
+      "triangles": 2654,
+      "before": 350328,
+      "after": 102868,
+      "match": true,
+      "hash": "a9e2a68b98f50312307dc94efb82400581def4e0995897cedc39502155213802"
+    },
+    {
+      "kind": "snowdrop",
+      "far": true,
+      "variant": 1,
+      "triangles": 2654,
+      "before": 350328,
+      "after": 102868,
+      "match": true,
+      "hash": "a9e2a68b98f50312307dc94efb82400581def4e0995897cedc39502155213802"
+    },
+    {
+      "kind": "snowdrop",
+      "far": true,
+      "variant": 2,
+      "triangles": 2654,
+      "before": 350328,
+      "after": 102868,
+      "match": true,
+      "hash": "a9e2a68b98f50312307dc94efb82400581def4e0995897cedc39502155213802"
+    },
+    {
+      "kind": "planter",
+      "far": false,
+      "variant": 0,
+      "triangles": 28958,
+      "before": 3822456,
+      "after": 1433816,
+      "match": true,
+      "hash": "d8f932f7ba5412b6c2c60e6539bd5ba4ec01472f1574fc635751291361652b1f"
+    },
+    {
+      "kind": "planter",
+      "far": false,
+      "variant": 1,
+      "triangles": 28958,
+      "before": 3822456,
+      "after": 1433816,
+      "match": true,
+      "hash": "d8f932f7ba5412b6c2c60e6539bd5ba4ec01472f1574fc635751291361652b1f"
+    },
+    {
+      "kind": "planter",
+      "far": false,
+      "variant": 2,
+      "triangles": 28958,
+      "before": 3822456,
+      "after": 1433816,
+      "match": true,
+      "hash": "d8f932f7ba5412b6c2c60e6539bd5ba4ec01472f1574fc635751291361652b1f"
+    },
+    {
+      "kind": "planter",
+      "far": true,
+      "variant": 0,
+      "triangles": 11570,
+      "before": 1527240,
+      "after": 802412,
+      "match": true,
+      "hash": "c9df3784ab4b58ca3e5e1ddc4d906beacf628ca93083bd05fb2bd9f8c5edee13"
+    },
+    {
+      "kind": "planter",
+      "far": true,
+      "variant": 1,
+      "triangles": 11570,
+      "before": 1527240,
+      "after": 802412,
+      "match": true,
+      "hash": "c9df3784ab4b58ca3e5e1ddc4d906beacf628ca93083bd05fb2bd9f8c5edee13"
+    },
+    {
+      "kind": "planter",
+      "far": true,
+      "variant": 2,
+      "triangles": 11570,
+      "before": 1527240,
+      "after": 802412,
+      "match": true,
+      "hash": "c9df3784ab4b58ca3e5e1ddc4d906beacf628ca93083bd05fb2bd9f8c5edee13"
+    },
+    {
+      "kind": "holly",
+      "far": false,
+      "variant": 0,
+      "triangles": 58754,
+      "before": 7755528,
+      "after": 2029628,
+      "match": true,
+      "hash": "a454165b2e70d1b35ef4cd405af22aef22a700317f845e4bdaf224dff3b6c55f"
+    },
+    {
+      "kind": "holly",
+      "far": false,
+      "variant": 1,
+      "triangles": 58754,
+      "before": 7755528,
+      "after": 2029628,
+      "match": true,
+      "hash": "a454165b2e70d1b35ef4cd405af22aef22a700317f845e4bdaf224dff3b6c55f"
+    },
+    {
+      "kind": "holly",
+      "far": false,
+      "variant": 2,
+      "triangles": 58754,
+      "before": 7755528,
+      "after": 2029628,
+      "match": true,
+      "hash": "a454165b2e70d1b35ef4cd405af22aef22a700317f845e4bdaf224dff3b6c55f"
+    },
+    {
+      "kind": "holly",
+      "far": true,
+      "variant": 0,
+      "triangles": 4454,
+      "before": 587928,
+      "after": 175268,
+      "match": true,
+      "hash": "6969b60074b5fef56b8d1d0ec61a0f52a44ae1ac865eda4cb9934fbecda8c394"
+    },
+    {
+      "kind": "holly",
+      "far": true,
+      "variant": 1,
+      "triangles": 4454,
+      "before": 587928,
+      "after": 175268,
+      "match": true,
+      "hash": "6969b60074b5fef56b8d1d0ec61a0f52a44ae1ac865eda4cb9934fbecda8c394"
+    },
+    {
+      "kind": "holly",
+      "far": true,
+      "variant": 2,
+      "triangles": 4454,
+      "before": 587928,
+      "after": 175268,
+      "match": true,
+      "hash": "6969b60074b5fef56b8d1d0ec61a0f52a44ae1ac865eda4cb9934fbecda8c394"
+    },
+    {
+      "kind": "birch",
+      "far": false,
+      "variant": 0,
+      "triangles": 49270,
+      "before": 6503640,
+      "after": 1720208,
+      "match": true,
+      "hash": "c13a763a0a0a8d035e8a555e94bbf69fff0421421cdc9466bffc2b9bd84f70c7"
+    },
+    {
+      "kind": "birch",
+      "far": false,
+      "variant": 1,
+      "triangles": 49270,
+      "before": 6503640,
+      "after": 1720208,
+      "match": true,
+      "hash": "4cd37794a6b0ccbb36da4a58990c10e29595fa4410063fd54fd17a071599c345"
+    },
+    {
+      "kind": "birch",
+      "far": false,
+      "variant": 2,
+      "triangles": 49270,
+      "before": 6503640,
+      "after": 1720208,
+      "match": true,
+      "hash": "904a22ca57fc4e82f1db4f4c7e1e61ef1f59e6cec8a874830834cedf899e88cf"
+    },
+    {
+      "kind": "birch",
+      "far": true,
+      "variant": 0,
+      "triangles": 7840,
+      "before": 1034880,
+      "after": 287324,
+      "match": true,
+      "hash": "9ca5e6a6548b06f050966657fb53c9f2776ff01cc148cd255a97122f75491c8b"
+    },
+    {
+      "kind": "birch",
+      "far": true,
+      "variant": 1,
+      "triangles": 7840,
+      "before": 1034880,
+      "after": 287324,
+      "match": true,
+      "hash": "229d315fa46ed3aaa7a4e6bacebbf97e416b61522a1528f6b892418ca723bc73"
+    },
+    {
+      "kind": "birch",
+      "far": true,
+      "variant": 2,
+      "triangles": 7840,
+      "before": 1034880,
+      "after": 287324,
+      "match": true,
+      "hash": "8f747e9aa55f1b93df0ff3799408daf2f032d2c95f98c3712c8dea2af9d50e0d"
+    },
+    {
+      "kind": "snowman",
+      "far": false,
+      "variant": 0,
+      "triangles": 13536,
+      "before": 1786752,
+      "after": 502780,
+      "match": true,
+      "hash": "d7e4c70d981ecb904e897a0b8e80983a417149ea411a8a4e6fa927b521702d36"
+    },
+    {
+      "kind": "snowman",
+      "far": false,
+      "variant": 1,
+      "triangles": 13536,
+      "before": 1786752,
+      "after": 502780,
+      "match": true,
+      "hash": "d7e4c70d981ecb904e897a0b8e80983a417149ea411a8a4e6fa927b521702d36"
+    },
+    {
+      "kind": "snowman",
+      "far": false,
+      "variant": 2,
+      "triangles": 13536,
+      "before": 1786752,
+      "after": 502780,
+      "match": true,
+      "hash": "d7e4c70d981ecb904e897a0b8e80983a417149ea411a8a4e6fa927b521702d36"
+    },
+    {
+      "kind": "snowman",
+      "far": true,
+      "variant": 0,
+      "triangles": 13536,
+      "before": 1786752,
+      "after": 502780,
+      "match": true,
+      "hash": "d7e4c70d981ecb904e897a0b8e80983a417149ea411a8a4e6fa927b521702d36"
+    },
+    {
+      "kind": "snowman",
+      "far": true,
+      "variant": 1,
+      "triangles": 13536,
+      "before": 1786752,
+      "after": 502780,
+      "match": true,
+      "hash": "d7e4c70d981ecb904e897a0b8e80983a417149ea411a8a4e6fa927b521702d36"
+    },
+    {
+      "kind": "snowman",
+      "far": true,
+      "variant": 2,
+      "triangles": 13536,
+      "before": 1786752,
+      "after": 502780,
+      "match": true,
+      "hash": "d7e4c70d981ecb904e897a0b8e80983a417149ea411a8a4e6fa927b521702d36"
+    },
+    {
+      "kind": "bunny",
+      "far": false,
+      "variant": 0,
+      "triangles": 7524,
+      "before": 993168,
+      "after": 261052,
+      "match": true,
+      "hash": "213177a63e0f742595ed861bbe4bc63963080f2696727937f0406a96acc29df9"
+    },
+    {
+      "kind": "bunny",
+      "far": false,
+      "variant": 1,
+      "triangles": 7524,
+      "before": 993168,
+      "after": 261052,
+      "match": true,
+      "hash": "213177a63e0f742595ed861bbe4bc63963080f2696727937f0406a96acc29df9"
+    },
+    {
+      "kind": "bunny",
+      "far": false,
+      "variant": 2,
+      "triangles": 7524,
+      "before": 993168,
+      "after": 261052,
+      "match": true,
+      "hash": "213177a63e0f742595ed861bbe4bc63963080f2696727937f0406a96acc29df9"
+    },
+    {
+      "kind": "bunny",
+      "far": true,
+      "variant": 0,
+      "triangles": 7524,
+      "before": 993168,
+      "after": 261052,
+      "match": true,
+      "hash": "213177a63e0f742595ed861bbe4bc63963080f2696727937f0406a96acc29df9"
+    },
+    {
+      "kind": "bunny",
+      "far": true,
+      "variant": 1,
+      "triangles": 7524,
+      "before": 993168,
+      "after": 261052,
+      "match": true,
+      "hash": "213177a63e0f742595ed861bbe4bc63963080f2696727937f0406a96acc29df9"
+    },
+    {
+      "kind": "bunny",
+      "far": true,
+      "variant": 2,
+      "triangles": 7524,
+      "before": 993168,
+      "after": 261052,
+      "match": true,
+      "hash": "213177a63e0f742595ed861bbe4bc63963080f2696727937f0406a96acc29df9"
+    },
+    {
+      "kind": "sled",
+      "far": false,
+      "variant": 0,
+      "triangles": 7732,
+      "before": 1020624,
+      "after": 490804,
+      "match": true,
+      "hash": "b7736a7d75756fd8f5fe2545493005eb81cbc62b714331292b163e2a739f9395"
+    },
+    {
+      "kind": "sled",
+      "far": false,
+      "variant": 1,
+      "triangles": 7732,
+      "before": 1020624,
+      "after": 490804,
+      "match": true,
+      "hash": "b7736a7d75756fd8f5fe2545493005eb81cbc62b714331292b163e2a739f9395"
+    },
+    {
+      "kind": "sled",
+      "far": false,
+      "variant": 2,
+      "triangles": 7732,
+      "before": 1020624,
+      "after": 490804,
+      "match": true,
+      "hash": "b7736a7d75756fd8f5fe2545493005eb81cbc62b714331292b163e2a739f9395"
+    },
+    {
+      "kind": "sled",
+      "far": true,
+      "variant": 0,
+      "triangles": 7732,
+      "before": 1020624,
+      "after": 490804,
+      "match": true,
+      "hash": "b7736a7d75756fd8f5fe2545493005eb81cbc62b714331292b163e2a739f9395"
+    },
+    {
+      "kind": "sled",
+      "far": true,
+      "variant": 1,
+      "triangles": 7732,
+      "before": 1020624,
+      "after": 490804,
+      "match": true,
+      "hash": "b7736a7d75756fd8f5fe2545493005eb81cbc62b714331292b163e2a739f9395"
+    },
+    {
+      "kind": "sled",
+      "far": true,
+      "variant": 2,
+      "triangles": 7732,
+      "before": 1020624,
+      "after": 490804,
+      "match": true,
+      "hash": "b7736a7d75756fd8f5fe2545493005eb81cbc62b714331292b163e2a739f9395"
+    },
+    {
+      "kind": "igloo",
+      "far": false,
+      "variant": 0,
+      "triangles": 14512,
+      "before": 1915584,
+      "after": 1365224,
+      "match": true,
+      "hash": "bb48df647b71ef8434903b58fda70d1e4c75a3076730a5812d53bc6429680116"
+    },
+    {
+      "kind": "igloo",
+      "far": false,
+      "variant": 1,
+      "triangles": 14512,
+      "before": 1915584,
+      "after": 1365224,
+      "match": true,
+      "hash": "bb48df647b71ef8434903b58fda70d1e4c75a3076730a5812d53bc6429680116"
+    },
+    {
+      "kind": "igloo",
+      "far": false,
+      "variant": 2,
+      "triangles": 14512,
+      "before": 1915584,
+      "after": 1365224,
+      "match": true,
+      "hash": "bb48df647b71ef8434903b58fda70d1e4c75a3076730a5812d53bc6429680116"
+    },
+    {
+      "kind": "igloo",
+      "far": true,
+      "variant": 0,
+      "triangles": 14512,
+      "before": 1915584,
+      "after": 1365224,
+      "match": true,
+      "hash": "bb48df647b71ef8434903b58fda70d1e4c75a3076730a5812d53bc6429680116"
+    },
+    {
+      "kind": "igloo",
+      "far": true,
+      "variant": 1,
+      "triangles": 14512,
+      "before": 1915584,
+      "after": 1365224,
+      "match": true,
+      "hash": "bb48df647b71ef8434903b58fda70d1e4c75a3076730a5812d53bc6429680116"
+    },
+    {
+      "kind": "igloo",
+      "far": true,
+      "variant": 2,
+      "triangles": 14512,
+      "before": 1915584,
+      "after": 1365224,
+      "match": true,
+      "hash": "bb48df647b71ef8434903b58fda70d1e4c75a3076730a5812d53bc6429680116"
+    },
+    {
+      "kind": "mailbox",
+      "far": false,
+      "variant": 0,
+      "triangles": 9354,
+      "before": 1234728,
+      "after": 369448,
+      "match": true,
+      "hash": "cb83ca19655657097d011dabc0135bd3a4da5f591bc1f25ac9a3a9f7b5a61ec6"
+    },
+    {
+      "kind": "mailbox",
+      "far": false,
+      "variant": 1,
+      "triangles": 9354,
+      "before": 1234728,
+      "after": 369448,
+      "match": true,
+      "hash": "cb83ca19655657097d011dabc0135bd3a4da5f591bc1f25ac9a3a9f7b5a61ec6"
+    },
+    {
+      "kind": "mailbox",
+      "far": false,
+      "variant": 2,
+      "triangles": 9354,
+      "before": 1234728,
+      "after": 369448,
+      "match": true,
+      "hash": "cb83ca19655657097d011dabc0135bd3a4da5f591bc1f25ac9a3a9f7b5a61ec6"
+    },
+    {
+      "kind": "mailbox",
+      "far": true,
+      "variant": 0,
+      "triangles": 9354,
+      "before": 1234728,
+      "after": 369448,
+      "match": true,
+      "hash": "cb83ca19655657097d011dabc0135bd3a4da5f591bc1f25ac9a3a9f7b5a61ec6"
+    },
+    {
+      "kind": "mailbox",
+      "far": true,
+      "variant": 1,
+      "triangles": 9354,
+      "before": 1234728,
+      "after": 369448,
+      "match": true,
+      "hash": "cb83ca19655657097d011dabc0135bd3a4da5f591bc1f25ac9a3a9f7b5a61ec6"
+    },
+    {
+      "kind": "mailbox",
+      "far": true,
+      "variant": 2,
+      "triangles": 9354,
+      "before": 1234728,
+      "after": 369448,
+      "match": true,
+      "hash": "cb83ca19655657097d011dabc0135bd3a4da5f591bc1f25ac9a3a9f7b5a61ec6"
+    },
+    {
+      "kind": "fence",
+      "far": false,
+      "variant": 0,
+      "triangles": 8522,
+      "before": 1124904,
+      "after": 471964,
+      "match": true,
+      "hash": "3d3b69cf49c62f5478a3931b3f78324957abcd32ab9fd1636c217d84133a593d"
+    },
+    {
+      "kind": "fence",
+      "far": false,
+      "variant": 1,
+      "triangles": 8522,
+      "before": 1124904,
+      "after": 471964,
+      "match": true,
+      "hash": "3d3b69cf49c62f5478a3931b3f78324957abcd32ab9fd1636c217d84133a593d"
+    },
+    {
+      "kind": "fence",
+      "far": false,
+      "variant": 2,
+      "triangles": 8522,
+      "before": 1124904,
+      "after": 471964,
+      "match": true,
+      "hash": "3d3b69cf49c62f5478a3931b3f78324957abcd32ab9fd1636c217d84133a593d"
+    },
+    {
+      "kind": "fence",
+      "far": true,
+      "variant": 0,
+      "triangles": 8522,
+      "before": 1124904,
+      "after": 471964,
+      "match": true,
+      "hash": "3d3b69cf49c62f5478a3931b3f78324957abcd32ab9fd1636c217d84133a593d"
+    },
+    {
+      "kind": "fence",
+      "far": true,
+      "variant": 1,
+      "triangles": 8522,
+      "before": 1124904,
+      "after": 471964,
+      "match": true,
+      "hash": "3d3b69cf49c62f5478a3931b3f78324957abcd32ab9fd1636c217d84133a593d"
+    },
+    {
+      "kind": "fence",
+      "far": true,
+      "variant": 2,
+      "triangles": 8522,
+      "before": 1124904,
+      "after": 471964,
+      "match": true,
+      "hash": "3d3b69cf49c62f5478a3931b3f78324957abcd32ab9fd1636c217d84133a593d"
+    },
+    {
+      "kind": "signpost",
+      "far": false,
+      "variant": 0,
+      "triangles": 8260,
+      "before": 1090320,
+      "after": 416392,
+      "match": true,
+      "hash": "16e584f977778652a323cce7fce2b9740b9540345fa0c337291de9f53afdb129"
+    },
+    {
+      "kind": "signpost",
+      "far": false,
+      "variant": 1,
+      "triangles": 8260,
+      "before": 1090320,
+      "after": 416392,
+      "match": true,
+      "hash": "16e584f977778652a323cce7fce2b9740b9540345fa0c337291de9f53afdb129"
+    },
+    {
+      "kind": "signpost",
+      "far": false,
+      "variant": 2,
+      "triangles": 8260,
+      "before": 1090320,
+      "after": 416392,
+      "match": true,
+      "hash": "16e584f977778652a323cce7fce2b9740b9540345fa0c337291de9f53afdb129"
+    },
+    {
+      "kind": "signpost",
+      "far": true,
+      "variant": 0,
+      "triangles": 8260,
+      "before": 1090320,
+      "after": 416392,
+      "match": true,
+      "hash": "16e584f977778652a323cce7fce2b9740b9540345fa0c337291de9f53afdb129"
+    },
+    {
+      "kind": "signpost",
+      "far": true,
+      "variant": 1,
+      "triangles": 8260,
+      "before": 1090320,
+      "after": 416392,
+      "match": true,
+      "hash": "16e584f977778652a323cce7fce2b9740b9540345fa0c337291de9f53afdb129"
+    },
+    {
+      "kind": "signpost",
+      "far": true,
+      "variant": 2,
+      "triangles": 8260,
+      "before": 1090320,
+      "after": 416392,
+      "match": true,
+      "hash": "16e584f977778652a323cce7fce2b9740b9540345fa0c337291de9f53afdb129"
+    },
+    {
+      "kind": "birdhouse",
+      "far": false,
+      "variant": 0,
+      "triangles": 9402,
+      "before": 1241064,
+      "after": 451580,
+      "match": true,
+      "hash": "1c9f91da9a5370caf4d596b8d0cefe69c73b55d50565b217b02e74d94bb4a762"
+    },
+    {
+      "kind": "birdhouse",
+      "far": false,
+      "variant": 1,
+      "triangles": 9402,
+      "before": 1241064,
+      "after": 451580,
+      "match": true,
+      "hash": "1c9f91da9a5370caf4d596b8d0cefe69c73b55d50565b217b02e74d94bb4a762"
+    },
+    {
+      "kind": "birdhouse",
+      "far": false,
+      "variant": 2,
+      "triangles": 9402,
+      "before": 1241064,
+      "after": 451580,
+      "match": true,
+      "hash": "1c9f91da9a5370caf4d596b8d0cefe69c73b55d50565b217b02e74d94bb4a762"
+    },
+    {
+      "kind": "birdhouse",
+      "far": true,
+      "variant": 0,
+      "triangles": 9402,
+      "before": 1241064,
+      "after": 451580,
+      "match": true,
+      "hash": "1c9f91da9a5370caf4d596b8d0cefe69c73b55d50565b217b02e74d94bb4a762"
+    },
+    {
+      "kind": "birdhouse",
+      "far": true,
+      "variant": 1,
+      "triangles": 9402,
+      "before": 1241064,
+      "after": 451580,
+      "match": true,
+      "hash": "1c9f91da9a5370caf4d596b8d0cefe69c73b55d50565b217b02e74d94bb4a762"
+    },
+    {
+      "kind": "birdhouse",
+      "far": true,
+      "variant": 2,
+      "triangles": 9402,
+      "before": 1241064,
+      "after": 451580,
+      "match": true,
+      "hash": "1c9f91da9a5370caf4d596b8d0cefe69c73b55d50565b217b02e74d94bb4a762"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "level": 51,
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "mime_codec_string": "avc1.640033",
+      "width": 2560,
+      "height": 1440,
+      "coded_width": 2560,
+      "coded_height": 1440,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/60000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 6171000,
+      "duration": "102.850000",
+      "bit_rate": "28060641",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "6171",
+      "extradata_size": 49,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "encoder": "Lavc63.18.101 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "mime_codec_string": "mp4a.40.2",
+      "sample_fmt": "fltp",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 1024,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 4936800,
+      "duration": "102.850000",
+      "bit_rate": "286390",
+      "nb_frames": "4823",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler"
+      }
+    },
+    {
+      "index": 2,
+      "codec_name": "bin_data",
+      "codec_long_name": "binary data",
+      "codec_type": "data",
+      "codec_tag_string": "text",
+      "codec_tag": "0x74786574",
+      "id": "0x3",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/240000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 24684000,
+      "duration": "102.850000",
+      "bit_rate": "23",
+      "nb_frames": "10",
+      "extradata_size": 63,
+      "disposition": {
+        "default": 0,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SubtitleHandler"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/240000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 3456000,
+      "end_time": "14.400000",
+      "tags": {
+        "title": "一张双人车票"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/240000",
+      "start": 3456000,
+      "start_time": "14.400000",
+      "end": 7164000,
+      "end_time": "29.850000",
+      "tags": {
+        "title": "把店开在雪地上"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/240000",
+      "start": 7164000,
+      "start_time": "29.850000",
+      "end": 9540000,
+      "end_time": "39.750000",
+      "tags": {
+        "title": "街坊和雪球"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/240000",
+      "start": 9540000,
+      "start_time": "39.750000",
+      "end": 11916000,
+      "end_time": "49.650000",
+      "tags": {
+        "title": "冬夜集市"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/240000",
+      "start": 11916000,
+      "start_time": "49.650000",
+      "end": 13996000,
+      "end_time": "58.316667",
+      "tags": {
+        "title": "送冰鞋去湖边"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/240000",
+      "start": 13996000,
+      "start_time": "58.316667",
+      "end": 16072000,
+      "end_time": "66.966667",
+      "tags": {
+        "title": "冰上双人舞"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/240000",
+      "start": 16072000,
+      "start_time": "66.966667",
+      "end": 18152000,
+      "end_time": "75.633333",
+      "tags": {
+        "title": "秘密邮局"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/240000",
+      "start": 18152000,
+      "start_time": "75.633333",
+      "end": 20080000,
+      "end_time": "83.666667",
+      "tags": {
+        "title": "钟声和星光"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/240000",
+      "start": 20080000,
+      "start_time": "83.666667",
+      "end": 22012000,
+      "end_time": "91.716667",
+      "tags": {
+        "title": "末班车与烟花"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/240000",
+      "start": 22012000,
+      "start_time": "91.716667",
+      "end": 24684000,
+      "end_time": "102.850000",
+      "tags": {
+        "title": "两个人的水晶球"
+      }
+    }
+  ],
+  "format": {
+    "filename": "..\\..\\evidence\\T45\\雪松镇-平安夜的双人车票-2K60.mp4",
+    "nb_streams": 3,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "102.850000",
+    "size": "364603192",
+    "bit_rate": "28359995",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "title": "雪松镇 · 平安夜的双人车票",
+      "artist": "雪松镇",
+      "encoder": "Lavf63.9.100",
+      "comment": "两个人的水晶球 · 游戏宣传片"
+    }
+  }
+}

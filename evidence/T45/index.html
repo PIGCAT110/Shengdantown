@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 平安夜的双人车票</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 13% 5%,#304b5a,transparent 58%),linear-gradient(155deg,#1e3245,#0f1a29 75%);color:#fff4d7;font:16px/1.6 'Microsoft YaHei UI',system-ui,sans-serif}
+main{width:min(96%,1690px);margin:auto;padding:clamp(16px,2.4vw,40px) clamp(4px,1.5vw,22px)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{margin-bottom:clamp(16px,2vw,30px)}
+header div{display:flex;gap:18px;align-items:center}
+svg{width:48px;height:48px}
+p{margin:0}h1,h2{margin:0;font-family:'Songti SC',STSong,'SimSun',serif;letter-spacing:.06em}
+h1{font-size:clamp(24px,2.25vw,39px);font-weight:800}
+strong{font-size:13px;letter-spacing:.15em;color:#ffd396}
+a{color:#ffdd9e;text-decoration:none}
+header a{color:#2e1720;font-weight:700;background:#ffd29a;padding:9px 19px;border-radius:50px;font-size:14px}
+section{display:grid;grid-template-columns:minmax(0,1fr) clamp(252px,20vw,320px);gap:clamp(15px,1.7vw,30px);align-items:start}
+video{display:block;background:#04090e;width:100%;aspect-ratio:16/9;border-radius:15px;outline:1px solid #ffffff32;box-shadow:0 20px 50px #050c1e55}
+aside{position:relative;background:#fff4de;color:#482721;border-radius:16px;padding:18px 13px;box-shadow:0 12px 34px #090c2038}
+h2{font-size:22px;padding:0 12px 11px;border-bottom:1px dashed #ad8068;margin-bottom:9px}
+button{font:inherit;width:100%;cursor:pointer;border:none;background:transparent;text-align:left;padding:clamp(6px,.59vw,11px) 11px;border-radius:10px;color:#48352f;display:flex;gap:12px;align-items:center;line-height:1.5;font-weight:bold;font-size:15px}
+button[aria-current=true]{background:#a43339;color:white}
+time{font:600 14px ui-monospace,Consolas,monospace;color:#95634d;font-variant-numeric:tabular-nums}
+button[aria-current=true] time{color:#ffda9c}button:hover{box-shadow:inset 0 0 0 2px #d18a68}
+footer{font-size:14px;color:#d6e3e3;margin-top:19px}
+@media(max-width:1050px){section{grid-template-columns:1fr}nav{display:grid;grid-template-columns:1fr 1fr}aside{padding:16px}button{padding:11px 9px}}
+@media(max-width:620px){main{width:94%;padding:14px 0}header div{gap:10px}header{gap:10px}svg{width:34px;height:34px}h1{font-size:clamp(19px,5.6vw,27px)}header a{padding:7px 12px;font-size:13px}nav{display:block}button{padding:8px 11px;font-size:15px}footer{font-size:13px}strong{font-size:11px}section{gap:18px}}
+</style>
+<main>
+<header><div><svg viewBox="0 0 50 50" aria-hidden="true"><path fill="#fcc781" stroke="#fff6c4" stroke-width="2" d="M9 37Q16 31 15 21A11 11 0 0 1 37 21Q36 31 43 37Q29 43 9 37Z"/><circle fill="#ea8e55" cx="26" cy="42" r="4"/><path d="M26 13Q2 -3 10 15Q11 21 26 13Q48 -4 41 15Q38 20 26 13" fill="#f5686d" stroke="#eea293"/><circle cx="26" cy="12" r="5" fill="#b92c42"/><path d="M22 20L21 29" stroke-linecap="round" stroke="#fffce8" stroke-width="4"/></svg><div style="display:block"><strong>雪松镇　/　游戏宣传片</strong><h1>平安夜的双人车票</h1></div></div><a href="雪松镇-平安夜的双人车票-2K60.mp4" download>保存原片 ↓</a></header>
+<section><div><video controls playsinline preload="metadata" poster="cover.jpg" src="雪松镇-平安夜的双人车票-2K60.mp4" aria-label="雪松镇游戏宣传片"></video>
+<footer><p>2560 × 1440　·　60 帧／秒　·　01:43</p><p>含故事结局　·　<a href="cover.jpg">查看封面</a></p></footer>
+</div><aside><h2>沿途停靠</h2><nav aria-label="选择章节"><button type="button" data-frame="0"><time>00:00</time>一张双人车票</button><button type="button" data-frame="864"><time>00:14</time>把店开在雪地上</button><button type="button" data-frame="1791"><time>00:30</time>街坊和雪球</button><button type="button" data-frame="2385"><time>00:40</time>冬夜集市</button><button type="button" data-frame="2979"><time>00:50</time>送冰鞋去湖边</button><button type="button" data-frame="3499"><time>00:58</time>冰上双人舞</button><button type="button" data-frame="4018"><time>01:07</time>秘密邮局</button><button type="button" data-frame="4538"><time>01:16</time>钟声和星光</button><button type="button" data-frame="5020"><time>01:24</time>末班车与烟花</button><button type="button" data-frame="5503"><time>01:32</time>两个人的水晶球</button></nav></aside></section>
+</main>
+<script>
+const v=document.querySelector('video'),btns=[...document.querySelectorAll('button')]
+function active(){const cur=btns.filter(el=>Number(el.dataset.frame)<=v.currentTime*60+.1).at(-1);for(const b of btns)b.setAttribute('aria-current',String(b===cur))}
+for(const b of btns)b.onclick=()=>{v.currentTime=+b.dataset.frame/60;v.play().catch(()=>{});if(innerWidth<1051)v.scrollIntoView({block:'nearest'});active()}
+v.addEventListener('timeupdate',active);v.addEventListener('seeked',active);active()
+</script></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪松镇 · 一个人的冬夜集市</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6edd9;color:#123c35;font:16px/1.72 "Microsoft YaHei","PingFang SC",sans-serif}main{width:min(1100px,92%);margin:38px auto 60px}small{font-weight:700;letter-spacing:.17em;color:#ae4126}h1{font-size:clamp(25px,4.5vw,46px);line-height:1.3;margin:7px 0}p{margin:6px 0 14px}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:15px}a{color:#953c23;text-underline-offset:.23em}nav a,button{padding:8px 16px;border-radius:25px;background:#174439;color:#fff2d0;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}nav a:first-child{background:#983b29}a:hover,button:hover{filter:brightness(1.15)}video{display:block;aspect-ratio:16/9;width:100%;border-radius:17px;background:#0d2422;box-shadow:0 5px 16px #60361826}#chapters{margin:14px 0 30px}button{font-size:14px;background:#fffbef;color:#344535;border:1px solid #c8aa7c}button.on{color:#fff4d8;background:#174439}h2{margin:35px 0 14px;border-bottom:1px solid #b99966;padding-bottom:8px}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}article{border:1px solid #dbc49b;background:#fffaf0;border-radius:14px;overflow:hidden}img{width:100%;display:block}article div{padding:13px 20px}h3{margin:0}article p{font-size:15px;color:#644e33}aside{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}aside img{border-radius:12px}footer{margin-top:22px;color:#755637;font-size:14px}
+@media(max-width:700px){section{grid-template-columns:1fr}aside{grid-template-columns:repeat(2,1fr)}main{margin-top:20px}nav a,button{font-size:14px;padding:6px 12px}nav{gap:6px}}
+</style>
+<main>
+<header><div><small>雪松镇　 /　镇内实录</small><h1>一个人的冬夜集市</h1></div><nav><a href="http://127.0.0.1:4244/">去车站玩</a><a href="http://127.0.0.1:4243/">双人试玩</a></nav></header>
+<p>在车站选「单人小游戏」，挑一项就能出发。想一起玩，打开双人试玩的甲、乙两座，在镇里点「筹备」。</p>
+<video controls playsinline preload="metadata" poster="solo/bell.jpg" src="雪松镇-单人四项.mp4"></video>
+<nav id="chapters"></nav>
+<h2>四个挑战</h2>
+<section>
+<article><a href="solo/coda.jpg"><img src="solo/coda.jpg" alt="乐台加速尾奏"></a><div><h3>01　乐台接拍</h3><p>先敲两个不同的鼓，追着金光接铃。两段旋律连成十二音尾曲，每四音加速一次，留意下一颗音符。</p><a href="pair/coda.jpg">看双人和弦</a></div></article>
+<article><a href="solo/double.jpg"><img src="solo/double.jpg" alt="最后一杯叠层糖"></a><div><h3>02　可可亭配杯</h3><p>按住倒壶，水位到亮区就松手。第二杯开始要看清糖的图案，最后一杯按顺序落两颗，越靠杯口中心越好。</p><a href="pair/sugar.jpg">看双人分工</a></div></article>
+<article><a href="solo/path.jpg"><img src="solo/path.jpg" alt="货架上的同款摆件与金色连线"></a><div><h3>03　集市连连看</h3><p>优先找订单上的图案，连线能绕外圈，最多转两次。每三对货物下移。想练路线可以选不限时的悠闲模式。</p><a href="pair/connected.jpg">看双人接力</a></div></article>
+<article><a href="solo/air.jpg"><img src="solo/air.jpg" alt="雪夜屋脊间的起跳动作"></a><div><h3>04　屋顶跳一跳</h3><p>蓄力时看风向和弧线。第三、六、九跳的星星偏离正中，瞄准力度条上的小星星再松手。落空只重试当前跳。</p><a href="pair/flight.jpg">看双人飞跃</a></div></article>
+</section>
+<h2>竖屏操作</h2><aside>
+<a href="solo/phone-menu.jpg"><img src="solo/phone-menu.jpg" alt="小游戏入口"></a>
+<a href="pair/second-solo.jpg"><img src="pair/second-solo.jpg" alt="乙座单独演奏"></a>
+<a href="solo/phone-match.jpg"><img src="solo/phone-match.jpg" alt="点选货架"></a>
+<a href="solo/touch-score.jpg"><img src="solo/touch-score.jpg" alt="触摸完成悠闲配杯"></a>
+</aside>
+<footer>本机 Edge 实录，使用自动按键与模拟触摸。视频保留游戏声音，剪去场间切换。个人分数保存在本机浏览器。未进行手机真机、远程网络和真人难度验收。　<a href="README.md">核验记录</a></footer>
+</main>
+<script>
+const film=document.querySelector('video'),nav=document.querySelector('#chapters');
+const stops=[[0,'乐台接拍'],[15.067,'可可亭配杯'],[28.2,'集市连连看'],[38.967,'屋顶跳一跳'],[62.4,'成绩册']];
+for(const [time,name] of stops){
+  const b=document.createElement('button');
+  b.textContent=Math.floor(time/60)+':'+String(Math.floor(time%60)).padStart(2,'0')+'　'+name;
+  b.onclick=()=>{film.currentTime=time;film.play()};nav.append(b);
+}
+film.ontimeupdate=()=>{for(const [i,b] of [...nav.children].entries())b.classList.toggle('on',film.currentTime>=stops[i][0]&&film.currentTime<(stops[i+1]?.[0]??Infinity))};
+</script></html>

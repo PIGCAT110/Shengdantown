@@ -1,0 +1,22 @@
+{
+  "file": "雪松镇-平安夜的双人车票-2K60.mp4",
+  "bytes": 364603192,
+  "sha256": "5f1f6fbfdd6183c003fa365538e8895bf269727b38410c81721f326a66b45b07",
+  "frames": 6171,
+  "duration": 102.85,
+  "cfr60": true,
+  "deltaLuma": [
+    0.0874,
+    0.3422,
+    2.722,
+    28.091,
+    93.9725
+  ],
+  "sameAdjacent320x180": 0,
+  "minLuma": 3.44,
+  "issues": [
+    "[Parsed_silencedetect_0 @ 0000018248a39c00] silence_start: 101.873521"
+  ],
+  "integratedLUFS": -13.8,
+  "truePeak": -1.4
+}

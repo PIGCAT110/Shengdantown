@@ -1,0 +1,224 @@
+{
+  "units": "ms, m, m/s",
+  "fields": [
+    "elapsed",
+    "metres",
+    "speed",
+    "lane",
+    "mode",
+    "camX",
+    "camY",
+    "camZ",
+    "crashes",
+    "runMs"
+  ],
+  "window": "0.1 < metres < 419.9, +/-4 m at each flag",
+  "stats": [
+    "count",
+    "median",
+    "p95",
+    "p99",
+    "maximum"
+  ],
+  "gates": [
+    84,
+    168,
+    252,
+    336,
+    405
+  ],
+  "continuous": true,
+  "seats": [
+    {
+      "modes": [
+        0
+      ],
+      "total": {
+        "minSpeed": 1.68,
+        "negative": 0,
+        "stops": 0,
+        "ms": [
+          3464,
+          13,
+          14,
+          21,
+          21
+        ],
+        "maxM": "0.287",
+        "eye": "0.293"
+      },
+      "big": [],
+      "gate": [
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            60,
+            13,
+            14,
+            21,
+            21
+          ],
+          "maxM": "0.243",
+          "eye": "0.255"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            48,
+            14,
+            14,
+            21,
+            21
+          ],
+          "maxM": "0.234",
+          "eye": "0.222"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            59,
+            14,
+            14,
+            14,
+            14
+          ],
+          "maxM": "0.186",
+          "eye": "0.184"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            68,
+            7,
+            14,
+            14,
+            14
+          ],
+          "maxM": "0.186",
+          "eye": "0.184"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            70,
+            7,
+            14,
+            15,
+            15
+          ],
+          "maxM": "0.191",
+          "eye": "0.193"
+        }
+      ]
+    },
+    {
+      "modes": [
+        0
+      ],
+      "total": {
+        "minSpeed": 1.68,
+        "negative": 0,
+        "stops": 0,
+        "ms": [
+          3797,
+          7,
+          14,
+          15,
+          28
+        ],
+        "maxM": "0.316",
+        "eye": "0.302"
+      },
+      "big": [],
+      "gate": [
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            66,
+            7,
+            14,
+            21,
+            21
+          ],
+          "maxM": "0.285",
+          "eye": "0.302"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            50,
+            14,
+            20,
+            21,
+            21
+          ],
+          "maxM": "0.283",
+          "eye": "0.291"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            65,
+            7,
+            15,
+            22,
+            22
+          ],
+          "maxM": "0.271",
+          "eye": "0.262"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            76,
+            7,
+            14,
+            14,
+            14
+          ],
+          "maxM": "0.186",
+          "eye": "0.183"
+        },
+        {
+          "minSpeed": 11.35,
+          "negative": 0,
+          "stops": 0,
+          "ms": [
+            76,
+            7,
+            14,
+            14,
+            14
+          ],
+          "maxM": "0.182",
+          "eye": "0.185"
+        }
+      ]
+    }
+  ],
+  "capture": [
+    2455,
+    14,
+    21,
+    28,
+    174
+  ]
+}

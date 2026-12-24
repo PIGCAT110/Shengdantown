@@ -1,0 +1,26 @@
+{
+  "4241": {
+    "status": 200,
+    "sha": "837e389ded1732b0e0ba17f9cd5ad7eccbefedac0d13882fa3a148a4214b217c",
+    "games": false,
+    "sample": false
+  },
+  "4242": {
+    "status": 200,
+    "sha": "9b8b594803c327a56dbdc51c32ab69455d5db41d7cc411ef14ed6ce9801e9c20",
+    "games": false,
+    "sample": false
+  },
+  "4243": {
+    "status": 200,
+    "sha": "60d13a789c632795067427a6184c7c559c19594265e74a1c224a767a634d253e",
+    "games": true,
+    "sample": true
+  },
+  "4244": {
+    "status": 200,
+    "sha": "5c3c14acb8a4c9ce68c30c2802658e33d20bb7d1f0836426697bf2b3ec1cceb7",
+    "games": true,
+    "sample": false
+  }
+}

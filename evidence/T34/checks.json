@@ -1,0 +1,249 @@
+{
+  "edge": "159.0.4402.72",
+  "errors": [],
+  "samples": [
+    {
+      "name": "建造入镇",
+      "tracks": 1,
+      "time": 8.869333,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.03442073419964485,
+      "loop": true,
+      "level": 0.3199999928474426,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "单关音乐",
+      "tracks": 1,
+      "time": 11.021333,
+      "duration": 141.88,
+      "paused": true,
+      "rms": 0,
+      "loop": true,
+      "level": 0,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "音乐恢复",
+      "tracks": 1,
+      "time": 11.430092,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.04749261502432202,
+      "loop": true,
+      "level": 0.3686939775943756,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "总音量归零",
+      "tracks": 1,
+      "time": 11.45328,
+      "duration": 141.88,
+      "paused": true,
+      "rms": 0,
+      "loop": true,
+      "level": 0,
+      "master": 0,
+      "context": "running"
+    },
+    {
+      "name": "收工",
+      "tracks": 1,
+      "time": 12.061333,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.06291079480990035,
+      "loop": true,
+      "level": 0.41426968574523926,
+      "master": 0.38999998569488525,
+      "context": "running"
+    },
+    {
+      "name": "扬声器静音",
+      "tracks": 1,
+      "time": 12.152,
+      "duration": 141.88,
+      "paused": true,
+      "rms": 0,
+      "loop": true,
+      "level": 0,
+      "master": 0,
+      "context": "running"
+    },
+    {
+      "name": "模拟后台",
+      "tracks": 1,
+      "time": 12.184,
+      "duration": 141.88,
+      "paused": true,
+      "rms": 0.0014237837701276343,
+      "loop": true,
+      "level": 0.056137844920158386,
+      "master": 0.37406957149505615,
+      "context": "suspended"
+    },
+    {
+      "name": "模拟回前台",
+      "tracks": 1,
+      "time": 12.592,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.015188579401182754,
+      "loop": true,
+      "level": 0.3677855134010315,
+      "master": 0.38999998569488525,
+      "context": "running"
+    },
+    {
+      "name": "游戏内曲终循环",
+      "tracks": 1,
+      "time": 0.261333,
+      "duration": 142.19786,
+      "paused": false,
+      "rms": 0.011134315209044933,
+      "loop": true,
+      "level": 0.44978979229927063,
+      "master": 0.38999998569488525,
+      "context": "running"
+    },
+    {
+      "name": "回访并点设置",
+      "tracks": 1,
+      "time": 0.237656,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.012548449601501244,
+      "loop": true,
+      "level": 0.31594857573509216,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "剧情入镇",
+      "tracks": 1,
+      "time": 3.330407,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.022165696294201145,
+      "loop": true,
+      "level": 0.3199999928474426,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "铜铃",
+      "tracks": 1,
+      "time": 6.949333,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.005107240794512197,
+      "loop": true,
+      "level": 0.0581558458507061,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "铜铃余音后",
+      "tracks": 1,
+      "time": 9.518691,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.048056947062453836,
+      "loop": true,
+      "level": 0.28191736340522766,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "冰场候演",
+      "tracks": 1,
+      "time": 0.210667,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.014384500931741807,
+      "loop": true,
+      "level": 0.2288183867931366,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "花滑曲开始",
+      "tracks": 1,
+      "time": 0.530667,
+      "duration": 141.88,
+      "paused": true,
+      "rms": 0,
+      "loop": true,
+      "level": 0,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "表演静音再开",
+      "tracks": 1,
+      "time": 0.530667,
+      "duration": 141.88,
+      "paused": true,
+      "rms": 0,
+      "loop": true,
+      "level": 0,
+      "master": 0.5600000023841858,
+      "context": "running"
+    },
+    {
+      "name": "退出表演",
+      "tracks": 1,
+      "time": 1.04,
+      "duration": 141.88,
+      "paused": false,
+      "rms": 0.008767453045886088,
+      "loop": true,
+      "level": 0.2816714942455292,
+      "master": 0.5600000023841858,
+      "context": "running"
+    }
+  ],
+  "widths": [
+    {
+      "width": 360,
+      "overlap": false,
+      "clickable": true,
+      "gear": true
+    },
+    {
+      "width": 375,
+      "overlap": false,
+      "clickable": true,
+      "gear": true
+    },
+    {
+      "width": 390,
+      "overlap": false,
+      "clickable": true,
+      "gear": true
+    },
+    {
+      "width": 412,
+      "overlap": false,
+      "clickable": true,
+      "gear": true
+    },
+    {
+      "width": 720,
+      "overlap": false,
+      "clickable": true,
+      "gear": true
+    },
+    {
+      "width": 1280,
+      "overlap": false,
+      "clickable": true,
+      "gear": true
+    }
+  ],
+  "missingHandled": true
+}

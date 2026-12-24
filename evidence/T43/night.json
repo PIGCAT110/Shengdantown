@@ -1,0 +1,45 @@
+{
+  "errors": [],
+  "seats": [
+    {
+      "seconds": 66.0003999999985,
+      "totals": {
+        "horn": 0,
+        "point": 0,
+        "photos": 0,
+        "fireworks": 7
+      },
+      "bank": {
+        "state": "ready",
+        "counts": {
+          "lift": 1,
+          "rose": 2,
+          "bloom": 2,
+          "trail": 1,
+          "fan": 2
+        },
+        "playing": 0
+      }
+    },
+    {
+      "seconds": 66.00910000000299,
+      "totals": {
+        "horn": 0,
+        "point": 0,
+        "photos": 0,
+        "fireworks": 7
+      },
+      "bank": {
+        "state": "ready",
+        "counts": {
+          "lift": 1,
+          "rose": 2,
+          "bloom": 2,
+          "trail": 1,
+          "fan": 2
+        },
+        "playing": 0
+      }
+    }
+  ]
+}

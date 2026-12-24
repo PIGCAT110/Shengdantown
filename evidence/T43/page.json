@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "clip": "effects",
+      "duration": 15.48,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "clip": "mix",
+      "duration": 12.06,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "clip": "night",
+      "duration": 10.32,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "clip": "effects",
+      "duration": 15.48,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "clip": "mix",
+      "duration": 12.06,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "clip": "night",
+      "duration": 10.32,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "game": {
+    "status": 200,
+    "sha": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a"
+  }
+}

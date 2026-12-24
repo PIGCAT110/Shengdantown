@@ -1,0 +1,259 @@
+{
+  "sha256": "f80ea395b9262ed81180706d6436beceed178a628e289f2f165772a0ea6c8e0f",
+  "cold": [
+    {
+      "first": 7250.29999999702,
+      "move": 7521.60000000149
+    },
+    {
+      "first": 7096.89999999851,
+      "move": 7371.39999999851
+    },
+    {
+      "first": 7079.5,
+      "move": 7344.5
+    }
+  ],
+  "views": [
+    {
+      "mode": "first",
+      "place": 10,
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "light": 0,
+      "hdr": true,
+      "low": false,
+      "shadowSize": 3072,
+      "sampling": {
+        "views": 1,
+        "time": null,
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ],
+        "focus": null
+      },
+      "render": {
+        "frame": 18274,
+        "calls": 676,
+        "triangles": 8549784,
+        "points": 18,
+        "lines": 0
+      },
+      "frames": 2881,
+      "ms": 20008.70000000298,
+      "fps": 143.99,
+      "p50": 6.9,
+      "p95": 8.5,
+      "p99": 9,
+      "max": 10.6,
+      "over100": 0
+    },
+    {
+      "mode": "follow",
+      "place": 10,
+      "camera": [
+        16.863097280617993,
+        1.8069471645460458,
+        125.00253842003342
+      ],
+      "light": 0,
+      "hdr": true,
+      "low": false,
+      "shadowSize": 3072,
+      "sampling": {
+        "views": 1,
+        "time": null,
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ],
+        "focus": null
+      },
+      "render": {
+        "frame": 36688,
+        "calls": 734,
+        "triangles": 8710584,
+        "points": 18,
+        "lines": 0
+      },
+      "frames": 2876,
+      "ms": 20001.29999999702,
+      "fps": 143.79,
+      "p50": 6.9,
+      "p95": 8.8,
+      "p99": 9.4,
+      "max": 13.5,
+      "over100": 0
+    },
+    {
+      "mode": "map",
+      "place": 10,
+      "camera": [
+        21.91016376647742,
+        41.54767253049376,
+        72.81167526202829
+      ],
+      "light": 0,
+      "hdr": true,
+      "low": false,
+      "shadowSize": 3072,
+      "sampling": {
+        "views": 1,
+        "time": null,
+        "width": 2560,
+        "height": 1440,
+        "scale": 2,
+        "msaa": 4,
+        "indirect": [
+          1280,
+          720
+        ],
+        "focus": null
+      },
+      "render": {
+        "frame": 55024,
+        "calls": 121,
+        "triangles": 1848324,
+        "points": 0,
+        "lines": 37
+      },
+      "frames": 2881,
+      "ms": 20006.30000000447,
+      "fps": 144,
+      "p50": 6.9,
+      "p95": 7.9,
+      "p99": 8.4,
+      "max": 11.3,
+      "over100": 0
+    }
+  ],
+  "rounds": [
+    {
+      "memory": {
+        "geometries": 1443,
+        "textures": 92,
+        "programs": 133
+      },
+      "mode": "first",
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "place": 10,
+      "voices": 0,
+      "scenes": 4,
+      "buffers": 155080232,
+      "dom": {
+        "documents": 3,
+        "nodes": 2209,
+        "jsEventListeners": 411
+      },
+      "heap": {
+        "usedSize": 42273492,
+        "totalSize": 48541696,
+        "embedderHeapUsedSize": 5881360,
+        "backingStorageSize": 191052260
+      }
+    },
+    {
+      "memory": {
+        "geometries": 1450,
+        "textures": 93,
+        "programs": 133
+      },
+      "mode": "follow",
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "place": 10,
+      "voices": 0,
+      "scenes": 4,
+      "buffers": 155080232,
+      "dom": {
+        "documents": 3,
+        "nodes": 2210,
+        "jsEventListeners": 410
+      },
+      "heap": {
+        "usedSize": 42592076,
+        "totalSize": 43823104,
+        "embedderHeapUsedSize": 5938608,
+        "backingStorageSize": 191052370
+      }
+    },
+    {
+      "memory": {
+        "geometries": 1450,
+        "textures": 93,
+        "programs": 133
+      },
+      "mode": "follow",
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "place": 10,
+      "voices": 0,
+      "scenes": 4,
+      "buffers": 155080232,
+      "dom": {
+        "documents": 3,
+        "nodes": 2210,
+        "jsEventListeners": 410
+      },
+      "heap": {
+        "usedSize": 42600452,
+        "totalSize": 44085248,
+        "embedderHeapUsedSize": 5950712,
+        "backingStorageSize": 191052370
+      }
+    },
+    {
+      "memory": {
+        "geometries": 1450,
+        "textures": 93,
+        "programs": 133
+      },
+      "mode": "follow",
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "place": 10,
+      "voices": 0,
+      "scenes": 4,
+      "buffers": 155080232,
+      "dom": {
+        "documents": 3,
+        "nodes": 2210,
+        "jsEventListeners": 410
+      },
+      "heap": {
+        "usedSize": 42807276,
+        "totalSize": 44085248,
+        "embedderHeapUsedSize": 5951504,
+        "backingStorageSize": 191052370
+      }
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.4402.78",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

@@ -1,0 +1,753 @@
+{
+  "browser": "159.0.4402.78",
+  "build": "28f3d89619b651bdbc941ab15ac9ab1b8dc6ba25e7dddfa0ac9187de5165353a",
+  "errors": [],
+  "events": [
+    {
+      "name": "effects-start",
+      "seconds": 0,
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "steps": 0,
+      "audio": {
+        "state": "ready",
+        "counts": {},
+        "playing": 0
+      }
+    },
+    {
+      "name": "walk",
+      "seconds": 0.3706666666666667,
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "steps": 0,
+      "audio": {
+        "state": "ready",
+        "counts": {},
+        "playing": 0
+      }
+    },
+    {
+      "name": "run",
+      "seconds": 2.84,
+      "position": [
+        -3.4475997586307385,
+        0.058,
+        19.955564649503266
+      ],
+      "steps": 7,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 2,
+          "boot5": 1,
+          "boot1": 1,
+          "boot3": 1
+        },
+        "playing": 1
+      }
+    },
+    {
+      "name": "rest",
+      "seconds": 5.719999999999999,
+      "position": [
+        -3.7217956964600396,
+        0.058,
+        14.687319431662178
+      ],
+      "steps": 15,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 4,
+          "boot5": 2,
+          "boot1": 3,
+          "boot3": 2,
+          "boot2": 1,
+          "scuff2": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "sparkler",
+      "seconds": 9.152000000000001,
+      "position": [
+        -3.7217956964600396,
+        0.058,
+        14.687319431662178
+      ],
+      "steps": 15,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 4,
+          "boot5": 2,
+          "boot1": 3,
+          "boot3": 2,
+          "boot2": 1,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "square",
+      "seconds": 9.280000000000001,
+      "position": [
+        -3.7217956964600396,
+        0.058,
+        14.687319431662178
+      ],
+      "steps": 15,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 4,
+          "boot5": 2,
+          "boot1": 3,
+          "boot3": 2,
+          "boot2": 1,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "end",
+      "seconds": 15.490666666666666,
+      "position": [
+        -3.7217956964600396,
+        0.058,
+        14.687319431662178
+      ],
+      "steps": 15,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 4,
+          "boot5": 2,
+          "boot1": 3,
+          "boot3": 2,
+          "boot2": 1,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 2,
+          "rose": 2,
+          "trail": 1,
+          "bloom": 1,
+          "fan": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "mix-start",
+      "seconds": 0.007999999999999119,
+      "position": [
+        -3.7217956964600396,
+        0.058,
+        14.687319431662178
+      ],
+      "steps": 15,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 4,
+          "boot5": 2,
+          "boot1": 3,
+          "boot3": 2,
+          "boot2": 1,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 2,
+          "rose": 2,
+          "trail": 1,
+          "bloom": 1,
+          "fan": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "walk",
+      "seconds": 0.37866666666666404,
+      "position": [
+        -3.7217956964600396,
+        0.058,
+        14.687319431662178
+      ],
+      "steps": 15,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 2,
+          "boot0": 4,
+          "boot5": 2,
+          "boot1": 3,
+          "boot3": 2,
+          "boot2": 1,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 2,
+          "rose": 2,
+          "trail": 1,
+          "bloom": 1,
+          "fan": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "run",
+      "seconds": 2.847999999999999,
+      "position": [
+        -3.909405145374996,
+        0.058,
+        11.082697897541179
+      ],
+      "steps": 22,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 3,
+          "boot0": 5,
+          "boot5": 3,
+          "boot1": 5,
+          "boot3": 3,
+          "boot2": 2,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 2,
+          "rose": 2,
+          "trail": 1,
+          "bloom": 1,
+          "fan": 1
+        },
+        "playing": 1
+      }
+    },
+    {
+      "name": "rest",
+      "seconds": 5.738666666666667,
+      "position": [
+        -4.184539049698698,
+        0.058,
+        5.796431123517378
+      ],
+      "steps": 30,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 2,
+          "rose": 2,
+          "trail": 1,
+          "bloom": 1,
+          "fan": 1,
+          "scuff": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "willow",
+      "seconds": 5.847999999999999,
+      "position": [
+        -4.184539049698698,
+        0.058,
+        5.796431123517378
+      ],
+      "steps": 30,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 2,
+          "rose": 2,
+          "trail": 1,
+          "bloom": 1,
+          "fan": 1,
+          "scuff": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "mute",
+      "seconds": 12.128,
+      "position": [
+        -4.184539049698698,
+        0.058,
+        5.796431123517378
+      ],
+      "steps": 30,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 4,
+          "rose": 4,
+          "trail": 2,
+          "bloom": 2,
+          "fan": 2,
+          "scuff": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "silent",
+      "seconds": 17.349333333333334,
+      "position": [
+        -4.100886421741567,
+        0.058,
+        6.619556464247499
+      ],
+      "steps": 37,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 4,
+          "rose": 4,
+          "trail": 2,
+          "bloom": 2,
+          "fan": 2,
+          "scuff": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "resume",
+      "seconds": 18.448,
+      "position": [
+        -4.100886421741567,
+        0.058,
+        6.619556464247499
+      ],
+      "steps": 37,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 4,
+          "rose": 4,
+          "trail": 2,
+          "bloom": 2,
+          "fan": 2,
+          "scuff": 1
+        },
+        "playing": 0
+      }
+    },
+    {
+      "name": "before-hidden",
+      "seconds": 19.879999999999995,
+      "position": [
+        -4.100886421741567,
+        0.058,
+        6.619556464247499
+      ],
+      "steps": 37,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 6,
+          "rose": 5,
+          "trail": 2,
+          "bloom": 2,
+          "fan": 2,
+          "scuff": 1
+        },
+        "playing": 2
+      }
+    },
+    {
+      "name": "after-hidden",
+      "seconds": 20.4,
+      "position": [
+        -4.100886421741567,
+        0.058,
+        6.619556464247499
+      ],
+      "steps": 37,
+      "audio": {
+        "state": "ready",
+        "counts": {
+          "boot4": 5,
+          "boot0": 6,
+          "boot5": 4,
+          "boot1": 5,
+          "boot3": 4,
+          "boot2": 4,
+          "scuff2": 1,
+          "wand1": 3,
+          "wand2": 2,
+          "wand0": 2,
+          "lift": 6,
+          "rose": 5,
+          "trail": 2,
+          "bloom": 2,
+          "fan": 2,
+          "scuff": 1
+        },
+        "playing": 0
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "boot4",
+      "time": 10.050666666666666,
+      "rate": 0.9221469163894653
+    },
+    {
+      "key": "boot0",
+      "time": 10.392,
+      "rate": 0.9130332469940186
+    },
+    {
+      "key": "boot5",
+      "time": 10.730666666666666,
+      "rate": 0.9541154503822327
+    },
+    {
+      "key": "boot4",
+      "time": 11.072,
+      "rate": 0.9610213041305542
+    },
+    {
+      "key": "boot1",
+      "time": 11.410666666666666,
+      "rate": 0.9083949327468872
+    },
+    {
+      "key": "boot0",
+      "time": 11.752,
+      "rate": 0.9485544562339783
+    },
+    {
+      "key": "boot3",
+      "time": 12.090666666666667,
+      "rate": 0.9071729183197021
+    },
+    {
+      "key": "boot1",
+      "time": 12.410666666666666,
+      "rate": 1.005549669265747
+    },
+    {
+      "key": "boot0",
+      "time": 12.690666666666667,
+      "rate": 1.0937230587005615
+    },
+    {
+      "key": "boot3",
+      "time": 13,
+      "rate": 1.089814305305481
+    },
+    {
+      "key": "boot5",
+      "time": 13.301333333333334,
+      "rate": 1.0849690437316895
+    },
+    {
+      "key": "boot1",
+      "time": 13.610666666666667,
+      "rate": 1.0396912097930908
+    },
+    {
+      "key": "boot2",
+      "time": 13.912,
+      "rate": 1.083853006362915
+    },
+    {
+      "key": "boot0",
+      "time": 14.210666666666667,
+      "rate": 1.0322962999343872
+    },
+    {
+      "key": "scuff2",
+      "time": 14.84,
+      "rate": 0.895942211151123
+    },
+    {
+      "key": "wand1",
+      "time": 15.392,
+      "rate": 1.0823744535446167
+    },
+    {
+      "key": "wand2",
+      "time": 15.861333333333333,
+      "rate": 1.0638803243637085
+    },
+    {
+      "key": "wand0",
+      "time": 16.250666666666667,
+      "rate": 1.0618605613708496
+    },
+    {
+      "key": "wand2",
+      "time": 16.6,
+      "rate": 1.0396769046783447
+    },
+    {
+      "key": "wand1",
+      "time": 17.04,
+      "rate": 1.0717065334320068
+    },
+    {
+      "key": "wand0",
+      "time": 17.370666666666665,
+      "rate": 0.9292096495628357
+    },
+    {
+      "key": "wand1",
+      "time": 17.752,
+      "rate": 1.0036207437515259
+    },
+    {
+      "key": "lift",
+      "time": 18.981333333333332,
+      "rate": 1.010576844215393
+    },
+    {
+      "key": "rose",
+      "time": 19.985290754466607,
+      "rate": 0.9618110656738281
+    },
+    {
+      "key": "lift",
+      "time": 20.050666666666668,
+      "rate": 1.0173425674438477
+    },
+    {
+      "key": "trail",
+      "time": 20.43623048019799,
+      "rate": 0.9878517985343933
+    },
+    {
+      "key": "bloom",
+      "time": 21.051619953817124,
+      "rate": 0.9056549668312073
+    },
+    {
+      "key": "fan",
+      "time": 21.893147647257663,
+      "rate": 1.0083266496658325
+    },
+    {
+      "key": "rose",
+      "time": 22.188988977907787,
+      "rate": 0.9390730857849121
+    },
+    {
+      "key": "boot3",
+      "time": 26.072,
+      "rate": 0.8973243236541748
+    },
+    {
+      "key": "boot1",
+      "time": 26.4,
+      "rate": 0.9468778371810913
+    },
+    {
+      "key": "boot2",
+      "time": 26.741333333333333,
+      "rate": 0.8970770239830017
+    },
+    {
+      "key": "boot0",
+      "time": 27.08,
+      "rate": 0.9654510617256165
+    },
+    {
+      "key": "boot4",
+      "time": 27.421333333333333,
+      "rate": 0.9317280054092407
+    },
+    {
+      "key": "boot5",
+      "time": 27.76,
+      "rate": 0.9408077001571655
+    },
+    {
+      "key": "boot1",
+      "time": 28.101333333333333,
+      "rate": 0.9158201813697815
+    },
+    {
+      "key": "boot3",
+      "time": 28.410666666666668,
+      "rate": 0.963471531867981
+    },
+    {
+      "key": "boot2",
+      "time": 28.701333333333334,
+      "rate": 1.0444594621658325
+    },
+    {
+      "key": "boot4",
+      "time": 29.010666666666665,
+      "rate": 1.0730762481689453
+    },
+    {
+      "key": "boot0",
+      "time": 29.312,
+      "rate": 1.0935114622116089
+    },
+    {
+      "key": "boot5",
+      "time": 29.621333333333332,
+      "rate": 1.0772098302841187
+    },
+    {
+      "key": "boot2",
+      "time": 29.912,
+      "rate": 1.0700174570083618
+    },
+    {
+      "key": "boot4",
+      "time": 30.221333333333334,
+      "rate": 1.0373402833938599
+    },
+    {
+      "key": "scuff",
+      "time": 30.850666666666665,
+      "rate": 0.945229709148407
+    },
+    {
+      "key": "lift",
+      "time": 31.570666666666668,
+      "rate": 1.011415958404541
+    },
+    {
+      "key": "rose",
+      "time": 32.56763118407721,
+      "rate": 0.9469993114471436
+    },
+    {
+      "key": "lift",
+      "time": 32.64,
+      "rate": 1.0232936143875122
+    },
+    {
+      "key": "trail",
+      "time": 33.01212772896009,
+      "rate": 1.006812334060669
+    },
+    {
+      "key": "bloom",
+      "time": 33.623500627750055,
+      "rate": 0.8906342387199402
+    },
+    {
+      "key": "fan",
+      "time": 34.47539619138173,
+      "rate": 1.0242613554000854
+    },
+    {
+      "key": "rose",
+      "time": 34.75635593194632,
+      "rate": 1.0104342699050903
+    },
+    {
+      "key": "lift",
+      "time": 44.28,
+      "rate": 0.9928517937660217
+    },
+    {
+      "key": "rose",
+      "time": 45.27936500150219,
+      "rate": 1.0463778972625732
+    },
+    {
+      "key": "lift",
+      "time": 45.352,
+      "rate": 1.0116643905639648
+    }
+  ]
+}

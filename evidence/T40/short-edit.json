@@ -1,0 +1,310 @@
+{
+  "shots": [
+    {
+      "key": "us",
+      "start": 0,
+      "end": 80,
+      "at": 45.68,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 80,
+      "end": 117,
+      "at": 68.07,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "people",
+      "start": 117,
+      "end": 154,
+      "at": 47.23,
+      "zoom": 1,
+      "x": 0.627,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 154,
+      "end": 210,
+      "at": 45.12,
+      "zoom": 1,
+      "x": 0.49,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 210,
+      "end": 266,
+      "at": 61.99,
+      "zoom": [
+        1.28,
+        1.41
+      ],
+      "x": 0.5,
+      "y": 0.453,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "build",
+      "start": 266,
+      "end": 321,
+      "at": 23.65,
+      "zoom": [
+        1.47,
+        1.63
+      ],
+      "x": 0.51,
+      "y": 0.441,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "build",
+      "start": 321,
+      "end": 377,
+      "at": 65.05,
+      "zoom": [
+        1.19,
+        1.12
+      ],
+      "x": 0.51,
+      "y": 0.48,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 377,
+      "end": 451,
+      "at": 109.56,
+      "zoom": 1,
+      "x": [
+        0.48,
+        0.46
+      ],
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 451,
+      "end": 507,
+      "at": 124.02,
+      "zoom": 1,
+      "x": [
+        0.43,
+        0.45
+      ],
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "solo",
+      "start": 507,
+      "end": 563,
+      "at": 31.12,
+      "zoom": 1,
+      "x": 0.49,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "ice",
+      "start": 563,
+      "end": 638,
+      "at": 77.48,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 0.2
+    },
+    {
+      "key": "ice",
+      "start": 638,
+      "end": 712,
+      "at": 101.55,
+      "zoom": 1,
+      "x": [
+        0.514,
+        0.607
+      ],
+      "y": 0.5,
+      "speed": 1.25,
+      "sound": 1
+    },
+    {
+      "key": "people",
+      "start": 712,
+      "end": 768,
+      "at": 38.77,
+      "zoom": 1.19,
+      "x": 0.46,
+      "y": 0.434,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "people",
+      "start": 768,
+      "end": 842,
+      "at": 61.97,
+      "zoom": 1.14,
+      "x": 0.5,
+      "y": 0.44,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "us",
+      "start": 842,
+      "end": 898,
+      "at": 60.05,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 898,
+      "end": 954,
+      "at": 179.94,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 954,
+      "end": 1010,
+      "at": 192.25,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1.85,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 1010,
+      "end": 1065,
+      "at": 249.65,
+      "zoom": 1.205,
+      "x": 0.45,
+      "y": 0.495,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 1065,
+      "end": 1140,
+      "at": 283.06,
+      "zoom": 1.17,
+      "x": 0.5,
+      "y": 0.473,
+      "speed": 1,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 1140,
+      "end": 1214,
+      "at": 329.5,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1.84,
+      "sound": 1
+    },
+    {
+      "key": "story",
+      "start": 1214,
+      "end": 1326,
+      "at": 342.18,
+      "zoom": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "speed": 1,
+      "sound": 1
+    }
+  ],
+  "cues": [
+    {
+      "start": 0,
+      "end": 152,
+      "sub": "圣诞双人游戏",
+      "text": "一起去雪松镇吗？",
+      "mode": "center"
+    },
+    {
+      "start": 154,
+      "end": 264,
+      "sub": "合奏开店",
+      "text": "你敲铃，我选址",
+      "mode": "center"
+    },
+    {
+      "start": 266,
+      "end": 376,
+      "sub": "自由建造",
+      "text": "给雪人挂上灯",
+      "mode": "center"
+    },
+    {
+      "start": 377,
+      "end": 506,
+      "sub": "双人雪橇",
+      "text": "你掌舵，我加速！",
+      "mode": "center"
+    },
+    {
+      "start": 507,
+      "end": 656,
+      "sub": "冰湖约会",
+      "text": "滑出一颗心",
+      "mode": "center"
+    },
+    {
+      "start": 712,
+      "end": 841,
+      "sub": "雪球接力",
+      "text": "小狗也要加入！",
+      "mode": "center"
+    },
+    {
+      "start": 842,
+      "end": 1008,
+      "sub": "平安夜",
+      "text": "一起点亮整座镇",
+      "mode": "center"
+    }
+  ],
+  "chapters": [
+    [
+      0,
+      "一起去雪松镇"
+    ]
+  ]
+}
