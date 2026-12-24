@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两个人的水晶球 · 雪松镇项目手册</title>
+<style>
+:root{--paper:#fcf9f1;--green:#133f38;--ink:#213e39;--ruby:#9b3625;--line:#dddacc;--muted:#526962;--gold:#dabc87}
+*{box-sizing:border-box}
+html{scroll-padding-top:68px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.84 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--ruby);text-decoration-thickness:1px;text-underline-offset:4px}
+button,input{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #dc9442;outline-offset:3px}
+button{cursor:pointer}
+[hidden]{display:none!important}
+aside{background:var(--green);color:#fff8e9;position:fixed;left:0;top:0;bottom:0;width:249px;display:flex;flex-direction:column;padding:25px 16px 14px;z-index:8}
+.brand{display:flex;gap:12px;align-items:center;line-height:1.42;padding:0 8px 17px;text-decoration:none;color:#fffaeb}
+.brand svg{flex:none;width:45px;height:52px}
+.brand b{font:700 20px/1.5 "Source Han Serif SC Heavy",serif;letter-spacing:2px}
+.brand small{font-size:12px;color:#e2d4b6;display:block;letter-spacing:.06em;white-space:nowrap}
+input{margin:0 5px 13px;padding:5px 11px;background:#ffffff0b;border:1px solid #ffffff40;border-radius:6px;font-size:14px}
+input::placeholder{color:#c2d2ca}
+nav{overflow:auto;padding:0 4px 8px;scrollbar-width:thin;scrollbar-color:#5a776f transparent}
+nav h2{color:#e6c993;font-size:12px;margin:14px 7px 5px;letter-spacing:.2em}
+nav h2:first-child{margin-top:2px}
+nav a{display:block;padding:6px 12px;line-height:1.5;color:#f0eee3;text-decoration:none;border-radius:5px;font-size:14.5px;margin:2px 0}
+nav a:hover{background:#ffffff15}
+nav a[aria-current=page]{background:#fcf4df;color:#163e37;font-weight:bold}
+#noResults{padding:12px;color:#eed8b6;font-size:13px}
+main{margin-left:249px}
+header{display:flex;align-items:center;gap:15px;position:sticky;top:0;z-index:5;background:#fcf9f1f7;padding:12px clamp(24px,4.6vw,82px);border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+header button{border:1px solid #cad1c2;background:transparent;border-radius:5px;padding:3px 12px}
+header span{flex:1}
+#menu{display:none}
+#shade{display:none}
+article{max-width:1280px;margin:0 auto;padding:clamp(27px,3.8vw,60px) clamp(24px,4.6vw,82px) 54px}
+h1,h2,h3{color:var(--green);line-height:1.45}
+h1{font-size:clamp(29px,3vw,40px);font-family:"Source Han Serif SC Heavy","STZhongsong","Songti SC",serif;letter-spacing:.015em;margin:8px 0 24px}
+h2{font-size:22px;margin:2em 0 .8em}
+h3{font-size:17px}
+p,li{max-width:62em}
+li+li{margin-top:.55em}
+ul,ol{padding-left:1.65em}
+li::marker{color:var(--ruby)}
+blockquote{margin:18px 0 24px;border-left:4px solid #c58149;background:#f4eedf;padding:12px 22px}
+blockquote p{margin:0}
+.hscroll{overflow:auto;margin:1.2em 0 1.9em;border:1px solid var(--line);border-radius:8px;scrollbar-width:thin}
+table{border-spacing:0;border-collapse:separate;width:100%;font-size:14.75px;line-height:1.72;text-align:left}
+td,th{padding:13px 15px;vertical-align:top;border-bottom:1px solid #e4e1d6;min-width:128px}
+th{color:#fdf9ea;background:#245246;font-size:14px;white-space:nowrap}
+td:first-child,th:first-child{min-width:84px;color:var(--green);font-weight:bold}
+th:first-child{color:#fff8e8}
+tr:last-child td{border:0}
+tbody tr:nth-child(2n){background:#f3f1e7}
+tbody tr:hover{background:#f0e8d6}
+#plan td:nth-child(4),#progress td:nth-child(5){min-width:236px}
+#progress td:nth-child(3){min-width:90px}
+#progress td:nth-child(4){min-width:122px;white-space:nowrap}
+#progress td:nth-child(2){min-width:160px}
+#progress tr:first-child td:nth-child(3){color:#217053;font-weight:bold}
+#qa td:nth-child(3),#prd td:nth-child(3){min-width:245px}
+pre{background:#153b37;color:#f6eeda;padding:22px;border-radius:6px;white-space:pre;overflow:auto;font:14px/1.8 Consolas,"Microsoft YaHei",monospace}
+img{display:block;max-width:100%;max-height:78vh;margin:24px auto;border-radius:8px;cursor:zoom-in;object-fit:contain}
+.eyebrow{color:var(--ruby);letter-spacing:.11em;font-size:13px;font-weight:bold}
+.cover{overflow:hidden;border-radius:11px;color:#fff6e2;min-height:clamp(252px,23vw,345px);display:flex;align-items:center;background:linear-gradient(90deg,#082d28fb 0%,#082d28ed 27%,#0c312989 46%,transparent 75%),url(data:image/png;base64,@@COVER@@) right 58% / 78% auto no-repeat,#0b332c}
+.cover div{padding:clamp(22px,3vw,54px)}
+.cover small{color:#f4d399;letter-spacing:.24em;font-size:13px}
+.cover h1{font-size:clamp(34px,3.3vw,51px);color:#fff6e2;margin:12px 0 4px}
+.cover p{margin:0;font-size:14px;text-shadow:0 1px 3px #0b2824}
+.cover a{display:inline-block;margin-top:24px;padding:7px 15px;border-radius:5px;color:#153f36;background:#ffefd0;font-size:14px;font-weight:bold;text-decoration:none}
+.stats{display:grid;grid-template-columns:1fr 1.55fr 1fr;padding:20px 0;border-bottom:1px solid var(--line)}
+.stats a{display:flex;flex-direction:column;text-decoration:none;gap:4px;padding:2px 22px;color:var(--green)}
+.stats a+a{border-left:1px solid var(--line)}
+.stats small{font-size:13px;color:var(--muted)}
+.stats b{line-height:1.5;font-size:18px}
+.stats+h2{margin-top:28px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:18px 0;display:flex;justify-content:space-between;gap:20px;font-size:14px}
+dialog{padding:0;border:0;border-radius:6px;background:#122f2c;max-width:96vw;max-height:94vh;color:white;overflow:auto}
+dialog::backdrop{background:#092620df}
+dialog button{position:fixed;top:14px;right:20px;border:0;border-radius:5px;background:#fff7e8;color:var(--green);padding:5px 12px;z-index:2}
+dialog img{max-width:93vw;max-height:90vh;margin:0;border-radius:0;cursor:zoom-in}
+dialog img.large{max-height:none;max-width:none;cursor:zoom-out}
+@media(max-width:940px){
+aside{display:none;width:min(82vw,295px)} body.open aside{display:flex} body.open #shade{display:block;position:fixed;inset:0;background:#082b2499;z-index:7}
+main{margin:0} #menu{display:inline-block}header{padding:12px 18px}article{padding:24px 20px 42px}
+}
+@media(max-width:620px){
+body{font-size:15px}.cover{min-height:342px;background-size:cover,cover,cover;background-position:center,center,center;align-items:end;position:relative;isolation:isolate}
+.cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#092e29f9 5%,transparent 85%)}
+.cover h1{font-size:30px}.cover p{font-size:13px}.cover small{letter-spacing:.09em}.stats{grid-template-columns:1.02fr 1.65fr .78fr}.stats a{padding:1px 10px}.stats a:first-child{padding-left:0}.stats b{font-size:13px}.stats a:nth-child(2) b{font-size:12px;text-wrap:balance}.stats small{font-size:11px}header{gap:10px}header button{padding:4px 9px}h2{font-size:20px}.hscroll{border:0}table,tbody,tr,td{display:block}thead{display:none}tbody tr{border:1px solid var(--line);padding:12px 14px;margin:0 0 10px;border-radius:7px}td,td:first-child{padding:4px 0;border:0;min-width:0!important;white-space:normal!important}td:before{content:attr(data-col);display:block;color:var(--muted);line-height:1.7;font-size:12px;font-weight:400}td:first-child{font-size:16px}td:first-child:before{display:none}#progress td:nth-child(2){font-weight:bold}#progress td:nth-child(2):before{display:none}}
+.jump{color:#8c3728;font-weight:600;font-size:.94em;text-decoration-color:#c78e70;text-decoration-style:dotted;text-underline-offset:3px}
+tr.chosen{background:#faedca!important;box-shadow:inset 3px 0 #aa683e}
+td:first-child a.jump{color:var(--green)}
+span.updated{flex:0 0 auto;font-size:12px}
+@media(max-width:620px){span.updated{display:none}}
+@media print{aside,header,footer,dialog,#shade,.cover a{display:none!important}main{margin:0}article[hidden]{display:none!important}article{padding:0}tr,blockquote{break-inside:avoid}h2,h3{break-after:avoid}table{font-size:10pt}td,th{min-width:0!important;white-space:normal!important;padding:6px}.hscroll{overflow:visible}pre{white-space:pre-wrap}*{print-color-adjust:exact}}
+</style></head>
+<body>
+<div id="shade"></div>
+<aside id="sidebar">
+<a href="#home" class="brand"><svg viewBox="0 0 52 58" aria-hidden="true"><g stroke="#edc98e" stroke-width="1.8" fill="none"><path d="M11 40a21 21 0 1 1 30 0M8 41h36l3 9H5zM7 54h38"/><path d="M26 14l-8 12h4l-7 9h22l-7-9h4zM26 35v5"/></g><g fill="#ffdfb4"><circle cx="14" cy="19" r="1.6"/><circle cx="38" cy="24" r="1.6"/><path d="M26 5l1.7 4 4 .8-4 1.5-1.7 4-1.5-4-4-1.5 4-.8z"/></g></svg><div><b>雪松镇</b><small>双人游戏 · 制作手册</small></div></a>
+<input id="search" type="search" placeholder="搜索章节或正文" aria-label="搜索章节或正文">
+<nav aria-label="手册章节">@@NAV@@<p id="noResults" hidden>没有匹配章节</p></nav>
+</aside>
+<main>
+<header><button id="menu" aria-controls="sidebar" aria-expanded="false">目录</button><span id="crumb"></span><span class="updated">进度更新　@@DATE@@</span><button id="print">打印本章</button></header>
+@@BODY@@
+</main>
+<dialog id="zoom" aria-label="放大图片"><button id="close">关闭</button><img id="preview" alt=""></dialog>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const arts=all('article'),links=all('nav a');
+const menu=on=>{document.body.classList.toggle('open',on);$('#menu').setAttribute('aria-expanded',String(on))};
+$('#menu').onclick=()=>menu(true);$('#shade').onclick=()=>menu(false);
+$('#print').onclick=()=>window.print();
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+// 在计划、进度、需求和验收之间按编号跳转。
+const registry={T:'plan',R:'prd',Q:'qa'};
+for(const key of ['plan','progress','prd','qa']){
+ for(const tr of all('#'+key+' tbody tr')){
+   const code=tr.cells[0].textContent.trim();
+   if(!/^[TRQ]\d+$/.test(code))continue;
+   tr.id=key+'-'+code;
+   [...tr.cells].forEach((cell,i)=>{
+      if(cell.children.length)return;
+      if(i===0 && key!=='plan' && key!=='progress')return;
+      cell.innerHTML=cell.innerHTML.replace(/\b([TRQ]\d+)\b/g,id=>{
+         const page=i===0?(key==='plan'?'progress':'plan'):registry[id[0]];
+         return '<a class="jump" href="#'+page+'/'+id+'">'+id+'</a>';
+      });
+   });
+ }
+}
+function show(){
+  const [key,task]=location.hash.slice(1).split('/');
+  const page=arts.find(a=>a.id===key)||arts[0];
+  arts.forEach(a=>a.hidden=a!==page);
+  links.forEach(x=>{if(x.hash.slice(1)===page.id){x.setAttribute('aria-current','page');$('#crumb').textContent=x.textContent;}else x.removeAttribute('aria-current')});
+  document.title=page.querySelector('h1').textContent+' · 雪松镇手册';
+  menu(false);window.scrollTo(0,0);
+  all('.chosen').forEach(t=>t.classList.remove('chosen'));
+  const dest=task&&document.getElementById(page.id+'-'+task);
+  if(dest){dest.classList.add('chosen');dest.scrollIntoView({block:'center'})}
+  const selected=$('nav [aria-current=page]');if(selected&&selected.getClientRects().length)selected.scrollIntoView({block:'nearest'});
+}
+window.addEventListener('hashchange',show);
+$('#sidebar').onclick=e=>{if(e.target.closest('a'))menu(false)};
+$('#search').oninput=e=>{
+  const q=e.target.value.trim().toLowerCase();
+  links.forEach((x,i)=>x.hidden=!(arts[i].textContent+x.textContent).toLowerCase().includes(q));
+  all('nav h2').forEach(h=>{let k=h.nextElementSibling;let has=false;while(k&&k.tagName==='A'){has=has||!k.hidden;k=k.nextElementSibling}h.hidden=!has});
+  $('#noResults').hidden=links.some(x=>!x.hidden)
+};
+all('table').forEach(table=>{const names=[...table.querySelectorAll('th')].map(x=>x.textContent);table.querySelectorAll('tbody tr').forEach(tr=>[...tr.cells].forEach((cell,i)=>cell.dataset.col=names[i]))});
+const dialog=$('#zoom'),preview=$('#preview');
+function zoom(img){preview.classList.remove('large');preview.src=img.src;preview.alt=img.alt;dialog.showModal()}
+all('article img').forEach(img=>{img.tabIndex=0;img.onclick=()=>zoom(img);img.onkeydown=e=>{if(e.key==='Enter')zoom(img)}});
+const homeMap=$('#home a[href*="town-plan.svg"]');if(homeMap)homeMap.href='#world';
+const plan=$('#world a[href*="town-plan.svg"]');if(plan)plan.onclick=e=>{e.preventDefault();zoom($('#world img'))};
+$('#close').onclick=()=>dialog.close();preview.onclick=()=>preview.classList.toggle('large');
+show();
+</script>
+</body></html>

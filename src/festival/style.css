@@ -1,0 +1,114 @@
+#ticketGames{margin:0 0 8px}
+.festival #ticketBuild{background:#f7e4c0;color:#764128;border:1px solid #ae7448;box-shadow:none}
+#stamps .punched b{transform:rotate(-9deg);background:#f5daa7;color:#992e19;border:4px double #a44626;line-height:44px}
+#stamps .punched{font-weight:bold;color:#9b3d27}
+#prep{color:#ffe3a1}#prep.invited{background:#ffd284;color:#592919}
+#market{padding:0;width:min(1100px,95vw);max-width:98vw;max-height:94dvh;color:#4e301e;
+  background:repeating-linear-gradient(123deg,#a3612106 0 1px,transparent 1px 4px),linear-gradient(135deg,#fff9e1,#f6dfb6);
+  border:2px solid #f2bc6b;box-shadow:0 0 0 3px #713815,0 19px 90px #1c102797;border-radius:21px;scrollbar-width:thin}
+#market::backdrop{background:#15152887;backdrop-filter:blur(5px)}
+#market header{padding:13px 24px;gap:12px;border:0;background:repeating-linear-gradient(36deg,#ffffff08 0 1px,transparent 1px 3px),linear-gradient(135deg,#2b6050,#12352e);color:#fff4d8;position:relative}
+#market header:after{content:'';position:absolute;bottom:5px;left:0;right:0;border-bottom:1px dashed #ffd68b94}
+#ribbon{display:block;font-size:12px;color:#ffdb98;letter-spacing:.14em;margin-bottom:2px}
+#headline{font:900 clamp(21px,2vw,28px)/1.34 SimSun,serif;letter-spacing:.1em}
+#purse{margin-left:auto;border-radius:6px;background:#ffe3a1;color:#5c3119;padding:5px 12px;font:700 17px/1.4 Georgia,serif;
+  outline:1px dashed #9e5022aa;outline-offset:-4px;white-space:nowrap}
+#returnTown{border:1px solid #ffd28580;border-radius:12px;padding:0 15px;min-height:44px}
+#album{padding:26px}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+#market article{min-width:0;border:1px solid #a97540;background:#fff6de;border-radius:15px;overflow:hidden;box-shadow:0 4px 0 #c78a53,0 6px 15px #87502c26}
+#market canvas{display:block;position:static;inset:auto;height:auto;width:100%;aspect-ratio:8/5;cursor:auto;touch-action:pan-y}
+#market h3{color:#164638;font-size:21px;line-height:1.4;letter-spacing:.045em;margin:0 0 4px}
+#market p{font-size:15px;margin:6px 0 12px;line-height:1.6}
+#market article p{min-height:3.2em}
+#market small:not(#ribbon){color:#8e502c;font-size:13px}
+#market em{display:inline-block;margin-right:8px;font-style:normal;color:#aa5628}
+#market .stamped em{color:#be3127}
+#market .stamped small{font-weight:bold;color:#aa3420}
+#market .caption{padding:14px 18px 18px}
+#market .row{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;margin-top:8px}
+#market .row button,#market .pegs button{min-height:46px;font-size:15px;border-radius:11px;flex:1;
+  background:linear-gradient(#fff9e3,#f7dba6);border:1px solid #bc8750;padding:0 11px;color:#592e18;box-shadow:0 2px #a47040}
+#market button.chosen{background:linear-gradient(#27705b,#143f36);border-color:#123b2f;color:#fff5d4;box-shadow:inset 0 0 0 2px #f6c7734b,0 2px #633720}
+#market button:active{transform:translateY(2px)}
+#market button:disabled{opacity:.49;box-shadow:none}
+#market button[data-op=go]{touch-action:none;-webkit-touch-callout:none}
+#inscription{text-align:center;margin:22px 0 8px;font-size:15px;color:#6b3c23}
+#sparkles{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px dashed #a16c46;margin-top:16px;padding:12px 0}
+#sparkles span{flex:1;font-size:14px;overflow-wrap:anywhere}
+#sparkles .row{margin:0}
+#history{margin-top:10px;border-top:1px dashed #a16c46;color:#755238;font-size:14px}
+#history summary{cursor:pointer;line-height:44px;min-height:44px;font-weight:bold}
+#transactions div{display:flex;justify-content:space-between;padding:6px;border-top:1px solid #ab702a33}
+#decision{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#ffdfa0;padding:12px 26px;border-bottom:1px dashed #a9531d}
+#decision p,#decision .row{margin:0}
+#decision .row{flex-wrap:nowrap}
+#warning{position:sticky;top:0;z-index:1;background:#953426;color:#ffeed2;padding:8px 18px;text-align:center;font-size:14px}
+#task{display:grid;grid-template-columns:minmax(0,1fr) minmax(305px,31%);align-items:center;padding:18px;gap:20px}
+#task #board{box-shadow:0 0 0 2px #976136,0 4px 9px #57301d3d;cursor:crosshair;touch-action:none;border-radius:14px}
+#hand{min-width:0;padding-right:5px}
+#market #counter{color:#874121;font-size:14px;font-weight:bold}
+#hand h3{margin-top:6px}
+#market #clue{font-weight:bold;background:#fdf2d6;border-radius:8px;color:#97392b;padding:7px 10px;margin:9px 0}
+#market .pegs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#market .pegs button{font-size:14px;padding:0 3px}
+#passHere:not(:empty){border-top:1px dashed #996336;margin-top:16px;padding-top:4px}
+#market .row small{flex:1;text-align:center}
+#reward{text-align:center;padding:32px 18px}
+#reward .stamp{display:grid;place-items:center;margin:4px auto 19px;width:96px;height:96px;color:#a03520;
+  font:700 52px Georgia;border:6px double #a03520;transform:rotate(-9deg);border-radius:50%;background:#ffedc8;animation:seal .4s ease-out}
+#reward .row{max-width:400px;margin:20px auto 0}
+@keyframes seal{from{transform:scale(1.55) rotate(9deg);opacity:0}to{transform:scale(1) rotate(-9deg);opacity:1}}
+@media(prefers-reduced-motion:reduce){#reward .stamp{animation:none}}
+@media(max-width:960px){
+ #album{padding:16px}#cards{gap:10px}#market .caption{padding:12px}
+ #market article p{font-size:14px}#market .row button{padding:0 8px;font-size:14px}
+ #task{padding:13px;gap:14px}
+}
+@media(max-width:735px) and (orientation:portrait),(max-width:639px){
+ #market header{padding:11px 12px;gap:6px}#returnTown{font-size:14px;padding:0 8px}#purse{font-size:14px;padding:5px 9px}
+ #market #ribbon{font-size:10px;letter-spacing:.04em}#market #headline{font-size:19px;letter-spacing:.04em}
+ #cards{display:flex;flex-direction:column;gap:13px}
+ #market article{display:flex;align-items:stretch}
+ #market article canvas{width:39%;height:auto;object-fit:cover;object-position:center}
+ #market .caption{flex:1;padding:9px 10px}
+ #market h3{font-size:18px}
+ #market article p{min-height:0;font-size:13px;margin:3px 0 5px;line-height:1.35}
+ #market .pick button{min-height:44px;padding:0 5px;font-size:13px}
+ #market .caption small{font-size:12px}
+ #inscription{font-size:13px;line-height:1.7;margin:15px 0 6px}
+ #market #sparkles .row{width:100%}
+ #task{grid-template-columns:1fr;gap:12px}#hand{padding:0 1px}
+ #market #decision{display:block;padding:10px 12px;font-size:14px}#decision .row{margin-top:6px}
+ #market p{font-size:14px;line-height:1.42;margin:4px 0}
+ #market #counter{float:right;font-size:12px;line-height:25px}#hand h3{margin:0 0 4px}
+ #passHere:not(:empty){margin-top:11px;padding-top:0}
+ #market .pegs button{font-size:13px}#album{padding:14px 11px}
+}
+@media(max-height:560px) and (min-width:640px){
+ #market{max-height:98dvh;width:98vw;border-radius:14px}
+ #market header{padding:4px 13px 7px}#market #ribbon{display:none}
+ #market #headline{font-size:21px}
+ #task{grid-template-columns:minmax(0,1fr) minmax(300px,43%);gap:14px;padding:9px 12px}
+ #task #board{max-height:calc(97dvh - 79px);width:auto;max-width:100%;margin:auto}
+ #task h3{font-size:17px;margin:0}
+ #market p{font-size:13px;line-height:1.35;margin:3px 0 5px}
+ #hand #counter{float:right;font-size:12px;line-height:23px}
+ #hand{padding:0}
+ #market #clue{padding:4px 8px;margin:5px 0}
+ #market .row{gap:5px;margin-top:4px}
+ #market .row button,#market .pegs button{min-height:44px;font-size:13px;padding:0 5px}
+ #market .pegs{gap:4px}
+ #market #passHere:not(:empty){margin-top:6px;padding:0}
+ #market #passHere .row{margin-top:4px}
+ #task:has(.pegs) #directions{display:none}
+ #task:has(.pegs) #passHere:not(:empty){border:none;margin:2px 0 0}
+ #decision{padding:5px 12px;font-size:14px}
+ #market article canvas{max-height:28dvh;object-fit:cover}
+ #market article .caption{padding:7px 10px}
+ #market article h3{font-size:17px;display:inline-block;margin:0 5px 0 0}
+ #market article p{min-height:2.7em;font-size:12px}
+ #album{padding:10px 14px}
+ #inscription{margin-top:11px;font-size:13px}
+ #reward{padding:11px}#reward .stamp{margin:0 auto 9px;width:76px;height:76px}
+}

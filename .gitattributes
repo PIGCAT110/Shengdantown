@@ -1,0 +1,4 @@
+# The handbook baseline and archived builds are checked byte for byte.
+* -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text

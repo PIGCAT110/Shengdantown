@@ -1,0 +1,93 @@
+:root{--pine:#163f39;--cream:#fff9eb;--red:#a63727;--rule:#d8cdb6;--soft:#687669;--gap:clamp(16px,2.35vw,42px);--elev:0 8px 22px #172f4525,0 2px 3px #15283a23;font:15px/1.4 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--pine)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,dl,dd{margin:0}
+body{background:#dbe7ef;overflow:hidden;user-select:none}
+main,#scene,#measure{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+main{background:linear-gradient(#99b4d2,#f4ece2)}
+#scene{cursor:grab;touch-action:none}#scene:active{cursor:grabbing}
+#measure{pointer-events:none}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:inherit;cursor:pointer;background:none;border:0;padding:0;font:inherit;touch-action:manipulation;transition:background .15s,color .15s}
+button:focus-visible,canvas:focus-visible{outline:3px solid #efb852;outline-offset:3px}
+i{display:inline-flex;align-items:center;justify-content:center}
+i svg{width:20px;height:20px}
+.brand,.tools,.compass,#ticket,#coords,#hints,#toast,#stick{position:absolute}
+.brand,.tools,.heading,.time,.stats,.transport,header,.caliper,#hints,#hints span{display:flex;align-items:center}
+.brand{left:var(--gap);top:var(--gap);padding:12px 19px 12px 15px;color:var(--cream);gap:11px;background:#143d37f7;border:1px solid #193d39;border-radius:10px;outline:1px solid #e4cb92a3;outline-offset:-5px;box-shadow:var(--elev)}
+.crest{width:43px;height:48px;color:#f2cf92}
+.brand h1{font:bold 26px/1.15 "STSong","SimSun",serif;letter-spacing:4px}
+.brand small{font-size:11px;letter-spacing:2.9px;color:#ebd7b2}
+.edition{margin-left:7px;padding-left:16px;font:600 12px/1.8 "Segoe UI",sans-serif;letter-spacing:2px;border-left:1px dashed #fff6d964;color:#ebd7b2;text-align:center}
+.tools{top:var(--gap);right:var(--gap);gap:9px}
+.tools button,.compass{background:var(--cream);box-shadow:var(--elev);border-radius:24px}
+.tools button{height:44px;padding:0 17px;font-weight:600;font-size:14px}
+.tools #help{width:44px;padding:0}
+.tools button[aria-pressed=true],.tools button:hover,#routeList button:hover,#routeList .active,#stops button:hover{color:var(--cream);background:var(--pine)}
+.compass{top:calc(var(--gap) + 63px);right:var(--gap);width:164px;aspect-ratio:1;border-radius:50%;padding:5px}
+.compass:hover{transform:scale(1.03)}
+#mini{width:100%;height:100%;display:block;border-radius:50%;border:1px solid #c59e65}
+#coords{top:calc(var(--gap) + 238px);right:var(--gap);width:164px;text-align:center;color:#fffdf3;font:600 12px/1.8 Consolas,monospace;background:#1b3837c9;min-height:20px;border-radius:14px;pointer-events:none}
+#ticket{left:var(--gap);bottom:var(--gap);width:min(338px,100vw - 32px);filter:drop-shadow(0 9px 17px #20334d2b) drop-shadow(0 2px 2px #131e3d25)}
+.paper,#routeList{color:var(--pine);background:var(--cream);border-radius:13px;border:1px solid #ebdec2;outline:1px solid #cab88c99;outline-offset:-6px}
+.paper{padding:13px 21px 20px}
+.heading,.stats,header,.transport{justify-content:space-between}
+.heading{height:44px}
+#number{font:600 16px/28px Georgia,serif;background:#a6402c;color:var(--cream);width:34px;border-radius:5px;font-variant-numeric:tabular-nums}
+#name{font-size:19px;letter-spacing:1px}
+#route{height:44px;gap:10px}
+#route i svg{width:17px}
+#route[aria-expanded=true] i{transform:rotate(180deg)}
+#route:hover,#reset:hover,.close:hover,#clear:hover{color:var(--red)}
+#reset{margin-right:-7px;height:40px;width:40px}
+.strip{margin:10px 0 9px;width:100%;height:5px;background:#e6decd;border-radius:4px;overflow:hidden}
+#bar{display:block;height:100%;width:0;background:var(--red);border-radius:4px}
+.stats{font:600 19px/1.35 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+#total{font-size:14px;color:var(--soft);font-weight:500;margin-left:4px}
+.time{gap:6px;font-size:15px}.time svg{width:16px}
+.transport{margin:13px -20px 0;padding:13px 20px 0;border-top:1px dashed #cab89c;gap:10px}
+.transport button{height:42px;background:var(--pine);border-radius:7px;color:var(--cream);font-weight:600}
+#play{flex:1;letter-spacing:1px}#play:hover{background:#276458}
+#speed{width:57px;background:#f5eddd;color:var(--pine);border:1px solid #d8cdb6;font:600 16px Georgia}
+#speed:hover{background:#ebe0cb}
+#routeList{position:absolute;bottom:calc(100% + 9px);width:100%;padding:10px;max-height:calc(100dvh - 240px);overflow:auto}
+.routeRow{width:100%;padding:10px;display:flex;gap:10px;border-radius:6px;text-align:left}
+.routeRow strong{flex:1;font-size:14px}.routeRow em{font:normal 13px Georgia}.routeRow small{font:600 13px "Segoe UI";font-variant-numeric:tabular-nums}
+#hints{right:var(--gap);bottom:var(--gap);padding:10px 17px;border-radius:22px;background:#123331c9;color:#fff9eb;font-size:13px;gap:20px}
+#hints span{gap:7px}#hints svg{width:17px}kbd{border:1px solid #fffff994;border-radius:4px;font:600 11px/1.6 "Segoe UI";padding:0 6px}
+#toast{top:var(--gap);left:50%;transform:translateX(-50%);text-align:center;background:#19443df2;color:white;border-radius:35px;padding:10px 21px;box-shadow:var(--elev);white-space:nowrap}
+#measure:not([hidden])~#toast{top:84px}
+dialog{width:min(96vw,900px);max-height:94dvh;padding:22px 26px;color:var(--pine);border-radius:16px;background:var(--cream);border:1px solid #e6dac2;box-shadow:var(--elev);overscroll-behavior:contain}
+dialog::backdrop{background:#172c32a6;backdrop-filter:blur(5px)}
+header{padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:16px}
+h2{font:bold 25px/1.35 "STSong","SimSun",serif;letter-spacing:2px}
+h3{font-size:14px;letter-spacing:2px;margin:10px 0 8px;color:var(--red)}
+aside h3:first-child{margin-top:2px}
+.close{width:36px;height:36px;background:#efe9d9;border-radius:50%}
+.layout{display:grid;grid-template-columns:1fr 282px;gap:24px}
+.mapPane{align-self:center;position:relative}
+#map{width:100%;display:block;cursor:crosshair;border-radius:9px;touch-action:none}
+#atlasRoutes .active,#atlasRoutes button:hover{background:#e0e7d9}
+#stops{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+#stops button{background:#efe9da;height:34px;font-size:14px;border-radius:5px}
+.caliper{margin-top:14px;font-size:13px;gap:7px;padding:10px 0;border-top:1px dashed var(--rule)}
+.caliper span{flex:1}.caliper button{text-decoration:underline}
+.key{color:var(--soft);font-size:12px;letter-spacing:1px}
+#guide{max-width:470px}dt{font-weight:bold;margin-top:16px}dd{color:#516662;margin:4px 0;line-height:1.7}
+#stick{display:none;right:19px;bottom:25px;width:98px;height:98px;align-items:center;justify-content:center;touch-action:none;border:1px solid #fff9edaa;background:#16453d69;border-radius:50%}
+#stick b{display:block;width:44px;height:44px;border-radius:50%;background:var(--cream);box-shadow:var(--elev)}
+#error{position:fixed;inset:25%;background:var(--cream);color:var(--red);padding:25px}
+@media(pointer:coarse),(max-width:740px){#hints{display:none}#stick{display:flex}}
+@media(max-width:850px){.layout{grid-template-columns:1fr}#map{max-width:64vh;margin:auto}#toast{top:110px;font-size:13px}.compass{width:122px}#coords{top:204px;width:130px}.tools span{display:none}.tools button{width:42px;padding:0}.brand{padding:9px 13px;gap:7px}.brand h1{font-size:22px}.brand small{letter-spacing:1.5px}.crest{width:36px}.edition{display:none}}
+@media(max-width:520px),(max-height:540px){
+:root{--gap:12px}
+#ticket{width:min(247px,100vw - 130px)}
+.paper{padding:9px 14px 13px}.heading{height:36px}#route{gap:7px}#name{font-size:15px;letter-spacing:0}#number{width:25px;font-size:13px;line-height:22px}
+#reset svg{width:17px}.stats{font-size:15px}#total,.time{font-size:12px}.time{gap:4px}.time svg{width:13px}.strip{margin:7px 0}
+.transport{margin:9px -13px 0;padding:9px 13px 0}.transport button{height:36px;font-size:13px}#speed{width:42px;font-size:14px}
+#routeList{max-height:calc(100dvh - 186px)}#routeList .routeRow{gap:5px;padding:8px 6px}
+.tools{gap:6px}.compass{width:103px;top:67px}#coords{top:175px;width:auto;padding:0 7px;font-size:10px}
+#toast{top:28%;max-width:98%;white-space:normal;width:max-content}
+dialog{padding:14px 16px}#stick{width:86px;height:86px}
+}
+@media(max-height:540px){#coords,#hints{display:none}.brand{transform-origin:top left;transform:scale(.83)}#toast{top:14px}#ticket{bottom:8px}#routeList{z-index:2}.layout{grid-template-columns:minmax(220px,1fr) 260px}}
+@media(max-width:365px){#stick{right:8px;width:74px;height:74px}#ticket{width:calc(100vw - 105px)}.brand{padding:6px 10px}.tools{gap:3px}}

@@ -1,0 +1,17 @@
+.unfold #ui>:not(#tools,#lastSnow,#linkState),.unfold #light,.unfold #gear,.unfold .lens,.unfold #book [data-tab="lens"],.unfold #book [data-do="attach"]{display:none!important}
+.unfold #town{pointer-events:none}
+.unfold #tools{z-index:8;opacity:.6}
+.unfold #tools:hover,.unfold #tools:focus-within{opacity:1}
+#returnRack{width:100%;margin-bottom:9px}
+#lastSnow,#pane{position:absolute;inset:0;touch-action:none;pointer-events:auto}
+#snowPearl{position:absolute;transform:translate(-50%,-50%);width:max(70px,13vmin);height:max(70px,13vmin);border:0;background:none;cursor:pointer;box-shadow:none}
+#snowPearl:focus-visible{outline:1px dashed #fff6e7;border-radius:50%}
+#snowWait{position:absolute;bottom:calc(var(--b) + 4vh);left:50%;transform:translateX(-50%);display:grid;justify-items:center;gap:10px;min-width:min(84vw,290px);padding:19px 24px 16px;border-radius:22px;color:#ffefcf;text-align:center}
+#snowWait b{font:700 19px 'STZhongsong',serif;letter-spacing:.06em}
+#snowWait span{font-size:14px}
+#snowWait button{padding:0 24px;border-radius:25px;background:#ffdfa5;color:#453221;box-shadow:0 2px 0 #914e29}
+#snowWait button:disabled{opacity:.6}
+#afterSnow{position:absolute;left:var(--l,15px);top:var(--y);display:flex;gap:10px}
+#afterSnow button{padding:0 15px;background:#05102296;border:1px solid #f4c68970;font-size:14px;font-weight:500;color:#ffe6bf;backdrop-filter:blur(6px)}
+#credits{position:absolute;overflow:hidden;white-space:nowrap;width:1px;height:1px;clip-path:inset(50%)}
+@media (max-height:540px){#afterSnow{flex-direction:column;gap:6px}}

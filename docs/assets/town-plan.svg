@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1140" viewBox="0 0 1080 1140" role="img" aria-labelledby="ttl desc">
+<title id="ttl">雪松镇总平面草案</title>
+<desc id="desc">北向上，最外方框为三百米见方。中央广场、南车站、东北湖面和环镇铁路的米制布局与一条建议步测线路。</desc>
+<defs>
+<pattern id="grid" x="0" y="0" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 90V0H90" stroke="#bad2c8" stroke-width="1.5" fill="none"/></pattern>
+<pattern id="woods" width="41" height="47" patternUnits="userSpaceOnUse"><path d="M8 6l-6 15h12z M28 24l-7 16h14z" fill="#7da396" opacity=".29"/></pattern>
+<style>text{font-family:'Microsoft YaHei','Noto Sans CJK SC','SimHei',sans-serif;text-anchor:middle;fill:#204e45} .maplabel{font-weight:bold;paint-order:stroke;stroke:#f9f8eb;stroke-width:5px;stroke-linejoin:round}.dim{font-size:16px;fill:#577369}</style>
+</defs>
+<rect width="1080" height="1140" rx="12" fill="#fffcf3"/>
+<text x="90" y="48" style="font-size:29px;font-weight:bold;text-anchor:start">雪松镇   /   米制布局草案</text>
+<text x="988" y="46" class="dim" style="text-anchor:end">北 ↑　　每格 30 米　　全域 300 × 300 米</text>
+<rect id="world" x="90" y="90" width="900" height="900" fill="#e2eee7" stroke="#618673" stroke-width="2"/>
+<rect x="90" y="90" width="900" height="900" fill="url(#woods)"/>
+<rect id="core" x="270" y="270" width="540" height="540" fill="#fbf6e4"/>
+<rect x="90" y="90" width="900" height="900" fill="url(#grid)"/>
+<g class="dim"><text x="90" y="81">-150</text><text x="56" y="96">-150</text><text x="270" y="81">-90</text><text x="56" y="276">-90</text><text x="450" y="81">-30</text><text x="56" y="456">-30</text><text x="630" y="81">30</text><text x="56" y="636">30</text><text x="810" y="81">90</text><text x="56" y="816">90</text><text x="990" y="81">150</text><text x="56" y="996">150</text></g>
+<clipPath id="land"><rect x="90" y="90" width="900" height="900"/></clipPath>
+<path clip-path="url(#land)" d="M990 707 Q933 661 875 708 T759 801 Q727 841 803 909 L880 990" stroke="#aed5d8" stroke-width="33" fill="none"/>
+<g id="rail"><circle cx="540" cy="540" r="396" fill="none" stroke="#b59057" stroke-width="16" stroke-dasharray="3 7"/>
+<circle cx="540" cy="540" r="392" fill="none" stroke="#845637" stroke-width="2.8"/><circle cx="540" cy="540" r="400" fill="none" stroke="#845637" stroke-width="2.8"/></g>
+<g id="plots">
+<rect x="351" y="570" width="141" height="144" rx="13" fill="#e6ebd1" stroke="#95a979" stroke-dasharray="8 4" stroke-width="1.6"/>
+<rect x="354" y="384" width="120" height="114" rx="13" fill="#e6ebd1" stroke="#95a979" stroke-dasharray="8 4" stroke-width="1.6"/>
+<rect x="576" y="607" width="117" height="102" rx="13" fill="#e6ebd1" stroke="#95a979" stroke-dasharray="8 4" stroke-width="1.6"/>
+</g>
+<g id="roads">
+<polyline id="entry" points="540,888 540,798 513,735 540,669 540,303" stroke="#e2d3af" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="342,759 522,759 648,759 744,693 744,540 540,540 321,540 258,540" stroke="#e2d3af" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="321,759 321,354 441,354 540,303 693,306 789,306" stroke="#e2d3af" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="540,465 603,486 711,477 744,540" stroke="#e2d3af" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="540,303 516,216 540,138 540,108" stroke="#e2d3af" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<polyline points="540,888 540,798 513,735 540,669 540,303" stroke="#fffdf5" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="342,759 522,759 648,759 744,693 744,540 540,540 321,540 258,540" stroke="#fffdf5" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="321,759 321,354 441,354 540,303 693,306 789,306" stroke="#fffdf5" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="540,465 603,486 711,477 744,540" stroke="#fffdf5" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="540,303 516,216 540,138 540,108" stroke="#fffdf5" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270" y="270" width="540" height="540" stroke="#326958" stroke-width="2.6" stroke-dasharray="10 6" fill="none"/>
+<path d="M646 395Q642 349 696 343Q769 337 789 377Q808 430 743 446Q657 457 646 395Z" stroke="#528f9b" stroke-width="3" fill="#b2dbe6"/>
+<circle id="plaza" cx="540" cy="540" r="69" stroke="#c38b46" stroke-width="3" fill="#fff9de"/>
+<circle cx="540" cy="540" r="18" fill="#25594a"/><path d="M540 525l4 10 11 1-9 7 3 11-9-6-9 6 3-11-9-7 11-1Z" fill="#ffd78e"/>
+<g id="buildings">
+<rect x="276" y="435" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="276" y="474" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="360" y="309" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="414" y="309" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="579" y="336" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="611" y="354" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="484" y="378" width="30" height="33" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="741" y="459" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="696" y="570" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="763" y="573" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="697" y="648" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="763" y="648" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="414" y="778" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="453" y="778" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="330" y="778" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="607" y="778" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="650" y="778" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="725" y="729" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="408" y="720" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="544" y="705" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect x="459" y="720" width="27" height="21" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+<rect id="station" x="492" y="895" width="96" height="27" rx="4" fill="#b47854" fill-opacity="0.77" stroke="#fdf2ce" stroke-width="1.8"/>
+</g>
+<polyline id="walk" points="540,888 315,804 216,594 300,300 540,300 816,300 840,504 795,741 540,888" stroke="#b34632" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 9" stroke-linejoin="round" fill="none"/>
+<circle id="start" cx="540" cy="888" r="5" fill="#b34632" stroke="#fffdf5" stroke-width="2"/>
+<circle cx="315" cy="804" r="5" fill="#b34632"/><circle cx="216" cy="594" r="5" fill="#b34632"/><circle cx="300" cy="300" r="5" fill="#b34632"/><circle cx="540" cy="300" r="5" fill="#b34632"/><circle cx="816" cy="300" r="5" fill="#b34632"/><circle cx="840" cy="504" r="5" fill="#b34632"/><circle cx="795" cy="741" r="5" fill="#b34632"/>
+<text x="540" y="126" style="font-size:18px;fill:#174940" class="maplabel">山顶观景台</text><text x="540" y="213" style="font-size:17px;fill:#174940" class="maplabel">林间小径</text><text x="228" y="216" style="font-size:22px;fill:#174940" class="maplabel">松 林</text><text x="852" y="216" style="font-size:18px;fill:#174940" class="maplabel">雪坡预留区</text>
+<text x="393" y="360" style="font-size:19px;fill:#174940" class="maplabel">住宅街</text><text x="411" y="453" style="font-size:18px;fill:#174940" class="maplabel">林边宅地</text><text x="499" y="368" style="font-size:19px;fill:#174940" class="maplabel">钟楼</text><text x="720" y="396" style="font-size:19px;fill:#174940" class="maplabel">冰湖</text><text x="720" y="420" style="font-size:16px;fill:#174940" class="maplabel">50 × 35 m</text>
+<text x="540" y="504" style="font-size:19px;fill:#174940" class="maplabel">中央广场</text><text x="540" y="588" style="font-size:17px;fill:#174940" class="maplabel">直径 46 m</text><text x="177" y="531" style="font-size:17px;fill:#174940" class="maplabel">营地</text><text x="887" y="528" style="font-size:17px;fill:#174940" class="maplabel">湖畔小屋</text>
+<text x="420" y="636" style="font-size:19px;fill:#174940" class="maplabel">共建街区</text><text x="420" y="666" style="font-size:16px;fill:#174940" class="maplabel">自由摆放</text><text x="414" y="765" style="font-size:17px;fill:#174940" class="maplabel">花园街</text><text x="635" y="664" style="font-size:17px;fill:#174940" class="maplabel">商铺用地</text><text x="741" y="624" style="font-size:19px;fill:#174940" class="maplabel">集市</text><text x="537" y="752" style="font-size:17px;fill:#174940" class="maplabel">入口街</text>
+<text x="437" y="830" style="font-size:17px;fill:#174940" class="maplabel">礼物工坊</text><text x="769" y="804" style="font-size:17px;fill:#174940" class="maplabel">河桥</text><text x="540" y="915" style="font-size:18px;fill:#643328" class="maplabel">车站</text><text x="540" y="972" style="font-size:17px;fill:#754421" class="maplabel">环镇铁路 · 半径 132 m</text>
+<g font-size="17"><path d="M91 1030h47" stroke="#326958" stroke-width="3" stroke-dasharray="9 6"/><text x="239" y="1036">核心镇区 180 × 180 m</text><path d="M381 1030h54" stroke="#b34632" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 9"/><text x="528" y="1036">步测折线 678.4 m</text><path d="M662 1030h43" stroke="#845637" stroke-width="5"/><text x="784" y="1036">铁路 829.4 m</text>
+<path d="M900 1022v9h90v-9" stroke="#19473f" fill="none" stroke-width="3"/><text x="945" y="1053" font-size="15">30 m</text>
+<text x="90" y="1099" style="text-anchor:start;font-size:16px;fill:#577369">浅绿为共建用地示意，棕色为建筑示意。红点线从站前出发，仅供量距。实际通行与跨轨方式待灰盒验证。</text></g>
+</svg>

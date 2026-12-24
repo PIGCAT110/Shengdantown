@@ -1,0 +1,234 @@
+body.rink #ui :is(#music,#duetBar,#activity,#startYard,#forTwo,#photo,#playBar,#tugs,#rideTools,#partner,#viewBar,#light,#frost),
+body.rink:not(.rink-live) #ui #stick,body.rink-live #ui :is(#tools,#ticket),body.rink:has(.ice-paired) #ui #stick{display:none!important}
+body.rink #ui #toast{top:unset;bottom:calc(var(--b) + 158px);z-index:8}
+#rink{position:absolute;inset:0;z-index:5;color:#fff7df;pointer-events:none;--jade:linear-gradient(135deg,#164751f7,#102941f7);--rim:1px solid #ffd59c;font-size:15px;font-variant-numeric:tabular-nums;text-align:center}
+#rink *{box-sizing:border-box}
+#rink :is(button,a){pointer-events:auto;cursor:pointer;min-height:44px;font-size:15px;line-height:1.2;padding:0 17px;white-space:nowrap;color:inherit;display:inline-flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}
+#rink button:active{filter:brightness(1.27)}
+#rink .ice-row button{font-size:17px;color:#fff9e5;background:#2e6468;border:1px solid #a3d0c8;padding:0 24px}
+#rink .ice-row button.ice-gold,#rink #rink-pads button.on{background:linear-gradient(#ffe5a5,#ffbd66);color:#5b2517;box-shadow:inset 0 0 0 2px #ffedc1,0 3px 0 #994c2d;border:1px solid #bd7e4c}
+#rink :is(button,a):focus-visible{outline:3px solid #ffdf99;outline-offset:2px}
+#rink .ice-frame,.ice-card,#rink-count,#rink-cue{position:absolute;width:max-content;max-width:calc(100% - 18px);left:50%;transform:translateX(-50%)}
+#rink .ice-frame{background:var(--jade);border:var(--rim);border-radius:22px;box-shadow:0 5px 17px #11194444}
+.ice-title,.ice-board{top:var(--y);padding:13px 34px;line-height:1.36}
+.ice-title:before,.ice-shelf:before,.ice-card:before{content:'';position:absolute;inset:5px;border:1px dashed #d4ba8b8c;border-radius:17px;pointer-events:none}
+.ice-title strong{display:block;font-size:clamp(27px,3.5vw,42px);letter-spacing:.15em;text-indent:.15em}
+.ice-title div,.ice-row,.ice-links,.ice-score,.ice-bar,#rink-pads{display:flex;gap:10px;align-items:center;justify-content:center}
+.ice-title div,.ice-card small,#rink-counts{font-weight:750;letter-spacing:.12em;font-size:13px;color:#ffe4a0}
+.ice-title svg{width:16px;height:16px}
+.ice-title small,#rink-how{font-weight:650;font-size:14px}
+.ice-shelf{bottom:var(--b);padding:13px 22px 5px}
+#rink-how{color:#ffe2a5;margin:0 0 10px}
+#rink .ice-links :is(button,a){font-size:14px;padding:0 11px}
+#rink .ice-card{top:46%;transform:translate(-50%,-50%);border-radius:25px;padding:25px 32px;background:linear-gradient(135deg,#fff6de,#ffdea1);color:#154346;box-shadow:0 8px 24px #26173144;border:2px solid #fff3cc}
+#rink #rink-end{left:72%;top:48%;max-width:min(44%,420px)}
+#rink .ice-card:before{border-color:#ae593f99}
+#rink .ice-card small{color:#9a432c;font-size:16px}
+#rink .ice-card h2{font-size:27px;line-height:1.33;margin:6px 0}
+#rink .ice-card p{margin:3px auto 15px;font-weight:700}
+.ice-board{min-width:298px;padding:10px 19px;line-height:1.48}
+.ice-score{font-weight:800;justify-content:space-between;gap:19px}
+.ice-score b{font-size:18px;letter-spacing:.05em}
+.ice-score span{color:#ffe3a0}
+.ice-score small{font-size:14px}
+#rink-counts{letter-spacing:.06em}
+#rink-task{font-weight:750;font-size:16px;min-height:23px}
+#rink-chart.ice-frame{top:var(--y);left:var(--x,17px);width:142px;transform:none;padding:4px 5px 9px;font-size:13px}
+#rink-chart svg{display:block;width:100%;height:auto;aspect-ratio:92/66}
+#rink-beat{width:100%;height:6px;border-radius:8px;overflow:hidden;margin:6px 0;background:linear-gradient(90deg,#456373 33%,#198f8a 33% 74%,#456373 74%)}
+#rink-beat i{display:block;width:100%;height:100%;background:#afdeff;transform-origin:0 50%}
+#rink-beat.lit i{background:#ffce68}
+#rink-cue{top:calc(var(--y) + 111px);left:71%;background:#fff1cafa;color:#893127;border-radius:18px;padding:7px 17px;font-size:17px;font-weight:800;box-shadow:0 2px 9px #041b3054}
+#rink-count{top:28%;font-size:clamp(34px,6vw,76px);font-weight:850;color:#ffdf8e;line-height:1.25;text-shadow:0 4px 12px #06213a,1px 2px 0 #923b2b}
+#rink .ice-bar{bottom:var(--b);gap:0}
+#rink .ice-bar button{font-size:14px;padding:0 13px}
+#rink .ice-bar button+button{border-left:1px solid #bdb58d}
+#rink-keys{bottom:calc(var(--b) + 53px);padding:7px 16px;font-size:14px;font-weight:700}
+#rink-pads{position:absolute;right:var(--x,19px);bottom:var(--b);gap:9px;align-items:end}
+#rink #rink-pads button{width:86px;height:86px;border:2px solid #ffe4a8;background:var(--jade);font-size:19px;border-radius:50%;padding:0}
+#rink #rink-pads #rink-alt{width:66px;height:66px;font-size:16px}
+#rink.ice-paired #rink-pads{display:none}
+@media(max-width:780px){
+ #rink .ice-row button{padding:0 14px;font-size:15px}
+ #rink .ice-bar button{padding:0 10px;font-size:13px}
+ #rink-chart.ice-frame{width:104px;left:9px;padding:3px 4px 6px}
+ #rink .ice-board{min-width:237px;padding:8px 14px}
+ #rink-task{font-size:14px}
+ #rink .ice-card{padding:20px 16px}
+ #rink .ice-card p{font-size:14px}
+ #rink-keys{font-size:12px}
+}
+@media(max-width:640px){
+ .ice-title{top:calc(var(--y) + 63px);padding:11px 18px}
+ .ice-title strong{font-size:28px}
+ .ice-shelf{padding:13px 8px 5px;width:96%}
+ #rink-how{font-size:13px}
+ #rink .ice-row{gap:5px}
+ #rink .ice-row button{padding:0 9px;font-size:14px}
+ #rink .ice-links :is(button,a){font-size:13px;padding:0 7px}
+ #rink .ice-card h2{font-size:21px}
+ #rink #rink-end{left:50%;max-width:95%;top:unset;bottom:var(--b);transform:translateX(-50%)}
+ #rink .ice-board{top:9px;width:calc(100% - 18px);max-width:365px;min-width:0}
+ #rink-chart.ice-frame{top:111px;width:89px;font-size:12px}
+ #rink-task{font-size:14px}
+ #rink-cue{left:50%;top:202px;font-size:14px;padding:6px 13px}
+ #rink .ice-bar{bottom:calc(var(--b) + 1px)}
+ #rink-pads{right:11px;bottom:calc(var(--b) + 63px);flex-direction:column;align-items:center}
+ #rink #rink-pads button{width:75px;height:75px;font-size:17px}
+ #rink #rink-pads #rink-alt{width:58px;height:58px;font-size:15px}
+}
+@media(max-height:510px){
+ .ice-title,.ice-board{top:6px;padding:7px 19px}
+ .ice-title div{display:none}
+ .ice-title strong{font-size:22px}
+ .ice-shelf{bottom:5px;padding:7px 13px 0}
+ #rink .ice-links :is(button,a){min-height:34px}
+ #rink-how{margin-bottom:4px;font-size:12px}
+ #rink .ice-row button{min-height:39px;font-size:14px}
+ #rink-chart.ice-frame{width:96px;top:6px}
+ .ice-score b{font-size:15px}
+ #rink-task{font-size:14px;min-height:18px}
+ #rink-counts{font-size:12px}
+ #rink-cue{top:auto;left:15px;transform:none;bottom:10px;font-size:13px}
+ #rink-count{top:26%}
+ #rink .ice-card{padding:12px 16px}
+ #rink .ice-card h2{font-size:22px}
+ #rink-pads{bottom:7px;right:16px}
+ #rink #rink-pads button{width:73px;height:73px}
+ #rink .ice-bar{bottom:6px}
+ #rink-keys{bottom:55px;font-size:12px;padding:4px 12px}
+}
+
+/* The brass rail and two enamel markers use the ticket's warm gold edge. */
+#rink.recital #rink-live > :is(.ice-board,#rink-pads,#rink-keys,#rink-chart,#rink-count,#rink-cue),body:has(#rink.recital) #ui #stick{display:none!important}
+#rink.recital .ice-bar{top:var(--y);bottom:auto;left:auto;right:var(--x,18px);transform:none}
+#rink.recital .ice-bar button{padding:0 16px}
+#rink #show-score{left:var(--x,18px);transform:none;top:var(--y);width:254px;padding:9px 16px}
+#show-score div,.show-top,.show-pair{display:flex;justify-content:space-between;align-items:center}
+#show-song,.show-top{font-size:14px;font-weight:750;color:#ffe0a3}
+#show-total{font-size:18px;color:#fff8dc}
+#show-streak,#show-hits{font-weight:700;font-size:14px}
+.show-progress{height:5px;background:#456571;overflow:hidden;border-radius:5px;margin:7px 0}
+.show-progress i{height:100%;width:100%;background:#ffd675;transform-origin:left}
+#show-call{position:absolute;top:9%;left:50%;transform:translate(-50%,-50%);width:max-content;color:#623511;border:2px solid #fff6ce;background:linear-gradient(#fff1bc,#ffcb78);padding:7px 24px;border-radius:30px;font-size:19px;font-weight:800;box-shadow:0 4px 15px #0a161c52}
+#show-call.miss{background:#fff1df;color:#994626}
+#rink #show-strip{width:min(504px,95%);bottom:var(--b);padding:10px 22px 9px;background:linear-gradient(165deg,#16494eF7,#102939F7);box-shadow:0 6px 15px #162e5466,inset 0 0 0 3px #335858}
+#show-strip.now{border-color:#fff9cb;box-shadow:0 0 15px #ffd05eab,inset 0 0 0 2px #feb34d}
+.show-top>*{width:33%}
+#show-act{text-align:left}
+#show-dots{letter-spacing:.14em}
+#show-next{text-align:right}
+.show-pair{margin:5px 0 0}
+.show-pair b{padding:4px 10px;min-width:29%;border-radius:24px;border:1px solid #ffdfba;text-shadow:0 1px 3px #461f2977;white-space:nowrap}
+#show-a{background:#a53740}
+#show-b{background:#08715e}
+#rink #show-pads .light,#rink .show-pair b.light{background:#ffe598;color:#542814;border-color:#fff8df;box-shadow:0 0 9px #ffdc89a1;text-shadow:none}
+#show-move{font-size:23px;letter-spacing:.16em;text-indent:.16em}
+#show-line{position:relative;height:27px;display:flex;align-items:center;justify-content:center}
+#show-line:before{content:'';position:absolute;width:96%;height:2px;background:linear-gradient(90deg,#fc7562,#ffd761,#6bdfbd);opacity:.78}
+#show-line em{display:grid;place-items:center;position:relative;width:24px;height:24px;border:1px solid #ffe7a7;border-radius:50%;background:#462817;color:#ffd366;font-size:20px;font-style:normal;line-height:1}
+#show-line.lit em{background:gold;color:#fff;box-shadow:0 0 13px #ffdc74}
+#show-line i{position:absolute;border:2px solid #fff3cd;left:4%;width:15px;aspect-ratio:1;border-radius:50%;background:#ee504c;transform:translateX(-50%);box-shadow:0 0 8px #ff927a}
+#show-line i+i{background:#00bc89;box-shadow:0 0 8px #55ffd3}
+#show-hint{color:#fff4cf;font-size:15px;line-height:1.4;font-weight:700}
+#show-pads{position:absolute;bottom:var(--b);right:var(--x,18px);display:flex;gap:8px}
+#rink #show-pads button{padding:0 12px;font-size:17px;border:var(--rim);background:var(--jade);border-radius:24px}
+@media(max-width:950px){
+ #rink.ice-season #rink-menu .ice-row button{padding:0 13px;font-size:15px}
+ #rink:not(.ice-paired) #show-strip{bottom:calc(var(--b) + 54px)}
+ #show-pads{left:0;right:0;justify-content:center}
+ #show-call{top:21%}
+}
+@media(max-width:640px){
+ #rink.ice-season #rink-menu .ice-row{display:grid;grid-template-columns:repeat(2,1fr)}
+ #rink.ice-season #rink-menu .ice-row button{min-height:37px;padding:0 4px}
+ #rink #show-score{left:8px;top:9px;width:57%;max-width:234px;padding:8px 9px}
+ #rink.recital .ice-bar{top:9px;right:7px}
+ #rink.recital .ice-bar button{font-size:13px;padding:0 6px}
+ #show-song,#show-hits,#show-streak,.show-top{font-size:12px}
+ #show-dots{letter-spacing:0}
+ #show-total{font-size:15px}
+ #show-hint{font-size:13px}
+ #show-move{font-size:20px}
+ #rink #show-strip{padding:9px 13px}
+ #show-call{top:17%;font-size:15px}
+ .show-pair b{padding:3px 6px;font-size:14px}
+ #show-pads{gap:14px}
+ #rink #show-pads button{padding:0 21px;min-height:48px}
+}
+@media(max-height:510px){
+ #rink #show-score{width:211px;top:6px;left:7px;padding:6px 10px}
+ #show-score :is(small,span),.show-top,#show-hint{font-size:12px}
+ #show-move,#show-total{font-size:16px}
+ #rink.recital .ice-bar{top:6px;right:7px}
+ #rink #show-strip{bottom:5px;width:364px;padding:6px 14px}
+ #rink:not(.ice-paired) #show-strip{bottom:5px}
+ #show-line{height:20px}
+ #show-line em{height:18px;width:18px;font-size:15px}
+ .show-pair{margin:0}
+ .show-pair b{padding:2px 5px;font-size:13px}
+ #show-pads{bottom:6px;left:auto;right:8px;flex-direction:column;gap:5px}
+ #show-call{top:9%;font-size:14px;padding:4px 12px}
+ #rink.ice-season #rink-menu .ice-row button{padding:0 9px;font-size:14px}
+}
+
+#rink.recital #rink-best{white-space:pre-line;line-height:1.7}
+/* The ticket has one column per skill, with the solo options first. */
+#rink.ice-season #rink-menu .ice-ticket{display:grid;grid-template-columns:44px repeat(4,minmax(114px,1fr));gap:9px}
+#rink .ice-ticket b{color:#ffe3a7;font-size:15px}
+#rink .ice-ticket+.ice-ticket{margin-top:9px}
+#rink.ice-season #rink-menu .ice-ticket button{flex-direction:column;gap:4px;padding:7px 12px;font-size:16px;border-radius:15px;min-height:44px}
+#rink .ice-ticket button small{font-size:12px;font-weight:600;opacity:.91}
+#rink .ice-ticket button:hover{filter:brightness(1.12)}
+#rink #rink-classic{color:#ffda8c}
+#lakeStop,#workshop #buildLake{position:absolute;z-index:4;pointer-events:auto;min-height:46px;gap:9px;padding:0 16px;border:1px solid #ffdf9b;background:linear-gradient(#286059,#133f40);color:#fff5d3}
+#lakeStop{left:50%;transform:translateX(-50%);bottom:calc(var(--b) + 76px)}
+#lakeStop span{color:#ffcf76}
+@media(max-width:716px) and (min-height:546px){
+ #lakeStop{bottom:calc(var(--b) + 161px)}
+}
+@media(max-height:545px){
+ #lakeStop{bottom:calc(var(--b) + 96px)}
+}
+#lakeSpin{position:absolute;pointer-events:auto;z-index:4;bottom:calc(var(--b) + 171px);right:calc(var(--r) + 12px);min-height:46px}
+body.rink #ui :is(#tools,#ticket){display:none!important}
+#rink.ice-season #rink-menu .ice-shelf{bottom:calc(var(--b) + 12px)}
+#workshop #buildLake{right:var(--r);top:calc(var(--y) + 78px)}
+.freeTown #workshop #buildLake{right:calc(var(--r) + 101px)}
+@media(max-width:840px),(max-height:565px){
+ #workshop #buildLake{top:calc(var(--y) + 60px);padding:0 11px;font-size:14px}
+}
+@media(max-width:716px){
+ #workshop #buildLake,.freeTown #workshop #buildLake{top:calc(var(--y) + 119px);right:max(7px,var(--right));padding:0 10px}
+ #rink.ice-season #rink-menu .ice-ticket{grid-template-columns:35px repeat(2,minmax(0,1fr));gap:6px}
+ #rink .ice-ticket b{grid-row:span 2;font-size:14px}
+ #rink.ice-season #rink-menu .ice-ticket button{font-size:15px;padding:6px 3px}
+ #rink.ice-season #rink-menu .ice-links{gap:3px}
+ #rink.ice-season #rink-menu .ice-links :is(button,a){padding-inline:6px}
+ #rink.ice-season #rink-menu .ice-shelf{padding:12px 10px 3px;width:min(95%,430px)}
+ #rink-keys{white-space:normal}
+}
+@media(max-width:365px){
+ #workshop #buildLake,.freeTown #workshop #buildLake{top:calc(var(--y) + 168px)}
+}
+@media(max-height:545px){
+ #rink.ice-season #rink-menu .ice-ticket{grid-template-columns:34px repeat(4,minmax(0,1fr));gap:4px}
+ #rink.ice-season #rink-menu .ice-shelf{width:min(97%,620px);padding:7px 9px 0}
+ #rink.ice-season #rink-menu .ice-ticket button{font-size:14px;min-height:37px;padding:3px}
+ #rink .ice-ticket b{grid-row:auto;font-size:13px}
+ #rink .ice-ticket small,.ice-season .ice-title small{display:none}
+ #rink .ice-ticket+.ice-ticket{margin-top:4px}
+ #rink.ice-season #rink-menu #rink-how{font-size:12px;margin:0 0 5px}
+}
+@media(max-height:545px) and (max-width:540px){
+ #rink.ice-season #rink-menu .ice-ticket{grid-template-columns:32px repeat(2,minmax(0,1fr))}
+ #rink .ice-ticket b{grid-row:span 2}
+}
+@media(max-width:360px){
+ #rink.recital .ice-bar button{padding:0 4px;font-size:12px}
+ #rink #show-score{width:54%}
+ #show-song,#show-hits,#show-streak{font-size:10px}
+ #show-total{font-size:13px}
+ #rink .show-pair b{font-size:12px}
+ #rink #show-pads button{padding:0 14px}
+}

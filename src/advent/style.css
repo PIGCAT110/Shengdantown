@@ -1,0 +1,46 @@
+/* Snow drifts behind the boarding pass, never over the ticket text. */
+.advent #boarding{background-position:center,59% 50%;isolation:isolate}
+.advent #boarding::before,.advent #boarding::after{
+  content:"";position:fixed;inset:-245px -110px 0;pointer-events:none;z-index:-1;
+  background-image:radial-gradient(ellipse 2px 2px at 7% 12%,#ffffffe6,transparent),
+    radial-gradient(ellipse 1.2px 1.4px at 39% 84%,#eeeaffab,transparent),
+    radial-gradient(ellipse 2.1px 2.5px at 89% 52%,#fff8ebbf,transparent),
+    radial-gradient(ellipse 3.2px 3.8px at 59% 26%,#f9fbffdd,transparent);
+  background-size:374px 238px;animation:boarding-snow 8s linear infinite
+}
+.advent #boarding::after{opacity:.7;background-size:286px 181px;animation:boarding-flurry 5s linear infinite}
+@keyframes boarding-snow{0%{transform:translate3d(0,0,0)}46%{transform:translate3d(13px,109px,0)}to{transform:translate3d(0,238px,0)}}
+@keyframes boarding-flurry{0%{transform:translate3d(0,0,0)}53%{transform:translate3d(-22px,96px,0)}to{transform:translate3d(0,181px,0)}}
+@media(prefers-reduced-motion:reduce){.advent #boarding::before,.advent #boarding::after{animation:none}}
+.advent .stubActions #find-deer{grid-column:1/-1;background:#8d2730}
+.advent .stubActions [id^="find-"]{background:#214e41;color:#fff4d8}
+.advent #places [id^="meet-"]:not([aria-pressed=true]){background:#dce7cc;color:#224937}
+.advent #loading{
+  isolation:isolate;overflow:hidden;text-shadow:0 2px 12px #081423de;gap:12px;
+  background:radial-gradient(ellipse at 50% 43%,#254975,#0e2439 78%)
+}
+.advent #loading:before{
+  content:"";position:absolute;inset:-24px;z-index:-2;background:url(/platform.png) 55% 48%/cover;
+  opacity:.31;filter:blur(13px) saturate(1.36)
+}
+.advent #loading:after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse at 50% 52%,#051d32ac,#1729451a 69%),linear-gradient(transparent 57%,#0b172cdc)
+}
+.advent #loading canvas{
+  position:static;width:clamp(76px,15vmin,142px);height:auto;pointer-events:none;
+  filter:drop-shadow(0 0 11px #9fdcff91);animation:arrival 6.6s ease-in-out infinite alternate
+}
+.advent #loading small{
+  position:absolute;bottom:max(6vh,env(safe-area-inset-bottom));color:#fff3dc;
+  font:400 clamp(12px,1.9vmin,15px)/1.65 "Microsoft YaHei","PingFang SC",sans-serif;
+  padding:0 12px;max-width:100%
+}
+.advent #loading i{width:min(219px,55vw);margin-top:9px}
+.advent #phase{color:#fff5e4}
+@keyframes arrival{
+  from{transform:translateY(-6px) rotate(-9deg)}to{transform:translateY(4px) rotate(23deg)}
+}
+@media(max-height:415px){.advent #loading small{display:none}.advent #loading{gap:6px}}
+@media(prefers-reduced-motion:reduce){.advent #loading canvas{animation:none}}
+.advent #loading.still canvas,.advent #loading.still i:before{animation:none}

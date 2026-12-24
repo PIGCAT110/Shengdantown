@@ -1,0 +1,103 @@
+#rideTicket,#rideAlbum{margin:0 0 9px;width:100%}
+#rideAlbum{border-radius:12px;background:#ffedc6;border:1px solid #996337}
+.ride.night #way svg{width:21px}
+#dispatch,#landscapes{width:min(790px,94vw);max-width:96vw;max-height:94dvh;background:repeating-linear-gradient(45deg,#a86c2606 0 1px,transparent 1px 5px),linear-gradient(120deg,#fffbdf,#f5d7a9);border:2px solid #ffda91;box-shadow:0 0 0 3px #704023,0 16px 80px #150d28a3;border-radius:18px;color:#412b1c;padding:0;overscroll-behavior:contain;scrollbar-width:thin}
+#dispatch::backdrop,#landscapes::backdrop{background:#14122873;backdrop-filter:blur(4px)}
+#dispatch.winterFare::backdrop{background:radial-gradient(ellipse at 50% 46%,#1c224368,#0d152fb3);backdrop-filter:none}
+#dispatch header,#landscapes header{display:flex;align-items:center;gap:14px;padding:17px 26px;background:linear-gradient(110deg,#113e35,#2b6150);color:#ffefcc;outline:1px dashed #d9aa61;outline-offset:-6px;border-bottom:2px solid #98643a;font:700 22px 'STZhongsong',serif;letter-spacing:.12em}
+#seatMark,#landscapes header button{margin-left:auto;font:14px 'Microsoft YaHei',sans-serif;letter-spacing:.11em;color:#ffdb9e}
+#dispatch section{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:32px;padding:29px 30px 20px}
+#dispatch figure,#revisit{position:relative;padding:9px;background:#fff8e3;box-shadow:0 3px 13px #3823174a;margin:0;transform:rotate(-3deg)}
+#dispatch figure:before,#revisit:before{content:"";width:33%;height:18px;position:absolute;background:#d39451a1;left:33%;top:-9px;transform:rotate(6deg);z-index:1}
+#still{position:relative;aspect-ratio:1.5;display:grid;place-items:center;color:#fff1d4;text-shadow:0 2px 6px #1b1006;font-weight:700;background:linear-gradient(#27355622,#1e1c2b6b),url('/platform.png') center / cover}
+#still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#dispatch figcaption,#revisit figcaption{text-align:center;padding-top:9px;font:700 16px 'STZhongsong',serif;color:#56371b}
+#dispatch label{font-size:20px;font-weight:700}
+#dispatch select{display:block;width:100%;margin:12px 0 8px;min-height:46px;border:1px solid #b98b51;border-radius:11px;background:#fff6dd;padding:0 10px;font:inherit;color:var(--ink);cursor:pointer}
+#dispatch p{font-size:14px;line-height:1.65;margin:12px 0 0}
+#sockets{display:flex;gap:8px;margin:14px 0 8px}
+#sockets span{flex:1;display:grid;place-items:center;padding:8px 0;border:1px dashed #b47a45;border-radius:10px;font-size:14px}
+#sockets .latched{background:#1b5145;color:#fff6da;border-color:#fff1af;outline:2px solid #194437}
+#printHint{color:#8e371e;min-height:46px}
+#dispatch footer{display:flex;justify-content:flex-end;gap:24px;padding:15px 30px;border-top:1px dashed #98532385}
+#punchIn,#resumeBoth{border-radius:12px;background:linear-gradient(180deg,#b6402c,#903120);color:#fff4d7;box-shadow:inset 0 0 0 2px #ffdea877,0 2px 3px #6929114a;padding:0 35px;min-height:48px}
+#dispatch button:disabled,#carriage button:disabled{opacity:.52;cursor:default}
+/* Keep signing, waiting and hover on the same paint path. Native controls
+   still own focus, keyboard handling and the disabled state. */
+#dispatch.stampedFare button{filter:none;scale:none}
+#dispatch.stampedFare button:disabled{opacity:1;color:#846146}
+#dispatch.stampedFare #punchIn:hover:enabled{color:white;text-decoration:underline}
+#dispatch.stampedFare #punchIn:active:enabled{color:#ffdda1}
+#dispatch.stampedFare #backTown:hover:enabled{color:#963829;text-decoration:underline}
+#dispatch.stampedFare #punchIn:disabled{color:#ffdec4}
+#dispatch.stampedFare select{appearance:none;padding-right:33px;background:#fff6dd url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23876242' stroke-width='2'/%3E%3C/svg%3E") right 12px center no-repeat}
+#dispatch.stampedFare select:disabled{opacity:1;color:#815f45;cursor:default}
+/* Keep the paper and perforations in place. Only change the printed ink. */
+#dispatch.stampedFare #sockets span{outline:none;border:1px dashed #9d754d;background:#fff4d8;color:#765136;font-weight:600}
+#dispatch.stampedFare #sockets .latched{color:#135042}
+#dispatch.stampedFare #punchIn{min-width:146px}
+#dispatch.stampedFare :is(#printHint,#sockets,#preference,#punchIn,#backTown){will-change:transform}
+#dispatch.stampedFare button:disabled{filter:none}
+#dispatch.stampedFare #backTown{min-width:86px}
+@media(max-width:640px){#dispatch.stampedFare #punchIn{min-width:118px}#dispatch.stampedFare #backTown{min-width:64px}}
+.riding #ui>:not(#carriage,#tools,#linkState),.riding #gear,.riding #light{display:none!important}
+.riding #town{pointer-events:none}
+.riding #tools{z-index:4}
+.riding #linkState{top:calc(var(--y) + 76px)}
+#carriage,#pan{position:absolute;inset:0}
+#pan{pointer-events:auto;touch-action:none;cursor:grab}
+#pan:active{cursor:grabbing}
+#sill{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 5px #431e18,inset 0 0 0 11px #93512b,inset 0 0 0 13px #ebb572,inset 0 0 0 18px #3b2014,inset 0 0 32px 20px #21101b90;border-radius:10vw 10vw 1vw 1vw;outline:9vw solid #48241d}
+#railNow{position:absolute;top:var(--y);left:50%;transform:translateX(-50%);padding:9px 22px 11px;text-align:center;background:#112a34cf;color:#fff3cf;border:1px solid #f3ca8baa;border-radius:14px;letter-spacing:.14em;min-width:168px}
+#railNow div{margin-top:6px;border-radius:6px;background:#ecce9b50;overflow:hidden}
+#railNow i{display:block;height:3px;transform-origin:left;background:#ffd690;box-shadow:0 0 8px #ffec87}
+#rideTools,#resumeRide,#trainNote{position:absolute;bottom:var(--b);left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;gap:4px;padding:4px 7px}
+#rideTools button{padding:0 16px}
+#rideTools button:hover,#rideTools .sealed{background:#ffe0a6;color:#4a2415}
+#rideTools .sealed svg,#rideTools button:hover svg{color:inherit}
+#revisit{position:absolute;left:calc(var(--x) + 14px);top:calc(var(--y) + 18px);width:clamp(150px,17vw,290px);box-shadow:0 6px 20px #12091282}
+#revisit img{display:block;width:100%}
+#revisit figcaption{font-size:14px;line-height:1.5}
+#trainNote{bottom:calc(var(--b) + 72px);background:#0c212ace;color:#fff3d9;text-align:center;border-radius:18px;font-size:14px;padding:8px 16px}
+#pinpoint{position:absolute;top:0;left:0;white-space:nowrap;background:#fff0c9;color:#6b2116;border:2px solid #c44223;border-radius:23px;padding:6px 11px;box-shadow:0 2px 14px #331e0566;font-weight:700;font-size:14px}
+#pinpoint:before{content:"";position:absolute;inset:-9px;border:2px solid #fff1ac;border-radius:29px;box-shadow:0 0 22px #ffcb62}
+#resumeRide{bottom:50%;transform:translate(-50%,50%);text-align:center;border-radius:21px;display:grid;gap:14px;padding:22px 34px}
+#resumeRide span{color:#ffdfa5}
+#seatMail{position:absolute;right:var(--r);bottom:calc(var(--b) + 76px);padding:19px;width:min(340px,87vw);max-height:55dvh;overflow:auto;pointer-events:auto;background:linear-gradient(110deg,#fff6db,#f5d59d);border:3px double #9e673f;border-radius:13px;color:#50220e;box-shadow:0 5px 26px #17132587}
+#seatMail p{overflow-wrap:anywhere;line-height:1.8;margin-bottom:4px}
+#seatMail img{width:100%;border:6px solid #fff5e5}
+#fold{float:right;color:#215446;border:1px solid #996233;padding:0 15px;margin:0 0 8px 8px}
+#landscapes section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px;padding:20px}
+#landscapes a{display:block;color:#562615;font-size:15px;text-align:center;text-decoration:none;background:#fff8ea;padding:9px;box-shadow:0 2px 6px #5c39242b}
+#landscapes img{display:block;width:100%;max-height:60dvh;object-fit:contain;margin-bottom:6px}
+@media(max-width:690px){
+ #dispatch section{grid-template-columns:1fr;padding:22px 20px 6px;gap:14px}
+ #dispatch figure{width:70%;margin:auto;max-width:252px;padding:6px}
+ #dispatch figcaption{padding-top:5px;font-size:14px}
+ #dispatch header{padding:16px;font-size:18px;gap:6px}
+ #seatMark{font-size:12px}
+ #dispatch label{font-size:17px}
+ #dispatch p{font-size:13px;margin-top:6px}
+ #dispatch select{margin-top:6px}
+ #dispatch footer{padding:11px 18px;justify-content:space-around}
+ #rideTools button{padding:0 9px;font-size:14px}
+ #rideTools svg{display:none}
+ #revisit{top:calc(var(--y) + 75px);width:128px;left:22px;padding:6px}
+ #revisit figcaption{font-size:12px;padding-top:3px}
+ #railNow{min-width:135px;font-size:14px}
+}
+@media(max-height:500px){
+ #dispatch section{grid-template-columns:1fr 1.32fr;gap:18px;padding:12px 21px 5px}
+ #dispatch figure{max-width:239px;margin:auto}
+ #dispatch label{font-size:16px}
+ #dispatch p{font-size:13px;margin:5px 0}
+ #printHint{min-height:24px}
+ #dispatch select,#sockets{margin:5px 0}
+ #dispatch header,#dispatch footer{padding:9px 23px}
+ #sockets span{padding:5px}
+ #revisit{width:136px;left:23px;top:24px;padding:6px}
+ #revisit figcaption{font-size:12px;padding-top:3px}
+ #railNow{font-size:13px;padding:6px 12px;top:11px;min-width:128px}
+ #rideTools{bottom:9px}
+ #trainNote{bottom:71px}
+}

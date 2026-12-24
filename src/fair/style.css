@@ -1,0 +1,21 @@
+#stalls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 16px;padding:9px 16px 12px;border:1px dashed #b97f42;border-radius:13px;background:#fbefd3}
+#stalls b{letter-spacing:.12em;color:#193f36;font-size:18px}
+#market #stalls small{display:block;margin-top:3px}
+#market #stalls .row{margin:0;flex-wrap:nowrap}
+#stalls button{white-space:nowrap}
+#market #choices button.lit{outline:4px solid #e6a132;outline-offset:0}
+#market .tileKeys{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#market .tileKeys button{min-height:44px;border:1px solid #b57a43;background:#fff5d8;color:#4c311c;border-radius:10px}
+#market .tileKeys button.chosen{background:#216453;color:white}
+#market .pick small{display:block;padding-top:12px;line-height:1.5}
+.fair #items button[hidden]{display:none}
+@media(max-width:600px){
+ #market #stalls{padding:8px;flex-wrap:wrap}
+ #market #stalls b{font-size:16px}
+ #market #stalls small{font-size:12px;max-width:132px}
+ #market #stalls button{font-size:13px}
+ #market #stalls .row{flex:auto}
+ #market .caption{min-width:0}
+ .fair #items{max-height:32dvh;overflow-y:auto}
+ .fair #items button{touch-action:pan-y}
+}

@@ -1,0 +1,30 @@
+# Local installations, player data, test workspaces and machine shortcuts
+node_modules/
+/data/
+/tmp/
+/logs/*
+!/logs/docs-baseline.json
+*.sqlite*
+*.db
+*.log
+*.lnk
+/Generic PnP Monitor (Display) *.mp4
+*.tmp
+*.bak
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+.railway/
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.local

@@ -1,0 +1,96 @@
+/* Keep the ordinary ticket and personal camera. The sports controls occupy
+   the tool shelf only while a skier or skater has it unfolded. */
+.inFrost #ui :is(#music,#duetBar,#activity,#startYard,#forTwo,#photo,#playBar,#tugs,#rideTools),
+.onCourse #ui #partner{display:none!important}
+.inFrost #ui #toast{top:auto;bottom:calc(var(--b) + 77px);z-index:6}
+#frost{position:absolute;inset:0;pointer-events:none;z-index:4;font-size:15px;--fc:#ffda90;--fd:#123e39;font-variant-numeric:tabular-nums}
+#frost-head,#frost-dock,#frost-call,#frost-end{position:absolute;left:var(--safeMid,50%);transform:translateX(-50%);width:max-content;max-width:calc(100% - 22px)}
+#frost-head{top:var(--y);display:grid;justify-items:center;border-radius:21px;padding:9px 22px 10px;gap:3px;min-width:292px;text-align:center;background:linear-gradient(155deg,#22574fef,#0c332ff5)}
+#frost-head:before,#frost-end:before{content:"";position:absolute;inset:4px;border:1px dashed #fddf9f69;border-radius:17px;pointer-events:none}
+#frost-title{display:flex;align-items:center;justify-content:center;gap:11px;white-space:nowrap;line-height:1.25}
+#frost-name{letter-spacing:.07em;font-size:17px}
+#frost-title svg{width:21px;height:21px}
+#frost-score{font-weight:800;font-size:17px;color:#ffde92}
+#frost-watch{border-left:1px solid #c4b079;padding-left:10px}
+#frost-tip{font-size:14px;color:#fff0ce}
+#frost-marks{display:flex;gap:4px;align-items:center;width:100%}
+#frost-marks i{border-radius:2px;flex:1;height:5px;background:#71908b}
+#frost-marks i.now{background:white}#frost-marks i.lit{background:#ffc663}#frost-marks i.miss{background:#cb6e6f}
+#frost-marks small{font-weight:bold;margin-left:6px;color:#d1ece1}
+#frost-call{top:calc(var(--y) + 110px);background:#ffe3a5;color:#602e15;border-radius:22px;border:2px solid #fff3ce;box-shadow:0 3px 11px #1923333d;padding:5px 18px;font-weight:800;font-size:17px}
+#frost-route{position:absolute;left:var(--x);top:calc(var(--y) + 112px);width:140px;border-radius:24px;overflow:hidden;background:#0d3834e0}
+#frost-route svg{width:100%;height:auto;stroke:none}
+#frost-dock{bottom:var(--b);padding:5px;gap:2px;pointer-events:auto}
+#frost-dock button,#frost-mate{padding:0 15px;font-weight:bold}
+#frost-mate{color:var(--cream);text-decoration:none;display:flex;align-items:center;min-height:44px;border-radius:22px;white-space:nowrap}
+#frost :is(#frost-solo,#frost-accept,#frost-retry){color:#533017;background:linear-gradient(#ffebbc,#f7c472);box-shadow:inset 0 -2px 0 #b67837}
+#frost :is(#frost-invite,#frost-mate){color:white;background:#a43234;box-shadow:inset 0 0 0 1px #fcae7d}
+#frost-skill{--ring:#8ae8df;position:absolute;right:calc(var(--r) + 16px);bottom:calc(var(--b) + 82px);width:93px;height:93px;border-radius:50%;background:conic-gradient(var(--ring) var(--charge),#293d3d 0);box-shadow:0 3px 0 #542f1b,0 5px 18px #0a1e38aa,inset 0 0 0 2px #fde4a6;flex-direction:column;isolation:isolate;gap:0;color:#fff5d8;touch-action:none}
+#frost-skill:before{content:"";position:absolute;inset:6px;background:radial-gradient(ellipse at top,#397464,#103e37);border:2px solid #694d31;border-radius:50%;z-index:-1}
+#frost-skill strong{font-size:20px;letter-spacing:.05em}
+#frost-skill small{font-size:12px;opacity:.87}
+#frost-skill.gold{--ring:#ffde81;color:#fff5d5;box-shadow:0 0 24px #ffd060,inset 0 0 0 3px #ffe4a0}
+#frost-skill.gold:before{background:radial-gradient(ellipse at top,#df6446,#9c2626)}
+#frost-pace{position:absolute;left:var(--safeMid,50%);transform:translateX(-50%);bottom:calc(var(--b) + 68px);padding:5px 14px;font-weight:700;font-size:14px;white-space:nowrap;background:#163c38db}
+#frost.atRink #frost-end{left:var(--x);transform:none;top:38%;font-size:14px;padding-inline:20px}
+#frost.shared #frost-pace{font-size:16px;padding-inline:21px}
+.inFrost #ui:has(#frost.shared) #view{display:none}
+@media(max-aspect-ratio:122/100){
+ #frost.atRink #frost-end{top:auto;bottom:calc(var(--b) + 72px);left:var(--safeMid,50%);transform:translateX(-50%);padding:12px 19px;font-size:13px}
+ #frost.atRink #frost-rank{font-size:17px}
+ #frost.atRink #frost-result{font-size:18px;margin:0}
+ #frost.atRink #frost-goal{margin-top:4px;padding-top:4px}
+}
+@media(max-width:720px){
+ #frost-pace{bottom:calc(var(--b) + 61px);padding:5px 8px;font-size:12px}
+}
+@media(max-width:508px){
+ #frost-pace{bottom:calc(var(--b) + 134px);max-width:calc(100vw - 204px);white-space:normal;text-align:center}
+ #frost.atRink #frost-end{bottom:calc(var(--b) + 155px)}
+}
+#frost-open{position:absolute;left:var(--x);top:calc(var(--y) + 97px);padding:0 14px}
+#frost-end{top:26%;padding:25px 32px 27px;background:linear-gradient(160deg,#fff6dc,#fad293);border:2px solid #915626;color:#1c463d;border-radius:22px;box-shadow:0 10px 30px #081b3966;text-align:center;font-weight:700}
+#frost-end:before{border-color:#bc8547;inset:7px}
+#frost-end small{display:block;color:#ae4d26;letter-spacing:.14em;font-size:25px}
+#frost-result{display:block;font-size:23px;margin-bottom:9px}
+#frost-goal{font-size:13px;border-top:1px dashed #ba884c;margin-top:12px;padding-top:9px;color:#7a431d}
+@media(max-width:1030px){
+ .inFrost #ui #light,.inFrost #ui #punch{display:none!important}
+ #frost-head{left:54%}
+ #frost-dock button,#frost-mate{padding-inline:11px}
+}
+@media(max-width:810px){
+ .inFrost #ui #ticket{width:126px;padding:9px}
+ .inFrost #ui #ticket :is(small,[data-icon=rail]){display:none}
+ #frost-head{left:50%;min-width:246px;font-size:14px;padding:8px 15px}
+ #frost-name,#frost-score{font-size:15px}
+ #frost-dock{font-size:14px}
+ #frost-dock button,#frost-mate{padding-inline:9px}
+ #frost-route{width:102px}
+}
+@media(max-width:640px) and (min-height:481px){
+ #frost-head{top:calc(var(--y) + 74px);max-width:95vw}
+ #frost-head #frost-title{gap:7px}
+ #frost-call{top:calc(var(--y) + 174px);font-size:14px}
+ #frost-route{top:calc(var(--y) + 214px);width:82px}
+ #frost-skill{bottom:calc(var(--b) + 145px);width:81px;height:81px;right:var(--r)}
+ #frost-open{top:calc(var(--y) + 118px)}
+ #frost-end{padding-inline:17px;font-size:14px}
+ #frost-result{font-size:20px}
+ #frost-dock button,#frost-mate{padding-inline:clamp(4px,1.55vw,10px)}
+ #frost-dock{font-size:clamp(12px,3.68vw,15px)}
+ .inFrost #ui #viewBar{bottom:calc(var(--b) + 71px)}
+}
+@media(max-height:480px){
+ .inFrost #ui #ticket{width:105px;min-width:0}
+ #frost-head{top:7px;min-width:228px;padding:7px 11px;font-size:13px;gap:1px}
+ #frost-tip{font-size:12px}
+ #frost-skill{width:74px;height:74px;bottom:calc(var(--b) + 61px)}
+ #frost-call{top:84px;font-size:14px}
+ #frost-dock{font-size:13px;bottom:6px}
+ #frost-dock button,#frost-mate{padding-inline:7px}
+ #frost-route{width:80px;top:calc(var(--y) + 72px)}
+ #frost-end{top:21%;padding:14px 24px;font-size:13px}
+ #frost-goal{padding-top:4px;margin-top:6px}
+ #frost-result{font-size:19px;margin:0}
+}

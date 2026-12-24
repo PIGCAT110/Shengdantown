@@ -1,0 +1,63 @@
+<svg width="0" height="0" style="display:none" aria-hidden="true"><defs>
+ <symbol id="wool" viewBox="0 0 56 52">
+  <path fill="currentColor" stroke="none" d="M8 35C8 2 45 2 48 35Z"/><circle cx="28" cy="8" r="7" fill="currentColor"/>
+  <g stroke="#fff7d6" stroke-width="2.1" opacity=".53"><path d="M14 32q1-11 8-16M22 32l3-15m5 0 3 15m1-16q8 7 8 16"/><path d="m16 24 5 4 6-4 6 4 6-4"/></g>
+  <rect x="5" y="32" width="46" height="13" rx="5" fill="currentColor" stroke="#562113" stroke-width="1"/>
+  <path d="M10 36v5m5-5v5m5-5v5m5-5v5m5-5v5m5-5v5m5-5v5m5-5v5" stroke="#ffe7ab" opacity=".48"/>
+ </symbol>
+ <symbol id="paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none">
+  <ellipse cx="4" cy="10" rx="2" ry="3"/><ellipse cx="9" cy="6" rx="2" ry="3"/>
+  <ellipse cx="15" cy="6" rx="2" ry="3"/><ellipse cx="20" cy="10" rx="2" ry="3"/>
+  <path d="M5 18Q12 4 19 18Q20 23 12 20Q4 23 5 18Z"/></g></symbol>
+ <symbol id="mitt" viewBox="0 0 24 24"><path d="M7 18C4 14 1 12 3 10Q5 9 7 11V6C7 0 19 0 19 7Q20 13 17 18Z" fill="currentColor"/><path d="M7 21h10M12 6v7m-3-5 6 3m0-3-6 3" stroke="#ffedbe" stroke-width="1.6"/></symbol>
+</defs></svg>
+<div id="boarding">
+ <div class="stock">
+  <div class="linehead"><span>雪松铁路</span><span>❄</span><span>12 月 24 日</span></div>
+  <h1>雪松镇</h1>
+  <div class="express">平安夜末班车</div>
+  <div class="split"><span id="passType">双人车票</span></div>
+  <form id="begin">
+   <label for="nickname"><span id="seatLabel">第一位旅客</span><small>免注册 · 最多 10 个字</small></label>
+   <input id="nickname" required autocomplete="off" maxlength="20" placeholder="写下你的昵称" enterkeyhint="done">
+   <div class="wardrobe" id="outfits" role="group" aria-label="挑一身冬装"></div>
+   <div class="vacant" id="vacancy">第二位旅客 <i></i> 等待邀请</div>
+   <button type="submit" class="primary" id="enter">领取双人车票</button>
+  </form>
+  <div id="boardingNotice" role="status"></div>
+  <div id="returns"></div>
+  <a href="/" id="fresh" hidden>另领一张车票</a>
+ </div>
+</div>
+<template id="hud">
+ <button id="partner" class="pine" hidden></button>
+ <div id="duetBar" class="pine">
+  <button id="progress"><span id="whosNext" aria-live="polite"></span><span id="punch"></span></button>
+  <button id="assist"><svg aria-hidden="true"><use href="#paw"/></svg><span>请猫代敲</span></button>
+ </div>
+ <button id="linkState" class="pine" hidden></button>
+</template>
+<template id="boardingStub">
+ <section id="stub" hidden>
+  <div id="roll"></div>
+  <div id="duoSeats"></div>
+  <div id="stamps" hidden>
+   <div><b>♨</b>温暖</div><div><b>♫</b>欢乐</div><div><b>☆</b>星光</div>
+  </div>
+  <div id="share" hidden>
+   <p id="shareHelp">把第二座留给同伴。邀请只供入座，回访用各自的浏览器。</p>
+   <button id="copyInvite" class="primary">复制第二座邀请</button>
+   <input readonly id="manualLink" aria-label="手动复制邀请地址" hidden>
+   <a id="another" target="_blank" rel="noopener noreferrer">在本机另开一窗入座 ↗</a>
+  </div>
+  <button id="replay" class="primary" hidden>再听一遍</button>
+  <div class="stubActions"><button id="placesMenu">去别处走走</button><button id="toBell">回到站台</button>
+   <button id="tailor">更换冬装</button><button id="callCat">去逗小橘</button></div>
+  <div id="dressing" hidden>
+   <div id="newCoats" class="wardrobe" role="group" aria-label="换一身冬装"></div>
+   <button id="wear" class="primary">穿上这身</button>
+  </div>
+  <p id="receipt" role="status"></p>
+  <a href="/" id="leave">离开并保留座位</a>
+ </section>
+</template>

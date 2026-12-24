@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雪松镇 · 平安夜末班车</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<main id="app">
+  <canvas id="scene" aria-label="可漫游的雪松镇三维场景"></canvas>
+  <canvas id="measure" hidden></canvas>
+  <div class="brand">
+    <svg class="crest" viewBox="0 0 60 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <path d="M6 48V27a24 24 0 0 1 48 0v21M11 54h38M15 59h30M16 45h28l-2-20q-12-6-24 0zm4 1-6 8m26-8 6 8M18 35h24M30 24v11"/>
+      <circle cx="22" cy="40" r="1.3"/><circle cx="38" cy="40" r="1.3"/>
+      <path fill="currentColor" stroke="none" d="m30 6 1.6 5.3 5.4 1.6-5.4 1.6L30 20l-1.6-5.5-5.4-1.6 5.4-1.6z"/>
+    </svg>
+    <div><h1>雪松镇</h1><small>平安夜末班车</small></div>
+    <div class="edition">T01<br>米制灰盒</div>
+  </div>
+  <nav class="tools">
+    <button id="ruler" title="显示或隐藏量尺 (R)" aria-pressed="false"><i data-icon="ruler"></i><span>量尺</span></button>
+    <button id="mapOpen" title="全镇地图 (M)"><i data-icon="map"></i><span>地图</span></button>
+    <button id="help" aria-label="操作说明" title="操作说明"><i data-icon="help"></i></button>
+  </nav>
+  <button class="compass" id="radar" aria-label="展开地图"><canvas id="mini" width="368" height="368"></canvas></button>
+  <div id="coords"></div>
+  <div id="hints"><span><kbd>W A S D</kbd> 行走</span><span><i data-icon="drag"></i>拖动环视</span><span><i data-icon="wheel"></i>滚轮调距</span></div>
+  <div id="stick" aria-label="拖动行走"><b></b></div>
+  <section id="ticket">
+    <div class="paper">
+      <div class="heading">
+        <button id="route" aria-expanded="false"><span id="number">01</span><strong id="name"></strong><i data-icon="down"></i></button>
+        <button id="reset" title="回到路线起点" aria-label="回到起点"><i data-icon="reset"></i></button>
+      </div>
+      <div class="strip"><b id="bar"></b></div>
+      <div class="stats"><span><b id="metres"></b><small id="total"></small></span><span class="time"><i data-icon="clock"></i><b id="timer">00:00.0</b></span></div>
+      <div class="transport"><button id="play"></button><button id="speed" title="切换模拟速度">1×</button></div>
+    </div>
+    <div id="routeList" hidden></div>
+  </section>
+  <output id="toast" hidden></output>
+</main>
+<dialog id="atlas">
+  <header><h2>雪松镇地图</h2><button class="close" aria-label="关闭地图"><i data-icon="close"></i></button></header>
+  <section class="layout">
+    <div class="mapPane"><canvas id="map" width="1024" height="1024" aria-label="地图，依次点两处测量平面距离"></canvas></div>
+    <aside>
+      <h3>路线选择</h3><div id="atlasRoutes"></div>
+      <h3>快速定位</h3><div id="stops"></div>
+      <div class="caliper"><i data-icon="ruler"></i><span id="tape">在图上依次点两处测直线距离</span><button id="clear">清除</button></div>
+      <div class="key"><b>30 m</b> / 格　·　核心镇区 180 m 见方</div>
+    </aside>
+  </section>
+</dialog>
+<dialog id="guide">
+  <header><h2>漫游指南</h2><button class="close" aria-label="关闭说明"><i data-icon="close"></i></button></header>
+  <dl>
+    <dt>自由行走</dt><dd>用 WASD 或方向键移动，拖动画面环视，滚轮调远近。按 Shift 快走。触屏用摇杆行走。</dd>
+    <dt>路线步测</dt><dd>点路线名称换线，按空格开始或暂停。计时按场景时间累计，倍速只加快回放。移动可退出步测，↺ 回起点。</dd>
+    <dt>地图与量尺</dt><dd>M 打开地图，选地点可直接抵达。点两个位置量平面直线。R 显示实景尺寸，拖动能换观察方向。</dd>
+    <dt>铁路巡测</dt><dd>铁路由独立测量车沿轨行驶。步行请走北侧跨线桥。需要回镇时，可从地图选择车站。</dd>
+  </dl>
+</dialog>
+<div id="error" hidden></div>
+<script>__CODE__</script>
+</body></html>

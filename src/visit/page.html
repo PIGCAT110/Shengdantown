@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#193c36">
+<title>雪松镇 · 平安夜末班车</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="tones"></defs></svg>
+<canvas id="town" aria-label="雪松镇，拖动环视，方向键或摇杆行走" tabindex="0"></canvas>
+<div id="shade"></div>
+<main id="hud">
+  <button id="ticket" aria-label="打开车票与邀约">
+    <svg class="paper" preserveAspectRatio="none" viewBox="0 0 278 86" aria-hidden="true">
+      <defs>
+        <linearGradient id="paper" x2="0.18" y2="1"><stop stop-color="#fffbdf"/><stop offset=".49" stop-color="#fff0d4"/><stop offset="1" stop-color="#f4d5a8"/></linearGradient>
+        <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M.5.5h1m1 2h1" stroke="#a66739" stroke-opacity=".12"/></pattern>
+        <path id="edge" d="M15 2H263Q263 14 276 15V35A8 8 0 0 0 276 51V71Q263 71 263 84H15Q15 71 2 71V51A8 8 0 0 0 2 35V15Q15 15 15 2Z"/>
+      </defs>
+      <use href="#edge" fill="url(#paper)" stroke="#7c4c2a" stroke-width="2"/>
+      <use href="#edge" fill="url(#grain)"/>
+      <path d="M19 7H259Q260 17 271 19V32Q257 43 271 54V67Q260 68 259 79H19Q18 68 7 67V54Q21 43 7 32V19Q18 17 19 7Z" fill="none" stroke="#995f31" stroke-dasharray="5 2" stroke-width="1.2"/>
+    </svg>
+    <span class="engine" data-icon="rail"></span>
+    <span class="ticketWords"><strong>平安夜筹备 <b>0/3</b></strong><span><i data-icon="star"></i><span id="quest">邀请阿岚同行</span></span></span>
+  </button>
+  <div id="actions">
+    <span id="clock" class="pine"><i data-icon="moon"></i>16:35</span>
+    <button id="sound" class="pine round" aria-label="开启按键音" data-icon="mute"></button>
+    <button id="settings" class="pine round" aria-label="设置与操作" data-icon="gear"></button>
+  </div>
+  <button id="friend" aria-label="同伴与邀约"><span></span></button>
+  <span id="self" hidden>我</span>
+  <div id="normal">
+    <button id="location" class="pine pill" title="选择地点 M"><i data-icon="pin"></i><span>车站</span><i data-icon="up"></i></button>
+    <div id="stick" aria-label="拖动摇杆行走" role="group"><span></span></div>
+    <div id="modes">
+      <button class="pine round" id="reset" title="朝向复位 R" aria-label="朝向复位" data-icon="aim"></button>
+      <button class="pine pill" id="view" title="切换第一人称与近跟 V"><i data-icon="eye"></i><span>第一人称</span><kbd>V</kbd></button>
+    </div>
+    <nav id="belt" class="pine sewn" aria-label="随身工具">
+      <button id="build" title="街区建造 B"><i data-icon="hammer"></i>建造</button>
+      <button id="bag"><i data-icon="bag"></i>背包</button>
+      <button id="photo"><i data-icon="camera"></i>拍照</button>
+      <button id="emote"><i data-icon="smile"></i>表情</button>
+    </nav>
+  </div>
+  <div id="planner" hidden>
+    <div id="mapControl" class="pine">
+      <button id="plus" aria-label="放大" data-icon="add"></button>
+      <button id="minus" aria-label="缩小" data-icon="sub"></button>
+      <button id="turnLeft" aria-label="视角左转" data-icon="left"></button>
+      <button id="turnRight" aria-label="视角右转" data-icon="right"></button>
+      <button id="here" aria-label="回到我身边" data-icon="aim"></button>
+    </div>
+    <div id="planBar">
+      <span id="instruction" class="tip"></span>
+      <nav class="pine sewn" aria-label="试摆工具">
+        <button id="leave"><i data-icon="back"></i>退出</button>
+        <button id="rotate"><i data-icon="right"></i>转旗</button>
+        <button id="confirm"><i data-icon="flag"></i>放旗</button>
+      </nav>
+    </div>
+  </div>
+</main>
+<div id="finder" hidden>
+  <button id="exitPhoto" class="pine round" aria-label="返回" data-icon="back"></button>
+  <button id="shutter" aria-label="保存本机画面"></button>
+</div>
+<dialog id="panel" aria-labelledby="heading">
+  <header><h1 id="heading"></h1><button id="close" aria-label="关闭" data-icon="close"></button></header>
+  <section id="content"></section>
+</dialog>
+<div id="note" class="tip" role="status" hidden></div>
+<div id="loading" class="tip">雪松镇 · 正在铺雪…</div>
+<script>__CODE__</script>
+</body></html>

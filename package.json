@@ -1,0 +1,33 @@
+{
+  "name": "cedar-town",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "t15": "node scripts/build.cjs --t15 && node server/t04.js --t15",
+    "t13": "node scripts/build.cjs --t13 && node server/t04.js --t13",
+    "t12": "node scripts/build.cjs --t12 && node server/t04.js --t12",
+    "t11": "node scripts/build.cjs --t11 && node server/t04.js --t11",
+    "t10": "node scripts/build.cjs --t10 && node server/t04.js --t10",
+    "t09": "node scripts/build.cjs --t09 && node server/t04.js --t09",
+    "t08": "node scripts/build.cjs --t08 && node server/t04.js --t08",
+    "t07": "node scripts/build.cjs --t07 && node server/t04.js --t07",
+    "t06": "node scripts/build.cjs --t06 && node server/t04.js --t06",
+    "t05": "node scripts/build.cjs --t05 && node server/t04.js --t05",
+    "t04": "node scripts/build.cjs --t04 && node server/t04.js",
+    "build": "node scripts/build.cjs",
+    "compare": "node tests/compare.cjs",
+    "test": "node --test tests/*.test.*",
+    "verify": "node tests/walk.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "8.23.2"
+  },
+  "devDependencies": {
+    "@babylonjs/core": "8.26.0",
+    "esbuild": "0.25.9",
+    "marked": "17.0.5",
+    "playwright-core": "1.55.0"
+  }
+}

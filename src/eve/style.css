@@ -1,0 +1,41 @@
+.eve #way{background:linear-gradient(#f9d695,#e9b558);border-radius:30px;color:#462817;box-shadow:0 1px 0 #704725,inset 0 0 0 2px #fff0be}
+.eve #way svg,#tug svg{color:currentColor;fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.eve #way.calling{background:linear-gradient(#ba4f31,#8d3022);color:#fff5d4;box-shadow:inset 0 0 0 2px #ffa577}
+#marketTower{margin:0 auto 23px;padding:0 24px;border-radius:13px}
+#ticketTower,#stationWalk{margin:0 auto 9px}
+#stationWalk{background:#ffeaca;border:1px solid #a66532;width:100%;border-radius:11px}
+.aloft #ui>:not(#balcony,#tools,#linkState),.aloft #light,.aloft #gear,.showtime #tools,.showtime #linkState{display:none!important}
+.night #light [data-time]:not([aria-pressed=true]){display:none}
+.night #light [aria-pressed]{pointer-events:none}
+.aloft #town{pointer-events:none;cursor:default}
+#balcony{position:absolute;inset:0;pointer-events:none}
+#ropes,#tugs{position:absolute;left:50%;transform:translateX(-50%);width:max-content;max-width:94vw}
+#ropes{top:var(--y);border-radius:19px;padding:8px 22px 9px;display:grid;gap:4px;text-align:center}
+#twins{display:flex;align-items:center;gap:16px;justify-content:center}
+#twins b{display:flex;align-items:center;gap:7px;font-size:15px}
+#twins b:before{content:"";width:9px;height:9px;border-radius:50%;border:1px solid #eec17b;background:#372922}
+#twins b.tied:before{background:#8dfdc1;box-shadow:0 0 11px #56f09f;border-color:#ebffea}
+#ropeHint{color:#ffda9e;font-size:14px}
+#tugs{bottom:var(--b);gap:8px;padding:4px 5px}
+#down{padding:0 18px}
+#tug{color:#4a2513;background:linear-gradient(#ffeab8,#d79944);box-shadow:inset 0 0 0 2px #fff1d57a;padding:0 25px}
+#tugs button:disabled{opacity:.6}
+.aloft #linkState{top:calc(var(--y) + 82px)}
+@media(max-width:660px){
+ #ropes{padding:8px 11px;top:calc(var(--y) + 56px)}
+ #twins{gap:12px}#twins b{gap:4px;font-size:13px}
+ #ropeHint{font-size:13px}
+ .aloft #linkState{top:calc(var(--y) + 132px)}
+ .eve #startYard button{padding-inline:6px;font-size:13px}
+ .eve #startYard svg{display:none}
+}
+@media(max-width:590px){
+ .eve.hasTown #startYard{bottom:var(--b)}
+ .eve.hasTown #activity:not([hidden])~#startYard{bottom:calc(var(--b) + 63px)}
+}
+@media(max-height:490px){
+ #ropes{top:6px;padding:4px 14px;gap:0}
+ #tugs{bottom:7px;padding:2px 4px}
+ #twins b{font-size:13px}#ropeHint{font-size:12px}
+ .aloft #linkState{top:62px}
+}
