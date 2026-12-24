@@ -1,0 +1,1202 @@
+{
+  "scenario": "cast",
+  "sha256": "90d733bd512c5a76aa72faae1e82a7e2c98a1094b78a9248e2dcd61ee5993478",
+  "delay": 24,
+  "at": "2026-12-17T11:16:30.695Z",
+  "clients": [
+    {
+      "width": 1440,
+      "height": 810,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1440,
+        810
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        390,
+        844
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 36.3
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 37.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 39.3
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 42.3
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "samples": [
+    {
+      "n": "portrait",
+      "k": "child",
+      "skew": 0.005549999982118692,
+      "seats": [
+        {
+          "t": 12.40369999998808,
+          "place": 21,
+          "fov": 20.790489363901226,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": -100
+          },
+          "r": {
+            "id": "child",
+            "x": -7.070458724406908,
+            "z": 16.024145997894674,
+            "yaw": 2.291920020600019,
+            "walk": 1,
+            "look": 0,
+            "expression": "smile",
+            "gesture": "walk",
+            "reply": 0,
+            "distance": 5.152312475307594,
+            "visit": false,
+            "action": {
+              "look": 0,
+              "nod": 0
+            },
+            "rest": false,
+            "pixel": {
+              "x": 716.2019300594109,
+              "y": 290.6937426077904,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 12.409249999970198,
+          "place": 21,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": -100
+          },
+          "r": {
+            "id": "child",
+            "x": -7.075250872941011,
+            "z": 16.029880292135722,
+            "yaw": 2.2965395585082256,
+            "walk": 1,
+            "look": 0,
+            "expression": "smile",
+            "gesture": "walk",
+            "reply": 0,
+            "distance": 8.689080742069148,
+            "visit": false,
+            "action": {
+              "look": 0,
+              "nod": 0
+            },
+            "rest": false,
+            "pixel": {
+              "x": 118.15041221321123,
+              "y": 400.47849457462644,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "wave-child",
+      "k": "child",
+      "skew": 0.005450000017880541,
+      "seats": [
+        {
+          "t": 14.7025,
+          "place": 21,
+          "fov": 20.69247904319091,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": -100
+          },
+          "r": {
+            "id": "child",
+            "x": -7.54,
+            "z": 16.586,
+            "yaw": 1.5707963267948966,
+            "walk": 0,
+            "look": 0,
+            "expression": "laugh",
+            "gesture": "snow",
+            "reply": 0,
+            "distance": 5.177591718163957,
+            "visit": false,
+            "action": {
+              "look": -0.5907881116635755,
+              "nod": 0,
+              "crouch": 0,
+              "bow": -0.08775000000000036,
+              "lean": 0.2478548204550909,
+              "pitch": 0,
+              "hands": [
+                [
+                  -0.3784687500000006,
+                  0.8930937500000007,
+                  -0.0724062500000015,
+                  1
+                ],
+                [
+                  0.218,
+                  0.628,
+                  0.31159375,
+                  1
+                ]
+              ],
+              "talk": 1,
+              "wave": 0.17284106192593476
+            },
+            "rest": false,
+            "pixel": {
+              "x": 720,
+              "y": 290.1931123889038,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 14.707950000017881,
+          "place": 21,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": -100
+          },
+          "r": {
+            "id": "child",
+            "x": -7.54,
+            "z": 16.586,
+            "yaw": 1.5707963267948966,
+            "walk": 0,
+            "look": 0,
+            "expression": "laugh",
+            "gesture": "snow",
+            "reply": 0,
+            "distance": 8.817245374832211,
+            "visit": false,
+            "action": {
+              "look": -0.5907881116635755,
+              "nod": 0,
+              "crouch": 0,
+              "bow": -0.08908540186079712,
+              "lean": 0.25049918661821025,
+              "pitch": 0,
+              "hands": [
+                [
+                  -0.38048469319370337,
+                  0.8958801173441632,
+                  -0.0780431867008648,
+                  1
+                ],
+                [
+                  0.218,
+                  0.628,
+                  0.311709313622569,
+                  1
+                ]
+              ],
+              "talk": 1,
+              "wave": 0.15639805222780623
+            },
+            "rest": false,
+            "pixel": {
+              "x": 69.33266479187274,
+              "y": 400.46971320373467,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "cat-paw",
+      "k": "tabby",
+      "skew": 0.011049999982116532,
+      "seats": [
+        {
+          "t": 16.185600000023843,
+          "place": 19,
+          "fov": 62,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              23.194,
+              0.058,
+              122.018
+            ],
+            "seat": 0.8429643868026164,
+            "expression": "grin",
+            "phase": 0,
+            "start": 15.97
+          }
+        },
+        {
+          "t": 16.19665000000596,
+          "place": 19,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              23.194,
+              0.058,
+              122.018
+            ],
+            "seat": 0.8282398842305041,
+            "expression": "grin",
+            "phase": 0,
+            "start": 15.97
+          }
+        }
+      ]
+    },
+    {
+      "n": "cat-walk",
+      "k": "tabby",
+      "skew": 0.010150000035764606,
+      "seats": [
+        {
+          "t": 17.892299999982118,
+          "place": 19,
+          "fov": 62,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              23.062774509840423,
+              0.058,
+              121.83292104586528
+            ],
+            "seat": 0,
+            "expression": "prance",
+            "phase": 0.9637640702064079,
+            "start": 15.97
+          }
+        },
+        {
+          "t": 17.902450000017883,
+          "place": 19,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              23.06246277426471,
+              0.058,
+              121.83080253203273
+            ],
+            "seat": 0,
+            "expression": "prance",
+            "phase": 0.9732401966689025,
+            "start": 15.97
+          }
+        }
+      ]
+    },
+    {
+      "n": "hare",
+      "k": "hare",
+      "skew": 0.005749999999999034,
+      "seats": [
+        {
+          "t": 19.23709999999404,
+          "place": 12,
+          "fov": 62,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.131880993289157,
+              0.058,
+              108.51587984957283
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.39174091458657756,
+            "start": 15.97
+          },
+          "wave": {
+            "start": 19.060000000000002,
+            "seat": 0,
+            "x": -6.518,
+            "z": -97.39
+          },
+          "r": {
+            "id": "hare",
+            "x": -8.661,
+            "z": -99.94,
+            "yaw": 0.725575870815507,
+            "walk": 0,
+            "look": -0.02300545303577307,
+            "expression": "joy",
+            "reply": 0.8620740740463714,
+            "distance": 3.330908134428205,
+            "visit": false,
+            "rest": false,
+            "pixel": {
+              "x": 312.34613364170013,
+              "y": 604.4355579182095,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 19.24284999999404,
+          "place": 12,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.132617390572617,
+              0.058,
+              108.51480471362771
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.3972382354020283,
+            "start": 15.97
+          },
+          "wave": {
+            "start": 19.060000000000002,
+            "seat": 0,
+            "x": -6.518,
+            "z": -97.39
+          },
+          "r": {
+            "id": "hare",
+            "x": -8.661,
+            "z": -99.94,
+            "yaw": 0.7251459454682232,
+            "walk": 0,
+            "look": -0.023309478762255115,
+            "expression": "joy",
+            "reply": 0.8877690391238603,
+            "distance": 3.330908134428205,
+            "visit": false,
+            "rest": false,
+            "pixel": {
+              "x": -156.28668888679167,
+              "y": 593.8591740910919,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "pine",
+      "k": "keeper",
+      "skew": 0.005849999964237185,
+      "seats": [
+        {
+          "t": 20.11890000000596,
+          "place": 12,
+          "fov": 31.72060880545219,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.271472174386739,
+              0.058,
+              108.38793474907921
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.23479091373960514,
+            "start": 15.97
+          },
+          "r": {
+            "id": "keeper",
+            "x": -5.44,
+            "z": -101.56,
+            "yaw": -0.4044722347784666,
+            "walk": 0,
+            "look": 0.04357314046826972,
+            "expression": "happy",
+            "gesture": "idle",
+            "reply": 0,
+            "distance": 4.307085325367958,
+            "visit": false,
+            "rest": false,
+            "pixel": {
+              "x": 720,
+              "y": 326.7654758665344,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 20.1247499999702,
+          "place": 12,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.272543863803758,
+              0.058,
+              108.38736489977828
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.24038384010026093,
+            "start": 15.97
+          },
+          "r": {
+            "id": "keeper",
+            "x": -5.44,
+            "z": -101.56,
+            "yaw": -0.4044722347784666,
+            "walk": 0,
+            "look": 0.04357314046826972,
+            "expression": "happy",
+            "gesture": "idle",
+            "reply": 0,
+            "distance": 4.307085325367958,
+            "visit": false,
+            "rest": false,
+            "pixel": {
+              "x": 441.0973035574688,
+              "y": 456.20316297424495,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "deer",
+      "k": "deer",
+      "skew": 0.0018499999642394016,
+      "seats": [
+        {
+          "t": 21.41470000001788,
+          "place": 20,
+          "fov": 62,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.5248297007661495,
+              0.058,
+              108.36559644604412
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.4736480116050785,
+            "start": 15.97
+          },
+          "wave": {
+            "start": 21.237000000000002,
+            "seat": 0,
+            "x": -12.949600313838717,
+            "z": 63.352969880870646
+          },
+          "r": {
+            "id": "deer",
+            "x": -13.82,
+            "z": 60.27,
+            "yaw": 0.492,
+            "walk": 0,
+            "look": -0.18753134659575618,
+            "expression": "joy",
+            "reply": 0.86485112349722,
+            "distance": 3.203482308367756,
+            "visit": false,
+            "rest": false,
+            "pixel": {
+              "x": 950.6617075285427,
+              "y": 356.68235476115467,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 21.41654999998212,
+          "place": 20,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.525186176103023,
+              0.058,
+              108.36571620566158
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.4754167147897732,
+            "start": 15.97
+          },
+          "wave": {
+            "start": 21.237000000000002,
+            "seat": 0,
+            "x": -12.949600313838717,
+            "z": 63.352969880870646
+          },
+          "r": {
+            "id": "deer",
+            "x": -13.82,
+            "z": 60.27,
+            "yaw": 0.492,
+            "walk": 0,
+            "look": -0.18935806913221495,
+            "expression": "joy",
+            "reply": 0.873275544622823,
+            "distance": 5.8665783658380795,
+            "visit": false,
+            "rest": false,
+            "pixel": {
+              "x": 272.6300215474897,
+              "y": 398.4984763145397,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "pet",
+      "k": "spaniel",
+      "skew": 0.001550000011921071,
+      "seats": [
+        {
+          "t": 22.87379999998212,
+          "place": 22,
+          "fov": 47,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": 15.97
+          },
+          "wave": {
+            "start": 22.688000000000002,
+            "seat": 1,
+            "x": 3.51,
+            "z": 24.81
+          },
+          "r": {
+            "id": "spaniel",
+            "x": 0.03,
+            "z": 17.94,
+            "yaw": 1.32,
+            "walk": 0,
+            "look": 0,
+            "expression": "joy",
+            "reply": 0.9001219493279781,
+            "distance": 3.510128202786899,
+            "visit": false,
+            "action": {
+              "bow": 0,
+              "tilt": 0,
+              "nuzzle": 0.8100960221574227,
+              "spin": 0,
+              "jump": 0,
+              "pitch": 0,
+              "glance": 0,
+              "bank": 0
+            },
+            "rest": false,
+            "pixel": {
+              "x": 616.3349248961051,
+              "y": 393.88553663188463,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 22.87534999999404,
+          "place": 22,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": 15.97
+          },
+          "wave": {
+            "start": 22.688000000000002,
+            "seat": 1,
+            "x": 3.51,
+            "z": 24.81
+          },
+          "r": {
+            "id": "spaniel",
+            "x": 0.03,
+            "z": 17.94,
+            "yaw": 1.32,
+            "walk": 0,
+            "look": 0,
+            "expression": "joy",
+            "reply": 0.9063753665981729,
+            "distance": 7.701123294688896,
+            "visit": false,
+            "action": {
+              "bow": 0,
+              "tilt": 0,
+              "nuzzle": 0.8085546465574814,
+              "spin": 0,
+              "jump": 0,
+              "pitch": 0,
+              "glance": 0,
+              "bank": 0
+            },
+            "rest": false,
+            "pixel": {
+              "x": 113.86411114502906,
+              "y": 402.2769628841488,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "chef",
+      "k": "baker",
+      "skew": 0.003149999976159279,
+      "seats": [
+        {
+          "t": 26.66320000001788,
+          "place": 24,
+          "fov": 35.529478871554915,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.466593325639203,
+              0.058,
+              109.27208232135644
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.491506846369024,
+            "start": 15.97
+          },
+          "r": {
+            "id": "baker",
+            "x": -6.264,
+            "z": 100.28,
+            "yaw": 1.9479472007423304,
+            "walk": 0,
+            "look": 0,
+            "expression": "happy",
+            "gesture": "talk",
+            "reply": 0,
+            "distance": 3.629167397627174,
+            "visit": false,
+            "action": {
+              "street": true,
+              "wave": 0.08882469772702445,
+              "nod": 0,
+              "talk": 1,
+              "lean": 0.26133196485342586,
+              "look": 0.15135992654770455
+            },
+            "rest": false,
+            "pixel": {
+              "x": 720,
+              "y": 334.28060432220065,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 26.66634999999404,
+          "place": 24,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.465967613141577,
+              0.058,
+              109.2721676772648
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.494518422097304,
+            "start": 15.97
+          },
+          "r": {
+            "id": "baker",
+            "x": -6.264,
+            "z": 100.28,
+            "yaw": 1.9479472007423304,
+            "walk": 0,
+            "look": 0,
+            "expression": "happy",
+            "gesture": "talk",
+            "reply": 0,
+            "distance": 4.69954921630552,
+            "visit": false,
+            "action": {
+              "street": true,
+              "wave": 0.08149849452356456,
+              "nod": 0,
+              "talk": 1,
+              "lean": 0.2625165182028395,
+              "look": 0.15135992654770455
+            },
+            "rest": false,
+            "pixel": {
+              "x": 280.7350728496663,
+              "y": 445.13307648052074,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "chat",
+      "k": "post",
+      "skew": 0.0006500000357618774,
+      "seats": [
+        {
+          "t": 49.51880000004172,
+          "place": 23,
+          "fov": 62,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.655977063620441,
+              0.058,
+              109.17871567564836
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.34273565154203567,
+            "start": 15.97
+          },
+          "r": {
+            "id": "post",
+            "x": -2.05,
+            "z": 99.13,
+            "yaw": 1.31,
+            "walk": 0,
+            "look": 0,
+            "expression": "soft",
+            "gesture": "strap",
+            "reply": 0,
+            "distance": 3.641236053869631,
+            "visit": false,
+            "action": {
+              "street": true,
+              "wave": 0,
+              "nod": 0,
+              "talk": 0,
+              "lean": 0.27,
+              "look": 0.16446328533179622
+            },
+            "rest": false,
+            "pixel": {
+              "x": 575.0096709090227,
+              "y": 433.9187983460904,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 49.51815000000596,
+          "place": 23,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              4.656079953810712,
+              0.058,
+              109.17861901763337
+            ],
+            "seat": 0,
+            "expression": "watch",
+            "phase": 0.34211421524175023,
+            "start": 15.97
+          },
+          "r": {
+            "id": "post",
+            "x": -2.05,
+            "z": 99.13,
+            "yaw": 1.31,
+            "walk": 0,
+            "look": 0,
+            "expression": "soft",
+            "gesture": "strap",
+            "reply": 0,
+            "distance": 6.028265603837778,
+            "visit": false,
+            "action": {
+              "street": true,
+              "wave": 0,
+              "nod": 0,
+              "talk": 0,
+              "lean": 0.27,
+              "look": 0.16445971376253643
+            },
+            "rest": false,
+            "pixel": {
+              "x": 109.51913221513522,
+              "y": 432.0325697632731,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": "again",
+      "k": "pippin",
+      "skew": 0.0010999999940395355,
+      "seats": [
+        {
+          "t": 51.19715000000596,
+          "place": 21,
+          "fov": 43,
+          "low": false,
+          "reduce": false,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": 15.97
+          },
+          "r": {
+            "id": "pippin",
+            "x": -3.8600000000000003,
+            "z": 16.586,
+            "yaw": -1.5707963267948966,
+            "walk": 0,
+            "look": 0,
+            "expression": "smile",
+            "gesture": "idle",
+            "reply": 0,
+            "distance": 2.9498908454381834,
+            "visit": false,
+            "action": {
+              "look": 0,
+              "nod": 0,
+              "pitch": 0
+            },
+            "rest": false,
+            "pixel": {
+              "x": 1040.2954810053702,
+              "y": 397.6376897905134,
+              "inFront": true
+            }
+          }
+        },
+        {
+          "t": 51.19825,
+          "place": 21,
+          "fov": 72,
+          "low": true,
+          "reduce": true,
+          "cast": [
+            19,
+            10,
+            3,
+            6
+          ],
+          "cat": {
+            "position": [
+              -1.543,
+              0.058,
+              10.281
+            ],
+            "seat": 1,
+            "expression": "watch",
+            "phase": 0,
+            "start": 15.97
+          },
+          "r": {
+            "id": "pippin",
+            "x": -3.8600000000000003,
+            "z": 16.586,
+            "yaw": -1.5707963267948966,
+            "walk": 0,
+            "look": 0,
+            "expression": "smile",
+            "gesture": "idle",
+            "reply": 0,
+            "distance": 5.801501185038233,
+            "visit": false,
+            "action": {
+              "look": 0,
+              "nod": 0,
+              "pitch": 0
+            },
+            "rest": false,
+            "pixel": {
+              "x": 243.2264746274773,
+              "y": 407.5324932409246,
+              "inFront": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "narrow": [
+    [
+      "play-target",
+      22.6875,
+      58.53125,
+      44,
+      true
+    ],
+    [
+      "play-build",
+      83.21875,
+      51.78125,
+      44,
+      true
+    ],
+    [
+      "play-throw",
+      137,
+      51.78125,
+      44,
+      true
+    ],
+    [
+      "play-chat",
+      190.78125,
+      38.53125,
+      44,
+      true
+    ],
+    [
+      "play-focus",
+      231.3125,
+      35,
+      44,
+      true
+    ],
+    [
+      "play-close",
+      268.3125,
+      29,
+      44,
+      true
+    ]
+  ],
+  "recovered": true
+}

@@ -1,0 +1,30 @@
+{
+  "4202": {
+    "url": "http://127.0.0.1:4202/",
+    "status": 200,
+    "bytes": 2279943,
+    "temporary": true,
+    "game": "6b17548d81ec5f4d440a97544b2c1d84f5b6f21c10f68125e1646a6023a8b1c2",
+    "edge": {
+      "title": "雪松镇 · 平安夜末班车",
+      "heading": "雪松镇 · 雪夜同行",
+      "tickets": 2,
+      "temporary": true,
+      "ready": true
+    }
+  },
+  "4212": {
+    "url": "http://127.0.0.1:4212/",
+    "status": 200,
+    "bytes": 2278313,
+    "temporary": false,
+    "game": "6b17548d81ec5f4d440a97544b2c1d84f5b6f21c10f68125e1646a6023a8b1c2",
+    "edge": {
+      "title": "雪松镇 · 平安夜末班车",
+      "heading": "平安夜末班车",
+      "tickets": 0,
+      "temporary": false,
+      "ready": true
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "scenario": "street",
+  "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+  "delay": 0,
+  "at": "2026-12-17T12:05:32.716Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 15.5
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "views": [
+    {
+      "position": [
+        43,
+        0.058,
+        33
+      ],
+      "mode": "first",
+      "camera": [
+        43,
+        1.3780000000000001,
+        33
+      ],
+      "yaw": -2.11,
+      "tilt": -0.229,
+      "vFov": 51.3,
+      "size": [
+        1600,
+        900
+      ],
+      "low": false,
+      "sampling": {
+        "width": 2800,
+        "height": 1575,
+        "scale": 1.75,
+        "msaa": 4,
+        "indirect": [
+          1400,
+          788
+        ]
+      },
+      "shadowSize": 3072,
+      "render": {
+        "frame": 1362,
+        "calls": 327,
+        "triangles": 3921034,
+        "points": 195,
+        "lines": 0
+      },
+      "name": "smoke",
+      "hash": "b18526dab1ccfc823b05a757c0b2ad6dafb66819ebff355c2a8131138f19e820"
+    },
+    {
+      "position": [
+        43,
+        0.058,
+        33
+      ],
+      "mode": "first",
+      "camera": [
+        43,
+        1.3780000000000001,
+        33
+      ],
+      "yaw": -2.11,
+      "tilt": -0.229,
+      "vFov": 51.3,
+      "size": [
+        1600,
+        900
+      ],
+      "low": false,
+      "sampling": {
+        "width": 2800,
+        "height": 1575,
+        "scale": 1.75,
+        "msaa": 4,
+        "indirect": [
+          1400,
+          788
+        ]
+      },
+      "shadowSize": 3072,
+      "render": {
+        "frame": 1962,
+        "calls": 327,
+        "triangles": 3923400,
+        "points": 195,
+        "lines": 0
+      },
+      "name": "drift",
+      "hash": "eb4b74a62416599989bd3a3bed81861b3b51a07f1d319ca2620f8a2e308b2068"
+    },
+    {
+      "position": [
+        43,
+        0.058,
+        33
+      ],
+      "mode": "first",
+      "camera": [
+        43,
+        1.3780000000000001,
+        33
+      ],
+      "yaw": -2.11,
+      "tilt": -0.229,
+      "vFov": 51.3,
+      "size": [
+        1264,
+        711
+      ],
+      "low": true,
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "shadowSize": 1536,
+      "render": {
+        "frame": 2362,
+        "calls": 300,
+        "triangles": 2893700,
+        "points": 195,
+        "lines": 0
+      },
+      "name": "smoke-low",
+      "hash": "f7e802cb09d27cf79c72023696d91438a69908fbbc86bdcad746cda373867ff1"
+    }
+  ]
+}

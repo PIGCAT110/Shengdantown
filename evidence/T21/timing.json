@@ -1,0 +1,324 @@
+{
+  "units": "ms",
+  "probe": "Edge requestAnimationFrame, as observed on this computer",
+  "builds": {
+    "20": {
+      "sha256": "90d733bd512c5a76aa72faae1e82a7e2c98a1094b78a9248e2dcd61ee5993478",
+      "started": "2026-12-17T11:17:34.323Z",
+      "switchTime": [
+        {
+          "round": 1,
+          "peak": 18.5,
+          "where": 19,
+          "median": 13.6,
+          "over50": 0,
+          "over100": 0
+        },
+        {
+          "round": 2,
+          "peak": 14.4,
+          "where": 8,
+          "median": 12.3,
+          "over50": 0,
+          "over100": 0
+        }
+      ],
+      "desktopEntry": 8196.800000011921,
+      "preludeWhileSecondSeatLoads": {
+        "frames": 1187,
+        "seconds": 9.62,
+        "p50": 7.1,
+        "p95": 12.3,
+        "max": 181.3,
+        "over100": 1
+      },
+      "seats": [
+        {
+          "seat": 0,
+          "quality": "标准",
+          "initial": 7798,
+          "enterTower": 140.1,
+          "afterLights": 267,
+          "beforeTrainPeak": 168.7,
+          "enterTrain": 13.6,
+          "enterGlobe": 24.8,
+          "long": [
+            140.1,
+            101,
+            267,
+            148.8,
+            168.7
+          ],
+          "over100": 5,
+          "visits": [
+            {
+              "geometries": 1268,
+              "textures": 72,
+              "programs": 123
+            },
+            {
+              "geometries": 1269,
+              "textures": 72,
+              "programs": 123
+            },
+            {
+              "geometries": 1269,
+              "textures": 72,
+              "programs": 123
+            },
+            {
+              "geometries": 1269,
+              "textures": 72,
+              "programs": 123
+            }
+          ],
+          "actions": {
+            "ticket": {
+              "peak": 105.1,
+              "count": 8,
+              "medianFirst": 11.45,
+              "over50": 1,
+              "over100": 1
+            },
+            "placesMenu": {
+              "peak": 26,
+              "count": 8,
+              "medianFirst": 11.1,
+              "over50": 0,
+              "over100": 0
+            },
+            "place-": {
+              "peak": 145.6,
+              "count": 8,
+              "medianFirst": 16,
+              "over50": 2,
+              "over100": 1
+            }
+          }
+        },
+        {
+          "seat": 1,
+          "quality": "精简",
+          "initial": 8309,
+          "enterTower": 66.9,
+          "afterLights": 296.7,
+          "beforeTrainPeak": 125.1,
+          "enterTrain": 129.1,
+          "enterGlobe": 17.7,
+          "long": [
+            178,
+            296.7,
+            125.1,
+            129.1
+          ],
+          "over100": 4,
+          "visits": [
+            {
+              "geometries": 1161,
+              "textures": 64,
+              "programs": 120
+            },
+            {
+              "geometries": 1162,
+              "textures": 64,
+              "programs": 120
+            },
+            {
+              "geometries": 1162,
+              "textures": 64,
+              "programs": 120
+            },
+            {
+              "geometries": 1162,
+              "textures": 64,
+              "programs": 120
+            }
+          ],
+          "actions": {
+            "ticket": {
+              "peak": 108.5,
+              "count": 8,
+              "medianFirst": 8.05,
+              "over50": 1,
+              "over100": 1
+            },
+            "placesMenu": {
+              "peak": 21.4,
+              "count": 8,
+              "medianFirst": 8.45,
+              "over50": 0,
+              "over100": 0
+            },
+            "place-": {
+              "peak": 139.9,
+              "count": 8,
+              "medianFirst": 11.85,
+              "over50": 2,
+              "over100": 1
+            }
+          }
+        }
+      ]
+    },
+    "21": {
+      "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+      "started": "2026-12-17T11:43:27.408Z",
+      "switchTime": [
+        {
+          "round": 1,
+          "peak": 15.1,
+          "where": 10,
+          "median": 11,
+          "over50": 0,
+          "over100": 0
+        },
+        {
+          "round": 2,
+          "peak": 30.5,
+          "where": 12,
+          "median": 11.6,
+          "over50": 0,
+          "over100": 0
+        }
+      ],
+      "desktopEntry": 8507.699999988079,
+      "preludeWhileSecondSeatLoads": {
+        "frames": 967,
+        "seconds": 8.45,
+        "p50": 7.2,
+        "p95": 12.3,
+        "max": 249,
+        "over100": 4
+      },
+      "seats": [
+        {
+          "seat": 0,
+          "quality": "标准",
+          "initial": 8400,
+          "preparation": {
+            "world": 3094,
+            "globe": 894
+          },
+          "enterTower": 63.6,
+          "afterLights": 62.8,
+          "beforeTrainPeak": 190.6,
+          "enterTrain": 19.2,
+          "enterGlobe": 26.6,
+          "long": [
+            190.6
+          ],
+          "over100": 1,
+          "visits": [
+            {
+              "geometries": 1383,
+              "textures": 88,
+              "programs": 124
+            },
+            {
+              "geometries": 1383,
+              "textures": 88,
+              "programs": 124
+            },
+            {
+              "geometries": 1383,
+              "textures": 88,
+              "programs": 124
+            },
+            {
+              "geometries": 1383,
+              "textures": 88,
+              "programs": 124
+            }
+          ],
+          "actions": {
+            "ticket": {
+              "peak": 58.4,
+              "count": 8,
+              "medianFirst": 9.8,
+              "over50": 1,
+              "over100": 0
+            },
+            "placesMenu": {
+              "peak": 16.6,
+              "count": 8,
+              "medianFirst": 10.25,
+              "over50": 0,
+              "over100": 0
+            },
+            "place-": {
+              "peak": 19.2,
+              "count": 8,
+              "medianFirst": 14.8,
+              "over50": 0,
+              "over100": 0
+            }
+          }
+        },
+        {
+          "seat": 1,
+          "quality": "精简",
+          "initial": 7181,
+          "preparation": {
+            "world": 2931,
+            "globe": 674
+          },
+          "enterTower": 45.3,
+          "afterLights": 49.9,
+          "beforeTrainPeak": 103.6,
+          "enterTrain": 12.2,
+          "enterGlobe": 19.2,
+          "long": [
+            134.2,
+            103.6
+          ],
+          "over100": 2,
+          "visits": [
+            {
+              "geometries": 1312,
+              "textures": 84,
+              "programs": 121
+            },
+            {
+              "geometries": 1312,
+              "textures": 84,
+              "programs": 121
+            },
+            {
+              "geometries": 1312,
+              "textures": 84,
+              "programs": 121
+            },
+            {
+              "geometries": 1312,
+              "textures": 84,
+              "programs": 121
+            }
+          ],
+          "actions": {
+            "ticket": {
+              "peak": 78.7,
+              "count": 8,
+              "medianFirst": 9.1,
+              "over50": 2,
+              "over100": 0
+            },
+            "placesMenu": {
+              "peak": 14.1,
+              "count": 8,
+              "medianFirst": 8.6,
+              "over50": 0,
+              "over100": 0
+            },
+            "place-": {
+              "peak": 31.7,
+              "count": 8,
+              "medianFirst": 10.2,
+              "over50": 0,
+              "over100": 0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1153 @@
+{
+  "scenario": "sunlight",
+  "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+  "delay": 0,
+  "at": "2026-12-17T11:46:30.109Z",
+  "clients": [
+    {
+      "width": 1728,
+      "height": 972,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1728,
+        972
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 16
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "images": [
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -3.26,
+        1.3780000000000001,
+        23.56
+      ],
+      "vFov": 51.3,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 5,
+      "render": {
+        "frame": 912,
+        "calls": 595,
+        "triangles": 7623062,
+        "points": 764,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 90.40493234524801,
+      "sigma": 45.501704232497914,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-night.jpg",
+      "hash": "ddea24be1122898208daeb5f7074539919d2db54972210a2cf95b5689ca53b56"
+    },
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -3.26,
+        1.3780000000000001,
+        23.56
+      ],
+      "vFov": 51.3,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "mode": "first",
+      "place": 5,
+      "render": {
+        "frame": 1584,
+        "calls": 359,
+        "triangles": 4850536,
+        "points": 0,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 164.8397057934679,
+      "sigma": 44.70494145759883,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-day.jpg",
+      "hash": "680cda75c84011f32559d66258ffabae4015e63baf7f274f09d5c6ef6a2f0955"
+    },
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -3.26,
+        1.3780000000000001,
+        23.56
+      ],
+      "vFov": 51.3,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "mode": "first",
+      "place": 5,
+      "render": {
+        "frame": 2526,
+        "calls": 359,
+        "triangles": 4874488,
+        "points": 0,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 121.96474790487416,
+      "sigma": 43.80141745183793,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-dusk.jpg",
+      "hash": "079f801efd2b2bc64dbd73f0a76a126c4db4f7efff8539ceadc1ee943c77600f"
+    },
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -3.0146957200791205,
+        0.8378151672896756,
+        28.27313729094584
+      ],
+      "vFov": 54,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "follow",
+      "place": 5,
+      "render": {
+        "frame": 4086,
+        "calls": 653,
+        "triangles": 8157160,
+        "points": 746,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 87.94829599622892,
+      "sigma": 35.26394603953516,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-follow.jpg",
+      "hash": "95461e478acaf18367f707a24ec82b5e00e345ef1bbc5e0a6ca9daf593358afd"
+    },
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -46.460857789671145,
+        73.51252894310002,
+        49.998814937518766
+      ],
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "map",
+      "place": 5,
+      "render": {
+        "frame": 5502,
+        "calls": 270,
+        "triangles": 3270922,
+        "points": 580,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 105.06170375729516,
+      "sigma": 31.33015053107878,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-map.jpg",
+      "hash": "3126f8093e6c7d63a11958632b7999776f0f617d2f40b473945055c8b290c61f"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        -0.83,
+        1.3780000000000001,
+        105.56
+      ],
+      "vFov": 53.85,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 2,
+      "render": {
+        "frame": 7734,
+        "calls": 499,
+        "triangles": 9018550,
+        "points": 192,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 92.84093437071435,
+      "sigma": 54.760398681978735,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-night.jpg",
+      "hash": "f06e0e741d866016208ae2bb4f9621234d4a81666af0a0ca41cbdd7b2c7227e8"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        -0.83,
+        1.3780000000000001,
+        105.56
+      ],
+      "vFov": 53.85,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "mode": "first",
+      "place": 2,
+      "render": {
+        "frame": 9078,
+        "calls": 248,
+        "triangles": 4365972,
+        "points": 18,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 133.2180472661644,
+      "sigma": 52.60769581669758,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-day.jpg",
+      "hash": "69ad082b632f4831810e8295950f5727898aafadfc7e7fdedb22b72adcc37cf1"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        -0.83,
+        1.3780000000000001,
+        105.56
+      ],
+      "vFov": 53.85,
+      "time": "17:20",
+      "light": 1,
+      "low": false,
+      "mode": "first",
+      "place": 2,
+      "render": {
+        "frame": 10338,
+        "calls": 246,
+        "triangles": 4377262,
+        "points": 0,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 107.20219278334875,
+      "sigma": 48.73074740253828,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-dusk.jpg",
+      "hash": "110a65577c770a2dd2d5fe72563a525a49e496a8ab7b98cef23e5ae279a783e3"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        3.196143221121716,
+        1.344357832261244,
+        108.06067338953196
+      ],
+      "vFov": 54,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "follow",
+      "place": 2,
+      "render": {
+        "frame": 12036,
+        "calls": 271,
+        "triangles": 4213470,
+        "points": 174,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 86.12256758509228,
+      "sigma": 37.98816047625382,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-follow.jpg",
+      "hash": "14844485020d5692e8a2b15e613b554e6e873754b1a5db72a807cc4ec18db090"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        38.2291631855796,
+        55.246896707325014,
+        129.81999390263925
+      ],
+      "vFov": 21.375,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "map",
+      "place": 2,
+      "render": {
+        "frame": 13488,
+        "calls": 260,
+        "triangles": 3381068,
+        "points": 174,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 95.75893063593509,
+      "sigma": 33.19131066456599,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-map.jpg",
+      "hash": "cb00c50e0c2b4a9b8051644ed92e309e8f48aa5a6c087de42c86a83f0893156d"
+    },
+    {
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "vFov": 55.7,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 10,
+      "render": {
+        "frame": 15780,
+        "calls": 318,
+        "triangles": 5245902,
+        "points": 192,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 113.93838017617979,
+      "sigma": 55.669240096328814,
+      "clip": 0,
+      "dark": 0,
+      "file": "station-night.jpg",
+      "hash": "fc8dd72ad9de5e6033dbb9cfd4914884e317eadb58bdc8e34d7cceed8ec177e3"
+    },
+    {
+      "position": [
+        20.35,
+        0.058,
+        124.35
+      ],
+      "camera": [
+        20.35,
+        1.3780000000000001,
+        124.35
+      ],
+      "vFov": 55.7,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "mode": "first",
+      "place": 10,
+      "render": {
+        "frame": 17094,
+        "calls": 668,
+        "triangles": 9604882,
+        "points": 18,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 145.54065899347273,
+      "sigma": 57.691440877855456,
+      "clip": 0,
+      "dark": 0,
+      "file": "station-day.jpg",
+      "hash": "d03e6f0494b10624604599d86943d8254b48e1819d0f27faec338d3187c6b9dd"
+    },
+    {
+      "position": [
+        80,
+        0.058,
+        84
+      ],
+      "camera": [
+        80,
+        1.3780000000000001,
+        84
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 14,
+      "render": {
+        "frame": 19206,
+        "calls": 123,
+        "triangles": 3616670,
+        "points": 52,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 73.48280461248353,
+      "sigma": 37.93994060282643,
+      "clip": 0,
+      "dark": 0,
+      "file": "bridge-night.jpg",
+      "hash": "ad3c4efdac851b00549f24ad6e6e2a8c42242290b581a5c462ae0127a35afb07"
+    },
+    {
+      "position": [
+        80,
+        0.058,
+        84
+      ],
+      "camera": [
+        80,
+        1.3780000000000001,
+        84
+      ],
+      "vFov": 62,
+      "time": "16:35",
+      "light": 0,
+      "low": false,
+      "mode": "first",
+      "place": 14,
+      "render": {
+        "frame": 20514,
+        "calls": 218,
+        "triangles": 6861434,
+        "points": 0,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 127.03258607144734,
+      "sigma": 57.63443758933373,
+      "clip": 0,
+      "dark": 0,
+      "file": "bridge-day.jpg",
+      "hash": "10c661df3f7c5bb582793803801d932a4de1f257b1e6966856867a50296e1f72"
+    },
+    {
+      "position": [
+        -4.38,
+        0.058,
+        103.81
+      ],
+      "camera": [
+        -4.38,
+        1.3780000000000001,
+        103.81
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 8,
+      "render": {
+        "frame": 22602,
+        "calls": 239,
+        "triangles": 4453234,
+        "points": 192,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 115.97101708247362,
+      "sigma": 58.83061828308549,
+      "clip": 0,
+      "dark": 0,
+      "file": "sweets.jpg",
+      "hash": "5f0b516adda721b724b53c88f1b5d5808500c430efea4510d3da634856e3eaa7"
+    },
+    {
+      "position": [
+        22.65,
+        0.058,
+        122.861
+      ],
+      "camera": [
+        22.65,
+        0.8680000000000001,
+        122.861
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 19,
+      "render": {
+        "frame": 23664,
+        "calls": 510,
+        "triangles": 7171824,
+        "points": 766,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 125.56885342183045,
+      "sigma": 61.56918815397172,
+      "clip": 0,
+      "dark": 0,
+      "file": "cat.jpg",
+      "hash": "2722885bcfa5cc5d351b13134e4a9f9f15538502c14b29856d98c7ef1a750db6"
+    },
+    {
+      "position": [
+        -1.24,
+        0.058,
+        102.68
+      ],
+      "camera": [
+        -1.24,
+        1.3780000000000001,
+        102.68
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 23,
+      "render": {
+        "frame": 24870,
+        "calls": 440,
+        "triangles": 4843838,
+        "points": 767,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 99.10436046810933,
+      "sigma": 45.64831545196903,
+      "clip": 0,
+      "dark": 0,
+      "file": "lane.jpg",
+      "hash": "4bfb36d407db8ae5de4a2585b37447800ea408fd235d47af7bd43d759ee4ce30"
+    },
+    {
+      "position": [
+        -12.949600313838717,
+        0.058,
+        63.352969880870646
+      ],
+      "camera": [
+        -12.949600313838717,
+        1.3780000000000001,
+        63.352969880870646
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 20,
+      "render": {
+        "frame": 26082,
+        "calls": 360,
+        "triangles": 4839726,
+        "points": 686,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 92.52830129565797,
+      "sigma": 46.677640294423334,
+      "clip": 0,
+      "dark": 0,
+      "file": "deer.jpg",
+      "hash": "4b236032f3fda363f336be4a145ad6c92314124ef1e6bf7d7714733641d2cd4b"
+    },
+    {
+      "position": [
+        60,
+        0.058,
+        -37
+      ],
+      "camera": [
+        60,
+        1.35,
+        -37
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 11,
+      "render": {
+        "frame": 27237,
+        "calls": 308,
+        "triangles": 6441252,
+        "points": 242,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 77.92893639080695,
+      "sigma": 28.995563696505684,
+      "clip": 0,
+      "dark": 0,
+      "file": "lake.jpg",
+      "hash": "3f267b06903aaba1d28053a0950853a51b96f6f737165c63e5ed298275e083dc"
+    },
+    {
+      "position": [
+        -3.13,
+        0.058,
+        98.45
+      ],
+      "camera": [
+        -3.13,
+        1.3780000000000001,
+        98.45
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 24,
+      "render": {
+        "frame": 28450,
+        "calls": 202,
+        "triangles": 4163636,
+        "points": 192,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 122.80537509644303,
+      "sigma": 57.90766561104761,
+      "clip": 0,
+      "dark": 0,
+      "file": "chef.jpg",
+      "hash": "3c9ef53ee8320f0029b728223ccb4c2a68ac0e3a1e71df37c8d42fd5a2aa3ee4"
+    },
+    {
+      "position": [
+        -2.18,
+        0.058,
+        108.7
+      ],
+      "camera": [
+        -2.18,
+        1.3780000000000001,
+        108.7
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 4,
+      "render": {
+        "frame": 29626,
+        "calls": 627,
+        "triangles": 9767960,
+        "points": 652,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 104.04712292095567,
+      "sigma": 53.77035772180717,
+      "clip": 0,
+      "dark": 0,
+      "file": "bench.jpg",
+      "hash": "1926025ea593494021c0bbe801ad984240208207d3082052c091035220ab60d5"
+    },
+    {
+      "position": [
+        -11.83,
+        0.058,
+        -23.6
+      ],
+      "camera": [
+        -11.83,
+        1.3780000000000001,
+        -23.6
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 13,
+      "render": {
+        "frame": 30808,
+        "calls": 380,
+        "triangles": 7150032,
+        "points": 280,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 66.92680326217034,
+      "sigma": 39.728392866051145,
+      "clip": 0,
+      "dark": 0,
+      "file": "tower.jpg",
+      "hash": "87723e51ed9e60229eb93c48a7117758d18eef9fdee8a5e2d802ebed92bfc89e"
+    },
+    {
+      "position": [
+        21.96,
+        0.058,
+        126.08
+      ],
+      "camera": [
+        21.96,
+        1.3780000000000001,
+        126.08
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 7,
+      "render": {
+        "frame": 32014,
+        "calls": 197,
+        "triangles": 3920920,
+        "points": 52,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 84.5410774766383,
+      "sigma": 49.117325157838145,
+      "clip": 0,
+      "dark": 0,
+      "file": "train.jpg",
+      "hash": "a5f2b86f217dbe8365aac034211f65f71d00000d3bf4bcd70001e439132800d9"
+    },
+    {
+      "position": [
+        -6.518,
+        0.058,
+        -97.39
+      ],
+      "camera": [
+        -6.518,
+        1.3780000000000001,
+        -97.39
+      ],
+      "vFov": 62,
+      "time": "19:40",
+      "light": 2,
+      "low": false,
+      "mode": "first",
+      "place": 12,
+      "render": {
+        "frame": 33160,
+        "calls": 97,
+        "triangles": 5206484,
+        "points": 18,
+        "lines": 0
+      },
+      "size": [
+        1728,
+        972
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 95.2027888481599,
+      "sigma": 50.85375475556854,
+      "clip": 0,
+      "dark": 0,
+      "file": "forest.jpg",
+      "hash": "6b23b0ba7a2b0aabbb7a288c1fa63c1283bdbf6af206d1f1ecbe372d866ab35a"
+    },
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -3.26,
+        1.3780000000000001,
+        23.56
+      ],
+      "vFov": 51.3,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "mode": "first",
+      "place": 5,
+      "render": {
+        "frame": 33978,
+        "calls": 340,
+        "triangles": 3942254,
+        "points": 18,
+        "lines": 0
+      },
+      "size": [
+        1264,
+        711
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 165.21935719950244,
+      "sigma": 46.64174240467743,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-low-day.jpg",
+      "hash": "1b4b88ccb90958a49c53849ab97a86d4bb3015dbd3d294dbe0b77cce1f6a81d7"
+    },
+    {
+      "position": [
+        -3.26,
+        0.058,
+        23.56
+      ],
+      "camera": [
+        -3.26,
+        1.3780000000000001,
+        23.56
+      ],
+      "vFov": 51.3,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "mode": "first",
+      "place": 5,
+      "render": {
+        "frame": 34436,
+        "calls": 349,
+        "triangles": 3888566,
+        "points": 746,
+        "lines": 0
+      },
+      "size": [
+        1264,
+        711
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 85.6933144129324,
+      "sigma": 43.444379773733466,
+      "clip": 0,
+      "dark": 0,
+      "file": "plaza-low-night.jpg",
+      "hash": "2e0abccb9c95a36a6f55128f4e621cbf96daf5ae9dc2c45bd589acaa3b7bf1ee"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        -0.83,
+        1.3780000000000001,
+        105.56
+      ],
+      "vFov": 53.85,
+      "time": "16:35",
+      "light": 0,
+      "low": true,
+      "mode": "first",
+      "place": 2,
+      "render": {
+        "frame": 35144,
+        "calls": 213,
+        "triangles": 2934192,
+        "points": 18,
+        "lines": 0
+      },
+      "size": [
+        1264,
+        711
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 0,
+      "star": 0,
+      "street": 0,
+      "step": 4,
+      "luma": 137.09087600201732,
+      "sigma": 53.79905015035843,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-low-day.jpg",
+      "hash": "f60bc52054c6b7c97d2d7691813d19fc9dde39346d45fa5afe98f266c86648c1"
+    },
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "camera": [
+        -0.83,
+        1.3780000000000001,
+        105.56
+      ],
+      "vFov": 53.85,
+      "time": "19:40",
+      "light": 2,
+      "low": true,
+      "mode": "first",
+      "place": 2,
+      "render": {
+        "frame": 35586,
+        "calls": 213,
+        "triangles": 2931978,
+        "points": 174,
+        "lines": 0
+      },
+      "size": [
+        1264,
+        711
+      ],
+      "readyMs": 7878.899999976158,
+      "tiers": 6,
+      "star": 1,
+      "street": 34,
+      "step": 4,
+      "luma": 82.87040711805759,
+      "sigma": 51.17269680745396,
+      "clip": 0,
+      "dark": 0,
+      "file": "bakery-low-night.jpg",
+      "hash": "6a0d8dde69e69f0437638f2108388c87e10875e382d53aff8e7a139980c0364b"
+    }
+  ]
+}

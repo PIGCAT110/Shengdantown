@@ -1,0 +1,67 @@
+{
+  "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+  "errors": [],
+  "tabs": [
+    {
+      "seat": 0,
+      "at": 5,
+      "people": 10,
+      "tally": 19,
+      "dogs": 3,
+      "stage": "roll"
+    },
+    {
+      "seat": 1,
+      "at": 5,
+      "people": 10,
+      "tally": 19,
+      "dogs": 3,
+      "stage": "lift"
+    }
+  ],
+  "entry": {
+    "hidden": false,
+    "frames": 241,
+    "peak": 1083.3,
+    "over100": 3,
+    "slow": [
+      83.3,
+      173.6,
+      1083.3,
+      55.5,
+      69.6,
+      111.1
+    ],
+    "first": 7257,
+    "arrival": 4532
+  },
+  "bakery": [
+    {
+      "position": [
+        -0.83,
+        0.058,
+        105.56
+      ],
+      "partner": [
+        0.56,
+        105.84
+      ],
+      "time": "16:35",
+      "step": 4
+    },
+    {
+      "position": [
+        0.56,
+        0.058,
+        105.84
+      ],
+      "partner": [
+        -0.83,
+        105.56
+      ],
+      "time": "17:20",
+      "step": 4
+    }
+  ],
+  "buttons": true
+}

@@ -1,0 +1,372 @@
+{
+  "clock": "ms",
+  "context": "Edge on this PC. Two browser processes. Dedicated join results include browser launch. Boarding uses the same standard / reduced simulated input sequence.",
+  "profiles": {
+    "join-desktop": {
+      "before": {
+        "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+        "frames": {
+          "n": 979,
+          "median": 8,
+          "p95": 16.4,
+          "peak": 214.4,
+          "over50": 7,
+          "over100": 4
+        },
+        "arrivingSeatMs": 7379,
+        "quality": [
+          {
+            "size": [
+              1440,
+              810
+            ],
+            "low": false,
+            "hdr": true,
+            "shadow": 3072,
+            "sampling": {
+              "width": 2880,
+              "height": 1620,
+              "scale": 2,
+              "msaa": 4,
+              "indirect": [
+                1440,
+                810
+              ]
+            },
+            "quality": "精细"
+          },
+          {
+            "size": [
+              1440,
+              810
+            ],
+            "low": false,
+            "hdr": true,
+            "shadow": 3072,
+            "sampling": {
+              "width": 2880,
+              "height": 1620,
+              "scale": 2,
+              "msaa": 4,
+              "indirect": [
+                1440,
+                810
+              ]
+            },
+            "quality": "精细"
+          }
+        ]
+      },
+      "after": {
+        "sha256": "6b17548d81ec5f4d440a97544b2c1d84f5b6f21c10f68125e1646a6023a8b1c2",
+        "frames": {
+          "n": 1317,
+          "median": 7.5,
+          "p95": 12.6,
+          "peak": 80,
+          "over50": 1,
+          "over100": 0
+        },
+        "arrivingSeatMs": 8729,
+        "quality": [
+          {
+            "size": [
+              1440,
+              810
+            ],
+            "low": false,
+            "hdr": true,
+            "shadow": 3072,
+            "sampling": {
+              "width": 2880,
+              "height": 1620,
+              "scale": 2,
+              "msaa": 4,
+              "indirect": [
+                1440,
+                810
+              ]
+            },
+            "quality": "精细"
+          },
+          {
+            "size": [
+              1440,
+              810
+            ],
+            "low": false,
+            "hdr": true,
+            "shadow": 3072,
+            "sampling": {
+              "width": 2880,
+              "height": 1620,
+              "scale": 2,
+              "msaa": 4,
+              "indirect": [
+                1440,
+                810
+              ]
+            },
+            "quality": "精细"
+          }
+        ]
+      }
+    },
+    "join": {
+      "before": {
+        "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+        "frames": {
+          "n": 1306,
+          "median": 7,
+          "p95": 10.1,
+          "peak": 234.1,
+          "over50": 8,
+          "over100": 4
+        },
+        "arrivingSeatMs": 8373,
+        "quality": [
+          {
+            "size": [
+              1264,
+              711
+            ],
+            "low": true,
+            "hdr": true,
+            "shadow": 1536,
+            "sampling": {
+              "width": 1264,
+              "height": 711,
+              "scale": 1,
+              "msaa": 0,
+              "indirect": [
+                632,
+                356
+              ]
+            },
+            "quality": "精简"
+          },
+          {
+            "size": [
+              1264,
+              711
+            ],
+            "low": true,
+            "hdr": true,
+            "shadow": 1536,
+            "sampling": {
+              "width": 1264,
+              "height": 711,
+              "scale": 1,
+              "msaa": 0,
+              "indirect": [
+                632,
+                356
+              ]
+            },
+            "quality": "精简"
+          }
+        ]
+      },
+      "after": {
+        "sha256": "6b17548d81ec5f4d440a97544b2c1d84f5b6f21c10f68125e1646a6023a8b1c2",
+        "frames": {
+          "n": 1427,
+          "median": 7.7,
+          "p95": 11,
+          "peak": 35.3,
+          "over50": 0,
+          "over100": 0
+        },
+        "arrivingSeatMs": 9279,
+        "quality": [
+          {
+            "size": [
+              1264,
+              711
+            ],
+            "low": true,
+            "hdr": true,
+            "shadow": 1536,
+            "sampling": {
+              "width": 1264,
+              "height": 711,
+              "scale": 1,
+              "msaa": 0,
+              "indirect": [
+                632,
+                356
+              ]
+            },
+            "quality": "精简"
+          },
+          {
+            "size": [
+              1264,
+              711
+            ],
+            "low": true,
+            "hdr": true,
+            "shadow": 1536,
+            "sampling": {
+              "width": 1264,
+              "height": 711,
+              "scale": 1,
+              "msaa": 0,
+              "indirect": [
+                632,
+                356
+              ]
+            },
+            "quality": "精简"
+          }
+        ]
+      }
+    }
+  },
+  "gate": {
+    "previousShort": [
+      {
+        "seat": 0,
+        "quality": "标准",
+        "first": 2073,
+        "train": 2147,
+        "last": 2159,
+        "peak": 148.9,
+        "over50": 2,
+        "over100": 1,
+        "returning": 62.2,
+        "show": 46.7,
+        "dispatch": 13.1,
+        "load": 8575,
+        "allOver100": 1,
+        "allPeak": 148.9,
+        "allP95": 12.7
+      },
+      {
+        "seat": 1,
+        "quality": "精简",
+        "first": 2420,
+        "train": 2514,
+        "last": 2525,
+        "peak": 134.6,
+        "over50": 2,
+        "over100": 1,
+        "returning": 67.6,
+        "show": 49.6,
+        "dispatch": 31.5,
+        "load": 9095,
+        "allOver100": 2,
+        "allPeak": 166.2,
+        "allP95": 10.3
+      }
+    ],
+    "newShort": [
+      {
+        "seat": 0,
+        "quality": "标准",
+        "first": 2303,
+        "train": 2415,
+        "last": 2429,
+        "peak": 31.4,
+        "over50": 0,
+        "over100": 0,
+        "returning": 47.4,
+        "show": 31.5,
+        "dispatch": 9.9,
+        "load": 9941,
+        "allOver100": 0,
+        "allPeak": 69.6,
+        "allP95": 11.3
+      },
+      {
+        "seat": 1,
+        "quality": "精简",
+        "first": 2551,
+        "train": 2681,
+        "last": 2697,
+        "peak": 29.4,
+        "over50": 0,
+        "over100": 0,
+        "returning": 40.5,
+        "show": 29.4,
+        "dispatch": 7.9,
+        "load": 8761,
+        "allOver100": 1,
+        "allPeak": 114.7,
+        "allP95": 8.7
+      }
+    ],
+    "previousFull": [
+      {
+        "seat": 0,
+        "quality": "标准",
+        "first": 2257,
+        "train": 2343,
+        "last": 2355,
+        "peak": 190.6,
+        "over50": 2,
+        "over100": 1,
+        "returning": 62.8,
+        "show": 46.9,
+        "dispatch": 9.3,
+        "load": 8400,
+        "allOver100": 1,
+        "allPeak": 190.6,
+        "allP95": 15.9
+      },
+      {
+        "seat": 1,
+        "quality": "精简",
+        "first": 2540,
+        "train": 2660,
+        "last": 2673,
+        "peak": 103.6,
+        "over50": 1,
+        "over100": 1,
+        "returning": 49.9,
+        "show": 36.6,
+        "dispatch": 8,
+        "load": 7181,
+        "allOver100": 2,
+        "allPeak": 134.2,
+        "allP95": 11.6
+      }
+    ],
+    "newFull": [
+      {
+        "seat": 0,
+        "quality": "标准",
+        "first": 2276,
+        "train": 2388,
+        "last": 2402,
+        "peak": 28.6,
+        "over50": 0,
+        "over100": 0,
+        "returning": 49.9,
+        "show": 28.6,
+        "dispatch": 9.9,
+        "load": 10002,
+        "allOver100": 0,
+        "allPeak": 63.5,
+        "allP95": 15.1
+      },
+      {
+        "seat": 1,
+        "quality": "精简",
+        "first": 2548,
+        "train": 2666,
+        "last": 2681,
+        "peak": 28.6,
+        "over50": 0,
+        "over100": 0,
+        "returning": 41.8,
+        "show": 28.6,
+        "dispatch": 8,
+        "load": 8176,
+        "allOver100": 1,
+        "allPeak": 104.1,
+        "allP95": 11.2
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "game": "90d733bd512c5a76aa72faae1e82a7e2c98a1094b78a9248e2dcd61ee5993478",
+  "old": {
+    "15": "0d749e744d7695d866434830df07736f1ce51df9aea6231a0082c9fedad19818",
+    "16": "d095b6d0a53e74d00622bdde71427c18bbc7c1c8f87305809b215d01abfa6d47",
+    "17": "40ec93641ce1bdd8ff15a2e12f260c259e614379a5cf39973927fc5b18977daf",
+    "18": "d9dd68cd243cb40ce8105dadef3d4072776163843d67de30e36d56f5bab42b5e",
+    "19": "f3bc10bc379d050b82bbda0679ed560657c47fbacb034da7b9857553afa730f1"
+  },
+  "reports": [
+    "cast.json",
+    "duo.json",
+    "journey.json",
+    "lights.json",
+    "play.json",
+    "preview.json",
+    "sunlight.json"
+  ],
+  "common": 81,
+  "edges": [
+    {
+      "id": "robin-plaza",
+      "label": "made",
+      "skew": 0.004450000017879319,
+      "replay": [
+        {
+          "t": 20.15569999998808,
+          "expressions": [
+            "smile",
+            "smile"
+          ],
+          "bonesMatched": true
+        },
+        {
+          "t": 20.16015000000596,
+          "expressions": [
+            "curious",
+            "curious"
+          ],
+          "bonesMatched": true
+        }
+      ]
+    }
+  ],
+  "delays": [
+    0.011049999982116532,
+    0.010600000023842426
+  ],
+  "visuals": {
+    "count": 28,
+    "luma": [
+      100,
+      178,
+      137,
+      102,
+      122,
+      101,
+      160,
+      128,
+      99,
+      116,
+      121,
+      149,
+      81,
+      150,
+      124,
+      131,
+      112,
+      109,
+      85,
+      131,
+      115,
+      76,
+      90,
+      109,
+      179,
+      96,
+      163,
+      93
+    ],
+    "maxClip": 0,
+    "maxDark": 0,
+    "maxCamShift": 0
+  },
+  "skew": 0.004949999958277829,
+  "offset": 0.005865749950561124,
+  "syntax": 54,
+  "files": {
+    "scripts/build.cjs": "fadf1bc370a800523cc641367253deafea0ed41b5456df608b4849aac502f845",
+    "scripts/try-t20.js": "654031466f1104ff60a71b1aeb90bc16228846ef841c4cff2f8fd4dbc5af60de",
+    "server/launch.js": "42b26f95dd274f21a6ca7f3c4af4606edd6a23b7b974d7547a7ea76c16c3cbc0",
+    "server/rooms.js": "bbae0e0b93e5ce557197ae995f3260a3895a4c05c61611411f6af3c059cc1c99",
+    "server/t04.js": "b94fdd15376ea3a4f56dd49d87e693beb6b53f3712f3561529a652ab4c63ffd7",
+    "src/advent/decor.js": "d7beeb653853487b14f246c1c63833d2c027d88a1d5d423a1aaecdb27eaac8dd",
+    "src/advent/enabled.js": "49c90dcf595d69bf1d7824ff24b01f3b2c3b9b5ae0a02aecdfa6a095b50b423c",
+    "src/advent/lights.js": "ed09ca662b2d305d9967277a851ad43a2819ae3a1c660633635bfb8ffe27bec2",
+    "src/advent/parcels.js": "92393904921ad475fbb5b9c677838e46afb494eb3db67c145b90faaed8e46fdd",
+    "src/advent/sky.js": "2c1799d17b8d205c1be32e4675dde46b04f5801f4b9869b8d1d2cf5f1fe7babb",
+    "src/advent/snow.js": "bd3e5909c4c16d3ae12ad8ed97e52e106267957d8cf180140a8296a66e460610",
+    "src/advent/street.js": "8d9eeda6a0572a5579c00e09e14c0075c9a0d63ef6c51541ffbd956c80e005da",
+    "src/advent/surfaces.js": "cb916e615610da7e1da0b0124572ecd7e70d328ca815ec263424a66121212750",
+    "src/corner/alpine.js": "b570f4f47da308128c10bcd24b34ab03287785a3a37a3812b259510bc017d2bc",
+    "src/corner/finish.js": "8e4d55242e590979a3c6c0a7040570402b45b62e2ae55a2168206a6ca037311d",
+    "src/corner/friends.js": "b66b693400e7017a5698c45569ecc5490c9346413476e7c8fe3ac3469f7969c5",
+    "src/corner/grove.js": "6dc4c052986de7b45ea8d64135ad2410a671aba64a4afac80b0a615f7710f43e",
+    "src/corner/irradiance.js": "5f369fa99138193e82d82901b5eabf51a86c69422ece7ed3a471fe52e35ff397",
+    "src/corner/joinery.js": "a38e76e43c0db7256c1e77166f1bdb7ccd5f77b44d3d452f9885a06a1acb1ddf",
+    "src/corner/lookout.js": "d6bac14d2a12483fe90eec08d1c627176046232919768d22836c7e812dd52da7",
+    "src/corner/main.js": "e24df528529174012a2cc6a6eaead41917d58d4e7c91747a20600624505f78d4",
+    "src/corner/prints.js": "65439ac1e31abd84fab432b6c5da65db4735aa46ade4879e0866503ffa7b4147",
+    "src/corner/station-detail.js": "a54ccd263926ec0364dc21176b88ec0101567c3709f01ccb638b16567706b840",
+    "src/corner/street.js": "4ed7aa1ddcd8e8659d0beb560aee10216db725c33c1801d4d30f560fb6bb290a",
+    "src/corner/winter.js": "d324217717d6720194d174057e7074c0e4d29b153f90889cf0670df94f239e50",
+    "src/device/meter.js": "562d3f4611475643c730a0f274bd21477f9fcea927b33016b566d7cd3fea3ab3",
+    "src/duet/main.js": "0fed0a710e8154a4d7c88914bba76a1d1e3e61f2a296957fc88ebf5637da5d44",
+    "src/duet/positions.js": "3b6bee02ee84664d0cd8bc3e3e127b873a36394ab4d75de7fbdfa1e2a5dec056",
+    "src/duet/ticket.js": "b68c843b698bb7392a71740c77543e8fb09f222eb53da3d336ec0e7029e763b6",
+    "src/eve/main.js": "4409a5de9b0b4075e20ee4f517f135fac2d21461c07e24df79400ccae555e829",
+    "src/noel/facade-glass.js": "bb2a8ffd50694e127134dbcab0ebb5bc95014ad86ba2ef4aa798775bbada23cb",
+    "src/noel/facade-pastry.js": "8b0809b4c11d5083cbf9ef9398e83586b35c176febb4077c6115ef42c633c26f",
+    "src/noel/facade.js": "851a15447d3093113968c5012c7599bbd868ebfc441211a55c8b9b2e5585442a",
+    "src/noel/holly.js": "270cc6817b690d420c290417780684142a2ac9205933453d66a3e91a56a0456b",
+    "src/noel/lantern-tower.js": "e2fd8dee07d1932b75e2232c8f70d1719eead60d2f78e3b548cf2abe89d61554",
+    "src/noel/lantern.js": "4603a5bfe86395801457e49f92c0042036f393a8add4200c9ee538b91a04a03c",
+    "src/noel/radiance.js": "b06d709dc72208c27f8dce8b4eaa6c4c478a4617908a9185ef56813dee723c10",
+    "src/noel/spruce-trim.js": "956e71bfaae6b41ab2b86f91c872db242e8736fadc5d81cbe1df8397687a68e6",
+    "src/noel/spruce.js": "03480d3dd06f8dbb1de8aba7ab40e13138539601e37df4e44696ddb126253579",
+    "src/pair/menu.js": "4ece32fed5bbdca7861befafd445aecfdd01d3f6676d599a778e620b01873d9a",
+    "tests/advent-pocket.js": "3c81e506bd9fda8ed0a59662edd2324b9def486f07e0f8d89ff4dbfa8b6978d6",
+    "tests/clay-entry.js": "36c96ccc6b92428408678417301be76c6ac711feed9a677c19b23d70363c9617",
+    "tests/clay-pair.js": "5536ab8b14b58bc900752b5617d55c37059c23a9aa60345a9e75d98756a96d21",
+    "tests/device-edge.js": "b54b997bee03a96d48d0db2d8ffa72e4bcee7100dd89cc0323d12a7adf91bdeb",
+    "tests/device-trip.js": "bb31770016e33d72fa9fbb475e8b1cad31b00c3ed1a38be7c5fa49776d3326b8",
+    "tests/handbook.cjs": "0c2a067fffc1e29fc556cf0fc1b04ed32e64ed2106a80afca045e8c07d1f2ba8",
+    "tests/noel-facade.test.js": "9cc1f278f4d7488a6b73c5f47bbdf068f224ab087be91a449cd0170a6c20b4e4",
+    "tests/noel-film.js": "5a0e78f2c2122ebaacd8fb64f5065ac420c395768a37ed18f0a2ae0ad681707d",
+    "tests/noel-lantern.test.js": "b51e6a6cfdab48cb1c1dfbfb59549013acf036e47afe1309ac30b41bce2bc62b",
+    "tests/noel-light.js": "82fb93bd0282e78ea51d8d6f9f8a5355d3dd06a241d248684abc0bb59267e017",
+    "tests/noel-spruce.test.js": "e63bd19c48eeb363d3362db160816fb002ef4c2e19f4d9e3cfb823ffe0e8c89d",
+    "tests/noel-town.test.js": "1fa45312c945b874553eb5c64b111feaea51d1bffa85696f030bc8bec6681204",
+    "tests/pair-play.js": "3798fc425e02c6ec17a3412707478c4bd538ef4c6fddc4382b9a7d1f7ad1ba58",
+    "tests/play-pair.js": "d9291c6164838c1b0c86736a540fbc949db11d9abc2a6cb60918280e47445754"
+  }
+}

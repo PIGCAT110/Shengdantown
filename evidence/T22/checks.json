@@ -1,0 +1,92 @@
+{
+  "latest": "6b17548d81ec5f4d440a97544b2c1d84f5b6f21c10f68125e1646a6023a8b1c2",
+  "previous": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+  "changes": 37,
+  "syntax": 36,
+  "hair": {
+    "views": 32,
+    "sameCalls": true,
+    "addedTriangles": 1920
+  },
+  "scenes": 28,
+  "tests": 246,
+  "before": [
+    "tabs-1",
+    "tabs-2",
+    "boarding",
+    "join-desktop",
+    "join",
+    "street",
+    "preview"
+  ],
+  "after": [
+    "tabs-1",
+    "tabs-2",
+    "boarding",
+    "join-desktop",
+    "join",
+    "street",
+    "preview",
+    "journey",
+    "switch",
+    "touch",
+    "sunlight",
+    "play",
+    "duo",
+    "cast",
+    "preview-initial"
+  ],
+  "interactions": {
+    "play": 18,
+    "playSkewMs": 10.4,
+    "pair": 10,
+    "pairSkewMs": 5,
+    "pairPositionDifferenceCm": 0.9,
+    "cast": 11,
+    "castSkewMs": 5.5,
+    "recovered": true
+  },
+  "tabs": [
+    {
+      "name": "before/preview",
+      "peak": 1083.3,
+      "over100": 3,
+      "arrival": 4532
+    },
+    {
+      "name": "after/preview-initial",
+      "peak": 166.7,
+      "over100": 2
+    },
+    {
+      "name": "after/preview",
+      "peak": 1000.1,
+      "over100": 3,
+      "arrival": 5209
+    },
+    {
+      "name": "before/tabs-1",
+      "peak": 1069.4,
+      "over100": 1,
+      "arrival": 4280
+    },
+    {
+      "name": "after/tabs-1",
+      "peak": 97.2,
+      "over100": 0,
+      "arrival": 4936
+    },
+    {
+      "name": "before/tabs-2",
+      "peak": 1083.2,
+      "over100": 2,
+      "arrival": 4349
+    },
+    {
+      "name": "after/tabs-2",
+      "peak": 145.8,
+      "over100": 1,
+      "arrival": 4894
+    }
+  ]
+}

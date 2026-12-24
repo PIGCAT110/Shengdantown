@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 东商街与两位旅客</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163d38;background:#faf3e6;font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:#103937;color:#fff2d6;border-bottom:3px solid #c79a54}
+header div,main,footer{width:min(92%,1420px);margin:auto}
+header div,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header div{padding:16px 0;letter-spacing:.12em}
+header small{color:#f6d28f}h1,h2{font-family:"STZhongsong","Songti SC","SimSun",serif;line-height:1.3;letter-spacing:.03em}
+h1{font-size:clamp(28px,4vw,50px);margin:0 0 5px}h2{font-size:clamp(24px,2.3vw,34px);margin:0}
+em{color:#ad4934;font:italic 1em Georgia,serif;margin-right:.5em}
+p{margin:4px 0 0;color:#52645d}
+a{color:#843523;text-underline-offset:4px;font-weight:600}
+.enter{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.enter a:first-child{background:#973b2c;color:#fff6e3;text-decoration:none;border-radius:32px;padding:10px 22px}
+.intro{padding:32px 0}
+section,footer{padding:26px 0;border-top:1px solid #dbceb9}
+nav{display:flex;gap:3px;flex-wrap:wrap}
+button{cursor:pointer;color:#163d38;font:inherit;font-size:15px;background:#eee4cf;border:none;border-radius:26px;padding:7px 17px}
+button[aria-pressed=true]{background:#155047;color:#fff9e8}
+button:hover,button:focus-visible{box-shadow:inset 0 0 0 2px #bf9652}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:17px 0 8px}
+.pair a{position:relative;display:block;text-decoration:none;background:#192b44;border-radius:16px;overflow:hidden}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hair{max-width:1020px;margin:18px auto 0}
+.hair img{aspect-ratio:650/760}
+span{position:absolute;top:14px;left:14px;background:#16273cdb;color:white;font-size:14px;padding:4px 15px;border-radius:22px}
+.pair a:nth-child(2) span{background:#124c43}
+footer{font-size:14px;color:#52645d}
+@media(max-width:780px){.intro,section{padding:20px 0}body{font-size:14px}
+button{font-size:14px;padding:6px 12px}.pair{gap:8px;margin-top:12px}.pair a{border-radius:10px}
+span{font-size:12px;top:6px;left:6px;padding:3px 9px}
+.street{grid-template-columns:1fr}
+}
+</style></head>
+<body><header><div><strong>雪松镇　✦　两个人的水晶球</strong><small>T22　/　修正前后</small></div></header>
+<main>
+<div class="row intro"><div><h1>东商街与两位旅客</h1><p>可切换画质或人物角度。点图片可看原始尺寸。</p></div><div class="enter"><a href="http://127.0.0.1:4202/">进入日夜试玩 ↗</a><a href="http://127.0.0.1:4212/">从站台开始 ↗</a></div></div>
+<section><div class="row"><h2><em>01</em>屋顶的炊烟</h2>
+<nav aria-label="炊烟画面"><button data-p="smoke">精细画质</button><button data-p="drift">下一刻</button><button data-p="smoke-low">精简画质</button></nav></div>
+<div class="pair street"></div>
+<p>游戏实景，摄于东商街相同站位。姜饼店与远处小屋共用同一种薄烟。两次拍摄时，雪花和流星位置会变化。</p></section>
+<section><div class="row"><h2><em>02</em>帽沿下的小满</h2><nav aria-label="小满发型角度"></nav></div><div class="pair hair"></div></section>
+<section><div class="row"><h2><em>03</em>阿岚的短发</h2><nav aria-label="阿岚发型角度"></nav></div><div class="pair hair"></div></section>
+<section><h2><em>04</em>回到雪夜</h2><div class="pair">
+<a href="after/plaza-night.jpg"><img alt="星光广场夜景" src="after/plaza-night.jpg"></a><a href="after/bakery-night.jpg"><img alt="榛果面包房夜景" src="after/bakery-night.jpg"></a></div>
+<p>新版游戏实景。试玩中按 M 选择地点，V 切换近跟或第一人称，B 切换斜俯视。</p></section></main>
+<footer>人物近照使用游戏实际模型独立渲染，沿用相同布光，便于检查帽沿、耳朵和侧发。<a href="README.md">双人实测与说明 ↗</a></footer>
+<script>
+const poses=[[-90,'左侧'],[90,'右侧'],[-55,'左前'],[55,'右前'],[-135,'左后'],[135,'右后'],[180,'背面'],[0,'正面']];
+for(const [id,nav] of [...document.querySelectorAll('nav')].entries()){
+  const pair=nav.closest('section').querySelector('.pair');
+  if(id)for(const [angle,title] of poses){
+    const b=document.createElement('button');b.textContent=title;b.dataset.p=angle;nav.append(b);
+  }
+  for(const b of nav.children)b.onclick=()=>{
+    for(const q of nav.children)q.setAttribute('aria-pressed',q===b);
+    const parts=[21,22].map((v,i)=>{
+      const f=(id?'hair/'+v+'-'+(id-1)+'-':(i?'after/':'before/'))+b.dataset.p+'.jpg';
+      const a=document.createElement('a'),s=document.createElement('span'),img=new Image();
+      a.href=f;a.target='_blank';a.rel='noopener';s.textContent=i?'T22 · 新版':'T21 · 上版';img.alt=[s.textContent,nav.getAttribute('aria-label'),b.textContent].join(' ');
+      img.src=f;a.append(img,s);return a;
+    });
+    pair.replaceChildren(...parts);
+  };
+  nav.children[id===2?1:0].click();
+}
+</script></body></html>

@@ -1,0 +1,66 @@
+{
+  "scenario": "lights",
+  "sha256": "90d733bd512c5a76aa72faae1e82a7e2c98a1094b78a9248e2dcd61ee5993478",
+  "delay": 0,
+  "at": "2026-12-17T11:20:37.966Z",
+  "clients": [
+    {
+      "width": 1600,
+      "height": 900,
+      "touch": false,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": false,
+      "low": false,
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 24.1
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "video": {
+    "ms": 35178,
+    "offset": 3866,
+    "frames": 959,
+    "gap": 75,
+    "sha256": "2e165e7b279e1a0086e90687da18696b83e7178c8d59913bbe4a031b39772eec",
+    "file": "lights.webm",
+    "cheer": 32758,
+    "clips": [
+      [
+        5,
+        10
+      ],
+      [
+        13,
+        9131
+      ],
+      [
+        2,
+        11719
+      ],
+      [
+        8,
+        19339
+      ],
+      [
+        10,
+        24581
+      ],
+      [
+        5,
+        30099
+      ]
+    ]
+  }
+}

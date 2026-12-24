@@ -1,0 +1,326 @@
+{
+  "source": "src/pair/toy-hair.js",
+  "digest": "2b2b6266def882f933d0194fe0ca4425bbfa0507419663a2884bec513193d0bb",
+  "images": [
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": -90,
+      "low": true,
+      "file": "21-0--90.jpg",
+      "calls": 20,
+      "triangles": 109120,
+      "sha256": "a2da7d379739b8f35f8ee5513cbea0f4e2a8d79854b53ec924bf403445e7b568"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": 90,
+      "low": false,
+      "file": "21-0-90.jpg",
+      "calls": 19,
+      "triangles": 108200,
+      "sha256": "67734f2bf762d1ee038e8f49547cd4c5d779d9189564e3e7626ff1a737ac6b68"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": 0,
+      "low": false,
+      "file": "21-0-0.jpg",
+      "calls": 19,
+      "triangles": 108200,
+      "sha256": "d35bbe755b1e0259667725cfac586d1cf2b4afb8bd25dfc984c58296253629c6"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": 135,
+      "low": false,
+      "file": "21-0-135.jpg",
+      "calls": 19,
+      "triangles": 108200,
+      "sha256": "2fae1d71e01b72768fc05b747591a06bfac2f84b92d1916a840dcb8fba510aa7"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": -135,
+      "low": true,
+      "file": "21-0--135.jpg",
+      "calls": 20,
+      "triangles": 109120,
+      "sha256": "e2f03b07f3c94ca525733432ddf5ac05f096a842b0fa12a4146428ff286401d3"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": 180,
+      "low": false,
+      "file": "21-0-180.jpg",
+      "calls": 20,
+      "triangles": 109120,
+      "sha256": "7f5f9d9311e25368bb66036460ab4a6ebb951c98c6333692bce988a96b337d07"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": 55,
+      "low": false,
+      "file": "21-0-55.jpg",
+      "calls": 19,
+      "triangles": 108200,
+      "sha256": "e2b609c9fc46b1ee98e47100f828e229d40667cdedc5f4aad28c86a3739291c9"
+    },
+    {
+      "version": 21,
+      "index": 0,
+      "yaw": -55,
+      "low": true,
+      "file": "21-0--55.jpg",
+      "calls": 20,
+      "triangles": 109120,
+      "sha256": "772615c4ac538b764f73cc5eea8653e34b2cc451becbd156537cd9fd395d6fa9"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": -90,
+      "low": true,
+      "file": "21-1--90.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "10503f4c226680111b8558c9e681f765aa230a1806a5e193a420ea8af6142f48"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": 90,
+      "low": false,
+      "file": "21-1-90.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "5ec4fd9005beb39bcd0ffc46e592b10a37560a2a648667591864fa9e8894cc5a"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": 0,
+      "low": false,
+      "file": "21-1-0.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "24f0577d4b44b005263a9f257675867ea4bd4a352b978528a25558e62a34ca95"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": 135,
+      "low": false,
+      "file": "21-1-135.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "e881b81924717e17b0596a217eb82ce03779a9afad09f618bbd394bdeea0d4d0"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": -135,
+      "low": true,
+      "file": "21-1--135.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "8507b07ff0aa2b88cb7de06393ca687afb638712656ada7ac366470dd6492cfc"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": 180,
+      "low": false,
+      "file": "21-1-180.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "a06b5cd35e8d06c7519f3e151bb6954ea1de97b9b96ad0d7ba64a40fcef5aa41"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": 55,
+      "low": false,
+      "file": "21-1-55.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "80d23d975287e2400544fd76283d082f16efd4e3a9c08f929a65f69bb34b2427"
+    },
+    {
+      "version": 21,
+      "index": 1,
+      "yaw": -55,
+      "low": true,
+      "file": "21-1--55.jpg",
+      "calls": 18,
+      "triangles": 68550,
+      "sha256": "914855cb8f999c2c056574200da7edc7e24abaae2b036077b86fbe7b4e10705d"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": -90,
+      "low": true,
+      "file": "22-0--90.jpg",
+      "calls": 20,
+      "triangles": 111040,
+      "sha256": "1cf5d34d002cecb6f0d18acee54fcd9e2a5d0512f5af8b167000fb7eb2dd3deb"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": 90,
+      "low": false,
+      "file": "22-0-90.jpg",
+      "calls": 19,
+      "triangles": 110120,
+      "sha256": "ed384849a0cd27142d0a593fc62fb0e3cdcc34da7416c68172e44dcbbfe200df"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": 0,
+      "low": false,
+      "file": "22-0-0.jpg",
+      "calls": 19,
+      "triangles": 110120,
+      "sha256": "f1f5a953709f70d2d82b99dd000313defcccb198ca1ff26d78f16dbb5a9ae953"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": 135,
+      "low": false,
+      "file": "22-0-135.jpg",
+      "calls": 19,
+      "triangles": 110120,
+      "sha256": "481f05fd2785e1c3de0cff82dae52b2fd020827555984aeb14682f2a4a3a08cf"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": -135,
+      "low": true,
+      "file": "22-0--135.jpg",
+      "calls": 20,
+      "triangles": 111040,
+      "sha256": "8b818fb4ac494c0e4b1e6ce93a0f0a135a17779acdc3fd716cd8c92c117e83eb"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": 180,
+      "low": false,
+      "file": "22-0-180.jpg",
+      "calls": 20,
+      "triangles": 111040,
+      "sha256": "b33e38871d159e6a6a211d64835df00732c5eb46975eb9be72282c2ea8277add"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": 55,
+      "low": false,
+      "file": "22-0-55.jpg",
+      "calls": 19,
+      "triangles": 110120,
+      "sha256": "23421686a43c83da86318cc62eb898f2aabc4b45bb26058c2ae1b5deb806985c"
+    },
+    {
+      "version": 22,
+      "index": 0,
+      "yaw": -55,
+      "low": true,
+      "file": "22-0--55.jpg",
+      "calls": 20,
+      "triangles": 111040,
+      "sha256": "69c6fb1f8472a4ea2cad1a1dfec81a39a6ae22e0e633f844012dccea1d8f4b1e"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": -90,
+      "low": true,
+      "file": "22-1--90.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "bc4dd4b73f824f62ffb70a8fa105dccf50085597047c4a6f1a3f1ccbf163ecbb"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": 90,
+      "low": false,
+      "file": "22-1-90.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "578a150595ad5633cb3bffc20f6d27865562810a3e5d96d2d379589985f56780"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": 0,
+      "low": false,
+      "file": "22-1-0.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "6289327fae9292902c9bc931b27672363da5f58289a0d7ab0ec310c58db7e00f"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": 135,
+      "low": false,
+      "file": "22-1-135.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "8709d577bbab90b73b5d50f8d56d3036ccf10b9a66a7af5ddc64594b80cf317f"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": -135,
+      "low": true,
+      "file": "22-1--135.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "0e6c3459d3653dbcd4be33e07291edcde50c2f7f7700f2957fa613c89621d4a5"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": 180,
+      "low": false,
+      "file": "22-1-180.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "bd7ae0e9dfa7afb0794efba5304744ad71c81603ce5abf9b2ed407a3b5fa34d7"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": 55,
+      "low": false,
+      "file": "22-1-55.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "72452d09d065b149573f7bc8761a155625b62242be76a7ed25c4510f3e9a7ec2"
+    },
+    {
+      "version": 22,
+      "index": 1,
+      "yaw": -55,
+      "low": true,
+      "file": "22-1--55.jpg",
+      "calls": 18,
+      "triangles": 70470,
+      "sha256": "efa773bd9924bd027114a88362a2f1bfb21648a54ba4740c81365f2d62c9d8f7"
+    }
+  ]
+}

@@ -1,0 +1,1894 @@
+{
+  "scenario": "journey",
+  "sha256": "228089819d0662c5a2032d5862740e3ed0850141186cb47ad13cbf4c9dc821b0",
+  "delay": 18,
+  "at": "2026-12-17T11:43:27.408Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 200.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 21.3
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 43.7
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 44.6
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 26.6
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 150.3
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 40.7
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 159.2
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 21.7
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 47.5
+    },
+    {
+      "seat": 1,
+      "type": "reveal",
+      "ms": 18.8
+    },
+    {
+      "seat": 0,
+      "type": "reveal",
+      "ms": 26.1
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 37.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 43.8
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 177.5
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 196.6
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 38.9
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 30.2
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 46.7
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 25.8
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 35.1
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 36.7
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 32.6
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 24.7
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 39.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 30.1
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 49.8
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 28.9
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 40.1
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 36.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 22.9
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 18.7
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 38.4
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 27.3
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 46.1
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 41.5
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 35.6
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 38
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 26.6
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 19
+    },
+    {
+      "seat": 1,
+      "type": "keepsake",
+      "ms": 40.4
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 28.6
+    },
+    {
+      "seat": 0,
+      "type": "keepsake",
+      "ms": 45.3
+    },
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 25.9
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "kinds": [
+    "stage",
+    "cocoa",
+    "lamp",
+    "hearth",
+    "lounger"
+  ],
+  "song": [
+    0,
+    2,
+    3,
+    2,
+    1,
+    0
+  ],
+  "shots": [
+    "cocoa",
+    "stage",
+    "ice"
+  ],
+  "seats": [
+    {
+      "spikes": [
+        {
+          "at": 17484,
+          "ms": 63.6,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 1166,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 2244,
+            "calls": 869,
+            "triangles": 9346230,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 17684,
+          "ms": 66.6,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 1166,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 2328,
+            "calls": 889,
+            "triangles": 9422986,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 17771,
+          "ms": 67.7,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 1166,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 2346,
+            "calls": 889,
+            "triangles": 9422986,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 19113,
+          "ms": 59,
+          "phase": "tower",
+          "s": -0.7366000000238418,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 1166,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 3138,
+            "calls": 705,
+            "triangles": 6422676,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 35077,
+          "ms": 62.8,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1285,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 15432,
+            "calls": 713,
+            "triangles": 8983968,
+            "points": 764,
+            "lines": 0
+          }
+        },
+        {
+          "at": 36162,
+          "ms": 64.8,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1286,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 16056,
+            "calls": 759,
+            "triangles": 9714512,
+            "points": 34,
+            "lines": 0
+          }
+        },
+        {
+          "at": 36494,
+          "ms": 190.6,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1286,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 16146,
+            "calls": 759,
+            "triangles": 9714512,
+            "points": 34,
+            "lines": 0
+          }
+        },
+        {
+          "at": 50525,
+          "ms": 50.4,
+          "phase": "train",
+          "s": 8.160500000023843,
+          "scene": "西侧的灯火",
+          "memory": {
+            "geometries": 1308,
+            "textures": 87,
+            "programs": 123
+          },
+          "render": {
+            "frame": 25296,
+            "calls": 742,
+            "triangles": 7314516,
+            "points": 764,
+            "lines": 0
+          }
+        },
+        {
+          "at": 151136,
+          "ms": 58.2,
+          "phase": "glass",
+          "s": 22.01159999997617,
+          "memory": {
+            "geometries": 1370,
+            "textures": 88,
+            "programs": 124
+          },
+          "render": {
+            "frame": 96400,
+            "calls": 929,
+            "triangles": 5644718,
+            "points": 4295,
+            "lines": 0
+          }
+        }
+      ],
+      "longTasks": [
+        [
+          151079,
+          58
+        ]
+      ],
+      "peak": {
+        "town": {
+          "geometries": 1286,
+          "textures": 87,
+          "programs": 123,
+          "triangles": 9714512,
+          "calls": 759,
+          "audio": 0,
+          "heap": 336799637
+        },
+        "tower": {
+          "geometries": 1285,
+          "textures": 87,
+          "programs": 123,
+          "triangles": 9435906,
+          "calls": 1062,
+          "audio": 30,
+          "heap": 337798690
+        },
+        "train": {
+          "geometries": 1367,
+          "textures": 88,
+          "programs": 123,
+          "triangles": 13152036,
+          "calls": 1217,
+          "audio": 26,
+          "heap": 354150393
+        },
+        "glass": {
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124,
+          "triangles": 11660240,
+          "calls": 1483,
+          "audio": 87,
+          "heap": 316559857
+        }
+      },
+      "rope": [
+        0.036000000000006624,
+        0.03600000000000792
+      ],
+      "contacts": [
+        224,
+        85
+      ],
+      "winter": {
+        "cab": 44,
+        "cinema": 1558,
+        "prematureStar": 0,
+        "stray": 0,
+        "leaks": 0
+      },
+      "done": true,
+      "song": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "grip": [
+        0.03600000000004051,
+        0.0360000000000411
+      ],
+      "low": false,
+      "stats": {
+        "version": 21,
+        "firstFrameMs": 8400,
+        "quality": "标准",
+        "size": [
+          1280,
+          720
+        ],
+        "sampling": {
+          "width": 1280,
+          "height": 720,
+          "scale": 1,
+          "msaa": 4,
+          "indirect": [
+            640,
+            360
+          ]
+        },
+        "shadowSize": 3072,
+        "low": false,
+        "warmMs": {
+          "world": 3094,
+          "globe": 894
+        },
+        "transitions": [
+          {
+            "at": 8633,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 173.1,
+            "gap": 165.7,
+            "update": 1.4,
+            "submit": 6,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 13005,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 69.5,
+            "gap": 0.5,
+            "update": 40.6,
+            "submit": 28.4,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 13294,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 249,
+            "gap": 29.2,
+            "update": 121.6,
+            "submit": 98.2,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 13528,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 57.2,
+            "gap": 0.5,
+            "update": 1,
+            "submit": 55.7,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 13956,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 138.3,
+            "gap": 0.4,
+            "update": 128.2,
+            "submit": 9.7,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 14062,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 106,
+            "gap": 0.5,
+            "update": 1.3,
+            "submit": 104.2,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 14123,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 61.7,
+            "gap": 27.1,
+            "update": 1.4,
+            "submit": 33.2,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 16713,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 57.5,
+            "gap": 51.6,
+            "update": 0.8,
+            "submit": 5.1,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 17484,
+            "from": "街区",
+            "to": "钟楼",
+            "places": [
+              10,
+              16
+            ],
+            "ms": 63.5,
+            "gap": 38.1,
+            "update": 2.6,
+            "submit": 22.8,
+            "after": 0,
+            "delta": {
+              "geometries": 56,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 17684,
+            "from": "钟楼",
+            "to": "钟楼",
+            "places": [
+              16,
+              16
+            ],
+            "ms": 66.7,
+            "gap": 54.4,
+            "update": 1,
+            "submit": 11.3,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 17771,
+            "from": "钟楼",
+            "to": "钟楼",
+            "places": [
+              16,
+              16
+            ],
+            "ms": 67.7,
+            "gap": 57.7,
+            "update": 0.6,
+            "submit": 9.4,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 19113,
+            "from": "钟楼",
+            "to": "钟楼",
+            "places": [
+              16,
+              16
+            ],
+            "ms": 59,
+            "gap": 39.8,
+            "update": 1.6,
+            "submit": 17.6,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 35077,
+            "from": "钟楼",
+            "to": "街区",
+            "places": [
+              16,
+              5
+            ],
+            "ms": 62.7,
+            "gap": 38.6,
+            "update": 4.1,
+            "submit": 20,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 36050,
+            "from": "街区",
+            "to": "检票",
+            "places": [
+              5,
+              10
+            ],
+            "ms": 46.9,
+            "gap": 28.7,
+            "update": 4.6,
+            "submit": 13.6,
+            "after": 0,
+            "delta": {
+              "geometries": 1,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 36162,
+            "from": "检票",
+            "to": "检票",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 64.9,
+            "gap": 53.8,
+            "update": 1.1,
+            "submit": 9.9,
+            "after": 0.1,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 36493,
+            "from": "检票",
+            "to": "检票",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 190.5,
+            "gap": 180.3,
+            "update": 1,
+            "submit": 9.2,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 36643,
+            "from": "检票",
+            "to": "夜车",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 9.3,
+            "gap": 2.9,
+            "update": 0.6,
+            "submit": 5.8,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 50525,
+            "from": "夜车",
+            "to": "夜车",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 50.7,
+            "gap": 40.9,
+            "update": 0.8,
+            "submit": 9,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 68518,
+            "from": "夜车",
+            "to": "林间夜行",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 11.2,
+            "gap": 2.1,
+            "update": 1.3,
+            "submit": 7.8,
+            "after": 0,
+            "delta": {
+              "geometries": 9,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 76461,
+            "from": "林间夜行",
+            "to": "夜车",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 10.2,
+            "gap": 2.5,
+            "update": 0.8,
+            "submit": 6.9,
+            "after": 0,
+            "delta": {
+              "geometries": 2,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 128677,
+            "from": "夜车",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 11.9,
+            "gap": 3.6,
+            "update": 1.8,
+            "submit": 6.5,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 128730,
+            "from": "街区",
+            "to": "揭晓",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 26.7,
+            "gap": 6.3,
+            "update": 2.3,
+            "submit": 18.1,
+            "after": 0,
+            "delta": {
+              "geometries": -1,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 151136,
+            "from": "揭晓",
+            "to": "揭晓",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 58.3,
+            "gap": 0.7,
+            "update": 0.6,
+            "submit": 57,
+            "after": 0,
+            "delta": {
+              "geometries": 1,
+              "textures": 0,
+              "programs": 1
+            }
+          },
+          {
+            "at": 164663,
+            "from": "揭晓",
+            "to": "首夜",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 33.8,
+            "gap": 0.6,
+            "update": 10.5,
+            "submit": 22.7,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "touch": true,
+        "dpr": 1,
+        "changes": [
+          {
+            "ms": 3800,
+            "width": 1280,
+            "height": 720,
+            "quality": "精简"
+          },
+          {
+            "ms": 16854,
+            "width": 1280,
+            "height": 720,
+            "quality": "标准"
+          }
+        ],
+        "hidden": 0,
+        "scenes": 4,
+        "memory": {
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124,
+          "voices": 0
+        },
+        "peak": {
+          "calls": 1491,
+          "triangles": 14764368,
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124
+        },
+        "samples": {
+          "街区 · 精简": {
+            "frames": 967,
+            "seconds": 8.45,
+            "p50": 7.2,
+            "p95": 12.3,
+            "max": 249,
+            "over100": 4
+          },
+          "街区 · 标准": {
+            "frames": 178,
+            "seconds": 2.02,
+            "p50": 8.9,
+            "p95": 13.8,
+            "max": 190.5,
+            "over100": 1
+          },
+          "钟楼 · 标准": {
+            "frames": 2198,
+            "seconds": 17.59,
+            "p50": 7.5,
+            "p95": 11.4,
+            "max": 67.7,
+            "over100": 0
+          },
+          "夜车 · 标准": {
+            "frames": 10375,
+            "seconds": 84.15,
+            "p50": 7.6,
+            "p95": 12.5,
+            "max": 50.7,
+            "over100": 0
+          },
+          "林间夜行 · 标准": {
+            "frames": 1085,
+            "seconds": 7.94,
+            "p50": 7.1,
+            "p95": 9.4,
+            "max": 13.1,
+            "over100": 0
+          },
+          "揭晓 · 标准": {
+            "frames": 2557,
+            "seconds": 35.93,
+            "p50": 14,
+            "p95": 20.1,
+            "max": 58.3,
+            "over100": 0
+          },
+          "首夜 · 标准": {
+            "frames": 2,
+            "seconds": 0.05,
+            "p50": 18.3,
+            "p95": 33.8,
+            "max": 33.8,
+            "over100": 0
+          }
+        }
+      },
+      "tolls": 3,
+      "intervals": {
+        "tower": {
+          "n": 2198,
+          "seconds": 17.594,
+          "p50": 7.5,
+          "p95": 11.4,
+          "max": 67.7,
+          "over100": 0
+        },
+        "train": {
+          "n": 11460,
+          "seconds": 92.098,
+          "p50": 7.5,
+          "p95": 12.3,
+          "max": 50.4,
+          "over100": 0
+        },
+        "forest": {
+          "n": 1093,
+          "seconds": 8,
+          "p50": 7.1,
+          "p95": 9.4,
+          "max": 13.2,
+          "over100": 0
+        },
+        "glass": {
+          "n": 2559,
+          "seconds": 35.979,
+          "p50": 14,
+          "p95": 20.1,
+          "max": 58.2,
+          "over100": 0
+        }
+      }
+    },
+    {
+      "spikes": [
+        {
+          "at": 8393,
+          "ms": 134.2,
+          "phase": "tower",
+          "s": -1,
+          "scene": "钟楼",
+          "memory": {
+            "geometries": 1222,
+            "textures": 84,
+            "programs": 120
+          },
+          "render": {
+            "frame": 214,
+            "calls": 843,
+            "triangles": 7868022,
+            "points": 0,
+            "lines": 0
+          }
+        },
+        {
+          "at": 27312,
+          "ms": 103.6,
+          "phase": "town",
+          "s": 15,
+          "memory": {
+            "geometries": 1253,
+            "textures": 84,
+            "programs": 120
+          },
+          "render": {
+            "frame": 5490,
+            "calls": 1056,
+            "triangles": 8918852,
+            "points": 764,
+            "lines": 0
+          }
+        }
+      ],
+      "longTasks": [
+        [
+          25772,
+          50
+        ]
+      ],
+      "peak": {
+        "town": {
+          "geometries": 1296,
+          "textures": 84,
+          "programs": 120,
+          "triangles": 8960236,
+          "calls": 1059,
+          "audio": 0,
+          "heap": 336098617
+        },
+        "tower": {
+          "geometries": 1253,
+          "textures": 84,
+          "programs": 120,
+          "triangles": 7878678,
+          "calls": 881,
+          "audio": 0,
+          "heap": 332282651
+        },
+        "train": {
+          "geometries": 1296,
+          "textures": 84,
+          "programs": 120,
+          "triangles": 9254026,
+          "calls": 1173,
+          "audio": 0,
+          "heap": 338684696
+        },
+        "glass": {
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121,
+          "triangles": 9372920,
+          "calls": 1462,
+          "audio": 0,
+          "heap": 317370725
+        }
+      },
+      "rope": [
+        0.03600000000000859,
+        0.03600000000000482
+      ],
+      "contacts": [
+        128,
+        328
+      ],
+      "winter": {
+        "cab": 67,
+        "cinema": 1769,
+        "prematureStar": 0,
+        "stray": 0,
+        "leaks": 0
+      },
+      "done": true,
+      "song": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "grip": [
+        0.03600000000002709,
+        0.0360000000000411
+      ],
+      "low": true,
+      "stats": {
+        "version": 21,
+        "firstFrameMs": 7181,
+        "quality": "精简",
+        "size": [
+          1264,
+          711
+        ],
+        "sampling": {
+          "width": 1264,
+          "height": 711,
+          "scale": 1,
+          "msaa": 0,
+          "indirect": [
+            632,
+            356
+          ]
+        },
+        "shadowSize": 1536,
+        "low": true,
+        "warmMs": {
+          "world": 2931,
+          "globe": 674
+        },
+        "transitions": [
+          {
+            "at": 7488,
+            "from": "街区",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 52.8,
+            "gap": 45.8,
+            "update": 0.9,
+            "submit": 6.1,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 8242,
+            "from": "街区",
+            "to": "钟楼",
+            "places": [
+              10,
+              16
+            ],
+            "ms": 45.3,
+            "gap": 27.6,
+            "update": 2,
+            "submit": 15.7,
+            "after": 0,
+            "delta": {
+              "geometries": 47,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 8393,
+            "from": "钟楼",
+            "to": "钟楼",
+            "places": [
+              16,
+              16
+            ],
+            "ms": 134.3,
+            "gap": 126.7,
+            "update": 0.7,
+            "submit": 6.9,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 25820,
+            "from": "钟楼",
+            "to": "街区",
+            "places": [
+              16,
+              5
+            ],
+            "ms": 49.9,
+            "gap": 30.2,
+            "update": 3.8,
+            "submit": 15.9,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 26779,
+            "from": "街区",
+            "to": "检票",
+            "places": [
+              5,
+              10
+            ],
+            "ms": 36.6,
+            "gap": 26.1,
+            "update": 2.2,
+            "submit": 8.3,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 27312,
+            "from": "检票",
+            "to": "检票",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 103.5,
+            "gap": 91.7,
+            "update": 1,
+            "submit": 10.8,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 27401,
+            "from": "检票",
+            "to": "夜车",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 8,
+            "gap": 2.4,
+            "update": 0.5,
+            "submit": 5.1,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 59280,
+            "from": "夜车",
+            "to": "林间夜行",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 9.3,
+            "gap": 2.5,
+            "update": 0.5,
+            "submit": 6.3,
+            "after": 0,
+            "delta": {
+              "geometries": 4,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 67224,
+            "from": "林间夜行",
+            "to": "夜车",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 9.9,
+            "gap": 3.9,
+            "update": 0.5,
+            "submit": 5.5,
+            "after": 0,
+            "delta": {
+              "geometries": 2,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 119439,
+            "from": "夜车",
+            "to": "街区",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 14.8,
+            "gap": 4.5,
+            "update": 1.9,
+            "submit": 8.4,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 119477,
+            "from": "街区",
+            "to": "揭晓",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 19.2,
+            "gap": 7.4,
+            "update": 1.2,
+            "submit": 10.6,
+            "after": 0,
+            "delta": {
+              "geometries": -1,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "at": 155406,
+            "from": "揭晓",
+            "to": "首夜",
+            "places": [
+              10,
+              10
+            ],
+            "ms": 16,
+            "gap": 0.5,
+            "update": 7.9,
+            "submit": 7.6,
+            "after": 0,
+            "delta": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "touch": true,
+        "dpr": 1,
+        "changes": [
+          {
+            "ms": 3089,
+            "width": 1280,
+            "height": 720,
+            "quality": "精简"
+          }
+        ],
+        "hidden": 0,
+        "scenes": 4,
+        "memory": {
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121,
+          "voices": 0
+        },
+        "peak": {
+          "calls": 1478,
+          "triangles": 10501792,
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121
+        },
+        "samples": {
+          "街区 · 精简": {
+            "frames": 266,
+            "seconds": 2.61,
+            "p50": 8.2,
+            "p95": 14.8,
+            "max": 103.5,
+            "over100": 1
+          },
+          "钟楼 · 精简": {
+            "frames": 2470,
+            "seconds": 17.57,
+            "p50": 7,
+            "p95": 8.4,
+            "max": 134.3,
+            "over100": 1
+          },
+          "夜车 · 精简": {
+            "frames": 11891,
+            "seconds": 84.15,
+            "p50": 7,
+            "p95": 8.7,
+            "max": 47.3,
+            "over100": 0
+          },
+          "林间夜行 · 精简": {
+            "frames": 1120,
+            "seconds": 7.94,
+            "p50": 7,
+            "p95": 8.8,
+            "max": 13.9,
+            "over100": 0
+          },
+          "揭晓 · 精简": {
+            "frames": 3537,
+            "seconds": 35.93,
+            "p50": 9,
+            "p95": 17.1,
+            "max": 48.4,
+            "over100": 0
+          },
+          "首夜 · 精简": {
+            "frames": 4,
+            "seconds": 0.05,
+            "p50": 9.5,
+            "p95": 16,
+            "max": 16,
+            "over100": 0
+          }
+        }
+      },
+      "tolls": 0,
+      "intervals": {
+        "tower": {
+          "n": 2470,
+          "seconds": 17.573,
+          "p50": 7,
+          "p95": 8.4,
+          "max": 134.2,
+          "over100": 1
+        },
+        "train": {
+          "n": 13011,
+          "seconds": 92.091,
+          "p50": 7,
+          "p95": 8.7,
+          "max": 47.2,
+          "over100": 0
+        },
+        "forest": {
+          "n": 1129,
+          "seconds": 8.005,
+          "p50": 7,
+          "p95": 8.8,
+          "max": 13.8,
+          "over100": 0
+        },
+        "glass": {
+          "n": 3541,
+          "seconds": 35.979,
+          "p50": 9,
+          "p95": 17.1,
+          "max": 48.4,
+          "over100": 0
+        }
+      }
+    }
+  ],
+  "returns": [
+    [
+      {
+        "memory": {
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1618,
+          "jsEventListeners": 321
+        },
+        "heap": 40489100
+      },
+      {
+        "memory": {
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1621,
+          "jsEventListeners": 321
+        },
+        "heap": 40821584
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1619,
+          "jsEventListeners": 321
+        },
+        "heap": 39635808
+      },
+      {
+        "memory": {
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1622,
+          "jsEventListeners": 321
+        },
+        "heap": 39744156
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1635,
+          "jsEventListeners": 325
+        },
+        "heap": 41430048
+      },
+      {
+        "memory": {
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1622,
+          "jsEventListeners": 321
+        },
+        "heap": 39552344
+      }
+    ],
+    [
+      {
+        "memory": {
+          "geometries": 1383,
+          "textures": 88,
+          "programs": 124
+        },
+        "audio": {
+          "enabled": true,
+          "level": 0.56,
+          "tones": 3,
+          "tolls": 3,
+          "horns": 0,
+          "plucks": 6,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          20.35,
+          0.058,
+          124.35
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1619,
+          "jsEventListeners": 321
+        },
+        "heap": 40874436
+      },
+      {
+        "memory": {
+          "geometries": 1312,
+          "textures": 84,
+          "programs": 121
+        },
+        "audio": {
+          "enabled": false,
+          "level": 0.56,
+          "tones": 0,
+          "tolls": 0,
+          "horns": 0,
+          "plucks": 0,
+          "visitorSounds": 0,
+          "snowSounds": 0,
+          "pairCues": {},
+          "live": 0,
+          "context": "running"
+        },
+        "position": [
+          22.72,
+          0.058,
+          125.59
+        ],
+        "place": 10,
+        "mode": "follow",
+        "scenes": 4,
+        "dom": {
+          "documents": 2,
+          "nodes": 1622,
+          "jsEventListeners": 321
+        },
+        "heap": 41299872
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1246 @@
+{
+  "scenario": "investigate-tap",
+  "sha256": "f36bd078f48e6c873090622e7dfdba7659cb8087e67fb4fcd28ba601c6160df7",
+  "delay": 18,
+  "at": "2026-12-17T11:39:46.005Z",
+  "clients": [
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": true,
+      "dpr": 1,
+      "browser": "159.0.4402.55",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2080 Ti (0x00001E07) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "coarse": true,
+      "low": true,
+      "size": [
+        1264,
+        711
+      ]
+    }
+  ],
+  "ack": [
+    {
+      "seat": 0,
+      "type": "memories",
+      "ms": 31.1
+    },
+    {
+      "seat": 1,
+      "type": "memories",
+      "ms": 25.6
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 42.5
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 32.3
+    },
+    {
+      "seat": 0,
+      "type": "eve",
+      "ms": 23.2
+    },
+    {
+      "seat": 1,
+      "type": "eve",
+      "ms": 153.1
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 34.2
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 167.3
+    },
+    {
+      "seat": 1,
+      "type": "ride",
+      "ms": 40.6
+    },
+    {
+      "seat": 0,
+      "type": "ride",
+      "ms": 42.1
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "origin": 35170.10000002384,
+  "events": [
+    [
+      "CrRendererMain",
+      "ThreadControllerImpl::RunTask",
+      -836,
+      26
+    ],
+    [
+      "CrRendererMain",
+      "Edge_RunTask",
+      -836,
+      26
+    ],
+    [
+      "CrRendererMain",
+      "ProxyMain::BeginMainFrame",
+      -836,
+      26
+    ],
+    [
+      "CrRendererMain",
+      "FireAnimationFrame",
+      -833,
+      21
+    ],
+    [
+      "CrRendererMain",
+      "FunctionCall",
+      -833,
+      21
+    ],
+    [
+      "CrRendererMain",
+      "tap-start",
+      0,
+      null
+    ],
+    [
+      "CrRendererMain",
+      "ThreadControllerImpl::RunTask",
+      119,
+      36
+    ],
+    [
+      "CrRendererMain",
+      "Edge_RunTask",
+      119,
+      36
+    ],
+    [
+      "CrRendererMain",
+      "LatencyInfo.Flow",
+      120,
+      35
+    ],
+    [
+      "CrRendererMain",
+      "WebFrameWidgetImpl::HandleInputEvent",
+      120,
+      35
+    ],
+    [
+      "CrRendererMain",
+      "EventHandler::handleGestureEvent",
+      120,
+      35
+    ],
+    [
+      "CrRendererMain",
+      "EventDispatch",
+      120,
+      21
+    ],
+    [
+      "CrRendererMain",
+      "FunctionCall",
+      120,
+      21
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      172,
+      39
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      172,
+      39
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "TaskGraphRunner::RunTask",
+      172,
+      28
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "GpuImageDecodeTaskImpl::RunOnWorkerThread",
+      172,
+      28
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "GpuImageDecodeCache::DecodeImage",
+      172,
+      28
+    ],
+    [
+      "CrRendererMain",
+      "tap-a",
+      205,
+      null
+    ],
+    [
+      "CrGpuMain",
+      "ThreadControllerImpl::RunTask",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "Edge_RunTask",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "Scheduler::RunTask",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "GpuChannel::ExecuteDeferredRequest",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "RendererRasterWorker",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "CommandBuffer::Flush",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "CommandBufferStub::OnAsyncFlush",
+      221,
+      49
+    ],
+    [
+      "CrGpuMain",
+      "CommandBufferService:PutChanged",
+      221,
+      48
+    ],
+    [
+      "CrGpuMain",
+      "RasterDecoderImpl::DoEndRasterCHROMIUM",
+      222,
+      48
+    ],
+    [
+      "CrGpuMain",
+      "RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      222,
+      48
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      224,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      224,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      224,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      226,
+      44
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      226,
+      44
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      226,
+      44
+    ],
+    [
+      "CrGpuMain",
+      "ThreadControllerImpl::RunTask",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "Edge_RunTask",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "Scheduler::RunTask",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "GpuChannel::ExecuteDeferredRequest",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "RendererRasterWorker",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "CommandBuffer::Flush",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "CommandBufferStub::OnAsyncFlush",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "CommandBufferService:PutChanged",
+      388,
+      153
+    ],
+    [
+      "CrGpuMain",
+      "RasterDecoderImpl::DoEndRasterCHROMIUM",
+      389,
+      113
+    ],
+    [
+      "CrGpuMain",
+      "RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      389,
+      113
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      390,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      390,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      390,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      391,
+      31
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      391,
+      31
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      391,
+      31
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      391,
+      38
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      391,
+      38
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      391,
+      38
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      392,
+      54
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      392,
+      54
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      392,
+      54
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      393,
+      80
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      393,
+      80
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      393,
+      80
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      394,
+      106
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      394,
+      106
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      394,
+      106
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      394,
+      107
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      394,
+      107
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      394,
+      107
+    ],
+    [
+      "CrRendererMain",
+      "tap-b",
+      398,
+      null
+    ],
+    [
+      "CrGpuMain",
+      "RasterDecoderImpl::DoEndRasterCHROMIUM",
+      503,
+      39
+    ],
+    [
+      "CrGpuMain",
+      "RasterDecoderImpl::DoEndRasterCHROMIUM::Flush",
+      503,
+      39
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      504,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      504,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      504,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      505,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      505,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      505,
+      29
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "ThreadPool_RunTask",
+      505,
+      36
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "Edge_RunTask",
+      505,
+      36
+    ],
+    [
+      "ThreadPoolForegroundWorker",
+      "DawnPlatformImpl::RunWorkerTask",
+      505,
+      36
+    ]
+  ],
+  "stats": [
+    {
+      "version": 21,
+      "firstFrameMs": 8013,
+      "quality": "标准",
+      "size": [
+        1280,
+        720
+      ],
+      "sampling": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "msaa": 4,
+        "indirect": [
+          640,
+          360
+        ]
+      },
+      "shadowSize": 3072,
+      "low": false,
+      "warmMs": {
+        "world": 2901,
+        "globe": 843
+      },
+      "transitions": [
+        {
+          "at": 8249,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 171.8,
+          "gap": 162.1,
+          "update": 1.7,
+          "submit": 8,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 12382,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 212.8,
+          "gap": 15.6,
+          "update": 187.3,
+          "submit": 9.9,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 12683,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 190,
+          "gap": 0.6,
+          "update": 1.7,
+          "submit": 187.7,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 12904,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 220.4,
+          "gap": 3.4,
+          "update": 1.8,
+          "submit": 215.2,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 13326,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 422.1,
+          "gap": 0.5,
+          "update": 1.2,
+          "submit": 420.4,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 13389,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 63,
+          "gap": 0.7,
+          "update": 1.1,
+          "submit": 61.2,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 13526,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 56.7,
+          "gap": 0.6,
+          "update": 1.2,
+          "submit": 54.9,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 16048,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 61.1,
+          "gap": 54.5,
+          "update": 0.8,
+          "submit": 5.8,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 16828,
+          "from": "街区",
+          "to": "钟楼",
+          "places": [
+            10,
+            16
+          ],
+          "ms": 57.8,
+          "gap": 35.7,
+          "update": 2.6,
+          "submit": 19.5,
+          "after": 0,
+          "delta": {
+            "geometries": 56,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 17022,
+          "from": "钟楼",
+          "to": "钟楼",
+          "places": [
+            16,
+            16
+          ],
+          "ms": 68.5,
+          "gap": 57.4,
+          "update": 0.8,
+          "submit": 10.3,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 17117,
+          "from": "钟楼",
+          "to": "钟楼",
+          "places": [
+            16,
+            16
+          ],
+          "ms": 78,
+          "gap": 66.9,
+          "update": 0.7,
+          "submit": 10.4,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 18426,
+          "from": "钟楼",
+          "to": "钟楼",
+          "places": [
+            16,
+            16
+          ],
+          "ms": 53.5,
+          "gap": 34.2,
+          "update": 1.4,
+          "submit": 17.9,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 34358,
+          "from": "钟楼",
+          "to": "街区",
+          "places": [
+            16,
+            5
+          ],
+          "ms": 61.2,
+          "gap": 40.7,
+          "update": 3.7,
+          "submit": 16.8,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 35339,
+          "from": "街区",
+          "to": "检票",
+          "places": [
+            5,
+            10
+          ],
+          "ms": 50.7,
+          "gap": 37,
+          "update": 3.9,
+          "submit": 9.7,
+          "after": 0.1,
+          "delta": {
+            "geometries": 1,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 35453,
+          "from": "检票",
+          "to": "检票",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 61.3,
+          "gap": 51.7,
+          "update": 1.1,
+          "submit": 8.5,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 35725,
+          "from": "检票",
+          "to": "检票",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 149.3,
+          "gap": 139,
+          "update": 1.2,
+          "submit": 9.1,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 35884,
+          "from": "检票",
+          "to": "夜车",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 9.9,
+          "gap": 3.7,
+          "update": 0.6,
+          "submit": 5.6,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        }
+      ],
+      "touch": true,
+      "dpr": 1,
+      "changes": [
+        {
+          "ms": 3653,
+          "width": 1280,
+          "height": 720,
+          "quality": "精简"
+        },
+        {
+          "ms": 16196,
+          "width": 1280,
+          "height": 720,
+          "quality": "标准"
+        }
+      ],
+      "hidden": 0,
+      "scenes": 4,
+      "memory": {
+        "geometries": 1286,
+        "textures": 87,
+        "programs": 123,
+        "voices": 0
+      },
+      "peak": {
+        "calls": 1037,
+        "triangles": 9713328,
+        "geometries": 1286,
+        "textures": 87,
+        "programs": 123
+      },
+      "samples": {
+        "街区 · 精简": {
+          "frames": 899,
+          "seconds": 8.18,
+          "p50": 7,
+          "p95": 11.8,
+          "max": 422.1,
+          "over100": 5
+        },
+        "街区 · 标准": {
+          "frames": 189,
+          "seconds": 1.97,
+          "p50": 8.1,
+          "p95": 13.5,
+          "max": 149.3,
+          "over100": 1
+        },
+        "钟楼 · 标准": {
+          "frames": 2222,
+          "seconds": 17.53,
+          "p50": 7.3,
+          "p95": 11.2,
+          "max": 78,
+          "over100": 0
+        },
+        "夜车 · 标准": {
+          "frames": 501,
+          "seconds": 3.7,
+          "p50": 7.1,
+          "p95": 10.2,
+          "max": 12.5,
+          "over100": 0
+        }
+      }
+    },
+    {
+      "version": 21,
+      "firstFrameMs": 6966,
+      "quality": "精简",
+      "size": [
+        1264,
+        711
+      ],
+      "sampling": {
+        "width": 1264,
+        "height": 711,
+        "scale": 1,
+        "msaa": 0,
+        "indirect": [
+          632,
+          356
+        ]
+      },
+      "shadowSize": 1536,
+      "low": true,
+      "warmMs": {
+        "world": 2839,
+        "globe": 658
+      },
+      "transitions": [
+        {
+          "at": 7095,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 80.1,
+          "gap": 60.7,
+          "update": 3.3,
+          "submit": 16.1,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 7394,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 57,
+          "gap": 46.7,
+          "update": 1.1,
+          "submit": 9.2,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 7478,
+          "from": "街区",
+          "to": "街区",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 51.6,
+          "gap": 43.4,
+          "update": 1,
+          "submit": 7.2,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 8132,
+          "from": "街区",
+          "to": "钟楼",
+          "places": [
+            10,
+            16
+          ],
+          "ms": 46.5,
+          "gap": 28.2,
+          "update": 2.1,
+          "submit": 16.2,
+          "after": 0,
+          "delta": {
+            "geometries": 47,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 8280,
+          "from": "钟楼",
+          "to": "钟楼",
+          "places": [
+            16,
+            16
+          ],
+          "ms": 129.6,
+          "gap": 121.8,
+          "update": 0.8,
+          "submit": 7,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 25637,
+          "from": "钟楼",
+          "to": "街区",
+          "places": [
+            16,
+            5
+          ],
+          "ms": 39.3,
+          "gap": 24.9,
+          "update": 2.2,
+          "submit": 12.2,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 26573,
+          "from": "街区",
+          "to": "检票",
+          "places": [
+            5,
+            10
+          ],
+          "ms": 38.7,
+          "gap": 24.5,
+          "update": 2.3,
+          "submit": 11.9,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 26666,
+          "from": "检票",
+          "to": "检票",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 65.8,
+          "gap": 48.8,
+          "update": 1.6,
+          "submit": 15.4,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 27077,
+          "from": "检票",
+          "to": "检票",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 87.8,
+          "gap": 79.1,
+          "update": 0.9,
+          "submit": 7.8,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        },
+        {
+          "at": 27191,
+          "from": "检票",
+          "to": "夜车",
+          "places": [
+            10,
+            10
+          ],
+          "ms": 8,
+          "gap": 3.6,
+          "update": 0.5,
+          "submit": 3.9,
+          "after": 0,
+          "delta": {
+            "geometries": 0,
+            "textures": 0,
+            "programs": 0
+          }
+        }
+      ],
+      "touch": true,
+      "dpr": 1,
+      "changes": [
+        {
+          "ms": 2981,
+          "width": 1280,
+          "height": 720,
+          "quality": "精简"
+        }
+      ],
+      "hidden": 0,
+      "scenes": 4,
+      "memory": {
+        "geometries": 1253,
+        "textures": 84,
+        "programs": 120,
+        "voices": 0
+      },
+      "peak": {
+        "calls": 1044,
+        "triangles": 8918852,
+        "geometries": 1253,
+        "textures": 84,
+        "programs": 120
+      },
+      "samples": {
+        "街区 · 精简": {
+          "frames": 264,
+          "seconds": 2.65,
+          "p50": 7.5,
+          "p95": 16.5,
+          "max": 87.8,
+          "over100": 0
+        },
+        "钟楼 · 精简": {
+          "frames": 2460,
+          "seconds": 17.51,
+          "p50": 6.9,
+          "p95": 8.3,
+          "max": 129.6,
+          "over100": 1
+        },
+        "夜车 · 精简": {
+          "frames": 528,
+          "seconds": 3.69,
+          "p50": 6.9,
+          "p95": 8.7,
+          "max": 24,
+          "over100": 0
+        }
+      }
+    }
+  ]
+}
