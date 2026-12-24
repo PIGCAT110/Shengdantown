@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三枚印章 · 雪松镇双人实录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7edd8;color:#173f36;font:16px/1.6 "Microsoft YaHei",sans-serif}
+header{background:#143f36;color:#ffefcd;border-bottom:5px double #e7b563;padding:32px 0 22px}
+main,.inner{width:min(1370px,94%);margin:auto}main{padding:22px 0 40px}
+h1,h2,p,figure{margin:0}h1{font:900 clamp(25px,4.5vw,48px)/1.45 SimSun,serif;letter-spacing:.1em}
+h2{font:900 26px SimSun,serif;margin:30px 0 16px}header small{color:#ffd393;letter-spacing:.23em}
+header p{color:#fff1d4;margin-top:6px}nav,.strip,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav{margin:20px 0 0}a{color:#81401d;text-underline-offset:4px}
+button,input{font:inherit;color:inherit;cursor:pointer;accent-color:#205f4a}
+button{font-weight:700;border-radius:12px;border:1px solid #b28556;padding:6px 18px;background:#fff7e5;min-height:44px}
+button:hover{filter:brightness(1.08)}button:focus-visible{outline:3px solid #e48421;outline-offset:2px}
+nav button{background:transparent;color:#fff4d5;border:1px solid #ffd18380}
+nav [aria-pressed=true]{background:#ffdc99;color:#57330d}
+#film{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#film figure{overflow:hidden;border:1px solid #937245;border-radius:16px;background:#11372e}
+video{display:block;width:100%;aspect-ratio:1280/760;background:#102f28;object-fit:contain;cursor:pointer}
+figcaption{padding:9px 14px;font-size:15px;color:#fff3d4}
+#film figure:first-child figcaption{background:#853130}
+.strip{margin:16px 0}#play{background:#175243;color:#fff6da}#seek{min-width:65px;height:40px;flex:1}#clock{font:700 15px Georgia;font-variant-numeric:tabular-nums}
+#story{padding:12px 0 18px;border-bottom:1px dashed #986a47;color:#69381d}
+#account{display:grid;grid-template-columns:repeat(5,1fr);border-radius:16px;overflow:hidden;border:1px solid #b28b5e;background:#fff7e4}
+#account div{padding:12px 16px;border-right:1px dashed #af895f}
+#account strong{display:block;color:#953926}#account span{font-size:14px}
+#photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(292px,100%),1fr));gap:16px}
+#photos button{font-weight:normal;padding:0;overflow:hidden;color:#593724;box-shadow:0 2px 0 #c9a26c}
+#photos img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#193732}
+#photos strong{display:block;padding:10px 3px;font-size:15px}
+dialog{color:#fff2d4;background:#173e36;border:1px solid #b78b48;width:max-content;max-width:98vw;max-height:99dvh;padding:8px;border-radius:12px}
+dialog::backdrop{background:#0b1a1bea}dialog img{display:block;max-width:94vw;max-height:calc(97dvh - 84px);margin:auto}
+dialog button{background:#1d5346}dialog .row{margin-top:8px;justify-content:center}
+footer{margin-top:20px;border-top:1px dashed #bc905f;padding:16px 0}
+@media(max-width:800px){#film{grid-template-columns:1fr;gap:8px}header{padding:18px 0}figcaption{padding:4px 8px;font-size:13px}
+ nav{margin-top:10px;gap:6px}button{padding:5px 10px;font-size:14px}main{padding:12px 0}#account{grid-template-columns:1fr 1fr}
+ #account div{padding:8px;font-size:14px}.strip{gap:6px}#clock{font-size:13px}p{font-size:14px}#photos{grid-template-columns:repeat(2,minmax(0,1fr))}#photos strong{font-size:13px}}
+</style>
+<header><div class="inner"><small>雪松铁路　/　T06　·　双人实录</small><h1>平安夜的三枚印章</h1>
+<p>两个独立的 Edge 窗口，同一座雪松镇。三段无声实录可以并排播放、拖动或慢放。</p>
+<nav><button data-track="bake">01　姜饼出炉</button><button data-track="sled">02　送鞋下坡</button><button data-track="wire">03　绕树牵灯</button></nav>
+</div></header>
+<main>
+<div id="film"><figure><video muted playsinline></video><figcaption></figcaption></figure><figure><video muted playsinline></video><figcaption></figcaption></figure></div>
+<div class="strip"><button id="play">播放</button><input type="range" id="seek" value="0" step=".01" min="0" max="1" aria-label="双路播放进度"><span id="clock">0.0 / 0.0 秒</span><button id="rate">1 ×</button></div>
+<p id="story"></p>
+<h2>一张卡，两人决定怎么花</h2>
+<div id="account">
+<div>姜饼开店<strong>+1　余 1</strong><span>眯眼配星眼</span></div>
+<div>开冰场<strong>−1　余 0</strong><span>先撤回，再双签</span></div>
+<div>挂灯接合<strong>+1　余 1</strong><span>绕过红锅雪人</span></div>
+<div>预订烟花<strong>−1　余 0</strong><span>选了猫爪</span></div>
+<div>补玩送鞋<strong>+1　余 1</strong><span>仍是三枚印章</span></div>
+</div>
+<h2>回到镇上看一看</h2>
+<div id="photos"></div>
+<footer class="row"><a href="README.md">复测说明</a>　<a href="trip.json">双端记录</a>　<a href="window.json">同浏览器双窗</a>　<a href="regression.txt">规则回归</a>　<a href="../../output/雪松镇项目手册.html">项目手册</a></footer>
+</main>
+<dialog><img alt=""><div class="row"><button id="prev">上一张</button><span id="index"></span><button id="next">下一张</button><button id="close">关闭</button></div></dialog>
+<script>
+const $=s=>document.querySelector(s),videos=Array.from(document.querySelectorAll('video'));
+const descriptions={
+ bake:['甲座 · 左右移动烤盘','乙座 · 上下控制压模','先用方向键和触控压两块，暂停回镇。重新邀请后各自吸附，烤好第三块，再一起选糖霜眼睛。'],
+ sled:['甲座 · 扳道岔，换手后驾车','乙座 · 驾车，换手后选路','这是用卡开冰场之后的补玩。第二弯撞雪后换手，模拟断网回来用慢速和刹车，过弯后重启服务再到终点。'],
+ wire:['甲座 · 撤钩、绕雪人、接合','乙座 · 放线、挂东铜柱、接合','起录前甲座已选雪人并松线。先试挂再撤下，改从西铜柱绕向雪人。乙座牵过东铜柱，两端在树前相接。']
+};
+let playing=false,speed=1,track;
+const length=()=>Math.min(...videos.map(v=>Number.isFinite(v.duration)?v.duration:0));
+function sync(){
+ const end=length(),at=videos[0].currentTime;
+ $('#clock').textContent=at.toFixed(1)+' / '+end.toFixed(1)+' 秒';
+ $('#seek').max=end;$('#seek').value=at;
+ if(playing&&Math.abs(at-videos[1].currentTime)>.15&&!videos[1].seeking)videos[1].currentTime=Math.min(at,end);
+}
+function pause(){playing=false;for(const v of videos)v.pause();$('#play').textContent='播放';sync();}
+function move(s){for(const v of videos)v.currentTime=Math.min(s,length());sync();}
+async function toggle(){
+ if(playing)return pause();
+ if(videos.some(v=>v.ended)||videos[0].currentTime>=length()-.05)move(0);
+ playing=true;$('#play').textContent='暂停';
+ try{await Promise.all(videos.map(v=>v.play()));}catch{pause();}
+}
+function select(name){
+ pause();track=name;const info=descriptions[name];
+ document.querySelectorAll('[data-track]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.track===name)));
+ videos.forEach((v,i)=>{v.src=name+(i?'-b':'-a')+'.webm';v.playbackRate=speed;v.nextElementSibling.textContent=info[i];});
+ $('#story').textContent=info[2];
+}
+for(const v of videos){v.onended=pause;v.onloadedmetadata=sync;v.ontimeupdate=sync;v.onclick=toggle;}
+$('#play').onclick=toggle;$('#seek').oninput=e=>move(+e.target.value);
+$('#rate').onclick=()=>{speed=speed===1?.5:1;for(const v of videos)v.playbackRate=speed;$('#rate').textContent=speed+' ×';};
+document.querySelectorAll('[data-track]').forEach(b=>b.onclick=()=>select(b.dataset.track));select('bake');
+const shots=[
+ ['plaza-before','接线前的广场'],['plaza','按实际挂点牵好的灯线'],['night','同一机位的雪夜'],['sign','两人挑的眼睛挂上招牌'],
+ ['six','六音后翻开的车票'],['album','先挑哪一件'],['site','共同签下店址'],['invite','同伴的邀请'],
+ ['oven','左右移动烤盘'],['mould','纵向压模'],['cookies','前两块已压好'],['pause','回镇保留进度'],
+ ['frosting','挑糖霜眼睛'],['warm','温暖印章'],['boots','送达前穿着雪靴'],['pass','用卡前核对余额'],
+ ['snow','牵线走到雪人身边'],['hanging','两根铜柱和雪人'],['plug','两端回到树前'],['stamps','三印与夜车烟花'],
+ ['ledger','共享卡收支'],['signpost','第一弯的路牌'],['crash','撞雪退回当前弯'],['swap','换手后驾车'],
+ ['waiting','等同伴回来'],['brake','慢速和刹车'],['resume','重开后在第三弯接续'],['again','补玩不会多盖印章'],['lake','送到后在湖面滑行'],
+ ['bake-wide','横屏 · 压模'],['bake-tall','竖屏 · 压模'],['hooks-wide','横屏 · 牵灯'],['hooks-tall','竖屏 · 线长不足'],
+ ['drive-wide','横屏 · 驾车'],['drive-tall','竖屏 · 驾车'],['same-window','同浏览器 · 邀请同伴'],
+ ['timeout','等满 45 秒自动放宽'],['snapped','相邻一格吸附成功'],['pending-card','关闭乙窗前的扣卡提议'],['resigned','乙座回来重新确认']
+];
+let k=0;
+function show(n){
+ pause();k=(n+shots.length)%shots.length;
+ const [file,label]=shots[k],pic=$('dialog img');
+ pic.src=file+'.jpg';pic.alt=label;$('#index').textContent=(k+1)+' / '+shots.length;
+ if(!$('dialog').open)$('dialog').showModal();
+}
+shots.forEach(([file,name],i)=>{
+ const button=document.createElement('button');
+ button.innerHTML='<img src="'+file+'.jpg" alt=""><strong>'+name+'</strong>';button.onclick=()=>show(i);
+ $('#photos').append(button);
+});
+$('#prev').onclick=()=>show(k-1);$('#next').onclick=()=>show(k+1);$('#close').onclick=()=>$('dialog').close();
+document.addEventListener('keydown',e=>{if(!$('dialog').open)return;if(e.key==='ArrowRight')show(k+1);if(e.key==='ArrowLeft')show(k-1);});
+</script>
+</html>

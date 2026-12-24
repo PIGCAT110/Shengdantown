@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-16T14:37:48.970Z",
+  "sha256": "4b4545f23f9062d1ce7508e9787f96e552dcfba8b118685456b753c2fd635a23",
+  "runs": {
+    "east": {
+      "fields": 6,
+      "screens": 33,
+      "deltaMs": {
+        "enter": 6.2,
+        "ramp": 6.3,
+        "inside": 0.2,
+        "depot": 0.1,
+        "west": 8.4,
+        "memory1": 0.8,
+        "first-mid": 6.1,
+        "north": 0.9,
+        "bend": 0.1,
+        "memory2": 7.7,
+        "sound": 0.8,
+        "second-mid": 0.9,
+        "extra": 7.6,
+        "spark": 0.9,
+        "glow": 6.1,
+        "home": 0.4,
+        "station": 0.2,
+        "out": 15.6,
+        "walk": 8.7
+      },
+      "maxDeltaMs": 15.6,
+      "maxGrip": [
+        [
+          0.03600000000004051,
+          0.03600000000004051
+        ],
+        [
+          0.0360000000000411,
+          0.03600000000004051
+        ]
+      ]
+    },
+    "west": {
+      "fields": 6,
+      "screens": 34,
+      "deltaMs": {
+        "enter": 9,
+        "ramp": 9,
+        "inside": 13.7,
+        "depot": 13.6,
+        "west": 21,
+        "memory1": 0,
+        "first-mid": 0.1,
+        "north": 12.8,
+        "bend": 0.9,
+        "memory2": 7.7,
+        "sound": 0.7,
+        "second-mid": 6.2,
+        "extra": 21,
+        "spark": 0,
+        "glow": 0.1,
+        "home": 1.5,
+        "station": 18.8,
+        "out": 4.5,
+        "walk": 4.3
+      },
+      "maxDeltaMs": 21,
+      "maxGrip": [
+        [
+          0.0360000000000411,
+          0.03600000000002709
+        ],
+        [
+          0.03600000000004051,
+          0.036000000000041686
+        ]
+      ]
+    },
+    "pair": {
+      "fields": 12,
+      "screens": 35,
+      "deltaMs": {
+        "enter": 4.8,
+        "ramp": 9.2,
+        "inside": 1.1,
+        "depot": 12.8,
+        "west": 0.6,
+        "memory1": 6.1,
+        "first-mid": 6.2,
+        "north": 7.5,
+        "bend": 0.4,
+        "memory2": 6.3,
+        "sound": 14.5,
+        "second-mid": 13.3,
+        "extra": 0.4,
+        "spark": 0.6,
+        "glow": 7.5,
+        "home": 7.4,
+        "station": 6.5,
+        "out": 7.5,
+        "walk": 7.4
+      },
+      "maxDeltaMs": 14.5,
+      "maxGrip": [
+        [
+          0.03600000000004051,
+          0.03600000000002709
+        ],
+        [
+          0.03600000000004051,
+          0.036000000000027677
+        ]
+      ]
+    }
+  },
+  "films": [
+    {
+      "key": "east/seat-a",
+      "frames": 2620,
+      "gapMs": 52,
+      "ms": 95325,
+      "movingSpanMs": 80135,
+      "meters": 829.3804605477055,
+      "handMaxCm": 3.6,
+      "horn": 49711,
+      "flare": 66646,
+      "sha256": "fd4f34e5727d13b69efdc1d10360e18c88007c441a06245b4e8006fa2304017c",
+      "audio": {
+        "duration": 95.4,
+        "rate": 48000,
+        "tones": [
+          {
+            "hz": 349.23,
+            "before": 0.000627,
+            "peak": 0.073346
+          },
+          {
+            "hz": 440,
+            "before": 0.000356,
+            "peak": 0.041615
+          },
+          {
+            "hz": 523.25,
+            "before": 0.000744,
+            "peak": 0.036569
+          }
+        ],
+        "flareRms": [
+          0.0054,
+          0.012288,
+          0.010516,
+          0.009157,
+          0.011394,
+          0.010637
+        ]
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 95.325,
+        "samples": 95,
+        "minSD": 6.69,
+        "low": [
+          53,
+          54,
+          55,
+          56
+        ]
+      }
+    },
+    {
+      "key": "east/seat-b",
+      "frames": 2624,
+      "gapMs": 48,
+      "ms": 95266,
+      "movingSpanMs": 80156,
+      "meters": 829.3804605477055,
+      "handMaxCm": 3.6,
+      "horn": 49680,
+      "flare": 66608,
+      "sha256": "546ddc52b1939f74e9a3d3ca1056d972160a0c6321a7fd6cebb83a16aee4324e",
+      "audio": {
+        "duration": 95.34,
+        "rate": 48000,
+        "tones": [
+          {
+            "hz": 349.23,
+            "before": 0.0003,
+            "peak": 0.069287
+          },
+          {
+            "hz": 440,
+            "before": 0.000101,
+            "peak": 0.043657
+          },
+          {
+            "hz": 523.25,
+            "before": 0.000573,
+            "peak": 0.038807
+          }
+        ],
+        "flareRms": [
+          0.005548,
+          0.012467,
+          0.010546,
+          0.009034,
+          0.011375,
+          0.010916
+        ]
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 95.266,
+        "samples": 95,
+        "minSD": 2.7,
+        "low": [
+          0,
+          1,
+          53,
+          54,
+          55,
+          56,
+          94
+        ]
+      }
+    },
+    {
+      "key": "west/seat-a",
+      "frames": 2726,
+      "gapMs": 51,
+      "ms": 99442,
+      "movingSpanMs": 84234,
+      "meters": 829.3804605477055,
+      "handMaxCm": 3.6,
+      "horn": 53830,
+      "flare": 70714,
+      "sha256": "a220e9ddd3d218313852e71aed96959f0a1e4f7122749749dbfe6408a3ca32c2",
+      "audio": {
+        "duration": 99.48,
+        "rate": 48000,
+        "tones": [
+          {
+            "hz": 349.23,
+            "before": 0.000202,
+            "peak": 0.070384
+          },
+          {
+            "hz": 440,
+            "before": 0.000386,
+            "peak": 0.043018
+          },
+          {
+            "hz": 523.25,
+            "before": 0.000548,
+            "peak": 0.036917
+          }
+        ],
+        "flareRms": [
+          0.005271,
+          0.012853,
+          0.011369,
+          0.008856,
+          0.011302,
+          0.011084
+        ]
+      },
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 99.442,
+        "samples": 100,
+        "minSD": 30.9,
+        "low": []
+      }
+    },
+    {
+      "key": "west/seat-b",
+      "frames": 2793,
+      "gapMs": 72,
+      "ms": 99378,
+      "movingSpanMs": 84253,
+      "meters": 829.3804605477055,
+      "handMaxCm": 3.6,
+      "horn": 53749,
+      "flare": 70654,
+      "sha256": "3c4674cad6279ee2fb1748ae09f3ffe9a1e178d16f443a4172561b02a407410b",
+      "audio": {
+        "duration": 99.42,
+        "rate": 48000,
+        "tones": [
+          {
+            "hz": 349.23,
+            "before": 0,
+            "peak": 0
+          },
+          {
+            "hz": 440,
+            "before": 0,
+            "peak": 0
+          },
+          {
+            "hz": 523.25,
+            "before": 0,
+            "peak": 0
+          }
+        ],
+        "flareRms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "video": {
+        "width": 1024,
+        "height": 576,
+        "duration": 99.378,
+        "samples": 99,
+        "minSD": 2.52,
+        "low": [
+          0,
+          1,
+          98
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "images": 102,
+      "overflow": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        [
+          true,
+          true,
+          65.711424
+        ],
+        [
+          true,
+          true,
+          69.789702
+        ]
+      ],
+      "delta": [
+        0.9614239999999938,
+        0.9667020000000122
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "images": 102,
+      "overflow": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        [
+          true,
+          true,
+          65.704622
+        ],
+        [
+          true,
+          true,
+          69.78379
+        ]
+      ],
+      "delta": [
+        0.9546220000000005,
+        0.9607900000000029
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "images": 102,
+      "overflow": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        [
+          true,
+          true,
+          65.703445
+        ],
+        [
+          true,
+          true,
+          69.780341
+        ]
+      ],
+      "delta": [
+        0.9534450000000021,
+        0.9573410000000138
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "edge": "159.0.4402.55"
+}

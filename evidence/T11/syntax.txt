@@ -1,0 +1,51 @@
+2026-12-16T18:02:48.137Z · v24.24.0 · T11
+32 项与待核对清单一致
+a1e9a36bee9ebb7111e6fbae05653930d035e6ecdd7da5fc48a5113cb37d19db  JSON  package.json
+b79103a4329ea019949ce083c93035864082eca5ec89579e72915b23aaf51ebc  node --check  scripts/build.cjs
+152a2f5bc3adf9925d851384397854ab1884cdc576e31f32215c24befa093708  node --check  scripts/try-t11.js
+9c03a0855c6bb0eb1215fe5c6f256a06f3b4c9bc339d2fa1f1e5291131facb29  node --check  server/festival.js
+ff6b24efab5352f2452c2bc218eb5be1f3faecf738c01f54667e0a0af93eacdb  node --check  server/keepsake.js
+abc0ef4d9d38a2387c284cd704260958b30e28e4d1ba56b504d66723edaff78a  node --check  server/launch.js
+4b734cce84e41f95334deb8f33ce7c4608f2121512fffad76b9d9a050e47841f  node --check  server/reveal.js
+8397d18acc0e2d7c64052edf79bdfbe0a53243832f7dde6e5895fb5b6499f017  node --check  server/ride.js
+e8b03c13a60df1800db6889a52e3959e8936191db500e8ad43c544a380f1ad7d  node --check  server/rooms.js
+dbc815fe42562201b49d8b09dffdb350bad2c07aa4d5cf7eb59930fdde06d226  node --check  server/t04.js
+1a6fa42ef05b64df1e014ca158b462a6eade7081d0dc0b7aace9007a5036392d  node --check  src/duet/channel.js
+25f14e2cf72e267349d916838b90d15d04332c698a9a70ee190c654df02004e6  node --check  src/duet/main.js
+e8e778e9e9312e35864b44a66c11d2187029d954406ce85cc8cee0aa075c0fe6  node --check  src/duet/ticket.js
+dbdf791473b9d5369430254fafebf73b20aa182801e2551ed82355ff151d7755  node --check  src/keepsake/main.js
+03c05719486bffecdeca6528a874d832ad4d50742ab9c24181c282389a341be8  node --check  src/keepsake/panel.js
+91093790ff4c4fc42ec8205729a598bc1e6f8e126c22b4c76110494a8441ff27  node --check  src/keepsake/postcard.js
+0787801a539aeea11da700e42ea5deba94e30bc23dd371e5ada8ec8fbe73f7c7  CSS braces  src/keepsake/style.css
+6275ad86467aa105931f9c5fe5a4e1cfa0462ba765cb387477429ca99999e3f7  node --check  src/keepsake/winter.js
+8794bdb3570a1c870828cbb7ebb5f43e49e0aa63fc50dfc9d9036f3e6b678a4d  node --check  src/memories/main.js
+bdbb4f6954990ee6c1f03d4cb09cd850d89cd681cc959d413f645fc94039bd8f  node --check  src/reveal/glass.js
+e35842d14f88d59489804bdd505640c9e6ceceeddec738aec93b0b99480db9cd  node --check  src/reveal/main.js
+34f5ff5e22c2542d5ef0d263572d0b12028b4f2de1f2f64c479229eb97f24b20  node --check  src/ride/album.js
+1b2840daacdb618b5600123867643187374d4ef04ff2e0b3b136f9b6d57329a0  node --check  src/ride/main.js
+dd3f63d13f7408ed636775d893906b486c226a08ef8dd5ea5b14ca65d1cfa0f0  node --check  src/yard/main.js
+dcdf801699f867538b0b5865da2aa5d9a87c148ff24104756ef270f71b3b6070  node --check  tests/handbook.cjs
+9e2819e2b7ab83ee2f2b75b5e9463a6e7515e8c7ab168d0f8e42169a9ec8a0a2  node --check  tests/keepsake-browser.js
+1f7a071d45af5202278442fc81afbd0bc6de69e5e3bb0f3598656b943f3bef2f  node --check  tests/keepsake-media.js
+6ffd69d52fb4a6459cad948608b5154720b6742f511dfca339160f879426cadb  node --check  tests/keepsake-window.js
+12592d8a22b24c810d489ff34dae769af1071cdba9ab32b3ae98072a61047e36  node --check  tests/keepsake.test.js
+c3b2022ea840799fc44408ee086b1e2a8543c0e3877de233d6c93f88806ad89c  node --check  tests/reveal-browser.js
+e2c42c2173b226e225cc87b672af6d4dbc92acb3309291c4754e5e3659fc3f96  node --check  tests/reveal-film.js
+9afaa50196a5c4b87937a1c8321b6e7f673daac7d25deb1f70022e9448d7557e  node --check  tests/reveal-room.js
+5db7a4d8e339c54eedfa3234a758623b623843760cb4ae679670b31acd942ae4  1833618  output/雪松镇-T11.html
+7d86f685c0138ac6c9f6c1d0c8fe9fcdebce730508a667f4df7f7c3027e9b6b2  230  output/启动雪松镇-T11.cmd
+e59f9f1772f8b0fb6e7cfbcee43ce4c5b37c0499f93998bb791d0700a61b75da  230  output/试玩首夜留影-T11.cmd
+2d3e2f9f3a80d7adef648590f052ba3e9c7c8f42b8d23acdc7e5917494a6825c  7742  evidence/T11/index.html
+fe0d76766b1869fd260efda464d267dba22e320138cf6091a16472859d3f4cc6  140  evidence/T11/cues.js
+a0db518846f93a76c900c17a9988c240a0cfb42033511398acbe9cb8d74ae74c  2166780  evidence/T11/journey/train.png
+建档版本与本机构建相符，未记录运行错误或外部请求  journey/journey.json
+建档版本与本机构建相符，未记录运行错误或外部请求  journey.json
+建档版本与本机构建相符，未记录运行错误或外部请求  media.json
+建档版本与本机构建相符，未记录运行错误或外部请求  window.json
+e803d7ecc16d650d704dcbeb9633c2093ed603b312af8864dcb575897ca7e1d4  globe-card.png
+56b5c696b6f0d431cbf30402cc2cf221959adc76246a00a665710772027ec18e  named-card.png
+b933b7e96370b7332c4e5e40f7edaa78f1c3dbeded5f7447d35b7074b43e32ae  photo-card.png
+737faa13b1a81c041824e9ccd20523c7a3db7b75376b134cbb79f3fc272166d9  portrait-card.png
+581fd7b3737ab4af555c177b619754f3f46c7b633fe29d8d79d942536b79bf74  a.webm
+d6f86ce608636f19cee964a9f0c22d70816f3bf4f0dcc0f7018bd5158a2f0090  b.webm
+记录中 40 处本地链接可定位

@@ -1,0 +1,4429 @@
+{
+  "date": "2026-12-16T15:57:39.780Z",
+  "sha256": "f21f7f84a42b2ad27533da9393ae38f0b07cba687ba3408161cfd27096542fc9",
+  "source": "房间规则走过 12 段后载入",
+  "delay": 72,
+  "errors": [],
+  "external": 0,
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "screens": [
+    "first-a",
+    "first-b",
+    "paw",
+    "melt",
+    "mist",
+    "hats",
+    "wing",
+    "platform",
+    "town",
+    "rail",
+    "sky",
+    "paused",
+    "edge",
+    "box",
+    "key",
+    "song",
+    "song-b",
+    "echo",
+    "title",
+    "title-b",
+    "portrait",
+    "landscape"
+  ],
+  "steps": [
+    {
+      "name": "悬雪",
+      "rows": [
+        {
+          "rev": 47,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            20.43,
+            1.43,
+            124.33
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": -1,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": true,
+          "show": false,
+          "issue": false,
+          "seconds": 0,
+          "source": null,
+          "wait": 0.008299999994040264,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            20.43,
+            1.43,
+            124.33
+          ],
+          "aim": [
+            23.96,
+            1.39,
+            123.57
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 47,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            22.74,
+            1.43,
+            125.49
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": -1,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": true,
+          "show": false,
+          "issue": false,
+          "seconds": 0,
+          "source": null,
+          "wait": 0.009299999999999272,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            22.74,
+            1.43,
+            125.49
+          ],
+          "aim": [
+            23.65,
+            1.39,
+            123.3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "触雪",
+      "rows": [
+        {
+          "rev": 48,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            20.43,
+            1.43,
+            124.33
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 4,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 0,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 0.12269999998807907,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0.999956725739462,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            20.43,
+            1.43,
+            124.33
+          ],
+          "aim": [
+            23.96,
+            1.39,
+            123.57
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 48,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            22.74,
+            1.43,
+            125.49
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 4,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 0,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 0.1141000000059612,
+          "source": "cat",
+          "wait": 0,
+          "paw": 1,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            22.74,
+            1.43,
+            125.49
+          ],
+          "aim": [
+            23.65,
+            1.39,
+            123.3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "玻璃",
+      "rows": [
+        {
+          "rev": 49,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            20.42069144524019,
+            1.4717921238755012,
+            124.33074225490581
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 1,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 1,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 4.12669999998212,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            20.42069144524019,
+            1.4717921238755012,
+            124.33074225490581
+          ],
+          "aim": [
+            23.961901450312848,
+            1.4189971172709215,
+            123.56714782453072
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 49,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            22.74,
+            1.43,
+            125.49
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 1,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 1,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 4.112099999999999,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            22.74,
+            1.43,
+            125.49
+          ],
+          "aim": [
+            23.65,
+            1.39,
+            123.3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hats",
+      "rows": [
+        {
+          "rev": 49,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            17.512360725798917,
+            2.7105543573676547,
+            125.76756254070672
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 5,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 1,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 8.467099999982121,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            17.512360725798917,
+            2.7105543573676547,
+            125.76756254070672
+          ],
+          "aim": [
+            22.275381913776492,
+            1.3715626612852352,
+            123.98240320970754
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 49,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            17.534253753706547,
+            2.643821409656177,
+            125.59769525868784
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 5,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 1,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 8.459400000000002,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            17.534253753706547,
+            2.643821409656177,
+            125.59769525868784
+          ],
+          "aim": [
+            22.249696100301097,
+            1.3723745551534672,
+            123.9898187283899
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wing",
+      "rows": [
+        {
+          "rev": 50,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            17.460540276879428,
+            3.07207962862036,
+            126.10762592826003
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 5,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 2,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 9.11,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            17.460540276879428,
+            3.07207962862036,
+            126.10762592826003
+          ],
+          "aim": [
+            22.33917842512517,
+            1.3700152249060171,
+            123.94486519851596
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 50,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            17.534253753706547,
+            2.643821409656177,
+            125.59769525868784
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 5,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 2,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 9.104400000017879,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            17.534253753706547,
+            2.643821409656177,
+            125.59769525868784
+          ],
+          "aim": [
+            22.249696100301097,
+            1.3723745551534672,
+            123.9898187283899
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "platform",
+      "rows": [
+        {
+          "rev": 50,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            17.561327983267173,
+            10.902737171856096,
+            133.16839347608948
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 4,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 2,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 11.137800000000002,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            17.561327983267173,
+            10.902737171856096,
+            133.16839347608948
+          ],
+          "aim": [
+            21.38223977739825,
+            1.6592779113205047,
+            122.86270236020417
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 50,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            17.534253753706547,
+            2.643821409656177,
+            125.59769525868784
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 4,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 2,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 11.132100000017882,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            17.534253753706547,
+            2.643821409656177,
+            125.59769525868784
+          ],
+          "aim": [
+            22.249696100301097,
+            1.3723745551534672,
+            123.9898187283899
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "town",
+      "rows": [
+        {
+          "rev": 50,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            19.58520595320762,
+            59.64307282736574,
+            163.92983171982922
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 2,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 13.985199999999997,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            19.58520595320762,
+            59.64307282736574,
+            163.92983171982922
+          ],
+          "aim": [
+            11.801358546719438,
+            2.8351418274236684,
+            86.31088098282794
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 50,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            18.229932231458676,
+            27.038945444531823,
+            147.32664058094093
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 2,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 13.986500000017884,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            18.229932231458676,
+            27.038945444531823,
+            147.32664058094093
+          ],
+          "aim": [
+            18.56478601783825,
+            2.3204939096374764,
+            114.35792147644982
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 0,
+          "radius": 0,
+          "phase": 0,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rail",
+      "rows": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            26.240527936641328,
+            113.13666649132075,
+            209.28606863567973
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 16.115100000005956,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            26.240527936641328,
+            113.13666649132075,
+            209.28606863567973
+          ],
+          "aim": [
+            -9.532555684506596,
+            6.844701823653608,
+            35.15789854528224
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.310623953394971,
+          "phase": 0.014732069660668774,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 16.125100000017884,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "aim": [
+            -10.061105101745275,
+            7.195701442001095,
+            30.51178772324195
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.15042789100501,
+          "phase": 0.050936239685114806,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sky",
+      "rows": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            31.757479651017373,
+            129.70985494948746,
+            241.40946917212682
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 17.94840000000596,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            31.757479651017373,
+            129.70985494948746,
+            241.40946917212682
+          ],
+          "aim": [
+            -8.240800582089275,
+            8.053112650474207,
+            16.986204183759973
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 1.343326880706334,
+          "phase": 0.3362303274973342,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 17.95830000001788,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "aim": [
+            -10.061105101745275,
+            7.195701442001095,
+            30.51178772324195
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.15042789100501,
+          "phase": 0.050936239685114806,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "同库恢复",
+      "rows": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            25.832040356519705,
+            111.21603536684478,
+            206.9229086365772
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            false,
+            false
+          ],
+          "active": true,
+          "playing": false,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 16,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            25.832040356519705,
+            111.21603536684478,
+            206.9229086365772
+          ],
+          "aim": [
+            -8.905094538752259,
+            6.659627339107751,
+            37.1298789710104
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.3433818608333943,
+          "phase": 0.007802152735430848,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            false,
+            false
+          ],
+          "active": true,
+          "playing": false,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 16,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "aim": [
+            -10.061105101745275,
+            7.195701442001095,
+            30.51178772324195
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.15042789100501,
+          "phase": 0.050936239685114806,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "共同续看",
+      "rows": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            25.832040356519705,
+            111.21603536684478,
+            206.9229086365772
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 16,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            25.832040356519705,
+            111.21603536684478,
+            206.9229086365772
+          ],
+          "aim": [
+            -8.905094538752259,
+            6.659627339107751,
+            37.1298789710104
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.3433818608333943,
+          "phase": 0.007802152735430848,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 16,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            27.418737395179996,
+            117.4390059145861,
+            215.96967302311558
+          ],
+          "aim": [
+            -10.061105101745275,
+            7.195701442001095,
+            30.51178772324195
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 2.15042789100501,
+          "phase": 0.050936239685114806,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "edge",
+      "rows": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            36.600836068149434,
+            136.13138022731826,
+            259.5016999368189
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 20.02129999998212,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            36.600836068149434,
+            136.13138022731826,
+            259.5016999368189
+          ],
+          "aim": [
+            -4.973518107972687,
+            8.474975157411189,
+            8.151503824519853
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 0.7107857986950588,
+          "phase": 0.8410750770651847,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            37.13151356034694,
+            135.7278499403483,
+            259.9213479073575
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 20.0261,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            37.13151356034694,
+            135.7278499403483,
+            259.9213479073575
+          ],
+          "aim": [
+            -4.692311128756546,
+            8.41508727029904,
+            7.773998546662451
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 0.6639758831461682,
+          "phase": 0.8919829498985585,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "box",
+      "rows": [
+        {
+          "rev": 51,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            42.21964408723844,
+            123.64224737434726,
+            263.18751583990945
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 23,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            42.21964408723844,
+            123.64224737434726,
+            263.18751583990945
+          ],
+          "aim": [
+            -1.9988877973300818,
+            6.621464274638108,
+            4.755419582745855
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 0.4220923697927466,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 51,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            37.13151356034694,
+            135.7278499403483,
+            259.9213479073575
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 3,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 23,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            37.13151356034694,
+            135.7278499403483,
+            259.9213479073575
+          ],
+          "aim": [
+            -4.692311128756546,
+            8.41508727029904,
+            7.773998546662451
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": -0.14,
+          "radius": 0.6639758831461682,
+          "phase": 0.8919829498985585,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "key",
+      "rows": [
+        {
+          "rev": 52,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            44.259203741000164,
+            115.8405316272018,
+            264.2241456308655
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 24.3395,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0,
+          "shot": [
+            44.259203741000164,
+            115.8405316272018,
+            264.2241456308655
+          ],
+          "aim": [
+            -0.9202411600423656,
+            5.463612467641257,
+            3.7617177335902356
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 2.9191989175510797,
+          "radius": 0.38404423453481784,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 52,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 0,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 24.35100000001192,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 2.9326647004743776,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "song",
+      "rows": [
+        {
+          "rev": 52,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            45.97158528916126,
+            108.14136613907749,
+            264.9885698521102
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 4,
+            "live": 20,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 26.506199999999996,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 0.31115005226291337,
+          "shot": [
+            45.97158528916126,
+            108.14136613907749,
+            264.9885698521102
+          ],
+          "aim": [
+            -0.015016394803041974,
+            4.320980133714682,
+            3.0114543287435773
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.902,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.2701,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.6243,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.291,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 52,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 4,
+            "live": 20,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 26.517600000011925,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 0.292573313268125,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.906500000011917,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.260700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.621700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.29540000001192,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "echo",
+      "rows": [
+        {
+          "rev": 52,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 30.082800000000002,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 6.218699143441983e-8,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.902,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.2701,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.6243,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.291,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.659,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.027099999999997,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 52,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 30.087200000011922,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 6.072684376006314e-8,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.906500000011917,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.260700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.621700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.29540000001192,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.656600000011924,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.010700000011923,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "quiet",
+      "rows": [
+        {
+          "rev": 52,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 31.693900000000003,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 1.0360091987855413e-11,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.902,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.2701,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.6243,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.291,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.659,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.027099999999997,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.3725728590494863,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 52,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "雪松镇 · 平安夜末班车",
+          "text": "",
+          "step": 4,
+          "ready": [
+            true,
+            true
+          ],
+          "active": true,
+          "playing": true,
+          "waiting": false,
+          "show": false,
+          "issue": false,
+          "seconds": 31.70530000001192,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 9.741558507238651e-12,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.906500000011917,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.260700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.621700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.29540000001192,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.656600000011924,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.010700000011923,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "rows": [
+        {
+          "rev": 53,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "两个人的水晶球",
+          "text": "两个人的水晶球　冬青 · 栗子",
+          "step": 5,
+          "ready": [
+            false,
+            false
+          ],
+          "active": true,
+          "playing": false,
+          "waiting": false,
+          "show": true,
+          "issue": false,
+          "seconds": 34.05419999999404,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 3.020029443766996e-17,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.902,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.2701,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.6243,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.291,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.659,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.027099999999997,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.331,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 53,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "两个人的水晶球",
+          "text": "两个人的水晶球　冬青 · 栗子",
+          "step": 5,
+          "ready": [
+            false,
+            false
+          ],
+          "active": true,
+          "playing": false,
+          "waiting": false,
+          "show": true,
+          "issue": false,
+          "seconds": 34.039400000011916,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 3.271297125875979e-17,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.906500000011917,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.260700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.621700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.29540000001192,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.656600000011924,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.010700000011923,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "题名",
+      "rows": [
+        {
+          "rev": 53,
+          "seat": 0,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "两个人的水晶球",
+          "text": "两个人的水晶球　冬青 · 栗子",
+          "step": 5,
+          "ready": [
+            false,
+            false
+          ],
+          "active": true,
+          "playing": false,
+          "waiting": false,
+          "show": true,
+          "issue": false,
+          "seconds": 34.29699999999404,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 0,
+          "energy": 8.13952377436308e-18,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": true,
+          "reduce": false,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.902,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.2701,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.6243,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.291,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.659,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.027099999999997,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.331,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        },
+        {
+          "rev": 53,
+          "seat": 1,
+          "mode": "first",
+          "camera": [
+            46,
+            108,
+            265
+          ],
+          "audio": {
+            "enabled": true,
+            "level": 0.56,
+            "tones": 0,
+            "tolls": 0,
+            "horns": 0,
+            "plucks": 6,
+            "live": 0,
+            "context": "running"
+          },
+          "title": "两个人的水晶球",
+          "text": "两个人的水晶球　冬青 · 栗子",
+          "step": 5,
+          "ready": [
+            false,
+            false
+          ],
+          "active": true,
+          "playing": false,
+          "waiting": false,
+          "show": true,
+          "issue": false,
+          "seconds": 34.30320000001192,
+          "source": "cat",
+          "wait": 0,
+          "paw": 0,
+          "strokeCount": 23,
+          "energy": 7.871523869225612e-18,
+          "shot": [
+            46,
+            108,
+            265
+          ],
+          "aim": [
+            0,
+            4.3,
+            3
+          ],
+          "low": false,
+          "reduce": true,
+          "notes": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900,
+              "time": 24.906500000011917,
+              "enabled": true
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260,
+              "time": 25.260700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620,
+              "time": 25.621700000011923,
+              "enabled": true
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290,
+              "time": 26.29540000001192,
+              "enabled": true
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650,
+              "time": 26.656600000011924,
+              "enabled": true
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010,
+              "time": 27.010700000011923,
+              "enabled": true
+            }
+          ],
+          "score": [
+            {
+              "seq": 1,
+              "bell": 0,
+              "seat": 0,
+              "at": 24900
+            },
+            {
+              "seq": 2,
+              "bell": 2,
+              "seat": 0,
+              "at": 25260
+            },
+            {
+              "seq": 3,
+              "bell": 3,
+              "seat": 0,
+              "at": 25620
+            },
+            {
+              "seq": 4,
+              "bell": 2,
+              "seat": 1,
+              "at": 26290
+            },
+            {
+              "seq": 5,
+              "bell": 1,
+              "seat": 1,
+              "at": 26650
+            },
+            {
+              "seq": 6,
+              "bell": 0,
+              "seat": 1,
+              "at": 27010
+            }
+          ],
+          "angle": 3.001592653589793,
+          "radius": 0.379,
+          "phase": 1,
+          "shop": [
+            -35,
+            33,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "ms": 50824,
+      "offset": 3868,
+      "frames": 1267,
+      "gap": 243,
+      "name": "a",
+      "sha256": "60ecd1413a5618132da8c500849bf68b01735d32dd75e0d6b078d1e0c54c8f57",
+      "cues": [
+        10608,
+        14507,
+        19545,
+        26581,
+        38242,
+        45280,
+        49415
+      ]
+    },
+    {
+      "ms": 50784,
+      "offset": 3891,
+      "frames": 1253,
+      "gap": 226,
+      "name": "b",
+      "sha256": "de7f27b13f74b9bfb46a2d5f170616655589ccbbae813512c65ce3527357dc01",
+      "cues": [
+        10611,
+        14501,
+        19534,
+        26514,
+        38206,
+        45227,
+        49393
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "portrait",
+      "width": 390,
+      "height": 844,
+      "fields": [
+        [
+          "seeRail",
+          88,
+          44,
+          true
+        ],
+        [
+          "seeBook",
+          74,
+          44,
+          true
+        ],
+        [
+          "sound",
+          46,
+          46,
+          true
+        ]
+      ],
+      "overflow": 0,
+      "step": 5
+    },
+    {
+      "id": "landscape",
+      "width": 844,
+      "height": 390,
+      "fields": [
+        [
+          "seeRail",
+          88,
+          44,
+          true
+        ],
+        [
+          "seeBook",
+          88,
+          44,
+          true
+        ],
+        [
+          "sound",
+          50,
+          50,
+          true
+        ]
+      ],
+      "overflow": 0,
+      "step": 5
+    }
+  ],
+  "original": [
+    {
+      "seq": 1,
+      "seat": 0,
+      "bell": 0,
+      "east": true,
+      "cat": true,
+      "gapMs": 0
+    },
+    {
+      "seq": 2,
+      "seat": 0,
+      "bell": 2,
+      "east": true,
+      "cat": true,
+      "gapMs": 0
+    },
+    {
+      "seq": 3,
+      "seat": 0,
+      "bell": 3,
+      "east": true,
+      "cat": true,
+      "gapMs": 0
+    },
+    {
+      "seq": 4,
+      "seat": 1,
+      "bell": 2,
+      "east": true,
+      "cat": true,
+      "gapMs": 0
+    },
+    {
+      "seq": 5,
+      "seat": 1,
+      "bell": 1,
+      "east": true,
+      "cat": true,
+      "gapMs": 0
+    },
+    {
+      "seq": 6,
+      "seat": 1,
+      "bell": 0,
+      "east": true,
+      "cat": true,
+      "gapMs": 0
+    }
+  ],
+  "items": [
+    {
+      "kind": "shop",
+      "x": -35,
+      "z": 33,
+      "r": 1,
+      "packed": false
+    }
+  ],
+  "restartMs": 723
+}

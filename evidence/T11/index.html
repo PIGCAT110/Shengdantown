@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>首夜留影 · 雪松镇</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#efc688;--paper:#fff0d2;font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif;color:var(--paper);background:#0b1824}
+body{margin:0;background:radial-gradient(ellipse at 58% 8%,#233a4f 0,transparent 44%),linear-gradient(#102033,#091926 40%,#122f32)}
+main{width:min(1190px,91%);margin:auto;padding:38px 0 56px}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #cfb68352;padding-bottom:15px}
+small,header{color:var(--gold);letter-spacing:.2em;font-size:13px}
+h1,h2,h3{margin:0;font:700 2rem/1.35 STZhongsong,SimSun,serif;letter-spacing:.06em}
+h1{font-size:clamp(38px,5vw,60px);margin:.2em 0 .1em}
+p{color:#c2d6db;margin:8px 0 15px;text-wrap:pretty}
+button,a{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{font-size:15px;border-radius:26px;min-height:44px;padding:6px 18px;border:1px solid #f0d79752;background:#071a258a}
+button[aria-pressed=true],button:hover{color:#3c2919;background:var(--gold);border-color:var(--gold)}
+a{text-decoration-color:#e1b476a6;text-underline-offset:5px}
+img,video{width:100%;display:block}
+img{border:1px solid #eabb7673;border-radius:9px}
+figure{margin:0;min-width:0}
+figcaption{margin:9px 0 0;color:#e7d3b8;font-size:15px}
+section{margin-top:42px}
+.hero{display:grid;grid-template-columns:1.68fr 1fr;align-items:center;gap:clamp(26px,4vw,60px)}
+.hero figure{order:-1}
+.hero p{line-height:1.9}
+.hero a{display:inline-block;color:#174b42;background:#f8d697;border-radius:30px;padding:10px 22px;text-decoration:none;font-weight:700}
+.line{margin:18px 0 15px}
+nav{justify-content:start;gap:8px}
+video{background:#051520;aspect-ratio:16/9;border-radius:10px;border:1px solid #fed7966e}
+.grid{display:grid;gap:19px;grid-template-columns:repeat(2,1fr)}
+.three{grid-template-columns:repeat(3,1fr)}
+footer{border-top:1px solid #cfb68352;margin:40px 0 0;padding:20px 0;color:#afbfc5;font-size:14px}
+footer a{margin-right:16px}
+@media(max-width:840px){main{padding-top:22px}.hero,.three{grid-template-columns:1fr}.hero figure{order:1}section{margin-top:26px}.line{gap:16px}.grid{gap:14px}h2{font-size:1.6rem}}
+@media(max-width:580px){.grid{grid-template-columns:1fr}header,small{font-size:12px}button{padding:6px 12px}nav{gap:5px}.hero{gap:18px}}
+</style>
+<main>
+<header><span>雪 松 铁 路　✧　平 安 夜</span><span>12 / 24　·　T11</span></header>
+<section class="hero">
+<div><small>两个人的水晶球</small><h1>首夜留影</h1>
+<p>小满想叫它星星镇。阿岚想起雪人头上那口歪锅，提议叫锅盖镇。两个人点了头，名字就印在了今年的明信片上。</p>
+<a href="globe-card.png" download>收下锅盖镇的明信片 ↓</a></div>
+<figure><a href="station.jpg"><img src="station.jpg" alt="两个戴毛线帽的旅客站在水晶球里的四只铃下"></a></figure>
+</section>
+<section><div class="line"><h2>再听一次那六个音</h2>
+<nav aria-label="选择座位"><button data-seat="a" aria-pressed="true">甲座 · 原声</button><button data-seat="b" aria-pressed="false">乙座 · 静音与减少动态</button></nav></div>
+<video id="movie" controls playsinline preload="metadata" poster="tines.jpg" src="a.webm"></video>
+<div class="line"><nav aria-label="实录片段"><button data-seek="0">旋转</button><button data-seek="station">四只铃</button><button data-seek="music">上发条</button><button data-seek="shop">姜饼店</button><button data-seek="pot">红锅落雪</button></nav><a id="original" href="a.webm">单独打开本座实录 ↗</a></div>
+<p>同一局两套浏览器同步实录。两人各自转球，甲先摇雪，乙拧动发条、再摇一次。切换座位会保留播放进度。片段只录游戏画布和游戏声音。</p></section>
+<section><h2>同一个晚上，两份布置</h2><p>甲独自回镇换了左眼糖霜，又种下一棵松树。乙用原票回来，看到了新的布置。再看首夜，两人的店招仍和上车时一样。</p>
+<div class="grid">
+<figure><a href="old-shop.jpg"><img src="old-shop.jpg" loading="lazy" alt="最初的姜饼店"></a><figcaption>封存时 · 眯眼和星眼，门前放了猫窝与长椅</figcaption></figure>
+<figure><a href="shop-after.jpg"><img src="shop-after.jpg" loading="lazy" alt="重开首夜的姜饼店"></a><figcaption>改建后重看 · 还是原来的招牌和长椅</figcaption></figure>
+<figure><a href="plant.jpg"><img src="plant.jpg" loading="lazy" alt="俯视镜头下的新树"></a><figcaption>可继续布置的小镇 · 新种的雪松</figcaption></figure>
+<figure><a href="other-town.jpg"><img src="other-town.jpg" loading="lazy" alt="同伴的车票"></a><figcaption>另一张回程票 · 同伴回到了改建后的镇上</figcaption></figure>
+</div></section>
+<section><h2>挑一张带走</h2><p>下面都是游戏实际保存的 PNG。默认隐藏昵称。本页的两个名字只用于演示。</p>
+<div class="grid three">
+<figure><a href="photo-card.png"><img src="photo-card.png" loading="lazy" alt="双人雪人合影明信片"></a><figcaption>回忆册 · 和红锅雪人合影</figcaption></figure>
+<figure><a href="named-card.png"><img src="named-card.png" loading="lazy" alt="选中昵称的水晶球明信片"></a><figcaption>完整球体 · 勾选了两人昵称</figcaption></figure>
+<figure><a href="journey/train.png"><img src="journey/train.png" loading="lazy" alt="普通票沿途抓拍明信片"></a><figcaption>另一局 · 从夜车看窗外</figcaption></figure></div></section>
+<section><h2>从保存到重返</h2><p>这次刻意让第一次保存失败。游戏没有开放续建，直到重试写入成功。点击图片看大图。</p>
+<div class="grid three">
+<figure><a href="retry.jpg"><img src="retry.jpg" loading="lazy" alt="重试保存"></a><figcaption>写入失败 · 留在桌前</figcaption></figure>
+<figure><a href="proposal.jpg"><img src="proposal.jpg" loading="lazy" alt="商量题签"></a><figcaption>两人提议 · 同意锅盖镇</figcaption></figure>
+<figure><a href="inside.jpg"><img src="inside.jpg" loading="lazy" alt="站台近跟"></a><figcaption>回到站台 · 可以继续逛</figcaption></figure>
+</div></section>
+<footer><nav><a href="README.md">复测记录</a><a href="journey.json">两份存档的变化</a><a href="journey/journey.json">普通车票全程</a><a href="media.json">音画核查</a><a href="../../output/雪松镇项目手册.html">项目手册</a></nav>
+<p>本机 Edge 自动操作，竖屏和横屏为浏览器模拟。试玩请在项目的 output 目录双击「试玩首夜留影-T11.cmd」。</p></footer>
+</main>
+<script src="cues.js"></script>
+<script>
+const movie=document.getElementById('movie'),buttons=document.querySelectorAll('[data-seat]');
+let seat='a',change=0;
+async function resume(play){
+  if(!play)return;
+  try{await movie.play()}catch(e){if(e.name!=='AbortError'&&e.name!=='NotAllowedError')throw e;}
+}
+for(const b of buttons)b.onclick=()=>{
+  if(b.dataset.seat===seat)return;
+  const t=movie.currentTime,playing=!movie.paused,stamp=++change;seat=b.dataset.seat;
+  buttons.forEach(v=>v.setAttribute('aria-pressed',String(b===v)));
+  movie.onloadedmetadata=()=>{
+    if(stamp!==change)return;
+    movie.currentTime=Math.min(t,movie.duration-.08);resume(playing);
+  };
+  movie.src=seat+'.webm';document.getElementById('original').href=seat+'.webm';
+};
+for(const b of document.querySelectorAll('[data-seek]'))b.onclick=()=>{
+  change++;movie.currentTime=cues[seat][b.dataset.seek]||0;resume(true);
+};
+</script></html>

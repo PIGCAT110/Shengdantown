@@ -1,0 +1,2415 @@
+{
+  "date": "2026-12-16T07:42:17.899Z",
+  "sha256": "6cad8fbca9da32f15eb781d373be1e064b9fde4a82c11cec4cdde0977d46754c",
+  "delayMs": 45,
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "screens": [
+    "six",
+    "album",
+    "site",
+    "plaza-before",
+    "boots",
+    "invite",
+    "bake-wide",
+    "bake-tall",
+    "oven",
+    "mould",
+    "cookies",
+    "pause",
+    "frosting",
+    "warm",
+    "sign",
+    "pass",
+    "hooks-wide",
+    "hooks-tall",
+    "snow",
+    "hanging",
+    "plug",
+    "plaza",
+    "night",
+    "stamps",
+    "ledger",
+    "drive-tall",
+    "drive-wide",
+    "signpost",
+    "crash",
+    "swap",
+    "waiting",
+    "brake",
+    "resume",
+    "again",
+    "lake"
+  ],
+  "clips": [
+    {
+      "name": "bake-a",
+      "frames": 219,
+      "samples": 274,
+      "maxGapMs": 214.27270000000135,
+      "duration": 8.76,
+      "sha256": "bc333db61845ca5e26d301a98f9a5a5e1058026220ae703994b42afcc75d482a"
+    },
+    {
+      "name": "bake-b",
+      "frames": 219,
+      "samples": 264,
+      "maxGapMs": 140.3463000000047,
+      "duration": 8.76,
+      "sha256": "6f740dcd2864335f9f573dc872288ba38d289ae46c71d853fdcbaa72981f668e"
+    },
+    {
+      "name": "wire-a",
+      "frames": 206,
+      "samples": 259,
+      "maxGapMs": 152.67930000000342,
+      "duration": 8.24,
+      "sha256": "4853d2f802f2e0bb601c50f2e3cf96c47ee8bae1bdf35ba10bc732c343e373e9"
+    },
+    {
+      "name": "wire-b",
+      "frames": 206,
+      "samples": 253,
+      "maxGapMs": 148.10190000000148,
+      "duration": 8.24,
+      "sha256": "8826c20de51a514f0434aef74f8db4c380acdf007510b7afcb98b4183184d5d0"
+    },
+    {
+      "name": "sled-b",
+      "frames": 659,
+      "samples": 865,
+      "maxGapMs": 145.3778999999995,
+      "duration": 26.36,
+      "sha256": "8c053b80e43cf9b0265f9fb6539bca23824c63d12485e1b573ed4e9b644c2230"
+    },
+    {
+      "name": "sled-a",
+      "frames": 659,
+      "samples": 867,
+      "maxGapMs": 137.15630000000237,
+      "duration": 26.36,
+      "sha256": "cfc50d0bec6dcd9d34f948e6356a2a305331c75df6eea404a927eee7ccaf9f30"
+    }
+  ],
+  "states": [
+    {
+      "label": "店址双签",
+      "balance": 0,
+      "stamps": [],
+      "rounds": {},
+      "route": [],
+      "ledger": [],
+      "unlocks": [],
+      "sparks": [],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 9,
+          "place": 10,
+          "version": 1,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 1,
+            "by": 0,
+            "packed": false,
+            "sign": "姜饼店",
+            "opened": false,
+            "stamp": null,
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "map",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 9,
+          "place": 10,
+          "version": 1,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 1,
+            "by": 0,
+            "packed": false,
+            "sign": "姜饼店",
+            "opened": false,
+            "stamp": null,
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "map",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "带两块饼干暂停",
+      "balance": 0,
+      "stamps": [],
+      "rounds": {
+        "bake": {
+          "kind": "bake",
+          "id": 1,
+          "count": 2,
+          "axis": [
+            0,
+            0
+          ],
+          "eyes": [
+            null,
+            null
+          ],
+          "elapsed": 5286,
+          "flour": false
+        }
+      },
+      "route": [],
+      "ledger": [],
+      "unlocks": [],
+      "sparks": [],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 18,
+          "place": 17,
+          "version": 1,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 1,
+            "by": 0,
+            "packed": false,
+            "sign": "姜饼店",
+            "opened": false,
+            "stamp": null,
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 18,
+          "place": 11,
+          "version": 1,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 1,
+            "by": 0,
+            "packed": false,
+            "sign": "姜饼店",
+            "opened": false,
+            "stamp": null,
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "开店",
+      "balance": 1,
+      "stamps": [
+        "bake"
+      ],
+      "rounds": {},
+      "route": [],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        }
+      ],
+      "unlocks": [],
+      "sparks": [],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 24,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 24,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "用卡送鞋",
+      "balance": 0,
+      "stamps": [
+        "bake",
+        "sled"
+      ],
+      "rounds": {},
+      "route": [],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        }
+      ],
+      "sparks": [],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 26,
+          "place": 5,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 26,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "灯串接合",
+      "balance": 1,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {},
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 42,
+          "place": 5,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 42,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "兑换猫爪",
+      "balance": 0,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {},
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        },
+        {
+          "kind": "fire",
+          "id": "abcf9f5a057512d4583740259a1e91f5",
+          "delta": -1,
+          "option": 0,
+          "balance": 0
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [
+        0
+      ],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 43,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 43,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "第二弯换手",
+      "balance": 0,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {
+        "sled": {
+          "kind": "sled",
+          "id": 4,
+          "count": 1,
+          "switcher": 1,
+          "turn": 0,
+          "slow": false,
+          "sign": false,
+          "crashes": 1,
+          "crashed": false
+        }
+      },
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        },
+        {
+          "kind": "fire",
+          "id": "abcf9f5a057512d4583740259a1e91f5",
+          "delta": -1,
+          "option": 0,
+          "balance": 0
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [
+        0
+      ],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 50,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 50,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "断网回座",
+      "balance": 0,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {
+        "sled": {
+          "kind": "sled",
+          "id": 4,
+          "count": 1,
+          "switcher": 1,
+          "turn": 0,
+          "slow": false,
+          "sign": false,
+          "crashes": 1,
+          "crashed": false
+        }
+      },
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        },
+        {
+          "kind": "fire",
+          "id": "abcf9f5a057512d4583740259a1e91f5",
+          "delta": -1,
+          "option": 0,
+          "balance": 0
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [
+        0
+      ],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 50,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 50,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "第三弯存点",
+      "balance": 0,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {
+        "sled": {
+          "kind": "sled",
+          "id": 4,
+          "count": 2,
+          "switcher": 1,
+          "turn": 0,
+          "slow": true,
+          "sign": false,
+          "crashes": 1,
+          "crashed": false
+        }
+      },
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        },
+        {
+          "kind": "fire",
+          "id": "abcf9f5a057512d4583740259a1e91f5",
+          "delta": -1,
+          "option": 0,
+          "balance": 0
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [
+        0
+      ],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 54,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 54,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "重启原库",
+      "balance": 0,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {
+        "sled": {
+          "kind": "sled",
+          "id": 4,
+          "count": 2,
+          "switcher": 1,
+          "turn": 0,
+          "slow": true,
+          "sign": false,
+          "crashes": 1,
+          "crashed": false
+        }
+      },
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        },
+        {
+          "kind": "fire",
+          "id": "abcf9f5a057512d4583740259a1e91f5",
+          "delta": -1,
+          "option": 0,
+          "balance": 0
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [
+        0
+      ],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 54,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 54,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "补玩送鞋",
+      "balance": 1,
+      "stamps": [
+        "bake",
+        "sled",
+        "wire"
+      ],
+      "rounds": {},
+      "route": [
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "3fa3a321a938b3b4cc78211c9d2e92ff",
+          "round": 1,
+          "kind": "bake",
+          "first": true,
+          "delta": 1,
+          "eyes": [
+            1,
+            2
+          ],
+          "flour": true,
+          "balance": 1
+        },
+        {
+          "id": "a2e54677f372ad7feb4ad3616032a30e",
+          "round": 2,
+          "kind": "sled",
+          "first": true,
+          "delta": -1,
+          "crashes": 0,
+          "balance": 0
+        },
+        {
+          "id": "71133ca680f70fa56768ad79753ec233",
+          "round": 3,
+          "kind": "wire",
+          "first": true,
+          "delta": 1,
+          "route": [
+            {
+              "seat": 0,
+              "hook": "left"
+            },
+            {
+              "seat": 1,
+              "hook": "right"
+            },
+            {
+              "seat": 0,
+              "hook": "snow"
+            }
+          ],
+          "balance": 1
+        },
+        {
+          "kind": "fire",
+          "id": "abcf9f5a057512d4583740259a1e91f5",
+          "delta": -1,
+          "option": 0,
+          "balance": 0
+        },
+        {
+          "id": "d10f6964eea1e9050f8873ff6d72fd9e",
+          "round": 4,
+          "kind": "sled",
+          "first": false,
+          "delta": 1,
+          "crashes": 1,
+          "balance": 1
+        }
+      ],
+      "unlocks": [
+        {
+          "type": "post",
+          "round": 2
+        },
+        {
+          "type": "tower",
+          "round": 3
+        }
+      ],
+      "sparks": [
+        0
+      ],
+      "p": [
+        {
+          "seat": 0,
+          "revision": 57,
+          "place": 17,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 57,
+          "place": 11,
+          "version": 2,
+          "shop": {
+            "id": "9fe31a24938749b4a7fc456d",
+            "kind": "shop",
+            "x": 32,
+            "z": 39,
+            "r": 0,
+            "v": 2,
+            "by": 0,
+            "packed": false,
+            "sign": "星糖姜饼",
+            "opened": true,
+            "stamp": "温暖",
+            "hooks": [
+              {
+                "u": -2.56,
+                "y": 3.05,
+                "v": 2.58
+              },
+              {
+                "u": 2.56,
+                "y": 3.05,
+                "v": 2.58
+              }
+            ],
+            "eyes": [
+              1,
+              2
+            ],
+            "mail": 0,
+            "mailbox": false,
+            "moments": 0
+          },
+          "mode": "first",
+          "notes": [
+            0,
+            2,
+            3,
+            2,
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "bake-wide",
+      "width": 0,
+      "more": 0,
+      "rect": [
+        8.4375,
+        18.53125,
+        827.109375,
+        352.9375
+      ],
+      "board": [
+        22.4375,
+        84.53125,
+        441.5,
+        275.9375
+      ],
+      "buttons": [
+        [
+          "暂停回镇",
+          96,
+          44,
+          true
+        ],
+        [
+          "← 左移",
+          169.296875,
+          44,
+          true
+        ],
+        [
+          "→ 右移",
+          169.3125,
+          44,
+          true
+        ],
+        [
+          "吸附到位",
+          343.609375,
+          44,
+          true
+        ],
+        [
+          "使用 PASS",
+          175.296875,
+          44,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "bake-tall",
+      "width": 0,
+      "more": 0,
+      "rect": [
+        9.75,
+        118.1875,
+        370.5,
+        607.625
+      ],
+      "board": [
+        24.75,
+        199.1875,
+        340.5,
+        212.8125
+      ],
+      "buttons": [
+        [
+          "暂停回镇",
+          74,
+          44,
+          true
+        ],
+        [
+          "← 左移",
+          165.75,
+          46,
+          true
+        ],
+        [
+          "→ 右移",
+          165.75,
+          46,
+          true
+        ],
+        [
+          "吸附到位",
+          338.5,
+          46,
+          true
+        ],
+        [
+          "使用 PASS",
+          174.75,
+          46,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "hooks-wide",
+      "width": 0,
+      "more": 0,
+      "rect": [
+        8.4375,
+        8.828125,
+        827.109375,
+        372.34375
+      ],
+      "board": [
+        22.4375,
+        84.53125,
+        441.5,
+        275.9375
+      ],
+      "buttons": [
+        [
+          "暂停回镇",
+          96,
+          44,
+          true
+        ],
+        [
+          "1 西松枝",
+          111.859375,
+          44,
+          true
+        ],
+        [
+          "2 东松枝",
+          111.875,
+          44,
+          true
+        ],
+        [
+          "3 西铜柱",
+          111.859375,
+          44,
+          true
+        ],
+        [
+          "4 红锅雪人",
+          111.859375,
+          44,
+          true
+        ],
+        [
+          "5 东铜柱",
+          111.875,
+          44,
+          true
+        ],
+        [
+          "树前",
+          111.859375,
+          44,
+          true
+        ],
+        [
+          "松线",
+          111.203125,
+          44,
+          true
+        ],
+        [
+          "撤钩",
+          111.203125,
+          44,
+          true
+        ],
+        [
+          "挂在这里",
+          111.203125,
+          44,
+          true
+        ],
+        [
+          "帮我牵到树前",
+          175.296875,
+          44,
+          true
+        ],
+        [
+          "使用 PASS",
+          175.296875,
+          44,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "hooks-tall",
+      "width": 0,
+      "more": 0,
+      "rect": [
+        9.75,
+        75.125,
+        370.5,
+        693.75
+      ],
+      "board": [
+        24.75,
+        156.125,
+        340.5,
+        212.8125
+      ],
+      "buttons": [
+        [
+          "暂停回镇",
+          74,
+          44,
+          true
+        ],
+        [
+          "1 西松枝",
+          108.828125,
+          46,
+          true
+        ],
+        [
+          "2 东松枝",
+          108.828125,
+          46,
+          true
+        ],
+        [
+          "3 西铜柱",
+          108.84375,
+          46,
+          true
+        ],
+        [
+          "4 红锅雪人",
+          108.828125,
+          46,
+          true
+        ],
+        [
+          "5 东铜柱",
+          108.828125,
+          46,
+          true
+        ],
+        [
+          "树前",
+          108.84375,
+          46,
+          true
+        ],
+        [
+          "松线",
+          108.15625,
+          46,
+          true
+        ],
+        [
+          "撤钩",
+          108.171875,
+          46,
+          true
+        ],
+        [
+          "挂在这里",
+          108.171875,
+          46,
+          true
+        ],
+        [
+          "帮我牵到树前",
+          174.75,
+          46,
+          true
+        ],
+        [
+          "使用 PASS",
+          174.75,
+          46,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "drive-tall",
+      "width": 0,
+      "more": 0,
+      "rect": [
+        9.75,
+        118.1875,
+        370.5,
+        607.625
+      ],
+      "board": [
+        24.75,
+        199.1875,
+        340.5,
+        212.8125
+      ],
+      "buttons": [
+        [
+          "暂停回镇",
+          74,
+          44,
+          true
+        ],
+        [
+          "按住加速",
+          165.75,
+          46,
+          true
+        ],
+        [
+          "刹车",
+          165.75,
+          46,
+          true
+        ],
+        [
+          "看路牌",
+          108.15625,
+          46,
+          true
+        ],
+        [
+          "慢速",
+          108.171875,
+          46,
+          true
+        ],
+        [
+          "换手",
+          108.171875,
+          46,
+          true
+        ],
+        [
+          "使用 PASS",
+          174.75,
+          46,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "drive-wide",
+      "width": 0,
+      "more": 0,
+      "rect": [
+        8.4375,
+        18.53125,
+        827.109375,
+        352.9375
+      ],
+      "board": [
+        22.4375,
+        84.53125,
+        441.5,
+        275.9375
+      ],
+      "buttons": [
+        [
+          "暂停回镇",
+          96,
+          44,
+          true
+        ],
+        [
+          "按住加速",
+          169.296875,
+          44,
+          true
+        ],
+        [
+          "刹车",
+          169.3125,
+          44,
+          true
+        ],
+        [
+          "看路牌",
+          111.203125,
+          44,
+          true
+        ],
+        [
+          "慢速",
+          111.203125,
+          44,
+          true
+        ],
+        [
+          "换手",
+          111.203125,
+          44,
+          true
+        ],
+        [
+          "使用 PASS",
+          175.296875,
+          44,
+          true
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "networkMs": 150,
+  "restartMs": 603
+}

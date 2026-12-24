@@ -1,0 +1,4439 @@
+{
+  "date": "2026-12-16T06:47:07.156Z",
+  "sha256": "eecc8a877a6c2c397754f2c75324acf5ab5b90604d6ea28476db4a7d46f20efa",
+  "sample": true,
+  "inboundDelayMs": 75,
+  "transport": "WebSocket loopback",
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "errors": [],
+  "external": 0,
+  "states": [
+    {
+      "label": "ready",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 2,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 0,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 2,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 0,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "first-offer",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 2,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 0,
+          "editing": true,
+          "previews": [
+            {
+              "o": {
+                "id": "home",
+                "kind": "shop",
+                "x": -35,
+                "z": 34,
+                "r": 1,
+                "v": 1,
+                "by": null,
+                "packed": false,
+                "sign": "糖霜小熊",
+                "opened": true,
+                "stamp": "温暖",
+                "hooks": [
+                  {
+                    "u": -2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  },
+                  {
+                    "u": 2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  }
+                ],
+                "mail": 1,
+                "mailbox": false,
+                "moments": 1
+              },
+              "offer": true,
+              "step": 1,
+              "undo": false
+            },
+            null
+          ],
+          "flags": [
+            null,
+            {
+              "x": -35,
+              "z": 34,
+              "r": 1,
+              "seat": 1
+            }
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 2,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 0,
+          "editing": true,
+          "previews": [
+            {
+              "o": {
+                "id": "home",
+                "kind": "shop",
+                "x": -35,
+                "z": 34,
+                "r": 1,
+                "v": 1,
+                "by": null,
+                "packed": false,
+                "sign": "糖霜小熊",
+                "opened": true,
+                "stamp": "温暖",
+                "hooks": [
+                  {
+                    "u": -2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  },
+                  {
+                    "u": 2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  }
+                ],
+                "mail": 1,
+                "mailbox": false,
+                "moments": 1
+              },
+              "offer": true,
+              "step": 1,
+              "undo": false
+            },
+            null
+          ],
+          "flags": [
+            null,
+            {
+              "x": -35,
+              "z": 34,
+              "r": 1,
+              "seat": 1
+            }
+          ],
+          "review": true,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "revised",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 2,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 0,
+          "editing": true,
+          "previews": [
+            {
+              "o": {
+                "id": "home",
+                "kind": "shop",
+                "x": -35,
+                "z": 34,
+                "r": 2,
+                "v": 1,
+                "by": null,
+                "packed": false,
+                "sign": "糖霜小熊",
+                "opened": true,
+                "stamp": "温暖",
+                "hooks": [
+                  {
+                    "u": -2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  },
+                  {
+                    "u": 2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  }
+                ],
+                "mail": 1,
+                "mailbox": false,
+                "moments": 1
+              },
+              "offer": false,
+              "step": 2,
+              "undo": false
+            },
+            null
+          ],
+          "flags": [
+            null,
+            {
+              "x": -35,
+              "z": 34,
+              "r": 1,
+              "seat": 1
+            }
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 2,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 0,
+          "editing": true,
+          "previews": [
+            {
+              "o": {
+                "id": "home",
+                "kind": "shop",
+                "x": -35,
+                "z": 34,
+                "r": 2,
+                "v": 1,
+                "by": null,
+                "packed": false,
+                "sign": "糖霜小熊",
+                "opened": true,
+                "stamp": "温暖",
+                "hooks": [
+                  {
+                    "u": -2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  },
+                  {
+                    "u": 2.56,
+                    "y": 3.05,
+                    "v": 2.58
+                  }
+                ],
+                "mail": 1,
+                "mailbox": false,
+                "moments": 1
+              },
+              "offer": false,
+              "step": 2,
+              "undo": false
+            },
+            null
+          ],
+          "flags": [
+            null,
+            {
+              "x": -35,
+              "z": 34,
+              "r": 1,
+              "seat": 1
+            }
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "moved",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "independent-camera",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "first",
+          "position": [
+            -34.18,
+            0.058,
+            25
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 0,
+          "mode": "map",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "contested",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            {
+              "o": {
+                "id": "example1",
+                "kind": "bench",
+                "x": 25,
+                "z": 42,
+                "r": 0,
+                "v": 1,
+                "by": null,
+                "packed": false,
+                "sign": "绿长椅",
+                "opened": false,
+                "stamp": null,
+                "hooks": [
+                  {
+                    "u": -0.8,
+                    "y": 0.55,
+                    "v": 0.43
+                  },
+                  {
+                    "u": 0.8,
+                    "y": 0.55,
+                    "v": 0.43
+                  }
+                ],
+                "mail": 0,
+                "mailbox": false,
+                "moments": 0
+              },
+              "offer": false,
+              "step": 0,
+              "undo": false
+            }
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            -34.18,
+            0.058,
+            25
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            {
+              "o": {
+                "id": "example1",
+                "kind": "bench",
+                "x": 25,
+                "z": 42,
+                "r": 0,
+                "v": 1,
+                "by": null,
+                "packed": false,
+                "sign": "绿长椅",
+                "opened": false,
+                "stamp": null,
+                "hooks": [
+                  {
+                    "u": -0.8,
+                    "y": 0.55,
+                    "v": 0.43
+                  },
+                  {
+                    "u": 0.8,
+                    "y": 0.55,
+                    "v": 0.43
+                  }
+                ],
+                "mail": 0,
+                "mailbox": false,
+                "moments": 0
+              },
+              "offer": false,
+              "step": 0,
+              "undo": false
+            }
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "released",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 3,
+          "live": [
+            true,
+            false
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            -34.18,
+            0.058,
+            25
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 3,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 1,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "returned",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 4,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 2,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            -34.18,
+            0.058,
+            25
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 4,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 2,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "restored",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 4,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 2,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            -34.18,
+            0.058,
+            25
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 4,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 2,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    },
+    {
+      "label": "leave-preview",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 4,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 2,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            -34.18,
+            0.058,
+            25
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 4,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [],
+          "version": 2,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            23.48,
+            0.058,
+            126.5
+          ]
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "label": "ready",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33800,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            32,
+            43.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": 29.44,
+          "z": 41.58,
+          "y": 3.05
+        },
+        {
+          "x": 34.56,
+          "z": 41.58,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "first-offer",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33800,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            32,
+            43.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": 29.44,
+          "z": 41.58,
+          "y": 3.05
+        },
+        {
+          "x": 34.56,
+          "z": 41.58,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "revised",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33800,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            32,
+            43.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": 29.44,
+          "z": 41.58,
+          "y": 3.05
+        },
+        {
+          "x": 34.56,
+          "z": 41.58,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "moved",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "independent-camera",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "contested",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "released",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "returned",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 1,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "restored",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 1,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    },
+    {
+      "label": "leave-preview",
+      "items": [
+        {
+          "id": "home",
+          "kind": "shop",
+          "x": -35,
+          "z": 34,
+          "r": 2,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "糖霜小熊",
+          "opened": true,
+          "stamp": "温暖",
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 1,
+          "mailbox": false,
+          "moments": 1
+        },
+        {
+          "id": "example1",
+          "kind": "bench",
+          "x": 25,
+          "z": 42,
+          "r": 1,
+          "v": 2,
+          "by": 0,
+          "packed": false,
+          "sign": "绿长椅",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 0.55,
+              "v": 0.43
+            },
+            {
+              "u": 0.8,
+              "y": 0.55,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example2",
+          "kind": "lamp",
+          "x": 28,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example3",
+          "kind": "lamp",
+          "x": 36,
+          "z": 43,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example4",
+          "kind": "den",
+          "x": 37.5,
+          "z": 41,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "小猫窝",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.55,
+              "v": 0.645
+            },
+            {
+              "u": 0.48,
+              "y": 0.55,
+              "v": 0.645
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example5",
+          "kind": "fir",
+          "x": 25,
+          "z": 38,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example6",
+          "kind": "fir",
+          "x": 39,
+          "z": 37,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "雪松",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.8,
+              "y": 2.45,
+              "v": 1.075
+            },
+            {
+              "u": 0.8,
+              "y": 2.45,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example7",
+          "kind": "cabin",
+          "x": 22,
+          "z": 30,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "尖顶小屋",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.92,
+              "y": 2.8,
+              "v": 2.15
+            },
+            {
+              "u": 1.92,
+              "y": 2.8,
+              "v": 2.15
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example8",
+          "kind": "stand",
+          "x": 44,
+          "z": 42,
+          "r": 3,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "热饮摊",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -1.12,
+              "y": 1.51,
+              "v": 1.075
+            },
+            {
+              "u": 1.12,
+              "y": 1.51,
+              "v": 1.075
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "example9",
+          "kind": "gifts",
+          "x": 38.5,
+          "z": 44,
+          "r": 0,
+          "v": 1,
+          "by": null,
+          "packed": false,
+          "sign": "礼物堆",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.48,
+              "y": 0.53,
+              "v": 0.43
+            },
+            {
+              "u": 0.48,
+              "y": 0.53,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33796,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "home",
+            -35,
+            29.5
+          ],
+          [
+            "example7",
+            22,
+            34
+          ],
+          [
+            "example8",
+            41.25,
+            42
+          ]
+        ]
+      },
+      "anchors": [
+        {
+          "x": -32.44,
+          "z": 31.42,
+          "y": 3.05
+        },
+        {
+          "x": -37.56,
+          "z": 31.42,
+          "y": 3.05
+        }
+      ],
+      "bothApproaches": true
+    }
+  ],
+  "screens": [
+    "lobby",
+    "before",
+    "glove",
+    "suggest",
+    "flag",
+    "review",
+    "stale",
+    "revised",
+    "moved",
+    "signed",
+    "front",
+    "eyes",
+    "holder",
+    "waiting",
+    "released",
+    "back"
+  ],
+  "acks": [
+    {
+      "op": "take",
+      "ms": 91
+    },
+    {
+      "op": "flag",
+      "ms": 88
+    },
+    {
+      "op": "move",
+      "ms": 81
+    },
+    {
+      "op": "submit",
+      "ms": 84
+    },
+    {
+      "op": "move",
+      "ms": 84
+    },
+    {
+      "op": "submit",
+      "ms": 80
+    },
+    {
+      "op": "agree",
+      "ms": 175
+    },
+    {
+      "op": "take",
+      "ms": 84
+    },
+    {
+      "op": "cancel",
+      "ms": 89
+    },
+    {
+      "op": "visit",
+      "ms": 92
+    },
+    {
+      "op": "take",
+      "ms": 83
+    },
+    {
+      "op": "take",
+      "ms": 87,
+      "error": "同伴正在挪这件绿长椅"
+    },
+    {
+      "op": "take",
+      "ms": 91
+    },
+    {
+      "op": "move",
+      "ms": 84
+    },
+    {
+      "op": "submit",
+      "ms": 162
+    },
+    {
+      "op": "take",
+      "ms": 79
+    },
+    {
+      "op": "cancel",
+      "ms": 77
+    }
+  ],
+  "clips": [
+    {
+      "name": "proposal",
+      "frames": 315,
+      "samples": 419,
+      "maxGapMs": 266.10989999999947,
+      "duration": 12.6,
+      "sha256": "a46163b5b506d5d91bd4baf7693d9b37569c50d655dd1cc834ceb97f880fa591"
+    },
+    {
+      "name": "reply",
+      "frames": 315,
+      "samples": 418,
+      "maxGapMs": 162.3037000000004,
+      "duration": 12.6,
+      "sha256": "4e96560d7424ba9e5dece368e476c2ec76bce19db6b3977ad0deace5ef901229"
+    }
+  ],
+  "owner": 1,
+  "rejoinMs": 187,
+  "restartMs": 798
+}

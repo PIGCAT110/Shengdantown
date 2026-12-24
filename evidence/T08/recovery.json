@@ -1,0 +1,823 @@
+{
+  "date": "2026-12-16T13:09:27.576Z",
+  "sha256": "05cd5ff94c17ddd27c3a09f230cc0112434f9698a869aebe5e2aedb807ffea2e",
+  "screens": [
+    "lost",
+    "second-shop",
+    "paused",
+    "pine",
+    "reduced-star",
+    "quiet",
+    "first",
+    "map"
+  ],
+  "layout": [],
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "errors": [],
+  "forcedOffline": [],
+  "external": 0,
+  "delay": 88,
+  "steps": [
+    {
+      "name": "三印",
+      "rows": [
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "step": -1,
+          "deck": [
+            false,
+            false
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": false,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "step": -1,
+          "deck": [
+            false,
+            false
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": false,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "登楼",
+      "rows": [
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": -1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": -1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "同伴在楼下",
+      "rows": [
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": -1,
+          "deck": [
+            true,
+            false
+          ],
+          "held": [
+            true,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 13,
+          "step": -1,
+          "deck": [
+            true,
+            false
+          ],
+          "held": [
+            true,
+            false
+          ],
+          "onDeck": false,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            0.03599999999999519
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "单绳断开",
+      "rows": [
+        {
+          "rev": 28,
+          "live": [
+            true,
+            false
+          ],
+          "place": 16,
+          "step": -1,
+          "deck": [
+            true,
+            false
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 13,
+          "step": -1,
+          "deck": [
+            true,
+            false
+          ],
+          "held": [
+            true,
+            false
+          ],
+          "onDeck": false,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "原座重连",
+      "rows": [
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": -1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": -1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": -1,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 0,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "灯街后停服",
+      "rows": [
+        {
+          "rev": 30,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": 1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            true,
+            true
+          ],
+          "onDeck": true,
+          "playing": true,
+          "issue": false,
+          "seconds": 4.116200000011922,
+          "shot": "姜饼店",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 2,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 28,
+          "lake": 0,
+          "shop": 3,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 30,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": 1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            true,
+            true
+          ],
+          "onDeck": true,
+          "playing": true,
+          "issue": false,
+          "seconds": 4.104500000023843,
+          "shot": "姜饼店",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 28,
+          "lake": 0,
+          "shop": 3,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "同库恢复",
+      "rows": [
+        {
+          "rev": 30,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": 1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": 3,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 2,
+          "gaps": [
+            0.03599999999999831,
+            0.03600000000000066
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 28,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 30,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": 1,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": true,
+          "playing": false,
+          "issue": false,
+          "seconds": 3,
+          "shot": "钟楼",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 28,
+          "lake": 0,
+          "shop": 0,
+          "line": 0,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "松枝线路",
+      "rows": [
+        {
+          "rev": 31,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": 2,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            true,
+            true
+          ],
+          "onDeck": true,
+          "playing": true,
+          "issue": false,
+          "seconds": 8.70630000002384,
+          "shot": "挂线",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 4,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 34,
+          "lake": 78,
+          "shop": 3,
+          "line": 54,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        },
+        {
+          "rev": 31,
+          "live": [
+            true,
+            true
+          ],
+          "place": 16,
+          "step": 2,
+          "deck": [
+            true,
+            true
+          ],
+          "held": [
+            true,
+            true
+          ],
+          "onDeck": true,
+          "playing": true,
+          "issue": false,
+          "seconds": 8.706100000005957,
+          "shot": "挂线",
+          "tiers": 0,
+          "star": 0,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 34,
+          "lake": 78,
+          "shop": 3,
+          "line": 54,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "day"
+        }
+      ]
+    },
+    {
+      "name": "无信夜游",
+      "rows": [
+        {
+          "rev": 33,
+          "live": [
+            true,
+            true
+          ],
+          "place": 5,
+          "step": 4,
+          "deck": [
+            false,
+            false
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": false,
+          "playing": false,
+          "issue": false,
+          "seconds": 15,
+          "tiers": 6,
+          "star": 1,
+          "tolls": 4,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 34,
+          "lake": 78,
+          "shop": 3,
+          "line": 86,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "night"
+        },
+        {
+          "rev": 33,
+          "live": [
+            true,
+            true
+          ],
+          "place": 5,
+          "step": 4,
+          "deck": [
+            false,
+            false
+          ],
+          "held": [
+            false,
+            false
+          ],
+          "onDeck": false,
+          "playing": false,
+          "issue": false,
+          "seconds": 15,
+          "tiers": 6,
+          "star": 1,
+          "tolls": 0,
+          "gaps": [
+            null,
+            null
+          ],
+          "bulbs": 86,
+          "snowAt": null,
+          "street": 34,
+          "lake": 78,
+          "shop": 3,
+          "line": 86,
+          "snow": false,
+          "shopPosition": [
+            -35,
+            33,
+            1
+          ],
+          "phase": "night"
+        }
+      ]
+    }
+  ],
+  "clips": [],
+  "returnMs": 214,
+  "restartMs": 663
+}

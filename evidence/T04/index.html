@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两张车票 · 雪松镇站台实录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173830;background:#f6efdc;font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:radial-gradient(ellipse at 80% -120%,#4d7863,#123931);color:#fff6e2;border-bottom:4px double #cca261}
+.wrap{width:min(1460px,94%);margin:auto}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0}
+h1,h2,p,figure{margin:0}h1,h2{font-family:"STSong","SimSun",serif;letter-spacing:.08em;font-size:clamp(24px,3.5vw,39px)}
+h2{font-size:26px}small{color:#f4cf94;letter-spacing:.19em}a{color:inherit;text-underline-offset:4px}
+header a,button{display:inline-block;font:inherit;color:#153b30;text-decoration:none;border:1px solid #95582b;background:#f3cb89;font-weight:bold;white-space:nowrap;cursor:pointer;border-radius:999px;padding:10px 22px}
+.intro{padding:18px 0;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+aside{display:flex;align-items:center;gap:12px}aside a{color:#83462c}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+video,img{width:100%;height:auto;display:block;border-radius:10px}video{aspect-ratio:1280/760;object-fit:contain;background:#183f39}
+figure{min-width:0}figcaption{display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:14px;padding:6px 0}
+.controls{padding:14px 18px;background:#194a40;color:#fff3ce;display:flex;align-items:center;gap:16px;border-radius:16px;margin:8px 0}
+button{font-size:14px;padding:8px 20px;min-height:44px}input{accent-color:#efc88b;flex:1;min-width:35px}
+output{font-variant-numeric:tabular-nums;font-size:13px}
+.audio{margin:18px 0 25px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px;border:1px dashed #ad7144;border-radius:14px;background:#fff9e7;flex-wrap:wrap}
+.note{background:#285339;color:#fff3dd;border-radius:50%;display:inline-grid;place-items:center;width:34px;height:34px;font:bold 19px Georgia}
+.note:nth-child(n+4){background:#993e2e}.note:nth-child(4){margin-left:11px}
+audio{width:min(100%,375px);height:45px}p{font-size:14px;color:#536456}article{padding:22px 0;border-top:1px dashed #ab8864}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:14px 0}
+.gallery img{aspect-ratio:1280/760;object-fit:cover}.gallery a{display:block;text-decoration:none;font-size:14px;font-weight:bold}
+.gallery img:hover{filter:brightness(1.09)}.narrow{display:grid;grid-template-columns:2.15fr repeat(2,1fr);align-items:start;gap:18px;margin:18px 0}
+footer{margin:10px 0 42px;border-top:1px dashed #ad7144;padding-top:12px;font-size:14px}footer a{margin-right:18px}
+@media(max-width:760px){body{font-size:14px}.controls{gap:8px;padding:9px 10px}.controls button{padding:6px 11px}header .wrap{flex-wrap:wrap}
+.pair{grid-template-columns:1fr;gap:6px}.intro{padding:10px 0}header a{padding:7px 12px}.gallery,.narrow{grid-template-columns:1fr 1fr}.narrow figure:first-child{grid-column:1/-1}
+.audio{padding:13px}.note{width:28px;height:28px;font-size:15px}figcaption{padding:3px 0}video{max-height:40vh}}
+</style></head>
+<body>
+<header><div class="wrap"><div><small>雪松铁路　·　T04 站台实录</small><h1>两张车票，六声铜铃</h1></div><a href="http://127.0.0.1:4174/">进入本机车站 ↗</a></div></header>
+<main class="wrap">
+<div class="intro"><div><b>从两边看同一场合奏</b><p>甲先试敲 G。乙到站后先奏三音，甲接三音。两个浏览器各自录制，开始时刻略有差异。</p></div><aside><a href="../T03-rig/README.md">上一版</a><a href="README.md">复测说明</a></aside></div>
+<div class="pair">
+<figure><video id="a" muted playsinline preload="metadata" poster="meet-a.jpg" src="host.webm"></video><figcaption><b>甲座 · 小满　从试音到接棒</b><a href="host.webm">单独播放 ↗</a></figcaption></figure>
+<figure><video id="b" muted playsinline preload="metadata" poster="meet-b.jpg" src="guest.webm"></video><figcaption><b>乙座 · 阿岚　从入站到领奏</b><a href="guest.webm">单独播放 ↗</a></figcaption></figure>
+</div>
+<div class="controls">
+<button id="play">一起播放</button><input id="scrub" aria-label="双端录像进度" type="range" min="0" max="1" step=".04" value="0"><output>0:00</output><button id="speed">1×</button>
+</div>
+<p>画面实录保留候车与场景加载，采集时有短暂停顿。下面可以单独听游戏内的六音回放。</p>
+<div class="audio"><div><b>车票上的旋律</b><p>先听乙的三个音，再听甲连敲三次同一只铃。</p></div><div aria-label="乙 C E G，甲 D D D">
+<span class="note">C</span> <span class="note">E</span> <span class="note">G</span> <span class="note">D</span> <span class="note">D</span> <span class="note">D</span>
+</div><audio controls preload="metadata" src="bells.webm"></audio></div>
+<article><h2>站台时刻</h2><div class="gallery">
+<a href="entry.jpg"><img alt="可选两套冬装的车票" src="entry.jpg">01　领票与选装</a>
+<a href="invite.jpg"><img alt="邀请入口" src="invite.jpg">02　留下第二座</a>
+<a href="map.jpg"><img alt="另一位旅客保持近跟" src="map.jpg">03　独立机位</a>
+<a href="grip.jpg"><img alt="同伴在握绳" src="grip.jpg">04　同伴伸手</a>
+<a href="handoff.jpg"><img alt="前三个孔已经打好" src="handoff.jpg">05　交棒</a>
+<a href="ticket.jpg"><img alt="三枚空印和六音" src="ticket.jpg">06　翻开车票</a>
+<a href="matching.jpg"><img alt="同一款冬装" src="matching.jpg">07　穿上同款</a>
+<a href="away-full.jpg"><img alt="临时掉线时座位不释放" src="away-full.jpg">08　暂离仍满座</a>
+</div></article>
+<article><h2>断线后，接着第一音往下敲</h2>
+<p>第二局给每条入站消息增加 110 毫秒延迟。乙敲 C 后模拟断网，回来请猫补两音。第三音后重启服务，重新入座，甲静音请猫接三音。</p>
+<div class="narrow"><figure><a href="pause.jpg"><img alt="等同伴回来时保留第一音" src="pause.jpg"></a><figcaption>已确认的 C 留在票上</figcaption>
+<a href="landscape.jpg"><img alt="横屏的接力操作" src="landscape.jpg"></a><figcaption>横屏，轮到甲</figcaption></figure>
+<figure><a href="cat-note.jpg"><img alt="小橘的爪印和发光的铃身" src="cat-note.jpg"></a><figcaption>静音看猫爪与灯光</figcaption></figure>
+<figure><a href="cat-ticket.jpg"><img alt="第二局 C E G E D C" src="cat-ticket.jpg"></a><figcaption>第二局的六个音</figcaption></figure>
+</div>
+<p>本机 Edge 两个独立进程与模拟触控。未测异地网络或实体手机。若本机车站未启动，请双击项目 output 文件夹里的「启动雪松镇-T04.cmd」。</p></article>
+<footer><a href="duet.json">双端记录</a><a href="recovery.json">重连记录</a><a href="bells.webm">原声文件</a><a href="../../output/雪松镇项目手册.html">项目手册</a></footer>
+</main>
+<script>
+const [host,guest]=document.querySelectorAll('video');
+const play=document.getElementById('play'),scrub=document.getElementById('scrub'),speed=document.getElementById('speed');
+const clock=document.querySelector('output');
+function stop(){host.pause();guest.pause();play.textContent='一起播放'}
+function time(){
+ if(!Number.isFinite(host.duration)||!Number.isFinite(guest.duration))return;
+ scrub.max=Math.min(host.duration,guest.duration);
+ scrub.value=host.currentTime;
+ clock.textContent='0:'+String(Math.floor(host.currentTime)).padStart(2,'0');
+}
+for(const v of [host,guest]){
+ v.addEventListener('loadedmetadata',time);v.addEventListener('ended',stop);v.onclick=()=>play.click();
+}
+host.ontimeupdate=time;
+play.onclick=async()=>{
+ if(!host.paused){stop();return}
+ if(host.ended||guest.ended)host.currentTime=guest.currentTime=0;
+ try{await Promise.all([host.play(),guest.play()]);play.textContent='暂停'}catch{stop()}
+};
+scrub.oninput=()=>{host.currentTime=guest.currentTime=+scrub.value;time()};
+speed.onclick=()=>{const k=host.playbackRate===1?.5:host.playbackRate===.5?1.5:1;host.playbackRate=guest.playbackRate=k;speed.textContent=k+'×'};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+time();
+</script></body></html>

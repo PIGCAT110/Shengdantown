@@ -1,0 +1,89 @@
+{
+  "sha256": "6cad8fbca9da32f15eb781d373be1e064b9fde4a82c11cec4cdde0977d46754c",
+  "browser": "159.0.4402.55",
+  "errors": [],
+  "screens": [
+    "same-window",
+    "timeout",
+    "snapped",
+    "pending-card",
+    "resigned"
+  ],
+  "time": "2026-12-16T07:40:26.017Z",
+  "elapsedMs": 45801,
+  "frame": {
+    "elapsed": 45591,
+    "hold": 0
+  },
+  "stamps": [
+    "bake",
+    "wire"
+  ],
+  "route": [
+    {
+      "seat": 0,
+      "hook": "pine"
+    },
+    {
+      "seat": 1,
+      "hook": "cone"
+    },
+    {
+      "seat": 0,
+      "hook": "left"
+    },
+    {
+      "seat": 0,
+      "hook": "snow"
+    },
+    {
+      "seat": 1,
+      "hook": "right"
+    }
+  ],
+  "ledger": [
+    {
+      "id": "ae63ab04b962e4cd9317ced82cb41a2a",
+      "round": 1,
+      "kind": "bake",
+      "first": true,
+      "delta": 1,
+      "eyes": [
+        0,
+        1
+      ],
+      "flour": false,
+      "balance": 1
+    },
+    {
+      "id": "b3e73dd4d0fe5b258483ccb1eb3f328a",
+      "round": 2,
+      "kind": "wire",
+      "first": true,
+      "delta": -1,
+      "route": [
+        {
+          "seat": 0,
+          "hook": "pine"
+        },
+        {
+          "seat": 1,
+          "hook": "cone"
+        },
+        {
+          "seat": 0,
+          "hook": "left"
+        },
+        {
+          "seat": 0,
+          "hook": "snow"
+        },
+        {
+          "seat": 1,
+          "hook": "right"
+        }
+      ],
+      "balance": 0
+    }
+  ]
+}

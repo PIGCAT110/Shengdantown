@@ -1,0 +1,109 @@
+{
+  "sha256": "5534a3f5d6030b597ec9c4c77145264a3e2da94ee1056b6e509268495bfa0b64",
+  "screens": [
+    "entry",
+    "invite",
+    "meet-a",
+    "meet-b",
+    "full",
+    "map",
+    "grip",
+    "handoff",
+    "ticket",
+    "matching",
+    "pause",
+    "away-full",
+    "landscape",
+    "portrait",
+    "cat-note",
+    "cat-ticket"
+  ],
+  "links": 20,
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0
+    }
+  ],
+  "videos": [
+    {
+      "name": "host",
+      "duration": 47.36,
+      "width": 1280,
+      "height": 760,
+      "samples": [
+        [
+          4.736,
+          4
+        ],
+        [
+          23.68,
+          4
+        ],
+        [
+          44.992,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "guest",
+      "duration": 46.56,
+      "width": 1280,
+      "height": 760,
+      "samples": [
+        [
+          4.656,
+          4
+        ],
+        [
+          23.28,
+          4
+        ],
+        [
+          44.232,
+          4
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "images": 12,
+  "controls": [
+    "seek",
+    "play",
+    "half-speed",
+    "pause"
+  ],
+  "audio": {
+    "seconds": 5.999799,
+    "sha256": "5d23b7a55a8717fd21919ef71ca1ad23931827c8ac4eb3a3a08518b6edb37141"
+  },
+  "localFileHint": true,
+  "t03": {
+    "mode": "follow",
+    "tones": 1,
+    "networkGame": false,
+    "archive": "d51d1e13e8695e369d0a94afbf16eaee96dd8bdebda7a58d8ebd2d8c49d092a2"
+  },
+  "sameProfile": {
+    "seats": [
+      0,
+      1
+    ],
+    "returns": 2,
+    "recovered": 1,
+    "places": 19
+  }
+}

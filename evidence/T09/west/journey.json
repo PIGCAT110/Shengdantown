@@ -1,0 +1,4362 @@
+{
+  "date": "2026-12-16T14:44:31.920Z",
+  "sha256": "6f4e3abecefaec7fc3950b390044fadc85e7245dd36cce83b417f6d131b4d501",
+  "screens": [
+    "ticket",
+    "ticket-tall",
+    "ticket-wide",
+    "one",
+    "lost",
+    "enter",
+    "ramp",
+    "inside",
+    "depot",
+    "west",
+    "paused",
+    "point",
+    "memory1",
+    "first-mid",
+    "first-end",
+    "north",
+    "bend",
+    "memory2",
+    "sound",
+    "second-mid",
+    "extra",
+    "extra-end",
+    "plaza",
+    "spark",
+    "glow",
+    "home",
+    "station",
+    "stop",
+    "out",
+    "walk",
+    "bell",
+    "partner-bell",
+    "album",
+    "first",
+    "map"
+  ],
+  "layout": [
+    {
+      "width": 390,
+      "height": 844,
+      "name": "ticket-tall",
+      "fields": [
+        [
+          "preference",
+          323,
+          46,
+          true
+        ],
+        [
+          "backTown",
+          48,
+          48,
+          true
+        ],
+        [
+          "punchIn",
+          134,
+          48,
+          true
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "name": "ticket-wide",
+      "fields": [
+        [
+          "preference",
+          413,
+          46,
+          true
+        ],
+        [
+          "backTown",
+          48,
+          48,
+          true
+        ],
+        [
+          "punchIn",
+          134,
+          48,
+          true
+        ]
+      ],
+      "overflow": 0
+    }
+  ],
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "errors": [],
+  "forcedOffline": [],
+  "external": 0,
+  "delay": 88,
+  "steps": [
+    {
+      "name": "三印",
+      "rows": [
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            20.35,
+            1.3780000000000001,
+            124.35
+          ],
+          "mode": "first",
+          "seconds": -5,
+          "step": -1,
+          "active": false,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [],
+          "maxGrip": [
+            null,
+            null
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false
+        },
+        {
+          "rev": 28,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            22.72,
+            1.3780000000000001,
+            125.59
+          ],
+          "mode": "first",
+          "seconds": -5,
+          "step": -1,
+          "active": false,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [],
+          "maxGrip": [
+            null,
+            null
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false
+        }
+      ]
+    },
+    {
+      "name": "夜游",
+      "rows": [
+        {
+          "rev": 33,
+          "live": [
+            true,
+            true
+          ],
+          "place": 5,
+          "cam": [
+            -1.5613226249934136,
+            0.6413843290115069,
+            27.22557276955909
+          ],
+          "mode": "follow",
+          "seconds": -5,
+          "step": -1,
+          "active": false,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [],
+          "maxGrip": [
+            null,
+            null
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false
+        },
+        {
+          "rev": 33,
+          "live": [
+            true,
+            true
+          ],
+          "place": 5,
+          "cam": [
+            1.5613226249934136,
+            0.6413843290115069,
+            27.22557276955909
+          ],
+          "mode": "follow",
+          "seconds": -5,
+          "step": -1,
+          "active": false,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [],
+          "maxGrip": [
+            null,
+            null
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false
+        }
+      ]
+    },
+    {
+      "name": "enter",
+      "rows": [
+        {
+          "rev": 34,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.269030921472062,
+            2.3317621933739257,
+            123.10815025087751
+          ],
+          "mode": "follow",
+          "seconds": -3.397600000023842,
+          "step": 0,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "登上夜车",
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [
+            0.035999999999982685,
+            0.03600000000001249
+          ],
+          "maxGrip": [
+            0.03600000000001308,
+            0.03600000000001308
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 34,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.394000000000002,
+            2.4484,
+            123.8052
+          ],
+          "mode": "follow",
+          "seconds": -3.3801999999999968,
+          "step": 0,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "登上夜车",
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [
+            0.03599999999998386,
+            0.03600000000002709
+          ],
+          "maxGrip": [
+            0.03600000000001308,
+            0.03600000000002709
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ramp",
+      "rows": [
+        {
+          "rev": 34,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.513389094920925,
+            2.559829821926196,
+            124.47112584055894
+          ],
+          "mode": "follow",
+          "seconds": -1.4948000000238388,
+          "step": 0,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "登上夜车",
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 34,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.394000000000002,
+            2.4484,
+            123.8052
+          ],
+          "mode": "follow",
+          "seconds": -1.4843000000000028,
+          "step": 0,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "登上夜车",
+          "train": {
+            "angle": 0.1666798069789296,
+            "x": 21.9,
+            "z": 130.1706188047057,
+            "distance": 0,
+            "speed": 0
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "inside",
+      "rows": [
+        {
+          "rev": 35,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            21.617149906424867,
+            3.13,
+            131.39058367677328
+          ],
+          "mode": "follow",
+          "seconds": 0.8140999999880733,
+          "step": 1,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "靠窗的座位",
+          "train": {
+            "angle": 0.1630650184224419,
+            "x": 21.429318681316655,
+            "z": 130.24893205264516,
+            "distance": 0.4771520894563745,
+            "speed": 1.1722198488229083
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 35,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            21.62402989786596,
+            3.13,
+            131.38235738095204
+          ],
+          "mode": "follow",
+          "seconds": 0.8071999999999971,
+          "step": 1,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "靠窗的座位",
+          "train": {
+            "angle": 0.16312603387853034,
+            "x": 21.437265839416497,
+            "z": 130.247624290542,
+            "distance": 0.4690980492527014,
+            "speed": 1.1622845620730997
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "depot",
+      "rows": [
+        {
+          "rev": 35,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -27.859808830957142,
+            17.07090661083385,
+            142.76672559631066
+          ],
+          "mode": "follow",
+          "seconds": 6.057299999988085,
+          "step": 1,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "开往西街",
+          "train": {
+            "angle": -0.033437917668867334,
+            "x": -4.4129826698501,
+            "z": 131.926212649176,
+            "distance": 26.415539653509192,
+            "speed": 8.721885874419677
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 35,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -10.15687213730409,
+            16.5136,
+            144.33823757129105
+          ],
+          "mode": "follow",
+          "seconds": 6.057399999999994,
+          "step": 1,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "开往西街",
+          "train": {
+            "angle": -0.033444525213494614,
+            "x": -4.413854378091347,
+            "z": 131.92618348731614,
+            "distance": 26.416411849399996,
+            "speed": 8.722029864100115
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "west",
+      "rows": [
+        {
+          "rev": 36,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -36.61941982716985,
+            15.173901258231506,
+            125.2047147335973
+          ],
+          "mode": "follow",
+          "seconds": 9.170599999982121,
+          "step": 2,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "西侧的灯火",
+          "train": {
+            "angle": -0.2845401645376043,
+            "x": -37.054529836614954,
+            "z": 126.69239053150513,
+            "distance": 59.56103624018247,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 36,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -66.11017006470011,
+            16.56,
+            112.45731596484254
+          ],
+          "mode": "follow",
+          "seconds": 9.188199999994046,
+          "step": 2,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "西侧的灯火",
+          "train": {
+            "angle": -0.28607605428039984,
+            "x": -37.24907159820111,
+            "z": 126.63532945063983,
+            "distance": 59.76377368623149,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中途重开",
+      "rows": [
+        {
+          "rev": 36,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -23.660571644384692,
+            15,
+            128.2863198063649
+          ],
+          "mode": "follow",
+          "seconds": 8,
+          "step": 2,
+          "active": true,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "scene": "西侧的灯火",
+          "train": {
+            "angle": -0.18238604341993636,
+            "x": -23.94170530516504,
+            "z": 129.81061107274948,
+            "distance": 46.076692252650304,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 36,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -66.11017006470011,
+            16.56,
+            112.45731596484254
+          ],
+          "mode": "follow",
+          "seconds": 8,
+          "step": 2,
+          "active": true,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "scene": "西侧的灯火",
+          "train": {
+            "angle": -0.18238604341993636,
+            "x": -23.94170530516504,
+            "z": 129.81061107274948,
+            "distance": 46.076692252650304,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "memory1",
+      "rows": [
+        {
+          "rev": 37,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -22.4,
+            3.84,
+            32.65579836585931
+          ],
+          "mode": "follow",
+          "seconds": 16.729999999976165,
+          "step": 3,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "姜饼店",
+          "train": {
+            "angle": -0.9442222619133814,
+            "x": -106.92542970944771,
+            "z": 77.40124341023184,
+            "distance": 146.63907309378504,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 0,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 37,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -22.4,
+            3.84,
+            33.0142
+          ],
+          "mode": "follow",
+          "seconds": 16.737800000005954,
+          "step": 3,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "姜饼店",
+          "train": {
+            "angle": -0.9449029403242587,
+            "x": -106.97809029023395,
+            "z": 77.3284436533838,
+            "distance": 146.72892264402086,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 0,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "first-mid",
+      "rows": [
+        {
+          "rev": 37,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -22.4,
+            3.84,
+            33.00749710454006
+          ],
+          "mode": "follow",
+          "seconds": 21.070399999976157,
+          "step": 3,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "姜饼店",
+          "train": {
+            "angle": -1.32299361618119,
+            "x": -127.96788844940605,
+            "z": 32.376218522248266,
+            "distance": 196.6368918571358,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 0,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 37,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -22.4,
+            3.84,
+            33.0142
+          ],
+          "mode": "follow",
+          "seconds": 21.071200000005962,
+          "step": 3,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "姜饼店",
+          "train": {
+            "angle": -1.323063429353871,
+            "x": -127.97014842408866,
+            "z": 32.367284599062685,
+            "distance": 196.64610719592966,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 0,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "first-end",
+      "rows": [
+        {
+          "rev": 37,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -22.4,
+            3.84,
+            33.20850369264342
+          ],
+          "mode": "follow",
+          "seconds": 23.07729999997615,
+          "step": 3,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "姜饼店",
+          "train": {
+            "angle": -1.4981286799725604,
+            "x": -131.65163460324607,
+            "z": 9.583689597090565,
+            "distance": 219.7547202775967,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 0,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 37,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -22.4,
+            3.84,
+            33.0142
+          ],
+          "mode": "follow",
+          "seconds": 23.078200000005964,
+          "step": 3,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "姜饼店",
+          "train": {
+            "angle": -1.4982072197915017,
+            "x": -131.6523868984443,
+            "z": 9.573349671997613,
+            "distance": 219.76508753369694,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 0,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "north",
+      "rows": [
+        {
+          "rev": 38,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -119.41215272612386,
+            16.196832126383825,
+            -80.95432903366022
+          ],
+          "mode": "follow",
+          "seconds": 29.08509999999404,
+          "step": 4,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "林间夜行",
+          "train": {
+            "angle": -2.022408133980698,
+            "x": -118.76632052170801,
+            "z": -57.60695365782603,
+            "distance": 288.95960820667085,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 38,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -112.40921985060507,
+            16.5136,
+            -91.10903451018638
+          ],
+          "mode": "follow",
+          "seconds": 29.086199999999998,
+          "step": 4,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "林间夜行",
+          "train": {
+            "angle": -2.0225041270900777,
+            "x": -118.76079010391636,
+            "z": -57.61835414079024,
+            "distance": 288.97227929710897,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bend",
+      "rows": [
+        {
+          "rev": 39,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -63.55889489573799,
+            16.12406958173781,
+            -113.91869635679882
+          ],
+          "mode": "follow",
+          "seconds": 36.07829999999404,
+          "step": 5,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "越过北坡",
+          "train": {
+            "angle": -2.6326799602330353,
+            "x": -64.31409832301583,
+            "z": -115.27227228131427,
+            "distance": 369.5154892719794,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 39,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -59.32456982031976,
+            16.56,
+            -116.1800237374481
+          ],
+          "mode": "follow",
+          "seconds": 36.08950000000597,
+          "step": 5,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "越过北坡",
+          "train": {
+            "angle": -2.6336573446151936,
+            "x": -64.20140230333911,
+            "z": -115.33507680790264,
+            "distance": 369.64450401042427,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "memory2",
+      "rows": [
+        {
+          "rev": 40,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            54.169758298142426,
+            6.90851913933436,
+            -30.15089626501549
+          ],
+          "mode": "follow",
+          "seconds": 39.815399999988074,
+          "step": 6,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "冰湖",
+          "train": {
+            "angle": -2.9588034576139153,
+            "x": -23.99403683774332,
+            "z": -129.80094836413568,
+            "distance": 412.56379092625554,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 1,
+          "skater": true,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 40,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            58.68,
+            4.478,
+            -34.16
+          ],
+          "mode": "follow",
+          "seconds": 39.824599999988074,
+          "step": 6,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "冰湖",
+          "train": {
+            "angle": -2.959606309069833,
+            "x": -23.88981823564164,
+            "z": -129.8201701765485,
+            "distance": 412.66976731843664,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 0,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 1,
+          "skater": true,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sound",
+      "rows": [
+        {
+          "rev": 40,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            57.868439287338035,
+            4.91534105071228,
+            -33.43861269985604
+          ],
+          "mode": "follow",
+          "seconds": 43.53079999998808,
+          "step": 6,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "冰湖",
+          "train": {
+            "angle": -3.283033272756903,
+            "x": 18.60797314091873,
+            "z": -130.68184011402215,
+            "distance": 455.3621265251299,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 1,
+          "skater": true,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 40,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            58.68,
+            4.478,
+            -34.16
+          ],
+          "mode": "follow",
+          "seconds": 43.53999999998808,
+          "step": 6,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "冰湖",
+          "train": {
+            "angle": -3.2838361242128205,
+            "x": 18.712885238170486,
+            "z": -130.66685856047454,
+            "distance": 455.468102917311,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 1,
+          "skater": true,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "second-mid",
+      "rows": [
+        {
+          "rev": 40,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            61.15304828022507,
+            3.1453017601009345,
+            -36.35826513797784
+          ],
+          "mode": "follow",
+          "seconds": 46.086299999988086,
+          "step": 6,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "冰湖",
+          "train": {
+            "angle": -3.5060427179304785,
+            "x": 47.04949029796996,
+            "z": -123.33022931423274,
+            "distance": 484.79937328804186,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 1,
+          "skater": true,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 40,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            58.68,
+            4.478,
+            -34.16
+          ],
+          "mode": "follow",
+          "seconds": 46.095599999988075,
+          "step": 6,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "冰湖",
+          "train": {
+            "angle": -3.5068542960326545,
+            "x": 47.14956690564534,
+            "z": -123.2920043660986,
+            "distance": 484.90650159752914,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 1,
+          "skater": true,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "extra",
+      "rows": [
+        {
+          "rev": 41,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -1.2233665373472529,
+            1.831412482378139,
+            12.91
+          ],
+          "mode": "follow",
+          "seconds": 51.935799999982116,
+          "step": 7,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "广场雪人",
+          "train": {
+            "angle": -4.016507890907,
+            "x": 101.30857002623837,
+            "z": -84.62017276771986,
+            "distance": 552.1807761209426,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 2,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 41,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -0.74,
+            1.9731999999999998,
+            12.91
+          ],
+          "mode": "follow",
+          "seconds": 51.95939999999404,
+          "step": 7,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "广场雪人",
+          "train": {
+            "angle": -4.018567379425393,
+            "x": 101.48262932756363,
+            "z": -84.41134962055946,
+            "distance": 552.4526286053706,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 2,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "extra-end",
+      "rows": [
+        {
+          "rev": 41,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            0.009675605891397376,
+            2.19310484439481,
+            12.91
+          ],
+          "mode": "follow",
+          "seconds": 55.067899999982124,
+          "step": 7,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "广场雪人",
+          "train": {
+            "angle": -4.289835178415572,
+            "x": 120.38989042851678,
+            "z": -54.132007930703274,
+            "distance": 588.2599780720742,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 2,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 41,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -0.74,
+            1.9731999999999998,
+            12.91
+          ],
+          "mode": "follow",
+          "seconds": 55.09159999999404,
+          "step": 7,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "广场雪人",
+          "train": {
+            "angle": -4.291903393580225,
+            "x": 120.50158950376904,
+            "z": -53.88290013599063,
+            "distance": 588.5329824738084,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": 2,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plaza",
+      "rows": [
+        {
+          "rev": 42,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -4.439616330456295,
+            3.909288123925926,
+            34.9
+          ],
+          "mode": "follow",
+          "seconds": 58.209,
+          "step": 8,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "星光广场",
+          "train": {
+            "angle": -4.563947864089102,
+            "x": 130.54837396868092,
+            "z": -19.522347556926473,
+            "distance": 624.4428525809801,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 42,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -2.0484000000000004,
+            4.38,
+            34.9
+          ],
+          "mode": "follow",
+          "seconds": 58.20870000000596,
+          "step": 8,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "星光广场",
+          "train": {
+            "angle": -4.563921684150842,
+            "x": 130.54786283008903,
+            "z": -19.525765298606313,
+            "distance": 624.4393968291298,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 0
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spark",
+      "rows": [
+        {
+          "rev": 42,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -2.640512010107336,
+            4.263442517695406,
+            34.9
+          ],
+          "mode": "follow",
+          "seconds": 60.917399999999994,
+          "step": 8,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "星光广场",
+          "train": {
+            "angle": -4.800300351394173,
+            "x": 131.4902534169957,
+            "z": 11.589359617090782,
+            "distance": 655.6413809052495,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 42,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -2.0484000000000004,
+            4.38,
+            34.9
+          ],
+          "mode": "follow",
+          "seconds": 60.91710000000596,
+          "step": 8,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "星光广场",
+          "train": {
+            "angle": -4.800274171455914,
+            "x": 131.4905567806539,
+            "z": 11.585917206403442,
+            "distance": 655.6379251533994,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "glow",
+      "rows": [
+        {
+          "rev": 42,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -1.4519647078637017,
+            4.497408522074075,
+            34.9
+          ],
+          "mode": "follow",
+          "seconds": 62.334,
+          "step": 8,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "星光广场",
+          "train": {
+            "angle": -4.923922022312932,
+            "x": 129.0577447882826,
+            "z": 27.714590203763002,
+            "distance": 671.9594414665257,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 42,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            -2.0484000000000004,
+            4.38,
+            34.9
+          ],
+          "mode": "follow",
+          "seconds": 62.33380000000595,
+          "step": 8,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "星光广场",
+          "train": {
+            "angle": -4.923904569020931,
+            "x": 129.05822847946146,
+            "z": 27.712337717037165,
+            "distance": 671.9571376319816,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "home",
+      "rows": [
+        {
+          "rev": 43,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            86.27634228118909,
+            16.14754126322181,
+            115.54279636181238
+          ],
+          "mode": "follow",
+          "seconds": 68.91819999997615,
+          "step": 9,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "溪桥和远山",
+          "train": {
+            "angle": -5.498501865359905,
+            "x": 93.27136053189095,
+            "z": 93.4047820217467,
+            "distance": 747.8039807487261,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 43,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            74.46898936047715,
+            16.5136,
+            124.06070490058138
+          ],
+          "mode": "follow",
+          "seconds": 68.91890000000596,
+          "step": 9,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "溪桥和远山",
+          "train": {
+            "angle": -5.498562951886326,
+            "x": 93.26565458418565,
+            "z": 93.41047947089967,
+            "distance": 747.8120441702137,
+            "speed": 11.519173063162576
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "station",
+      "rows": [
+        {
+          "rev": 44,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            7.007394532859912,
+            12.56,
+            142.18798550461582
+          ],
+          "mode": "follow",
+          "seconds": 75.75539999998213,
+          "step": 10,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "雪松站台",
+          "train": {
+            "angle": -6.018240031777074,
+            "x": 34.56505185655123,
+            "z": 127.39410186564339,
+            "distance": 816.4094187157924,
+            "speed": 6.111785248013213
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 44,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            7.007394532859912,
+            12.56,
+            142.18798550461582
+          ],
+          "mode": "follow",
+          "seconds": 75.76730000000596,
+          "step": 10,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "雪松站台",
+          "train": {
+            "angle": -6.018790246115827,
+            "x": 34.49495256652929,
+            "z": 127.41310076845667,
+            "distance": 816.4820470085078,
+            "speed": 6.0946504780474475
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stop",
+      "rows": [
+        {
+          "rev": 44,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            7.007394532859912,
+            12.56,
+            142.18798550461582
+          ],
+          "mode": "follow",
+          "seconds": 79.92209999998211,
+          "step": 10,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "雪松站台",
+          "train": {
+            "angle": -6.116472402158498,
+            "x": 21.904308380632695,
+            "z": 130.16989388628286,
+            "distance": 829.3760916061404,
+            "speed": 0.11216794772830692
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 44,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            7.007394532859912,
+            12.56,
+            142.18798550461582
+          ],
+          "mode": "follow",
+          "seconds": 79.93410000000597,
+          "step": 10,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "雪松站台",
+          "train": {
+            "angle": -6.11648181384651,
+            "x": 21.90308326123287,
+            "z": 130.17010003703425,
+            "distance": 829.3773339489579,
+            "speed": 0.09488918809920643
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "out",
+      "rows": [
+        {
+          "rev": 45,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.274273924266666,
+            2.5433443373511113,
+            124.37260544464593
+          ],
+          "mode": "follow",
+          "seconds": 81.976,
+          "step": 11,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "回到站台",
+          "train": {
+            "angle": -6.116505500200658,
+            "x": 21.899999999999874,
+            "z": 130.17061880470573,
+            "distance": 829.3804605477055,
+            "speed": 0
+          },
+          "gaps": [
+            0.03600000000001189,
+            0.03600000000001249
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 45,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.394000000000002,
+            2.4316,
+            123.7048
+          ],
+          "mode": "follow",
+          "seconds": 81.98429999999405,
+          "step": 11,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "回到站台",
+          "train": {
+            "angle": -6.116505500200658,
+            "x": 21.899999999999874,
+            "z": 130.17061880470573,
+            "distance": 829.3804605477055,
+            "speed": 0
+          },
+          "gaps": [
+            0.03599999999999729,
+            0.03600000000001189
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.036000000000027677
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "rows": [
+        {
+          "rev": 45,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.5598259859797,
+            2.276829079752281,
+            122.77985950042435
+          ],
+          "mode": "follow",
+          "seconds": 84.75379999999998,
+          "step": 11,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "回到站台",
+          "train": {
+            "angle": -6.116505500200658,
+            "x": 21.899999999999874,
+            "z": 130.17061880470573,
+            "distance": 829.3804605477055,
+            "speed": 0
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 45,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            17.394000000000002,
+            2.4316,
+            123.7048
+          ],
+          "mode": "follow",
+          "seconds": 84.75519999999405,
+          "step": 11,
+          "active": true,
+          "playing": true,
+          "checked": [
+            true,
+            true
+          ],
+          "loading": false,
+          "ready": [
+            true,
+            true
+          ],
+          "issue": false,
+          "scene": "回到站台",
+          "train": {
+            "angle": -6.116505500200658,
+            "x": 21.899999999999874,
+            "z": 130.17061880470573,
+            "distance": 829.3804605477055,
+            "speed": 0
+          },
+          "gaps": [
+            null,
+            null
+          ],
+          "maxGrip": [
+            0.03600000000004051,
+            0.03600000000004051
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "回站",
+      "rows": [
+        {
+          "rev": 46,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            16.863097280617993,
+            1.8069471645460458,
+            125.00253842003342
+          ],
+          "mode": "follow",
+          "seconds": 85.99999,
+          "step": 12,
+          "active": false,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "train": {
+            "angle": -6.116505500200658,
+            "x": 21.899999999999874,
+            "z": 130.17061880470573,
+            "distance": 829.3804605477055,
+            "speed": 0
+          },
+          "gaps": [],
+          "maxGrip": [
+            0.0360000000000411,
+            0.0360000000000411
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 0,
+            "photos": 1,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        },
+        {
+          "rev": 46,
+          "live": [
+            true,
+            true
+          ],
+          "place": 10,
+          "cam": [
+            23.441646900246436,
+            1.7037206984867308,
+            128.1975002202367
+          ],
+          "mode": "follow",
+          "seconds": 85.99999,
+          "step": 12,
+          "active": false,
+          "playing": false,
+          "checked": [
+            false,
+            false
+          ],
+          "loading": false,
+          "ready": [
+            false,
+            false
+          ],
+          "issue": false,
+          "train": {
+            "angle": -6.116505500200658,
+            "x": 21.899999999999874,
+            "z": 130.17061880470573,
+            "distance": 829.3804605477055,
+            "speed": 0
+          },
+          "gaps": [],
+          "maxGrip": [
+            0.03600000000004051,
+            0.03600000000004051
+          ],
+          "pan": {
+            "x": 0,
+            "y": 0
+          },
+          "counts": {
+            "horn": 1,
+            "point": 1,
+            "photos": 0,
+            "fireworks": 1
+          },
+          "shot": -1,
+          "skater": false,
+          "fire": [
+            -1
+          ],
+          "memory": [
+            {
+              "kind": "shop",
+              "x": -35,
+              "z": 33,
+              "angle": 0,
+              "seats": []
+            },
+            {
+              "kind": "ice",
+              "seats": []
+            },
+            {
+              "kind": "snow",
+              "seats": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "ms": 99453,
+      "offset": 3869,
+      "frames": 2735,
+      "gap": 61,
+      "sha256": "477120fc1c46ffc91182bf141e5cce1bcad45d4b87ca2850ed875b5801509bfb",
+      "name": "seat-a",
+      "cues": [
+        3505,
+        7609,
+        15631,
+        27679,
+        37708,
+        45715,
+        50762,
+        60806,
+        68797,
+        77815,
+        85829,
+        91855,
+        96773
+      ],
+      "horn": 53791,
+      "flare": 70672
+    },
+    {
+      "ms": 99466,
+      "offset": 3870,
+      "frames": 2805,
+      "gap": 83,
+      "sha256": "593f71480ed8d4fe4254a98ebedeec54a4bf3cbf6603c4dcdad778e0208e58f1",
+      "name": "seat-b",
+      "cues": [
+        3508,
+        7632,
+        15666,
+        27687,
+        37723,
+        45730,
+        50757,
+        60793,
+        68806,
+        77869,
+        85853,
+        91857,
+        96768
+      ],
+      "horn": 53799,
+      "flare": 70688
+    }
+  ],
+  "offlineMs": 226,
+  "plan": {
+    "townRevision": 2,
+    "picks": [
+      null,
+      null
+    ],
+    "shots": [
+      {
+        "seats": [],
+        "photos": [],
+        "kind": "shop",
+        "x": -35,
+        "z": 33,
+        "r": 1,
+        "camera": {
+          "eye": [
+            -22.4,
+            3.84,
+            33
+          ],
+          "at": [
+            -31.62,
+            2.94,
+            33
+          ],
+          "angle": 0,
+          "fov": 44
+        },
+        "target": "5f59958e3a0a1a465c13c3b3"
+      },
+      {
+        "seats": [],
+        "photos": [],
+        "kind": "ice",
+        "target": "ice"
+      },
+      {
+        "seats": [],
+        "photos": [],
+        "kind": "snow",
+        "target": "snow"
+      }
+    ],
+    "sparks": [
+      -1
+    ],
+    "rink": null,
+    "pot": null,
+    "light": false
+  },
+  "restarts": [
+    657,
+    694
+  ],
+  "afterRestart": 8,
+  "pan": [
+    {
+      "x": 0.26352,
+      "y": 0.0492
+    },
+    {
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "shot": [
+    1280,
+    720
+  ]
+}

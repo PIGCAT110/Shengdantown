@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>钟楼之夜 · 雪松镇双人放映室</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f6f0df;--fir:#133f37;--oak:#c99f59;--line:#d7cbb1;--ink:#243f38;--gold:#ffdc95}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.65 "Microsoft YaHei UI",system-ui,sans-serif}
+header,main,footer,.frame{width:min(1280px,92%);margin:auto}
+header,footer,.bar,.tools,.row,.tag,.caption{display:flex;align-items:center;gap:12px}
+header,footer,.bar,.caption{justify-content:space-between}
+header{padding:26px 0 22px}footer{margin-top:31px;padding:23px 0 43px;flex-wrap:wrap;border-top:1px solid var(--line)}
+h1,h2,p{margin:0}h1,h2{font-family:'STSong','SimSun',serif;letter-spacing:.075em;font-weight:800}
+h1{font-size:clamp(31px,4vw,50px);line-height:1.15}h2{font-size:clamp(22px,2vw,30px)}
+.tag,small{font-size:12px;font-weight:600;letter-spacing:.17em}
+.tag{margin-bottom:4px;color:#8a5d20}.tag:before{content:"✦";font-size:18px}
+.seal{border:1px solid #a47c3e;padding:3px;border-radius:50%;transform:rotate(7deg);color:#8a5d20}
+.seal span{border:1px dashed;border-radius:inherit;display:grid;place-content:center;text-align:center;width:86px;aspect-ratio:1;font-size:11px;line-height:1.4;letter-spacing:.12em}
+.seal b{font:700 26px/1.12 Georgia}
+section{color:#fff5df;background:radial-gradient(ellipse at top left,#21554b,transparent 65%),#102e2c;border-block:4px double var(--oak);padding:20px 0 26px}
+a{color:inherit;text-underline-offset:4px}button{color:inherit;background:none;font:inherit;border:0;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #df962c;outline-offset:3px}
+.bar{margin-bottom:14px;flex-wrap:wrap}.bar p{color:#efe4c5;font-size:14px}.tools{gap:2px;border:1px solid #90aa997d;border-radius:30px;padding:3px}
+.tools button{padding:0 18px;min-height:38px;font-size:14px;border-radius:24px}
+.tools button[aria-pressed=true],#play{background:var(--gold);color:#1b3831;font-weight:bold}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 258px;gap:24px;align-items:stretch}
+.screen{min-width:0}.films{display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+figure{position:relative;margin:0;background:#041e24;border-radius:10px;overflow:hidden;outline:1px solid #ffdd9d70}
+video{width:100%;aspect-ratio:16/9;display:block;cursor:pointer}
+figcaption{position:absolute;top:10px;left:10px;background:#0a2226bd;color:white;padding:4px 12px;border-radius:22px;font-size:12px;pointer-events:none}
+.row{margin-top:16px;gap:15px;font-variant-numeric:tabular-nums;font-size:14px}
+#play{border-radius:32px;padding:0 19px;min-height:44px}
+.row button,.row span{white-space:nowrap}input{min-width:0;flex:1;accent-color:var(--gold);cursor:pointer;height:34px}
+nav{display:grid;grid-template-rows:repeat(7,1fr)}
+nav button{display:flex;align-items:center;gap:11px;text-align:left;min-height:48px;border-top:1px solid #8aaba23d}
+nav img{width:71px;aspect-ratio:16/9;border-radius:4px}nav time{margin-left:auto;font:14px Georgia;color:#ddc799}
+nav button[aria-current=true],nav button:hover,section a:hover{color:var(--gold)}
+nav button[aria-current=true] img{outline:2px solid var(--gold)}
+.dual .stage{grid-template-columns:100%}
+.dual .films{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dual nav{grid-template:1fr/repeat(7,1fr);gap:9px}
+.dual nav button{align-items:flex-start;flex-direction:column;gap:6px;padding-top:9px}
+.dual nav img{width:100%}.dual time{display:none}
+.caption{font-size:13px;flex-wrap:wrap;color:#c3d5c8;margin-top:12px}
+.caption a{margin-left:17px}
+article{margin-top:37px}article>p{color:#4c675f;margin:3px 0 16px}
+.line{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 14px}
+.line a{display:block;text-decoration:none;font-size:14px}.line img{display:block;width:100%;border-radius:6px;aspect-ratio:16/9;object-fit:cover;margin-bottom:7px;box-shadow:0 2px 5px #14372e20}
+.line a:hover img{outline:2px solid #b28743;outline-offset:2px}
+details{margin-top:32px;border-block:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:600}
+#extras{display:flex;gap:10px 20px;flex-wrap:wrap;margin:14px 0 0;font-size:14px}
+@media(max-width:960px){
+.stage{grid-template-columns:100%;gap:14px}
+nav,.dual nav{display:flex;gap:7px;flex-wrap:wrap}
+nav button,.dual nav button{display:block;border:1px solid #8aaba25a;flex:auto;border-radius:6px;min-height:44px;font-size:14px;padding:2px 9px}
+nav img,nav time{display:none}
+.line{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{gap:9px}.seal span{width:70px}.caption a{margin:0 18px 0 0}
+}
+@media(max-width:620px){
+header{padding:15px 0}.tag{font-size:10px}.seal span{width:61px;font-size:9px}.seal b{font-size:20px}
+.dual .films{grid-template-columns:100%}.row{gap:7px;flex-wrap:wrap}.row span{font-size:12px}.row button{min-width:38px;min-height:44px}
+#play{padding:0 12px}.bar p{font-size:13px}.tools{width:100%}.tools button{flex:auto;padding:0 8px}section{padding:14px 0}
+.line{gap:14px 10px}.line a{font-size:13px}article{margin-top:24px}article>p{font-size:14px}.caption{gap:6px}
+}
+</style>
+<header>
+ <div><div class="tag">雪松镇　/　平安夜末班车</div><h1>钟楼之夜</h1></div>
+ <div class="seal" aria-hidden="true"><span>双人实录<b>08</b>CEDAR</span></div>
+</header>
+<section>
+<div class="frame">
+ <div class="bar">
+  <p>两人各拉一根绳，等三声钟响，看看最后亮起来的那颗星。</p>
+  <div class="tools" aria-label="观看方式">
+   <button aria-pressed="true">甲座</button><button aria-pressed="false">乙座</button><button aria-pressed="false">两座同看</button>
+  </div>
+ </div>
+ <div class="stage">
+ <div class="screen">
+ <div class="films">
+  <figure><video id="a" playsinline preload="auto" poster="both.jpg" src="seat-a.webm"></video><figcaption>甲座　·　左绳</figcaption></figure>
+  <figure hidden><video id="b" playsinline preload="auto" poster="both.jpg" src="seat-b.webm" muted></video><figcaption>乙座　·　右绳</figcaption></figure>
+ </div>
+ <div class="row">
+  <button id="play">播放</button>
+  <input type="range" min="0" max="24.45" step="0.01" value="0" aria-label="视频进度">
+  <span id="clock">0:00 / 0:24</span>
+  <button id="rate" aria-label="切换半速和原速">1×</button>
+  <button id="sound">静音</button>
+ </div>
+ </div>
+ <nav aria-label="跳到片段"></nav>
+ </div>
+ <div class="caption"><span id="info">甲座原声 · 截取游戏画面和声音，操作界面见下方截图。</span><span>原片<a href="seat-a.webm">甲座 ↗</a><a href="seat-b.webm">乙座 ↗</a></span></div>
+</div>
+</section>
+<main>
+ <article><h2>先拉的人可以松手</h2><p>乙座先试了右绳，又把它松开。等甲座拉好左绳后，两人一起敲响了钟。</p><div class="line"></div></article>
+ <article><h2>换个店址，再听一次钟</h2><p>这一次，店铺开在西花园。第二声钟后重开房间，两人确认后从店铺继续。灯线绕过了雪人，沿松枝亮起。</p><div class="line"></div></article>
+ <article><h2>夜车会等你们</h2><p>回到广场后，乙座去找红锅雪人，甲座带着没拆的信去站台。截图里的信件均为虚构。</p><div class="line"></div></article>
+ <details><summary>其他机位与横竖屏截图</summary><div id="extras"></div></details>
+</main>
+<footer><small>雪松镇 · 本机实录 · 2026.12.16</small>
+ <span><a href="README.md">玩法与复测</a>　<a href="journey.json">双端记录</a>　<a href="recovery.json">断线记录</a></span>
+</footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const films=all('video'),choices=all('.tools button'),bar=$('input'),play=$('#play');
+const cues=[[0,'waiting','试拉与松手'],[6.6,'both','两人合拉'],[8.8,'street','街灯'],[10.94,'shop','自家的店'],[13,'lake','冰湖'],[14.94,'snow','雪人和灯串'],[17.36,'star','六层灯与星']];
+const clock=t=>'0:'+String(Math.floor(t)).padStart(2,'0');
+$('nav').innerHTML=cues.map(([s,p,t])=>'<button><img alt="" src="'+p+'.jpg">'+t+'<time>'+clock(s)+'</time></button>').join('');
+const jumps=all('nav button');
+let mode=0,silent=false;
+const primary=()=>films[mode===1?1:0];
+function update(){
+ const v=primary(),t=v.currentTime;
+ bar.max=v.duration||24.45;bar.value=t;
+ $('#clock').textContent=clock(t)+' / '+clock(+bar.max);
+ play.textContent=v.paused?v.ended?'重播':'播放':'暂停';
+ const index=cues.findLastIndex(([s])=>s<=t);
+ jumps.forEach((b,i)=>b.setAttribute('aria-current',index===i));
+ if(mode===2&&!v.paused&&!films[1].seeking&&Math.abs(films[1].currentTime-t)>.15)films[1].currentTime=t;
+}
+function seek(t){for(const v of films)v.currentTime=t;update();}
+function stop(){films.forEach(f=>f.pause());update();}
+function run(){
+ if(primary().ended)seek(0);
+ for(const v of films)if(v===primary()||mode===2)v.play().catch(e=>{
+   if(e.name!=='AbortError'){stop();$('#info').textContent='请用下方的原片链接播放。';}
+ });
+ update();
+}
+function sound(){
+ films.forEach(v=>v.muted=silent||v!==primary());
+ $('#sound').textContent=silent?'开声':'静音';
+ $('#info').textContent=(silent?'已静音':mode===1?'乙座原声':mode===2?'同看时播放甲座原声':'甲座原声')+' · 截取游戏画面和声音，操作界面见下方截图。';
+}
+function select(i){
+ const t=primary().currentTime,live=!primary().paused;
+ stop();mode=i;document.body.classList.toggle('dual',mode===2);
+ choices.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ films.forEach((f,j)=>f.parentElement.hidden=mode!==2&&mode!==j);
+ sound();seek(t);if(live)run();
+}
+choices.forEach((b,i)=>b.onclick=()=>select(i));
+jumps.forEach((b,i)=>b.onclick=()=>{seek(cues[i][0]);run();});
+bar.oninput=()=>seek(+bar.value);
+play.onclick=()=>primary().paused?run():stop();
+for(const v of films){
+ v.onclick=play.onclick;
+ v.onloadedmetadata=v.ontimeupdate=()=>{if(v===primary())update();};
+ v.onended=()=>{if(v===primary())stop();};
+}
+$('#rate').onclick=()=>{const speed=primary().playbackRate===1?.5:1;for(const v of films)v.playbackRate=speed;$('#rate').textContent=speed+'×';};
+$('#sound').onclick=()=>{silent=!silent;sound();};
+update();
+const groups=[
+ [['three','三枚印章到齐'],['balcony','各站一边'],['waiting','乙座先拉'],['left','松手后，甲座先拉']],
+ [['second-shop','西花园的店'],['paused','等两人确认'],['pine','这次经过松枝'],['reduced-star','减少动态下的树顶']],
+ [['night','一起回到树下'],['hint','邮差只留了一条线索'],['delivery','找到戴红锅的雪人'],['stroll','去站台，暂不检票']]
+];
+all('.line').forEach((box,i)=>box.innerHTML=groups[i].map(([p,t])=>'<a href="'+p+'.jpg"><img alt="" src="'+p+'.jpg">'+t+'</a>').join(''));
+$('#extras').innerHTML=[['lost','单绳中断'],['portrait','竖屏拉绳'],['landscape','横屏拉绳'],['tiers','沿树枝向上'],['dark','星亮前一刻'],['night-mobile','竖屏夜游'],['letter','虚构信件'],['quiet','无信夜游'],['first','第一人称'],['map','斜俯视']].map(([p,t])=>'<a href="'+p+'.jpg">'+t+' ↗</a>').join('');
+</script>
+</html>

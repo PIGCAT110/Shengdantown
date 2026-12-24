@@ -1,0 +1,59 @@
+T12 / 2026-12-17 / v24.24.0 / 52 files
+JSON parse OK  package.json  0c0457cf8cea72baeafd2bdfff95aa37efb8a96dfb0a5c44f5f647c58a4078dc
+node --check OK  scripts/build.cjs  21541db5d14950c811e9496ab17bdb083ed398477d4b7dc430c4e2c827968bf1
+node --check OK  scripts/try-t12.js  a7047956cfc540e6ccab16b16cf598d256d04a9236aec5db67a7f6fd0ef8b7c0
+node --check OK  server/eve.js  d04b1c33da45ddd13f2a30ac6c2c85a4ac520e18684fd92fe5fe3adee6003492
+node --check OK  server/fair.js  9aae51fbe08a35c7964477604030eb9caaccbb8798fa5c819973ce2e3b396eda
+node --check OK  server/festival.js  83ad950adb440de5812ba105293baa08583dd98354a08b0774c3bb2aed01ee29
+node --check OK  server/keepsake.js  7995941adc1daa09985ca0d7e6d5ef0fa8c03a87fb14dce27491d3be97658fa7
+node --check OK  server/launch.js  ec333ae25a6a8c638761352bb469ee23aa00569878cee172b4c693b42f55d812
+node --check OK  server/memories.js  f42f43a75ea9691109bfa20bb7aeed8caafaba4c2c3aa8fc1007276cb8948f82
+node --check OK  server/ride.js  2bb6d8cc6c5333c5da0e3f5fc999ede86f9543d7beb56548afb17e559085ba89
+node --check OK  server/stalls.js  852af7777c068c8f9d6c8b7984a81b6ed0a0aa4c42e4b7dd3b2ad7a2e605181f
+node --check OK  server/t04.js  e3d2a4010e18d3030b8df5eeb9e075291e980e05bfe966832dad52e5784c9986
+node --check OK  server/yard.js  816e517c9b2fa2b66045493f559e4f49616a0a7996386d16e19cbb6327463caf
+node --check OK  src/corner/friends.js  e27e9c8faa453f3da2353654ed42ef0f65f0bd8ccdb94679fe92af374aecdf89
+node --check OK  src/corner/sound.js  f421f460c6fd37d4ba4cacd8f52a6c781ef7e5dfdd4dae0eeb168a8afa43d34d
+node --check OK  src/duet/ticket.js  5278ea7038e621a496acbe6335515e0b30035e5c420d968a4c70df8dad57a915
+node --check OK  src/eve/camera.js  e275948fd636b1c270f2150643542dad5e13bddfcff27f963fc83b00aa23f468
+node --check OK  src/eve/lights.js  af4e94c255907531a6c9f27c010b813042b7133020a604e3cc4d2ce4bc9848c0
+node --check OK  src/eve/main.js  0798db74d59b0f619547c18c090855c3a11536d07862b29df2d1048a4d7c9ab1
+node --check OK  src/fair/boards.js  636c4573fe61592c76f8a8e739ef54a06748d04b531ec964c94e2752eea824cd
+node --check OK  src/fair/craft.js  fa006a3d5bc742efb3e42e96f49d231534173272d7f5dcb9a499f58d4fb56a16
+node --check OK  src/fair/performance.js  df947aedfcb7df93e2985e62aa96266f2ef9a40bdf7b63dfb5ef3caf3973e172
+node --check OK  src/fair/rules.js  1848d1618ca1d61f8542417b0527b4a4d82d361f0558475834a48d51e03af9a1
+CSS brace balance OK  src/fair/style.css  ebbf715095af02e5d35ee70c45102bb0574108d33f81010d3f3a8d78df0d07e4
+node --check OK  src/festival/boards.js  9feb5c617910831c1597fbd673ac0f74a5f7d0d166df70218256450884b70910
+node --check OK  src/festival/main.js  fba87235bfed642a8affda0fadc28904d2af91198e38463794d40e3b9d2ad348
+node --check OK  src/festival/rules.js  34f58abf0addefa4a11a1b437ddf732f49daa822295e5b910c2c481825acdd9c
+node --check OK  src/festival/snow.js  87cb45039786b3faaca16a36d78c40141fd2e5ece0a58b8d7424993df1b23f56
+node --check OK  src/festival/ticket.js  1527de59336461b7dffa12727a9db8f698a6f2e32ed29182fe1fed4c70cb93e7
+node --check OK  src/festival/town.js  fff682dc9fe5d0eecfc861d331ee5078d714a14dd15f7ea936ee4b2a9e7fbf55
+node --check OK  src/keepsake/main.js  482b388c60b61e9399d4cbe5763c01efa1df8504d88e25c932586d6b961fc5eb
+node --check OK  src/keepsake/winter.js  80f8326ac7efbc3805fc929963101d9c46cdebe2ba91b3c43eb6ff7dc518ab1f
+node --check OK  src/memories/book.js  5680971cb74b7d6062e06669525200e140320d748000c090a87191d2527879f0
+node --check OK  src/memories/main.js  d37583b63619f33b595082601f75610f5ed96b4289a4c56d71030fca2abd6df1
+node --check OK  src/memories/rules.js  54a15daf72bff62debf4c41ca64e365088a6dbb9135130beb41646b82ac0b231
+node --check OK  src/memories/studio.js  767e91c07622477c162eeb375d42dec7a21bf7f977d894fdf8806da0b5510dce
+node --check OK  src/reveal/main.js  bcd3d4c9734dd905faa2123d59d7d79106bc3bcbfd815acb3b5f8d8bf8a1778c
+node --check OK  src/ride/camera.js  0b28a6a2ec4eaf25028219a43fb949e481e6ccf35c0bde2d1efc5396d039e113
+node --check OK  src/ride/main.js  760e812b11a944f1e1187a11b446e6f8ae2cb60628b938d1842438a0b367a043
+node --check OK  src/ride/route.js  155bfc411e0c4b3ca1e7d27396cfdb1d90441ff61570f86d0e9e99f12686e003
+node --check OK  src/yard/craft.js  46d37ece2f6ba46a017c9011c29c2a42de5a6057d297a1287433205f42e61316
+node --check OK  src/yard/main.js  df171eae0302950c4575c403271266786e3f045d238b0bb546bc273b9925e716
+node --check OK  src/yard/scene.js  7c77c0f507cff8a9ce12ff42d0531330dbc0da0d8c77639c054406aa12ee4210
+node --check OK  src/yard/shelf.js  ef9f282169239acea783325a71987a112a39e42d0ce3fdab2235e022ff52c5ab
+node --check OK  src/yard/sites.js  13aaaa4b671995d945f46b55170aea98214e90d17adb5df1d1ee6d9725fa764c
+node --check OK  tests/fair-browser.js  08e2ca07c717419334ae9df8c1db7f62a436f89f0a882d9cfc38c206ad8900ba
+node --check OK  tests/fair-extra.js  f3d4af7c1015a6211416f8c9602dd85ae2d26599b76ad2f23a0fadcdc7d4b08f
+node --check OK  tests/fair-media.js  febad871938931377ab9623f443de2b58bf7d541b3537c2c317a315785e9c671
+node --check OK  tests/fair-window.js  e3785d1be47a0e2d300d04b6d77834f56f94d8039e6ec1933e1873b51bd40672
+node --check OK  tests/fair.test.js  e7f5eb37f275c480e7f0d420bdd6ede6be44ba8db9152d99181b7f001dd0e7a9
+node --check OK  tests/handbook.cjs  1341a2d6099d67752fb475e919f6e54675b96b86710c2c20aefe0d5dca8f8cd4
+node --check OK  tests/winter-room.js  79bebe03072dac3c9c60770c9b7cdf6af8429f7b4a837ae65ee8c58fe9c22445
+output/雪松镇-T12.html  1872935 bytes  54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211
+evidence/T12/window.json verified build, no errors, no external requests  03198bf1800130a0ff9c23e39da53d1cf2df8dde5811c2613d466e443d97e809
+evidence/T12/extra/checks.json verified build, no errors, no external requests  a4271bece9947ab48fa77c84e402989a0cbceb0bf7de772c356a97ef6c36188c
+evidence/T12/friends/journey.json verified build, no errors, no external requests  942691a7daea7e7f7d167ce16dd16baa8c87d4da164d1b068694f479e476e54b
+evidence/T12/classic/journey.json verified build, no errors, no external requests  669dd03dbc71dd972937b149304a5c1b3a7b14fe9f70d52af8e99b1206530e25
+evidence/T12/media.json verified build, no errors, no external requests  460172fea4a78a6424c49a766617ab855730ad2a075f7c7f0d249e4bbe3bad6b

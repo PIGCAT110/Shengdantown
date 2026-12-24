@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16T18:34:29.552Z",
+  "sha256": "54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211",
+  "errors": [],
+  "external": 0,
+  "stations": [
+    {
+      "origin": "http://127.0.0.1:4182/",
+      "sha256": "54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:4192/",
+      "sha256": "eed2c7a884a1d8bebf38869daf0e9e6f3286d424f5e11532f68ca9b4491b9bf9",
+      "temporary": true,
+      "type": "临时样本",
+      "names": [
+        "打开甲座 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    },
+    {
+      "origin": "http://127.0.0.1:53726/",
+      "sha256": "54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:51813/",
+      "sha256": "eed2c7a884a1d8bebf38869daf0e9e6f3286d424f5e11532f68ca9b4491b9bf9",
+      "temporary": true,
+      "type": "临时样本",
+      "names": [
+        "打开甲座 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    }
+  ],
+  "browser": "159.0.4402.55",
+  "file": "请双击同目录的「启动雪松镇-T12.cmd」，由房间服务打开车站。",
+  "seats": [
+    {
+      "seat": 0,
+      "items": [
+        "stage",
+        "cocoa"
+      ],
+      "notes": 6
+    },
+    {
+      "seat": 1,
+      "items": [
+        "stage",
+        "cocoa"
+      ],
+      "notes": 6
+    }
+  ],
+  "roles": [
+    "甲座 · 打鼓",
+    "乙座 · 接铃"
+  ]
+}

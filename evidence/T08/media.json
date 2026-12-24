@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-16T13:12:01.432Z",
+  "sha256": "05cd5ff94c17ddd27c3a09f230cc0112434f9698a869aebe5e2aedb807ffea2e",
+  "fields": 15,
+  "shotNames": [
+    "both",
+    "street",
+    "shop",
+    "lake",
+    "snow",
+    "tiers",
+    "dark",
+    "star"
+  ],
+  "deltaMs": [
+    2.7,
+    2.8,
+    2.1,
+    4.9,
+    0.4,
+    0.4,
+    6.6,
+    0.9
+  ],
+  "films": [
+    {
+      "name": "seat-a",
+      "video": [
+        1280,
+        720,
+        24.454
+      ],
+      "audio": {
+        "duration": 24.48,
+        "rate": 48000,
+        "tones": [
+          {
+            "ms": 7891,
+            "hz": 196,
+            "before": 0.00007,
+            "strike": 0.16936
+          },
+          {
+            "ms": 10964,
+            "hz": 246.94,
+            "before": 0.0003,
+            "strike": 0.16278
+          },
+          {
+            "ms": 14960,
+            "hz": 293.66,
+            "before": 0.00014,
+            "strike": 0.15513
+          }
+        ]
+      },
+      "handMaxCm": 3.6,
+      "sequence": [
+        0.437,
+        5.36,
+        7.206,
+        8.004,
+        9.511,
+        11.852,
+        12.14
+      ],
+      "frames": 673,
+      "maxGap": 62
+    },
+    {
+      "name": "seat-b",
+      "video": [
+        1280,
+        720,
+        24.468
+      ],
+      "audio": {
+        "duration": 24.48,
+        "rate": 48000,
+        "tones": [
+          {
+            "ms": 7884,
+            "hz": 196,
+            "before": 0.00013,
+            "strike": 0.15052
+          },
+          {
+            "ms": 10957,
+            "hz": 246.94,
+            "before": 0.00025,
+            "strike": 0.14202
+          },
+          {
+            "ms": 14990,
+            "hz": 293.66,
+            "before": 0.00041,
+            "strike": 0.11262
+          }
+        ]
+      },
+      "handMaxCm": 3.6,
+      "sequence": [
+        0.434,
+        5.358,
+        7.193,
+        7.977,
+        9.512,
+        11.866,
+        12.161
+      ],
+      "frames": 672,
+      "maxGap": 54
+    }
+  ],
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "imageCount": 28,
+      "overflow": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        [
+          true,
+          true,
+          17.719201
+        ],
+        [
+          true,
+          true,
+          17.72804
+        ]
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "imageCount": 28,
+      "overflow": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        [
+          true,
+          true,
+          17.716826
+        ],
+        [
+          true,
+          true,
+          17.725157
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "imageCount": 28,
+      "overflow": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        [
+          true,
+          true,
+          17.716891
+        ],
+        [
+          true,
+          true,
+          17.726583
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "edge": "159.0.4402.55"
+}

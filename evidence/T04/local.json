@@ -1,0 +1,20 @@
+{
+  "base": "http://127.0.0.1:4174/",
+  "checked": "2026-12-16T06:09:23.058Z",
+  "requests": [
+    {
+      "path": "/",
+      "localFile": "output/雪松镇-T04.html",
+      "status": 200,
+      "bytes": 899258,
+      "sha256": "5534a3f5d6030b597ec9c4c77145264a3e2da94ee1056b6e509268495bfa0b64"
+    },
+    {
+      "path": "/platform.png",
+      "localFile": "evidence/T03-rig/photo-platform-dusk.png",
+      "status": 200,
+      "bytes": 4961710,
+      "sha256": "c2dbc27796b7bb641b1940bab3729c1ee34c59368a2c59e896622974251b8dc6"
+    }
+  ]
+}

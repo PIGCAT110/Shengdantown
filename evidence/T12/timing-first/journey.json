@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-16T18:32:58.661Z",
+  "sha256": "54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211",
+  "source": "普通票 · 无语音路线",
+  "delay": 18,
+  "errors": [],
+  "external": 0,
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "screens": [
+    "ticket",
+    "match",
+    "roof",
+    "prizes",
+    "stage-proposal",
+    "bells-0",
+    "drum-0",
+    "bells-1",
+    "drum-1",
+    "cocoa-proposal",
+    "order",
+    "cups",
+    "band",
+    "stamps",
+    "west",
+    "west-b",
+    "east",
+    "east-b",
+    "bonus",
+    "bonus-b",
+    "fireworks",
+    "fireworks-b",
+    "station",
+    "station-b",
+    "reveal",
+    "saved",
+    "station-close",
+    "cocoa",
+    "stage",
+    "return"
+  ],
+  "steps": [],
+  "clips": [
+    {
+      "ms": 89697,
+      "offset": 3240,
+      "frames": 1496,
+      "gap": 63,
+      "sha256": "e77743dced9514227eea23c0544da3712aef0858c37bc94b3a402faa7e2af630",
+      "name": "a",
+      "cues": [
+        21,
+        3343,
+        11366,
+        19400,
+        29383,
+        37455,
+        42570,
+        52504,
+        60468,
+        69506,
+        77565,
+        83634,
+        88497
+      ],
+      "horn": null,
+      "flare": 62375
+    },
+    {
+      "ms": 88973,
+      "offset": 3876,
+      "frames": 2278,
+      "gap": 509,
+      "sha256": "9fb782fdc9fa80588a272a21c6d7c02f632fe17107e8920a3ca27e297946f8a7",
+      "name": "b",
+      "cues": [
+        0,
+        2724,
+        10751,
+        18757,
+        28777,
+        36814,
+        41850,
+        51850,
+        59830,
+        68886,
+        76920,
+        82990,
+        87854
+      ],
+      "horn": null,
+      "flare": 61726
+    }
+  ],
+  "views": [],
+  "melody": [
+    4,
+    2,
+    1,
+    3,
+    4,
+    3
+  ],
+  "projects": [
+    "stage",
+    "cocoa",
+    "wire"
+  ],
+  "stamps": [
+    "stage",
+    "cocoa",
+    "wire"
+  ],
+  "ledger": [
+    {
+      "kind": "stage",
+      "balance": 1,
+      "delta": 1
+    },
+    {
+      "kind": "cocoa",
+      "balance": 0,
+      "delta": -1
+    },
+    {
+      "kind": "wire",
+      "balance": 1,
+      "delta": 1
+    }
+  ],
+  "prizes": [
+    "wreath",
+    "fox"
+  ],
+  "items": [
+    {
+      "kind": "stage",
+      "x": 32,
+      "z": 39,
+      "r": 0,
+      "score": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "kind": "lamp",
+      "x": 36,
+      "z": 40.5,
+      "r": 0
+    },
+    {
+      "kind": "cocoa",
+      "x": -35,
+      "z": 33,
+      "r": 0,
+      "cups": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "kind": "hearth",
+      "x": -39,
+      "z": 34.5,
+      "r": 0
+    },
+    {
+      "kind": "lounger",
+      "x": -39,
+      "z": 37,
+      "r": 3
+    }
+  ],
+  "route": [
+    {
+      "seat": 0,
+      "hook": "band"
+    },
+    {
+      "seat": 1,
+      "hook": "pine"
+    }
+  ],
+  "photos": [
+    "station"
+  ],
+  "plan": {
+    "townRevision": 7,
+    "picks": [
+      null,
+      null
+    ],
+    "shots": [
+      {
+        "seats": [],
+        "photos": [],
+        "kind": "cocoa",
+        "x": -35,
+        "z": 33,
+        "r": 0,
+        "camera": {
+          "eye": [
+            -35,
+            2.65,
+            41.1
+          ],
+          "at": [
+            -35,
+            1.85,
+            34
+          ],
+          "angle": 0,
+          "fov": 39
+        },
+        "target": "59519892ac9dddf862be828a"
+      },
+      {
+        "seats": [],
+        "photos": [],
+        "kind": "stage",
+        "x": 32,
+        "z": 39,
+        "r": 0,
+        "camera": {
+          "eye": [
+            32,
+            2.65,
+            47.1
+          ],
+          "at": [
+            32,
+            1.85,
+            40
+          ],
+          "angle": 0,
+          "fov": 39
+        },
+        "target": "7db41d4b5a8202de206aea50"
+      },
+      {
+        "seats": [],
+        "photos": [],
+        "kind": "ice",
+        "target": "ice"
+      }
+    ],
+    "sparks": [
+      -1
+    ],
+    "rink": null,
+    "pot": null,
+    "light": false
+  },
+  "sealed": [
+    {
+      "saved": true,
+      "notes": [
+        3,
+        1,
+        0,
+        2,
+        3,
+        2
+      ],
+      "sound": false
+    },
+    {
+      "saved": true,
+      "notes": [
+        3,
+        1,
+        0,
+        2,
+        3,
+        2
+      ],
+      "sound": false
+    }
+  ]
+}

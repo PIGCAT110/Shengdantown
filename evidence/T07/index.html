@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>雪松镇 · 两个人的相册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193d37;background:#f7eedb;font:16px/1.65 'Microsoft YaHei','PingFang SC',sans-serif}
+header,main,footer{width:min(1200px,92vw);margin:auto}nav,header,.film,.row,.controls,.strip{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;padding:20px 0;border-bottom:1px solid #bcaa8a}header b{letter-spacing:.17em}nav{gap:24px}a{color:inherit;text-underline-offset:5px}
+main{padding-bottom:22px}section{padding:45px 0 40px;scroll-margin-top:10px}section+section{border-top:1px dashed #aa9270}
+button,input{font:inherit;cursor:pointer;accent-color:#913e2b}button{padding:7px 17px;min-height:44px;color:inherit;border-radius:8px;background:transparent;border:1px solid #b8a181}
+button:hover{background:#e9d7af}button[aria-pressed=true],#play{color:#fff7e5;background:#205046;border-color:#163a31}
+h1,h2,h3,p{margin:0 0 14px}h1,h2{font:700 clamp(28px,3.2vw,46px)/1.32 'SimSun','Songti SC',serif;letter-spacing:.025em}h2{font-size:clamp(23px,2.75vw,36px)}
+small,.eyebrow{color:#8d432b;font-size:14px;letter-spacing:.09em}.eyebrow{font-weight:bold;margin-bottom:8px}
+#album{display:grid;grid-template-columns:1fr 1.65fr;gap:5%;align-items:center}
+#panel{min-width:0}#panel p{max-width:28em;color:#605543;min-height:85px}
+figure{margin:0;min-width:0}img,video{width:100%;display:block;border-radius:5px}
+#mainPhoto{margin:7px 0 15px;padding:13px;background:#fffdf6;box-shadow:0 8px 27px #54331233,0 1px 2px #55392047;transform:rotate(1deg);position:relative}
+#mainPhoto:after{content:"";position:absolute;top:4px;right:-18px;transform:rotate(34deg);background:#dda650ab;width:90px;height:25px;pointer-events:none}
+#mainPhoto img{aspect-ratio:1.5;border-radius:1px}#mainPhoto figcaption{display:flex;justify-content:space-between;padding:14px 8px 4px;align-items:baseline}
+#mainPhoto b{font:700 22px/1.35 'KaiTi','STKaiti',serif}#mainPhoto small{font-size:12px}
+.strip{gap:6px;margin:24px auto 17px;flex-wrap:nowrap}.strip button{flex:1;padding:4px;border-radius:4px}.strip img{width:100%;border-radius:2px;aspect-ratio:1;object-fit:cover}
+.row{margin:12px 0}#index{margin-right:auto}#open{display:inline-block;color:#84442d;padding:7px}
+.film,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.film{padding:12px 0}.film video{background:#183b35;aspect-ratio:1.6}.film figcaption,.pair figcaption{padding:7px 0;font-size:14px;color:#645244}
+#reels{display:flex;flex-wrap:wrap;gap:8px;margin:19px 0 6px}
+.controls{background:#eedebb;padding:12px 16px;border-radius:10px}.controls input{min-width:70px;flex:1;width:100px;height:36px}
+.controls output{font-variant-numeric:tabular-nums;font-size:14px}#description{margin:12px 0 0}.pair{margin-top:22px}
+#details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}#details img{height:auto;aspect-ratio:1.6;object-fit:cover;object-position:top}
+#details a{text-decoration:none}#details figcaption{padding:8px 0}summary{cursor:pointer;padding:14px 0;font-weight:bold}
+#post{padding-bottom:18px}footer{padding:22px 0 46px;border-top:1px solid #bcaa8a;color:#604839;font-size:14px}
+@media(max-width:840px){#album{grid-template-columns:1fr;gap:8px}#panel{display:contents}#panel p{min-height:0;max-width:none;margin:0}
+ #mainPhoto{order:2;margin:8px 5px}#panel .strip{order:3;margin:8px 0 0;max-width:470px;justify-self:center}#panel .row{order:4}
+ section{padding:28px 0}#details{grid-template-columns:1fr 1fr}#panel h1{margin:0}}
+@media(max-width:620px){header{padding:13px 0;gap:5px}nav{font-size:14px;gap:14px}.film,.pair{grid-template-columns:1fr;gap:6px}
+ #mainPhoto{padding:8px}#mainPhoto b{font-size:18px}#mainPhoto small{font-size:10px}.controls{gap:6px;padding:9px}.controls output{width:100%}
+ button{font-size:14px;padding:6px 12px}#details{grid-template-columns:1fr}#mainPhoto:after{height:16px;width:66px}#panel .row{justify-content:center}#index{margin-right:6px}}
+</style></head>
+<body>
+<header><b>雪松镇　/　平安夜末班车</b><nav><a href="#album">照片</a><a href="#playback">双座回放</a><a href="#post">邮局</a><a href="README.md">复测记录</a></nav></header>
+<main>
+<section id="album">
+<div id="panel"><div class="eyebrow">T07　·　共同回忆</div><h1>两个人的相册</h1><p id="story"></p><div class="strip"></div>
+<div class="row"><small id="index"></small><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button><a id="open">看原图</a></div></div>
+<figure id="mainPhoto"><a><img alt=""></a><figcaption><b></b><small>本局合影　/　1200 × 800</small></figcaption></figure>
+</section>
+<section id="playback"><div class="eyebrow">甲座与乙座　·　同一间测试房</div><h2>看看两边发生了什么</h2>
+<div id="reels"><button>长椅合影</button><button>冰湖留线</button><button>分头写信</button></div>
+<div class="film"><figure><video muted playsinline preload="auto"></video><figcaption>甲座　/　小满</figcaption></figure><figure><video muted playsinline preload="auto"></video><figcaption>乙座　/　阿岚</figcaption></figure></div>
+<div class="controls"><button id="play">一起播放</button><input aria-label="回放位置" id="scrub" type="range" min="0" max="1000" value="0"><button id="speed" aria-pressed="false">半速</button><output>00.0 / 00.0 s</output></div>
+<p id="description"></p>
+<small>本机两个独立 Edge 同时录制，无声。按各自的浏览器采样时间对齐，个别画面会停留较久。</small>
+</section>
+<section id="post"><div class="eyebrow">秘密邮局　·　虚构昵称与留言</div><h2>藏进椅背的那封信</h2>
+<p>甲座夹上照片，写了句话。乙座的邮局里只有自己的信纸。寄好后收起长椅，原照和信件各有去处。</p>
+<div class="pair" id="mail"></div>
+<h3>在测试房里接到下一站</h3>
+<p>以下三张来自测试库的夜晚和列车时段。普通 T07 只走到封信待投，没有敲钟或发车演出。</p>
+<div id="details"></div>
+<details><summary>看另一条路线和更多现场画面</summary><div class="pair" id="more"></div></details>
+</section>
+</main>
+<footer>2026.12.16　·　双人本机验证　 /　<a href="journey.json">取景与采集记录</a>　<a href="skip.json">跳过合影及寄件</a>　<a href="../../output/雪松镇项目手册.html#progress/T07">项目手册</a></footer>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const shots=[
+ ['cat','中间留给小橘','先在店边放了猫窝，又搬来一张绿长椅。坐下时才发现，最好的位置已经被小橘占了。'],
+ ['ice','两双冰刀','甲座滑出朱红的弧线，乙座在旁边添了一道蓝。照片按实际滑过的点取景。'],
+ ['snow','锅盖镇长','红锅往右歪了一点。两人把广场的线绕到雪人身上，几盏小灯刚好挂在围巾下面。'],
+ ['opening','开张大吉','一只眼睛在眨，一只眼睛像星星。门口的面包师把招牌和两位店主留在同一张照片里。'],
+ ['station','第一趟车','六个音都敲完了。即便两人不按相机快门，也会收到这张到站照。']
+];
+let index=0;
+for(const [i,[file,title]] of shots.entries()){
+ const button=document.createElement('button');button.innerHTML='<img src="'+file+'.jpg" alt="'+title+'">';button.onclick=()=>show(i);$('.strip').append(button);
+}
+function show(n){
+ index=(n+shots.length)%shots.length;const [file,title,story]=shots[index];
+ $('#story').textContent=story;$('#index').textContent='0'+(index+1)+' / 05';
+ $('#mainPhoto b').textContent=title;$('#mainPhoto img').alt=title;
+ $('#mainPhoto img').src=$('#open').href=$('#mainPhoto a').href=file+'.jpg';
+ all('.strip button').forEach((b,k)=>b.setAttribute('aria-pressed',String(k===index)));
+}
+$('#prev').onclick=()=>show(index-1);$('#next').onclick=()=>show(index+1);show(0);
+const clips=[['together','甲座先挥手，乙座选捧脸。确认后，两边都能打开这张带猫的合影。'],['drawing','看两个机位怎样在湖面留线。最后，岸边的相机把两条轨迹收到同一张照片里。'],['letter','注意右边的乙座。左边选择长椅、夹入合影、输入留言时，右边仍是一张空白信纸。']];
+const film=all('video'),slider=$('#scrub'),play=$('#play');
+let active=false,rate=1;
+const time=()=>Math.min(...film.map(v=>v.duration||0));
+function progress(){
+ const d=time(),t=Math.min(film[0].currentTime,d);if(!isFinite(d))return;
+ $('output').textContent=t.toFixed(1)+' / '+d.toFixed(1)+' s';slider.value=d?t*1000/d:0;
+}
+function pause(){active=false;film.forEach(v=>v.pause());play.textContent='一起播放';}
+function seek(t){for(const v of film)if(v.readyState)v.currentTime=t;progress();}
+function switchTo(n){
+ pause();const [id,caption]=clips[n];
+ all('#reels button').forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)));
+ film.forEach((v,i)=>{v.src=id+(i?'-b':'-a')+'.webm';v.playbackRate=rate;});$('#description').textContent=caption;progress();
+}
+function tick(){
+ if(!active)return;
+ if(film[0].currentTime>=time()-.026){pause();seek(time());return;}
+ if(Math.abs(film[0].currentTime-film[1].currentTime)>.12)film[1].currentTime=film[0].currentTime;
+ progress();requestAnimationFrame(tick);
+}
+film.forEach(v=>{v.onloadedmetadata=progress;v.onended=pause;});
+all('#reels button').forEach((b,n)=>b.onclick=()=>switchTo(n));switchTo(0);
+slider.oninput=()=>{pause();seek(slider.value*time()/1000);};
+play.onclick=async()=>{
+ if(active){pause();return;}
+ if(film[0].currentTime>=time()-.08)seek(0);
+ try{await Promise.all(film.map(v=>v.play()));active=true;play.textContent='暂停';tick();}
+ catch{pause();play.textContent='重新播放';}
+};
+$('#speed').onclick=()=>{rate=rate===1?.5:1;film.forEach(v=>v.playbackRate=rate);$('#speed').setAttribute('aria-pressed',String(rate===.5));};
+function photos(id,rows){
+ for(const [key,title] of rows){
+   const figure=document.createElement('figure');
+   figure.innerHTML='<a href="'+key+'.jpg"><img src="'+key+'.jpg" alt="'+title+'"></a><figcaption>'+title+'</figcaption>';$(id).append(figure);
+ }
+}
+photos('#mail',[['writing','甲座正在写信'],['unaware','同一时刻，乙座看不到甲座的选择'],['sealed','寄出后的个人回执'],['archive','收起椅子并重开测试房，乙座还能翻看合影']]);
+photos('#details',[['clue','先看邮筒线索'],['read','跟邮差到站后拆信'],['train','另一封未拆信留在甲座']]);
+photos('#more',[['optional','第二条路线先挂灯、再送鞋，解锁邮局'],['three','不拍照、不写信，照样集齐三印'],['desk','第一次翻开回忆册'],['bench','小橘坐在店外的长椅上'],['sitting','两边各自选择动作'],['album-cat','带猫合影入册'],['skating','蓝调时分的冰面'],['album-ice','冰上轨迹按顺序回看'],['town-snow','广场上的红锅'],['album-snow','灯串和雪人合影'],['delegate','请邮差代寄'],['horizontal','模拟横屏写信'],['vertical','模拟竖屏取景'],['post-mobile','模拟竖屏邮局']]);
+</script></body></html>

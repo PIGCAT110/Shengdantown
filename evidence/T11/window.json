@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-16T17:57:22.234Z",
+  "sha256": "5db7a4d8e339c54eedfa3234a758623b623843760cb4ae679670b31acd942ae4",
+  "errors": [],
+  "external": 0,
+  "stations": [
+    {
+      "origin": "http://127.0.0.1:4181/",
+      "sha256": "5db7a4d8e339c54eedfa3234a758623b623843760cb4ae679670b31acd942ae4",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:4191/",
+      "sha256": "554390c8ce02b95f88cb3445e360e3687382f7ba21d9eae7d76635c70997b7e8",
+      "temporary": true,
+      "type": "临时样本",
+      "names": [
+        "打开甲座 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    },
+    {
+      "origin": "http://127.0.0.1:49717/",
+      "sha256": "5db7a4d8e339c54eedfa3234a758623b623843760cb4ae679670b31acd942ae4",
+      "temporary": false,
+      "type": "双人车票",
+      "names": [],
+      "targets": [],
+      "canClaim": true
+    },
+    {
+      "origin": "http://127.0.0.1:49718/",
+      "sha256": "554390c8ce02b95f88cb3445e360e3687382f7ba21d9eae7d76635c70997b7e8",
+      "temporary": true,
+      "type": "临时样本",
+      "names": [
+        "打开甲座 · 小满",
+        "另开乙座 · 阿岚"
+      ],
+      "targets": [
+        "_blank",
+        "_blank"
+      ],
+      "canClaim": false
+    }
+  ],
+  "browser": "159.0.4402.55",
+  "file": "请双击同目录的「启动雪松镇-T11.cmd」，由房间服务打开车站。",
+  "seats": [
+    {
+      "seat": 0,
+      "saved": true,
+      "town": false,
+      "opened": true,
+      "offline": false,
+      "other": "globe",
+      "title": "雪松镇",
+      "angle": 0,
+      "scene": "town",
+      "shakes": 0,
+      "playing": false,
+      "notes": [],
+      "age": null
+    },
+    {
+      "seat": 1,
+      "saved": true,
+      "town": false,
+      "opened": true,
+      "offline": false,
+      "other": "globe",
+      "title": "雪松镇",
+      "angle": 0,
+      "scene": "town",
+      "shakes": 0,
+      "playing": false,
+      "notes": [],
+      "age": null
+    }
+  ]
+}

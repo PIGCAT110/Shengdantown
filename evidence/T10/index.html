@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雪松镇 · 四只铜铃</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ecc18b;--line:#e2b57640;--paper:#fdf0d9}
+body{margin:0;background:radial-gradient(93% 50% at 50% 18%,#18384a,#0d1e2c 56%,transparent),#09151e;color:var(--paper);font:15px/1.7 "Microsoft YaHei",sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer}button{background:none;border:none;padding:8px 14px;border-radius:6px;min-height:44px;font-size:14px}button:hover,a:hover{color:white;background:#fff1c512}
+button:focus-visible,a:focus-visible{outline:2px solid #ffe5a6}
+button[aria-pressed=true]{background:#f6d497;color:#362514;box-shadow:inset 0 1px #fff4da}
+header,main,footer{width:min(1220px,93vw);margin:auto}
+header{display:flex;align-items:center;gap:18px;padding:24px 0 17px;border-bottom:1px solid var(--line)}
+header span,footer span{font:12px Georgia;letter-spacing:.22em;color:var(--gold)}
+header b{font:600 24px "STZhongsong",serif;letter-spacing:.2em}header small{margin-left:auto;color:var(--gold);font-size:13px}
+aside{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:18px 0 14px}
+nav{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.stage{display:grid;grid-template-columns:1fr;gap:12px}
+.stage.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+figure{margin:0;min-width:0;position:relative}
+video{width:100%;display:block;aspect-ratio:16/9;background:#09121e;outline:1px solid #d3b78188;outline-offset:-1px;border-radius:9px;object-fit:contain}
+.stage:not(.pair) video{max-height:68vh}
+figcaption{color:#afc4cd;font-size:14px;text-align:center;margin-top:9px}
+[hidden]{display:none!important}
+#cuts{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin:15px 0 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:4px}
+#cuts button{padding:12px 0 15px;position:relative;font-size:15px;letter-spacing:.09em}
+#cuts small{display:block;color:var(--gold);font:italic 17px/1.65 Georgia;letter-spacing:.04em}
+#cuts .here:after{content:"";position:absolute;inset:auto 8% -1px;height:2px;background:var(--gold)}
+#notes{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:17px 0 8px}
+#notes span{font:20px/42px Georgia;text-align:center;color:#ffe1ae;width:42px;border-radius:50%;background:#422d2b;border:1px solid #d79257}
+#notes span.mint{background:#153834;color:#bbf9e1;border-color:#69a890}
+#notes span.ring{box-shadow:0 0 16px #ffd985ba;color:#392611;background:#ffeab2}
+#notes b{font-weight:500;color:#e4cfa2;margin:0 9px}
+p{margin:10px auto 30px;text-align:center;color:#acbfca;max-width:750px}
+footer{display:flex;align-items:center;gap:20px;border-top:1px solid var(--line);padding:22px 0 34px;font-size:13px;color:#adbcc4}
+footer a{margin-left:auto;color:var(--gold);text-decoration:none}
+@media(max-width:720px){header span{display:none}header{padding:15px 0 10px}header b{font-size:19px}header small{font-size:12px}aside{margin:10px 0}button{padding:6px 10px}.stage.pair{grid-template-columns:1fr}#cuts{grid-template-columns:repeat(4,1fr)}#cuts button{font-size:13px;padding:8px 0}#notes{gap:5px}#notes span{font-size:17px;width:29px;line-height:29px}#notes b{margin:0 1px;font-size:13px}p{font-size:13px;margin:10px 5px 20px}footer span{display:none}}
+</style></head>
+<body>
+<header><b>雪松镇</b><span>CEDAR TOWN　 /　 12.24</span><small>平安夜末班车　·　回到四只铃</small></header>
+<main>
+<aside><nav id="places"><button data-run="east">东商街 · 亲手触雪</button><button data-run="west">西花园 · 小橘代触</button></nav>
+<nav id="seats"><button data-view="a">甲座</button><button data-view="b">乙座</button><button data-view="pair">双端对照</button></nav></aside>
+<div class="stage">
+<figure><video playsinline controls preload="auto"></video><figcaption></figcaption></figure>
+<figure hidden><video playsinline controls preload="auto"></video><figcaption></figcaption></figure>
+</div>
+<div id="cuts" aria-label="定位到本段"></div>
+<div id="notes"></div>
+<p></p>
+</main>
+<footer><span>SNOWFALL　 /　 T10</span>本机双端实录　·　可在播放器内全屏<a href="README.md">复测记录 ↗</a></footer>
+<script src="stops.js"></script>
+<script>
+const all=s=>Array.from(document.querySelectorAll(s)),stage=document.querySelector('.stage'),fig=all('figure'),vid=all('video');
+const intro=['悬雪','轻叩','擦雾','站台','全镇','发条','余音','题名'];
+let run='east',which='a';
+const current=()=>which==='b'?1:0;
+const pos=i=>files[run].seats[i].times;
+function mapped(from,t){
+  const x=pos(from),y=pos(1-from);
+  let j=0;while(j<x.length-2&&t>x[j+1])j++;
+  return Math.min(vid[1-from].duration||100,y[j]+(t-x[j])*(y[j+1]-y[j])/(x[j+1]-x[j]));
+}
+function refresh(){
+  const i=current(),v=vid[i],t=v.currentTime,section=pos(i).filter(n=>n<=t).length-1;
+  all('#cuts button').forEach((el,j)=>el.classList.toggle('here',section===j));
+  all('#notes span').forEach((el,j)=>el.classList.toggle('ring',Math.abs(t-files[run].seats[i].tones[j]-.13)<.157));
+  if(which==='pair'&&vid.every(v=>v.readyState>=1)&&!vid[1].seeking&&Math.abs(vid[1].currentTime-mapped(0,t))>.134)vid[1].currentTime=mapped(0,t);
+  requestAnimationFrame(refresh);
+}
+function start(v){
+  v.play().catch(error=>{if(error.name!=='AbortError')throw error;});
+}
+function select(area,seat){
+  const change=run!==area||!vid[0].hasAttribute('src'),i=current(),t=vid[i].currentTime;
+  const resume=!vid[i].paused&&!change;
+  vid.forEach(v=>v.pause());run=area;which=seat;
+  stage.classList.toggle('pair',which==='pair');
+  all('[data-run]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.run===run));
+  all('[data-view]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.view===which));
+  const data=files[run];
+  for(const [j,v] of vid.entries()){
+    if(change){v.src=run+'/'+(j?'b':'a')+'.webm';v.poster=run+'/first-'+(j?'b':'a')+'.jpg';}
+    else if(j!==i)v.currentTime=mapped(i,t);
+    v.muted=which==='pair'&&j===1;
+    v.controls=which!=='pair'||j===0;
+    fig[j].hidden=which!=='pair'&&current()!==j;
+    fig[j].lastElementChild.textContent=data.seats[j].name;
+  }
+  document.getElementById('cuts').innerHTML=intro.map((s,k)=>'<button><small>'+(k?['00','04','09','16','23','30','34'][k-1]+' s':'·')+'</small>'+s+'</button>').join('');
+  all('#cuts button').forEach((el,k)=>el.onclick=()=>{
+    vid.forEach((v,j)=>v.currentTime=pos(j)[k]);
+    start(vid[current()]);
+  });
+  document.getElementById('notes').innerHTML=data.notes.map(([s,b],j)=>(j%3?'':'<b>'+(s?'乙':'甲')+'座</b>')+
+    '<span class="'+(s?'mint':'')+'">'+['C','D','E','G'][b]+'</span>').join('');
+  document.querySelector('p').textContent=run==='east'?'阿岚先敲三音，小满接了三个相同的音。留意甲座擦过雾面的痕迹，以及乙座静音时木座上的六盏灯。':'小橘抬爪后，看看西花园的新店址。球沿出现时实际重启了本机房间，双方重新确认后从第 16 秒继续。';
+  if(resume)start(vid[current()]);
+}
+vid[0].onplay=()=>{if(which==='pair')start(vid[1]);};
+vid[0].onpause=()=>{if(which==='pair')vid[1].pause();};
+vid[0].onratechange=()=>vid[1].playbackRate=vid[0].playbackRate;
+all('[data-run]').forEach(el=>el.onclick=()=>select(el.dataset.run,which));
+all('[data-view]').forEach(el=>el.onclick=()=>select(run,el.dataset.view));
+select('east','a');refresh();
+</script></body></html>

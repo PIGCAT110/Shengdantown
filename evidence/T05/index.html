@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>糖霜小熊搬家记 · 雪松镇共同建造</title>
+<style>
+*{box-sizing:border-box}
+:root{--pine:#123f36;--paper:#faf6ec;--clay:#993923;--line:#d9d2bf}
+body{margin:0;background:var(--paper);color:var(--pine);font:16px/1.7 "Microsoft YaHei",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+button,.go{border:0;font:inherit;cursor:pointer;color:inherit;min-height:44px;border-radius:8px;padding:6px 17px;background:#ebe4d3}
+button:hover,.go:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid #ed994b;outline-offset:3px}
+.wrap{width:min(1376px,94%);margin:auto}
+header,nav,.row,.bar,footer,.skip{display:flex;align-items:center;gap:16px}
+header,footer,.row{justify-content:space-between}
+header{padding:16px 0;border-bottom:1px solid var(--line)}
+header b{display:flex;align-items:center;gap:10px;letter-spacing:3px}
+nav,footer,small{font-size:14px}
+.go,#play{background:var(--clay);color:#fff6dd;text-decoration:none;font-weight:bold}
+h1,h2,h3{font-family:"Songti SC",SimSun,serif;line-height:1.16;margin:0}
+h1{font-size:clamp(32px,4vw,62px);letter-spacing:.055em;margin:7px 0 0}
+.eyebrow{font-size:13px;font-weight:700;color:var(--clay);letter-spacing:.19em}
+.intro{padding:32px 0 24px;align-items:end}
+.intro p{max-width:32em;margin:0}
+.theater{background:var(--pine);color:#fff5d7;border-radius:14px;padding:0 14px 8px;box-shadow:0 10px 30px #3f2e1212}
+.film{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{min-width:0;margin:0}
+figcaption{padding:11px 5px;font-size:14px}
+figcaption b{color:#ffcf87;letter-spacing:.1em}
+video{display:block;width:100%;background:#0d2924;border-radius:7px;aspect-ratio:32/19}
+.bar{padding:13px 2px 5px}
+.bar button{background:#29564c;color:#fff6da;font-size:14px;white-space:nowrap}
+#play{background:#ffdb94;color:#2a372f;min-width:8em}
+#speed[aria-pressed=true]{background:#ffdb94;color:#213c30}
+#seek{accent-color:#ffdc9f;flex:1;min-width:0;cursor:pointer}
+#clock{font:14px Consolas,monospace;white-space:nowrap}
+.note{font-size:14px;color:#646859;margin:12px 0 46px}
+#album{border-top:1px solid var(--line);padding:28px 0 38px}
+h2{font-size:32px}
+.groups{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.groups button{font-size:15px}
+.groups .active,.skip button{background:var(--pine);color:white}
+.plate{display:grid;grid-template-columns:minmax(0,2.7fr) minmax(245px,1fr);gap:32px}
+#zoom{background:#e6dfcf;display:flex;justify-content:center;border-radius:12px;overflow:hidden;align-self:start}
+#still{display:block;width:100%;height:auto;max-height:min(74vh,760px);object-fit:contain}
+h3{font-size:30px;margin:12px 0}
+#desc{margin:10px 0 24px}
+.skip{gap:8px;margin:0 0 12px}
+.skip button{font-size:16px}
+#thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+#thumbs button{padding:0;overflow:hidden;background:var(--pine);aspect-ratio:32/19;min-height:0;border-radius:6px}
+#thumbs img{display:block;width:100%;height:100%;object-fit:cover;opacity:.6}
+#thumbs .active{outline:3px solid var(--clay);outline-offset:1px}
+#thumbs button:hover img,#thumbs .active img{opacity:1}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;flex-wrap:wrap}
+@media(max-width:980px){
+  .intro{display:block}.intro p{margin-top:14px}.plate{gap:18px;grid-template-columns:1.8fr 1fr}h3{font-size:24px}
+}
+@media(max-width:700px){
+  header b{letter-spacing:1px}header,nav{gap:8px}header nav>a:not(.go){display:none}
+  .go,.groups button,.bar button{padding:7px 10px;font-size:14px}
+  .intro{padding:22px 0 16px}.intro p{font-size:15px}
+  .film,.plate{grid-template-columns:1fr;gap:4px}.plate{gap:18px}
+  .theater{padding:0 8px 8px}.bar{gap:8px;flex-wrap:wrap}
+  #seek{order:-1;flex-basis:100%;margin:0 0 3px;height:25px}#speed{margin-left:auto}
+  #play{min-width:6em}#clock{font-size:13px}
+  figcaption{padding:7px 2px}.groups{gap:6px}#thumbs{grid-template-columns:repeat(4,1fr)}
+  h2{font-size:26px}.note{margin:10px 0 30px}footer nav{flex-wrap:wrap}
+}
+</style>
+<div class="wrap">
+<header>
+  <b><svg width="36" height="40" viewBox="0 0 40 44" aria-hidden="true"><path d="M4 37h32M20 3 10 19h5L6 31h28l-9-12h5Z" fill="#174d41" stroke="#174d41" stroke-width="2" stroke-linejoin="round"/><path d="M13 16q8 5 14 0M9 27q11 5 22 0" fill="none" stroke="#faf6ec" stroke-width="2"/><circle cx="20" cy="5" r="4" fill="#cb4d31"/><path d="M20 31v7" stroke="#7c5132" stroke-width="4"/></svg>雪松镇 · 共同建造</b>
+  <nav><a href="#album">翻看相册</a><a href="README.md">复测记录</a><a class="go" href="http://127.0.0.1:4175/">进入本机小镇 ↗</a></nav>
+</header>
+<main>
+<div class="row intro">
+ <div><div class="eyebrow">T05　/　试建街区　·　双人实录</div><h1>糖霜小熊搬家记</h1></div>
+ <p>阿岚在西花园插了面旗，小满把店门转向北边。留意乙座的「同意方案」何时消失。两人看过同一个新位置，店铺才搬过去。</p>
+</div>
+<section class="theater" aria-label="两位旅客的建造回放">
+ <div class="film">
+  <figure><figcaption><b>甲座　小满</b>　拿起店铺、试摆、转向</figcaption><video muted playsinline preload="auto" poster="before.jpg" src="proposal.webm"></video></figure>
+  <figure><figcaption><b>乙座　阿岚</b>　插旗、查看位置、确认</figcaption><video muted playsinline preload="auto" poster="glove.jpg" src="reply.webm"></video></figure>
+ </div>
+ <div class="bar">
+  <button id="play">一起播放</button><output id="clock">0.0 / 12.6 s</output>
+  <input id="seek" type="range" aria-label="两段回放的共同进度" min="0" max="1000" value="0">
+  <button id="speed" aria-pressed="false">半速回看</button>
+ </div>
+</section>
+<p class="note">本机两个独立浏览器的无声录屏，每条入站消息增加 75 毫秒延迟。采集时偶有短暂停帧。试建预置了开张记录、温暖印章和一封样本信。</p>
+<section id="album">
+ <div class="row"><h2>从车票到店门前</h2><span class="eyebrow">实机截图</span></div>
+ <div id="groups" class="groups"></div>
+ <div class="plate">
+   <a id="zoom" href="front.jpg" target="_blank" rel="noopener"><img id="still" src="front.jpg" alt="黄昏的姜饼店"></a>
+   <aside>
+     <div aria-live="polite"><div id="count" class="eyebrow"></div><h3 id="caption"></h3><p id="desc"></p></div>
+     <div class="skip"><button id="prev">← 上一张</button><button id="next">下一张 →</button></div>
+     <small>点大图另开原图，也可用左右键翻页。</small>
+     <div id="thumbs"></div>
+   </aside>
+ </div>
+</section>
+</main>
+<footer><span>雪松镇　/　2026.12.16　·　仅本机验证</span><nav><a href="concert.json">普通车票</a><a href="yard.json">试建数据</a><a href="README.md">复测记录</a><a href="../../output/雪松镇项目手册.html">项目手册</a></nav></footer>
+</div>
+<script>
+const $=id=>document.getElementById(id), pair=[...document.querySelectorAll('video')], [one,two]=pair;
+const play=$('play'),seek=$('seek'),speed=$('speed');
+function length(){return Math.min(...pair.map(v=>Number.isFinite(v.duration)?v.duration:12.6));}
+function paint(){
+  const t=Math.min(one.currentTime,length());seek.value=Math.round(t/length()*1000);
+  $('clock').value=t.toFixed(1)+' / '+length().toFixed(1)+' s';
+}
+function pause(){
+  pair.forEach(v=>v.pause());
+  play.textContent=one.currentTime>=length()-.05?'从头再看':'一起播放';
+  paint();
+}
+function jump(f){for(const v of pair)v.currentTime=f*length();paint();}
+play.onclick=async()=>{
+  if(!one.paused){pause();return;}
+  if(one.currentTime>=length()-.05)jump(0);
+  try{await Promise.all(pair.map(v=>v.play()));play.textContent='暂停';}
+  catch{pause();play.textContent='重新播放';}
+};
+one.ontimeupdate=()=>{
+  if(!one.paused&&!two.seeking&&Math.abs(one.currentTime-two.currentTime)>.13)two.currentTime=one.currentTime;
+  paint();
+};
+pair.forEach(v=>{v.onended=pause;v.onloadedmetadata=paint;});
+seek.oninput=()=>jump(+seek.value/1000);
+speed.onclick=()=>{
+  const slow=one.playbackRate===1;
+  pair.forEach(v=>v.playbackRate=slow?.5:1);
+  speed.setAttribute('aria-pressed',String(slow));speed.textContent=slow?'恢复原速':'半速回看';
+};
+const pages=[
+ ['搬家前后',[
+  ['front','晚风里的新店门','站到新店跟前，糖霜小熊的招牌还挂在门上。店从东商街搬到了西花园，温暖印章、灯钩和样本信都跟着它。'],
+  ['before','原来的东商街','试建街区里有十件布置。这里可以直接试搬已开张的店。'],
+  ['moved','甲座看见落店','街区第一次提交，店铺从朝南改为朝北。原址清空，新址的备选旗收起。'],
+  ['signed','乙座看到同一版','两端店铺编号和位置一致。乙座留在俯视图，甲座可以去看门前的样子。'],
+  ['eyes','抬头看招牌','从近跟换回第一人称，同伴的视角保持独立。']]],
+ ['商量店址',[
+  ['lobby','选一张车票','输入昵称，点直接试建，再邀请同伴。普通领票从车站合奏开始。'],
+  ['glove','同伴拿起了店铺','乙座能看见甲座的手套和预览。原来的实景暂时保留。'],
+  ['suggest','西花园的备选旗','乙座先换街区，用旗子指给对方看。插旗不会锁住这块地。'],
+  ['flag','跟到旗边','甲座采用这个位置。落点和朝向可以再调整。'],
+  ['review','第一次提议','店门朝东。乙座打开提议时，店铺仍在原址。'],
+  ['stale','原来的同意失效','甲座又转动了一次房子。此时乙座无法确认刚才看到的方案。'],
+  ['revised','再看一眼','店门改为朝北，甲座重新提议。两人要对这次的朝向达成一致。']]],
+ ['普通车票',[
+  ['six','六个音都到了','普通房间合奏完成后，车票上会出现建造木箱的入口。'],
+  ['incoming','一起选新址','乙座还在街上，也能收到甲座的提议。'],
+  ['new','第一家姜饼店','新店已落成，开张挑战留给下一阶段。普通旅程不会自动得到印章。'],
+  ['blocked','这里已经有店了','把暖灯压进屋子，交叉线和提示都出现了，右下的确认按钮暂时不能点。'],
+  ['free','稍微挪开一点','把灯拖到空地上，确认恢复。暖灯可以单独摆放，也能撤回再从清单找出。'],
+  ['walk','乙座在散步','一人收工切回近跟，另一人可以继续建造。'],
+  ['work','甲座还在摆放','同一街区里，布置镜头只影响操作者。']]],
+ ['同一把长椅',[
+  ['holder','先拿到的那只手套','两人同时选中绿长椅。此次乙座先拿到，只有一份可操作的预览。'],
+  ['waiting','另一边看见占用','甲座可以看到乙座的预览，不能抢走同一把椅子。'],
+  ['released','松手后可以接着摆','乙座模拟离线，甲座重新拿起椅子，转向并保存。'],
+  ['back','回到街区','模拟恢复网络，再重启本机服务。两个座位取回同一份布局，长椅保持新朝向。']]],
+ ['横竖屏试摆',[
+  ['narrow-844','横屏木箱','844 × 390 模拟触控。检查木箱、物件、地块切换和取景按钮的中心命中。'],
+  ['edit-844','横屏转向','选中长椅后转向，点取消退出预览。'],
+  ['narrow-390','竖屏木箱','390 × 844 模拟触控。实体设备的握持和浏览器遮挡仍要单独验证。'],
+  ['edit-390','竖屏转向','取消后收工，返回建造之前的第一人称。']]]
+];
+let section=0,at=0;
+function show(k){
+  const items=pages[section][1];at=(k+items.length)%items.length;
+  const [file,title,body]=items[at];$('zoom').href=$('still').src=file+'.jpg';$('still').alt=title;
+  $('count').textContent=pages[section][0]+'　'+(at+1)+' / '+items.length;
+  $('caption').textContent=title;$('desc').textContent=body;
+  [...$('thumbs').children].forEach((b,i)=>select(b,i===at));
+}
+function select(b,on){b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));}
+function group(k){
+  section=k;[...$('groups').children].forEach((b,i)=>select(b,i===k));
+  $('thumbs').replaceChildren();
+  pages[k][1].forEach(([file,title],i)=>{
+    const b=document.createElement('button'),im=new Image();
+    im.alt=title;im.src=file+'.jpg';b.title=title;b.append(im);b.onclick=()=>show(i);$('thumbs').append(b);
+  });
+  show(0);
+}
+pages.forEach(([s],i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>group(i);$('groups').append(b);});
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);
+addEventListener('keydown',e=>{
+  if(e.target===seek||e.altKey||e.metaKey||e.ctrlKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(at+(e.key==='ArrowLeft'?-1:1));}
+});
+group(0);
+</script>
+</html>

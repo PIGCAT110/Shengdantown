@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16T18:31:23.664Z",
+  "sha256": "54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211",
+  "source": "独立样本 · 规则完成六音并摆好两个未开业的建筑",
+  "delay": 18,
+  "errors": [],
+  "external": 0,
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "screens": [
+    "portrait",
+    "landscape",
+    "miss",
+    "cocoa-portrait",
+    "booth",
+    "preview",
+    "stage-portrait",
+    "drummer"
+  ],
+  "steps": [
+    {
+      "sha": "b5b8b2702028f9fbd631a72133c9c1b9d903d75fc09fb708c893ef7b7a369347",
+      "bytes": 213016
+    },
+    {
+      "sha": "d32c9d98601df258844fcf3d10b31b4d29f6c2a2a3d1f085b7d12f44c995d451",
+      "bytes": 212999
+    }
+  ],
+  "clips": [],
+  "views": [
+    {
+      "sample": "portrait",
+      "viewport": [
+        390,
+        844
+      ],
+      "id": "market",
+      "width": 367,
+      "scroll": 367,
+      "vertical": true,
+      "buttons": 9,
+      "min": 44
+    },
+    {
+      "sample": "landscape",
+      "viewport": [
+        844,
+        390
+      ],
+      "id": "market",
+      "width": 823,
+      "scroll": 823,
+      "vertical": true,
+      "buttons": 9,
+      "min": 44
+    },
+    {
+      "sample": "miss",
+      "viewport": [
+        844,
+        390
+      ],
+      "id": "market",
+      "width": 823,
+      "scroll": 823,
+      "vertical": false,
+      "buttons": 5,
+      "min": 44
+    },
+    {
+      "sample": "cocoa-portrait",
+      "viewport": [
+        390,
+        844
+      ],
+      "id": "market",
+      "width": 367,
+      "scroll": 367,
+      "vertical": false,
+      "buttons": 5,
+      "min": 44
+    },
+    {
+      "sample": "stage-portrait",
+      "viewport": [
+        390,
+        844
+      ],
+      "id": "market",
+      "width": 367,
+      "scroll": 367,
+      "vertical": false,
+      "buttons": 7,
+      "min": 44
+    }
+  ],
+  "comparison": {
+    "width": 1200,
+    "height": 800,
+    "mae": 0.00002777777777777778,
+    "peak": 1,
+    "changed": 27
+  },
+  "ledger": [
+    {
+      "kind": "cocoa",
+      "delta": 1
+    },
+    {
+      "kind": "stage",
+      "delta": 1
+    }
+  ]
+}

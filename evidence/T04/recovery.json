@@ -1,0 +1,1283 @@
+{
+  "started": "2026-12-16T06:01:49.574Z",
+  "sha256": "5534a3f5d6030b597ec9c4c77145264a3e2da94ee1056b6e509268495bfa0b64",
+  "edge": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "separateProcesses": true,
+  "transport": "WebSocket loopback",
+  "delayBeforeEachIncomingMessageMs": 110,
+  "externalRequests": 0,
+  "errors": [],
+  "states": [
+    {
+      "label": "before-offline",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "duet",
+          "revision": 3,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            0,
+            15
+          ],
+          "remoteGrip": 0,
+          "mode": "first",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 0
+        },
+        {
+          "seat": 1,
+          "phase": "duet",
+          "revision": 3,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            0
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            20.35,
+            124.35
+          ],
+          "readyMs": 6345.600000023842,
+          "tones": 1,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "label": "guest-offline",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "pause",
+          "revision": 3,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            false
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": false,
+          "footprints": [
+            0,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 0
+        },
+        {
+          "seat": 1,
+          "phase": "duet",
+          "revision": 3,
+          "connected": false,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": false,
+          "footprints": [
+            15,
+            0
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            20.35,
+            124.35
+          ],
+          "readyMs": 6345.600000023842,
+          "tones": 1,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "label": "walk-while-paused",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "pause",
+          "revision": 3,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            false
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": false,
+          "footprints": [
+            1,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            20.766450173161743,
+            0.058,
+            124.27206558086439
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "label": "online",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "duet",
+          "revision": 3,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            10,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            22.984860000000012,
+            0.058,
+            123.84319252631589
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 10
+        },
+        {
+          "seat": 1,
+          "phase": "duet",
+          "revision": 3,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            11
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            23.28395948986826,
+            123.82542646639138
+          ],
+          "readyMs": 6345.600000023842,
+          "tones": 1,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "label": "guest-cat",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "duet",
+          "revision": 5,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 0,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            20.85,
+            0.058,
+            123.97
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 15
+        },
+        {
+          "seat": 1,
+          "phase": "duet",
+          "revision": 5,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 0,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            16
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            21.024551489457277,
+            123.95963190400968
+          ],
+          "readyMs": 6345.600000023842,
+          "tones": 3,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "label": "restarted",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "duet",
+          "revision": 5,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 0,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            20.923780000000008,
+            0.058,
+            123.96561757894737
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 15
+        },
+        {
+          "seat": 1,
+          "phase": "duet",
+          "revision": 5,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 0,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            16
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            20.923780000000008,
+            123.96561757894737
+          ],
+          "readyMs": 6345.600000023842,
+          "tones": 3,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 15
+        }
+      ]
+    },
+    {
+      "label": "return",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "duet",
+          "revision": 5,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 0,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            20.923780000000008,
+            0.058,
+            123.96561757894737
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 15
+        },
+        {
+          "seat": 1,
+          "phase": "duet",
+          "revision": 5,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": 0,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            0,
+            0
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            20.923780000000008,
+            123.96561757894737
+          ],
+          "readyMs": 2853.9000000059605,
+          "tones": 0,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 0
+        }
+      ]
+    },
+    {
+      "label": "cat-complete",
+      "pair": [
+        {
+          "seat": 0,
+          "phase": "ticket",
+          "revision": 8,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            1,
+            0
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": -1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            },
+            {
+              "seq": 4,
+              "seat": 0,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 10789
+            },
+            {
+              "seq": 5,
+              "seat": 0,
+              "bell": 1,
+              "east": true,
+              "cat": true,
+              "gapMs": 856
+            },
+            {
+              "seq": 6,
+              "seat": 0,
+              "bell": 0,
+              "east": true,
+              "cat": true,
+              "gapMs": 837
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            15,
+            15
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            19.22,
+            0.058,
+            123.65
+          ],
+          "other": [
+            23.51,
+            122.304
+          ],
+          "readyMs": 6865.5,
+          "tones": 0,
+          "enabled": false,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            28,
+            31
+          ],
+          "steps": 15
+        },
+        {
+          "seat": 1,
+          "phase": "ticket",
+          "revision": 8,
+          "connected": true,
+          "pending": false,
+          "cat": false,
+          "playing": false,
+          "looks": [
+            0,
+            1
+          ],
+          "live": [
+            true,
+            true
+          ],
+          "turn": -1,
+          "notes": [
+            {
+              "seq": 1,
+              "seat": 1,
+              "bell": 0,
+              "east": true,
+              "cat": false,
+              "gapMs": 0
+            },
+            {
+              "seq": 2,
+              "seat": 1,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 5771
+            },
+            {
+              "seq": 3,
+              "seat": 1,
+              "bell": 3,
+              "east": true,
+              "cat": true,
+              "gapMs": 841
+            },
+            {
+              "seq": 4,
+              "seat": 0,
+              "bell": 2,
+              "east": true,
+              "cat": true,
+              "gapMs": 10789
+            },
+            {
+              "seq": 5,
+              "seat": 0,
+              "bell": 1,
+              "east": true,
+              "cat": true,
+              "gapMs": 856
+            },
+            {
+              "seq": 6,
+              "seat": 0,
+              "bell": 0,
+              "east": true,
+              "cat": true,
+              "gapMs": 837
+            }
+          ],
+          "partnerVisible": true,
+          "footprints": [
+            0,
+            0
+          ],
+          "remoteGrip": null,
+          "mode": "first",
+          "position": [
+            23.51,
+            0.058,
+            122.304
+          ],
+          "other": [
+            19.22,
+            123.65
+          ],
+          "readyMs": 2853.9000000059605,
+          "tones": 0,
+          "enabled": true,
+          "body": false,
+          "gloves": true,
+          "bones": [
+            31,
+            28
+          ],
+          "steps": 0
+        }
+      ]
+    }
+  ],
+  "confirmMs": [
+    {
+      "kind": "ring",
+      "ms": 215.69
+    },
+    {
+      "kind": "cat",
+      "ms": 216.85
+    },
+    {
+      "kind": "cat",
+      "ms": 228.44
+    },
+    {
+      "kind": "cat",
+      "ms": 205.68
+    },
+    {
+      "kind": "cat",
+      "ms": 221.09
+    },
+    {
+      "kind": "cat",
+      "ms": 229.55
+    }
+  ],
+  "audio": null,
+  "clips": [],
+  "screens": [
+    "pause",
+    "away-full",
+    "landscape",
+    "portrait",
+    "cat-note",
+    "cat-ticket"
+  ],
+  "backOnlineMs": 357,
+  "restartMs": 641,
+  "controls": [
+    {
+      "width": 844,
+      "height": 390,
+      "controls": [
+        [
+          "#ticket",
+          13,
+          12,
+          211,
+          65,
+          true
+        ],
+        [
+          "#view",
+          738,
+          329,
+          44,
+          44,
+          true
+        ],
+        [
+          "#map",
+          782,
+          329,
+          44,
+          44,
+          true
+        ],
+        [
+          "#progress",
+          355,
+          16,
+          146,
+          44.84375,
+          true
+        ],
+        [
+          "#assist",
+          508,
+          16.421875,
+          73,
+          44,
+          true
+        ],
+        [
+          "#rack",
+          295,
+          318,
+          44,
+          44,
+          true
+        ],
+        [
+          "#sound",
+          724,
+          12,
+          50,
+          50,
+          true
+        ],
+        [
+          "#gear",
+          781,
+          12,
+          50,
+          50,
+          true
+        ],
+        [
+          "#notes button",
+          347,
+          318,
+          46,
+          44,
+          true
+        ]
+      ],
+      "bells": [
+        {
+          "x": 314.55827279376,
+          "y": 108.77021171155187,
+          "inFront": true
+        },
+        {
+          "x": 383.6450546140411,
+          "y": 106.11113261341633,
+          "inFront": true
+        },
+        {
+          "x": 458.043619289015,
+          "y": 103.24760846239816,
+          "inFront": true
+        },
+        {
+          "x": 538.3910583192301,
+          "y": 100.15511826261239,
+          "inFront": true
+        }
+      ],
+      "disjoint": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "controls": [
+        [
+          "#ticket",
+          13,
+          12,
+          211,
+          65,
+          true
+        ],
+        [
+          "#view",
+          284,
+          701,
+          44,
+          44,
+          true
+        ],
+        [
+          "#map",
+          328,
+          701,
+          44,
+          44,
+          true
+        ],
+        [
+          "#progress",
+          80,
+          93,
+          158,
+          46,
+          true
+        ],
+        [
+          "#assist",
+          245,
+          94,
+          65,
+          44,
+          true
+        ],
+        [
+          "#rack",
+          68,
+          772,
+          44,
+          44,
+          true
+        ],
+        [
+          "#sound",
+          279,
+          12,
+          46,
+          46,
+          true
+        ],
+        [
+          "#gear",
+          331,
+          12,
+          46,
+          46,
+          true
+        ],
+        [
+          "#notes button",
+          120,
+          772,
+          46,
+          44,
+          true
+        ]
+      ],
+      "bells": [
+        {
+          "x": 56.31912960151237,
+          "y": 306.68903392674605,
+          "inFront": true
+        },
+        {
+          "x": 148.7730432005053,
+          "y": 306.68903392674605,
+          "inFront": true
+        },
+        {
+          "x": 241.2269567994947,
+          "y": 306.68903392674605,
+          "inFront": true
+        },
+        {
+          "x": 333.68087039848416,
+          "y": 306.68903392674605,
+          "inFront": true
+        }
+      ],
+      "disjoint": true
+    }
+  ]
+}

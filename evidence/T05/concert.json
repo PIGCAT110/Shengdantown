@@ -1,0 +1,1445 @@
+{
+  "date": "2026-12-16T06:47:49.576Z",
+  "sha256": "eecc8a877a6c2c397754f2c75324acf5ab5b90604d6ea28476db4a7d46f20efa",
+  "sample": false,
+  "inboundDelayMs": 0,
+  "transport": "WebSocket loopback",
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "errors": [],
+  "external": 0,
+  "states": [
+    {
+      "label": "concert",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 8,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 0,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 8,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 0,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "first",
+          "position": [
+            22.72,
+            0.058,
+            125.59
+          ]
+        }
+      ]
+    },
+    {
+      "label": "built",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 9,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 9,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 1,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            22.72,
+            0.058,
+            125.59
+          ]
+        }
+      ]
+    },
+    {
+      "label": "direct",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 10,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 2,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 10,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 2,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            22.72,
+            0.058,
+            125.59
+          ]
+        }
+      ]
+    },
+    {
+      "label": "undo",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 11,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 3,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 11,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 3,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            22.72,
+            0.058,
+            125.59
+          ]
+        }
+      ]
+    },
+    {
+      "label": "unpacked",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 12,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 4,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 12,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 4,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            22.72,
+            0.058,
+            125.59
+          ]
+        }
+      ]
+    },
+    {
+      "label": "walk-and-work",
+      "pair": [
+        {
+          "seat": 0,
+          "revision": 12,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 4,
+          "editing": true,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "map",
+          "position": [
+            20.35,
+            0.058,
+            124.35
+          ]
+        },
+        {
+          "seat": 1,
+          "revision": 12,
+          "live": [
+            true,
+            true
+          ],
+          "notes": [
+            1,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "version": 4,
+          "editing": false,
+          "previews": [
+            null,
+            null
+          ],
+          "flags": [
+            null,
+            null
+          ],
+          "review": false,
+          "busy": false,
+          "region": 2,
+          "mode": "follow",
+          "position": [
+            22.72,
+            0.058,
+            125.59
+          ]
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "label": "concert",
+      "items": [],
+      "layout": {
+        "missing": [],
+        "count": 33979,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ]
+        ]
+      },
+      "bothApproaches": true
+    },
+    {
+      "label": "built",
+      "items": [
+        {
+          "id": "6d97eaf5d39563fceb99f5da",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": 0,
+          "packed": false,
+          "sign": "姜饼店",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33916,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "6d97eaf5d39563fceb99f5da",
+            32,
+            43.5
+          ]
+        ]
+      },
+      "bothApproaches": true
+    },
+    {
+      "label": "direct",
+      "items": [
+        {
+          "id": "6d97eaf5d39563fceb99f5da",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": 0,
+          "packed": false,
+          "sign": "姜饼店",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "1ff59490954c716fab7a5ed6",
+          "kind": "lamp",
+          "x": 25,
+          "z": 38.5,
+          "r": 0,
+          "v": 1,
+          "by": 0,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33910,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "6d97eaf5d39563fceb99f5da",
+            32,
+            43.5
+          ]
+        ]
+      },
+      "bothApproaches": true
+    },
+    {
+      "label": "undo",
+      "items": [
+        {
+          "id": "6d97eaf5d39563fceb99f5da",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": 0,
+          "packed": false,
+          "sign": "姜饼店",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "1ff59490954c716fab7a5ed6",
+          "kind": "lamp",
+          "x": 25,
+          "z": 38.5,
+          "r": 0,
+          "v": 2,
+          "by": 0,
+          "packed": true,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33916,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "6d97eaf5d39563fceb99f5da",
+            32,
+            43.5
+          ]
+        ]
+      },
+      "bothApproaches": true
+    },
+    {
+      "label": "unpacked",
+      "items": [
+        {
+          "id": "6d97eaf5d39563fceb99f5da",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": 0,
+          "packed": false,
+          "sign": "姜饼店",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "1ff59490954c716fab7a5ed6",
+          "kind": "lamp",
+          "x": 25,
+          "z": 38.5,
+          "r": 0,
+          "v": 3,
+          "by": 0,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33910,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "6d97eaf5d39563fceb99f5da",
+            32,
+            43.5
+          ]
+        ]
+      },
+      "bothApproaches": true
+    },
+    {
+      "label": "walk-and-work",
+      "items": [
+        {
+          "id": "6d97eaf5d39563fceb99f5da",
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "v": 1,
+          "by": 0,
+          "packed": false,
+          "sign": "姜饼店",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -2.56,
+              "y": 3.05,
+              "v": 2.58
+            },
+            {
+              "u": 2.56,
+              "y": 3.05,
+              "v": 2.58
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        },
+        {
+          "id": "1ff59490954c716fab7a5ed6",
+          "kind": "lamp",
+          "x": 25,
+          "z": 38.5,
+          "r": 0,
+          "v": 3,
+          "by": 0,
+          "packed": false,
+          "sign": "暖灯",
+          "opened": false,
+          "stamp": null,
+          "hooks": [
+            {
+              "u": -0.32,
+              "y": 1.38,
+              "v": 0.43
+            },
+            {
+              "u": 0.32,
+              "y": 1.38,
+              "v": 0.43
+            }
+          ],
+          "mail": 0,
+          "mailbox": false,
+          "moments": 0
+        }
+      ],
+      "layout": {
+        "missing": [],
+        "count": 33910,
+        "targets": [
+          [
+            "车站",
+            0,
+            116
+          ],
+          [
+            "温暖",
+            -66,
+            88
+          ],
+          [
+            "欢乐",
+            60,
+            -30
+          ],
+          [
+            "星光",
+            0,
+            12
+          ],
+          [
+            "钟楼",
+            -12,
+            -24
+          ],
+          [
+            "主街",
+            0,
+            43
+          ],
+          [
+            "6d97eaf5d39563fceb99f5da",
+            32,
+            43.5
+          ]
+        ]
+      },
+      "bothApproaches": true
+    }
+  ],
+  "screens": [
+    "six",
+    "incoming",
+    "new",
+    "blocked",
+    "free",
+    "walk",
+    "work",
+    "narrow-844",
+    "edit-844",
+    "narrow-390",
+    "edit-390"
+  ],
+  "acks": [
+    {
+      "op": "take",
+      "ms": 3
+    },
+    {
+      "op": "submit",
+      "ms": 3
+    },
+    {
+      "op": "agree",
+      "ms": 1
+    },
+    {
+      "op": "take",
+      "ms": 11
+    },
+    {
+      "op": "move",
+      "ms": 0
+    },
+    {
+      "op": "move",
+      "ms": 1
+    },
+    {
+      "op": "move",
+      "ms": 1
+    },
+    {
+      "op": "submit",
+      "ms": 3
+    },
+    {
+      "op": "undo",
+      "ms": 4
+    },
+    {
+      "op": "submit",
+      "ms": 0
+    },
+    {
+      "op": "take",
+      "ms": 3
+    },
+    {
+      "op": "submit",
+      "ms": 3
+    },
+    {
+      "op": "take",
+      "ms": 6
+    },
+    {
+      "op": "move",
+      "ms": 0
+    },
+    {
+      "op": "cancel",
+      "ms": 5
+    },
+    {
+      "op": "take",
+      "ms": 8
+    },
+    {
+      "op": "move",
+      "ms": 0
+    },
+    {
+      "op": "cancel",
+      "ms": 5
+    }
+  ],
+  "clips": [],
+  "controls": [
+    {
+      "width": 844,
+      "height": 390,
+      "tools": [
+        {
+          "id": "prevPlot",
+          "w": 44,
+          "h": 44,
+          "x": 11,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "locate",
+          "w": 87.828125,
+          "h": 44,
+          "x": 55,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "nextPlot",
+          "w": 44,
+          "h": 44,
+          "x": 142.828125,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "spinMap",
+          "w": 44,
+          "h": 44,
+          "x": 612,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "zoomIn",
+          "w": 44,
+          "h": 44,
+          "x": 656,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "zoomOut",
+          "w": 44,
+          "h": 44,
+          "x": 700,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "finishBuild",
+          "w": 89,
+          "h": 44,
+          "x": 744,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "shop",
+          "w": 79,
+          "h": 49,
+          "x": 108.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "cabin",
+          "w": 91,
+          "h": 49,
+          "x": 188.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "fir",
+          "w": 67,
+          "h": 49,
+          "x": 280.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "lamp",
+          "w": 67,
+          "h": 49,
+          "x": 348.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "stand",
+          "w": 79,
+          "h": 49,
+          "x": 416.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "bench",
+          "w": 79,
+          "h": 49,
+          "x": 496.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "den",
+          "w": 79,
+          "h": 49,
+          "x": 576.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "gifts",
+          "w": 79,
+          "h": 49,
+          "x": 656.5,
+          "y": 265,
+          "hit": true
+        },
+        {
+          "id": "stock",
+          "w": 88,
+          "h": 44,
+          "x": 248.59375,
+          "y": 332,
+          "hit": true
+        },
+        {
+          "id": "bag",
+          "w": 100.8125,
+          "h": 44,
+          "x": 336.59375,
+          "y": 332,
+          "hit": true
+        },
+        {
+          "id": "plant",
+          "w": 79,
+          "h": 44,
+          "x": 437.40625,
+          "y": 332,
+          "hit": true
+        },
+        {
+          "id": "undo",
+          "w": 79,
+          "h": 44,
+          "x": 516.40625,
+          "y": 332,
+          "hit": true
+        }
+      ],
+      "opts": [
+        {
+          "id": "drop",
+          "w": 79,
+          "h": 44,
+          "x": 303,
+          "y": 332,
+          "hit": true
+        },
+        {
+          "id": "rotate",
+          "w": 79,
+          "h": 44,
+          "x": 382,
+          "y": 332,
+          "hit": true
+        },
+        {
+          "id": "commit",
+          "w": 80,
+          "h": 44,
+          "x": 461,
+          "y": 332,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "tools": [
+        {
+          "id": "prevPlot",
+          "w": 44,
+          "h": 44,
+          "x": 10,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "locate",
+          "w": 66.28125,
+          "h": 44,
+          "x": 54,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "nextPlot",
+          "w": 44,
+          "h": 44,
+          "x": 120.28125,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "zoomIn",
+          "w": 44,
+          "h": 44,
+          "x": 246,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "zoomOut",
+          "w": 44,
+          "h": 44,
+          "x": 290,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "finishBuild",
+          "w": 46,
+          "h": 44,
+          "x": 334,
+          "y": 15,
+          "hit": true
+        },
+        {
+          "id": "shop",
+          "w": 74,
+          "h": 62,
+          "x": 42.5,
+          "y": 639,
+          "hit": true
+        },
+        {
+          "id": "cabin",
+          "w": 74,
+          "h": 62,
+          "x": 119.5,
+          "y": 639,
+          "hit": true
+        },
+        {
+          "id": "fir",
+          "w": 74,
+          "h": 62,
+          "x": 196.5,
+          "y": 639,
+          "hit": true
+        },
+        {
+          "id": "lamp",
+          "w": 74,
+          "h": 62,
+          "x": 273.5,
+          "y": 639,
+          "hit": true
+        },
+        {
+          "id": "stand",
+          "w": 74,
+          "h": 62,
+          "x": 42.5,
+          "y": 704,
+          "hit": true
+        },
+        {
+          "id": "bench",
+          "w": 74,
+          "h": 62,
+          "x": 119.5,
+          "y": 704,
+          "hit": true
+        },
+        {
+          "id": "den",
+          "w": 74,
+          "h": 62,
+          "x": 196.5,
+          "y": 704,
+          "hit": true
+        },
+        {
+          "id": "gifts",
+          "w": 74,
+          "h": 62,
+          "x": 273.5,
+          "y": 704,
+          "hit": true
+        },
+        {
+          "id": "stock",
+          "w": 66,
+          "h": 44,
+          "x": 57.046875,
+          "y": 786,
+          "hit": true
+        },
+        {
+          "id": "bag",
+          "w": 77.890625,
+          "h": 44,
+          "x": 123.046875,
+          "y": 786,
+          "hit": true
+        },
+        {
+          "id": "plant",
+          "w": 66,
+          "h": 44,
+          "x": 200.9375,
+          "y": 786,
+          "hit": true
+        },
+        {
+          "id": "undo",
+          "w": 66,
+          "h": 44,
+          "x": 266.9375,
+          "y": 786,
+          "hit": true
+        }
+      ],
+      "opts": [
+        {
+          "id": "drop",
+          "w": 44,
+          "h": 44,
+          "x": 117,
+          "y": 786,
+          "hit": true
+        },
+        {
+          "id": "rotate",
+          "w": 44,
+          "h": 44,
+          "x": 161,
+          "y": 786,
+          "hit": true
+        },
+        {
+          "id": "commit",
+          "w": 68,
+          "h": 44,
+          "x": 205,
+          "y": 786,
+          "hit": true
+        }
+      ]
+    }
+  ]
+}

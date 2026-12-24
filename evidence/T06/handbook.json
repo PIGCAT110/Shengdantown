@@ -1,0 +1,53 @@
+{
+  "edge": "159.0.4402.55",
+  "offline": true,
+  "map": {
+    "entryM": 96.61704796560116,
+    "walkM": 678.3589920818939,
+    "railM": 829.3804605477054,
+    "at2_5mps": {
+      "entrySeconds": 38.646819186240464,
+      "walkSeconds": 271.34359683275756
+    },
+    "buildingCount": 22,
+    "roadCount": 5,
+    "centerlineIntersections": 0
+  },
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#plan/T07",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#plan/T07",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "chapters": 18,
+      "images": 8,
+      "overflow": 0,
+      "focus": "#plan/T07",
+      "search": true,
+      "zoom": true,
+      "trace": "T06 → R06 → Q10"
+    }
+  ],
+  "errors": [],
+  "network": []
+}

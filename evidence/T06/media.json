@@ -1,0 +1,330 @@
+{
+  "sha256": "6cad8fbca9da32f15eb781d373be1e064b9fde4a82c11cec4cdde0977d46754c",
+  "date": "2026-12-16T07:44:30.503Z",
+  "edge": "159.0.4402.55",
+  "offline": true,
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "photos": 40,
+      "overflow": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "photos": 40,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "photos": 40,
+      "overflow": 0
+    }
+  ],
+  "videos": [
+    {
+      "width": 1440,
+      "kind": "bake",
+      "moments": [
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.72,
+            "at": 1.05,
+            "presented": 6,
+            "mediaTime": 1.04
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.72,
+            "at": 1.05,
+            "presented": 6,
+            "mediaTime": 1.04
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.72,
+            "at": 4.88,
+            "presented": 7,
+            "mediaTime": 4.88
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.72,
+            "at": 4.88,
+            "presented": 7,
+            "mediaTime": 4.88
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.72,
+            "at": 7.5,
+            "presented": 8,
+            "mediaTime": 7.48
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.72,
+            "at": 7.5,
+            "presented": 8,
+            "mediaTime": 7.48
+          }
+        ]
+      ]
+    },
+    {
+      "width": 1440,
+      "kind": "sled",
+      "moments": [
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 26.32,
+            "at": 3.16,
+            "presented": 6,
+            "mediaTime": 3.16
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 26.32,
+            "at": 3.16,
+            "presented": 6,
+            "mediaTime": 3.16
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 26.32,
+            "at": 14.74,
+            "presented": 7,
+            "mediaTime": 14.72
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 26.32,
+            "at": 14.74,
+            "presented": 7,
+            "mediaTime": 14.72
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 26.32,
+            "at": 22.64,
+            "presented": 8,
+            "mediaTime": 22.64
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 26.32,
+            "at": 22.64,
+            "presented": 8,
+            "mediaTime": 22.64
+          }
+        ]
+      ]
+    },
+    {
+      "width": 1440,
+      "kind": "wire",
+      "moments": [
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 0.98,
+            "presented": 6,
+            "mediaTime": 0.96
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 0.98,
+            "presented": 6,
+            "mediaTime": 0.96
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 4.59,
+            "presented": 7,
+            "mediaTime": 4.56
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 4.59,
+            "presented": 7,
+            "mediaTime": 4.56
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 7.05,
+            "presented": 8,
+            "mediaTime": 7.04
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 7.05,
+            "presented": 8,
+            "mediaTime": 7.04
+          }
+        ]
+      ]
+    },
+    {
+      "width": 844,
+      "kind": "wire",
+      "moments": [
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 0.98,
+            "presented": 6,
+            "mediaTime": 0.96
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 0.98,
+            "presented": 6,
+            "mediaTime": 0.96
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 4.59,
+            "presented": 7,
+            "mediaTime": 4.56
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 4.59,
+            "presented": 7,
+            "mediaTime": 4.56
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 7.05,
+            "presented": 8,
+            "mediaTime": 7.04
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 7.05,
+            "presented": 8,
+            "mediaTime": 7.04
+          }
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "kind": "wire",
+      "moments": [
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 0.98,
+            "presented": 6,
+            "mediaTime": 0.96
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 0.98,
+            "presented": 6,
+            "mediaTime": 0.96
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 4.59,
+            "presented": 7,
+            "mediaTime": 4.56
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 4.59,
+            "presented": 7,
+            "mediaTime": 4.56
+          }
+        ],
+        [
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 7.05,
+            "presented": 8,
+            "mediaTime": 7.04
+          },
+          {
+            "width": 1280,
+            "height": 760,
+            "duration": 8.2,
+            "at": 7.05,
+            "presented": 8,
+            "mediaTime": 7.04
+          }
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "remote": []
+}

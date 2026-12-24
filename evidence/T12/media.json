@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-16T18:45:59.090Z",
+  "sha256": "54484b19698627212e1ba95a40ed4dfc15277d74bdcc2112c9f1bc30cfb63211",
+  "films": [
+    {
+      "key": "friends/a",
+      "t": [
+        3.201,
+        20.145,
+        43.27,
+        62.306
+      ],
+      "scenes": [
+        "靠窗的座位",
+        "可可亭",
+        "鼓手谢幕",
+        "星光广场"
+      ],
+      "ms": 80276,
+      "largest": {
+        "ms": 61,
+        "scene": "西侧的灯火",
+        "at": 11252
+      },
+      "sampling": {
+        "p95": 43,
+        "over100": 0
+      },
+      "encodedMax": 63,
+      "length": 89576,
+      "frames": 1494,
+      "sha256": "0d679c48bf723d9ec0a5d34c424d120bc6582578e08688035a62f838c97fc964",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 89.576,
+        "afterSeek": 89.576,
+        "samples": 90,
+        "minSD": 28.91,
+        "low": []
+      },
+      "peak": 2.0345869483764863e-34
+    },
+    {
+      "key": "friends/b",
+      "t": [
+        3.172,
+        20.131,
+        43.242,
+        62.291
+      ],
+      "scenes": [
+        "靠窗的座位",
+        "可可亭",
+        "鼓手谢幕",
+        "星光广场"
+      ],
+      "ms": 80294,
+      "largest": {
+        "ms": 63,
+        "scene": "靠窗的座位",
+        "at": 3235
+      },
+      "sampling": {
+        "p95": 41,
+        "over100": 0
+      },
+      "encodedMax": 63,
+      "length": 89576,
+      "frames": 1494,
+      "sha256": "327b07ae49104de037e39e871a50ba47ed61efb3f6f058e9672b69a233e6aae8",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 89.576,
+        "afterSeek": 89.576,
+        "samples": 90,
+        "minSD": 25.3,
+        "low": []
+      },
+      "peak": 2.0345869483764863e-34
+    },
+    {
+      "key": "classic/a",
+      "t": [
+        3.086,
+        20.016,
+        43.056,
+        62.105
+      ],
+      "scenes": [
+        "靠窗的座位",
+        "姜饼店",
+        "冰湖",
+        "星光广场"
+      ],
+      "ms": 80233,
+      "largest": {
+        "ms": 150,
+        "scene": "林间夜行",
+        "at": 32364
+      },
+      "sampling": {
+        "p95": 45,
+        "over100": 2
+      },
+      "encodedMax": 63,
+      "length": 89397,
+      "frames": 1491,
+      "sha256": "56899ae7e7e667041386fa2139442fbffcdfb5efc3a4f67045073a0d663b0e67",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 89.397,
+        "afterSeek": 89.397,
+        "samples": 89,
+        "minSD": 30.05,
+        "low": []
+      },
+      "peak": 0.08129336684942245
+    },
+    {
+      "key": "classic/b",
+      "t": [
+        3.089,
+        20.033,
+        43.049,
+        62.09
+      ],
+      "scenes": [
+        "靠窗的座位",
+        "姜饼店",
+        "冰湖",
+        "星光广场"
+      ],
+      "ms": 80242,
+      "largest": {
+        "ms": 173,
+        "scene": "林间夜行",
+        "at": 32364
+      },
+      "sampling": {
+        "p95": 45,
+        "over100": 1
+      },
+      "encodedMax": 63,
+      "length": 89397,
+      "frames": 1491,
+      "sha256": "1963e5c5b26885a0c14f4f41b56fa4df22d8233eb8da288525dbab000fa69077",
+      "video": {
+        "width": 1280,
+        "height": 720,
+        "duration": 89.397,
+        "afterSeek": 89.397,
+        "samples": 89,
+        "minSD": 29.49,
+        "low": []
+      },
+      "peak": 2.0345869483764863e-34
+    }
+  ],
+  "views": [
+    {
+      "width": 1440,
+      "height": 950,
+      "images": 12,
+      "overflow": 0,
+      "links": [
+        "friends/match.jpg",
+        "friends/roof.jpg",
+        "friends/stage-proposal.jpg",
+        "friends/bells-0.jpg",
+        "friends/bells-1.jpg",
+        "friends/order.jpg",
+        "friends/band.jpg",
+        "extra/portrait-a.jpg",
+        "friends/stamps.jpg",
+        "friends/saved.jpg",
+        "friends/cocoa.jpg",
+        "friends/stage.jpg",
+        "README.md",
+        "../../output/雪松镇项目手册.html"
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "images": 12,
+      "overflow": 0,
+      "links": [
+        "friends/match.jpg",
+        "friends/roof.jpg",
+        "friends/stage-proposal.jpg",
+        "friends/bells-0.jpg",
+        "friends/bells-1.jpg",
+        "friends/order.jpg",
+        "friends/band.jpg",
+        "extra/portrait-a.jpg",
+        "friends/stamps.jpg",
+        "friends/saved.jpg",
+        "friends/cocoa.jpg",
+        "friends/stage.jpg",
+        "README.md",
+        "../../output/雪松镇项目手册.html"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "images": 12,
+      "overflow": 0,
+      "links": [
+        "friends/match.jpg",
+        "friends/roof.jpg",
+        "friends/stage-proposal.jpg",
+        "friends/bells-0.jpg",
+        "friends/bells-1.jpg",
+        "friends/order.jpg",
+        "friends/band.jpg",
+        "extra/portrait-a.jpg",
+        "friends/stamps.jpg",
+        "friends/saved.jpg",
+        "friends/cocoa.jpg",
+        "friends/stage.jpg",
+        "README.md",
+        "../../output/雪松镇项目手册.html"
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "edge": "159.0.4402.55"
+}

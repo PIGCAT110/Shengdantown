@@ -1,0 +1,206 @@
+walk 9 {
+  plants: 295,
+  air: 0,
+  footSlip: 0,
+  ankleLimit: 0,
+  knee: [ 9.8809175, 66.4684253 ],
+  y: [ 0.5239053, 0.5470234 ],
+  error: 0,
+  armErr: 0,
+  minElbow: 31.3562114,
+  maxElbow: 54.3572245,
+  opposed: 107,
+  together: 0,
+  maxHipChange: 0.0064801,
+  lockedPairs: 284,
+  contact: 0,
+  boardBase: 0,
+  poleMin: 1,
+  poleMax: 0
+}
+turn 15 {
+  plants: 294,
+  air: 0,
+  footSlip: 0,
+  ankleLimit: 0,
+  knee: [ 9.8809175, 87.54502 ],
+  y: [ 0.5190039, 0.5470234 ],
+  error: 0,
+  armErr: 0,
+  minElbow: 31.8644681,
+  maxElbow: 54.2156715,
+  opposed: 42,
+  together: 5,
+  maxHipChange: 0.007,
+  lockedPairs: 277,
+  contact: 0,
+  boardBase: 0,
+  poleMin: 1,
+  poleMax: 0
+}
+run 11 {
+  plants: 217,
+  air: 59,
+  footSlip: 0,
+  ankleLimit: 0,
+  knee: [ 9.8809175, 107.9058508 ],
+  y: [ 0.5110081, 0.5486757 ],
+  error: 0,
+  armErr: 0,
+  minElbow: 33.594228,
+  maxElbow: 87.8676274,
+  opposed: 105,
+  together: 0,
+  maxHipChange: 0.0098639,
+  lockedPairs: 203,
+  contact: 0,
+  boardBase: 0,
+  poleMin: 1,
+  poleMax: 0
+}
+ice 0 {
+  plants: 0,
+  air: 0,
+  footSlip: 0,
+  ankleLimit: 0,
+  knee: [ 44.3595565, 81.9245302 ],
+  y: [ 0.5270133, 0.56276 ],
+  error: 0,
+  armErr: 0,
+  minElbow: 29.1247102,
+  maxElbow: 61.56763,
+  opposed: 94,
+  together: 0,
+  maxHipChange: 0.0014498,
+  lockedPairs: 0,
+  contact: 0,
+  boardBase: 0,
+  poleMin: 1,
+  poleMax: 0
+}
+ski 0 {
+  plants: 0,
+  air: 0,
+  footSlip: 0,
+  ankleLimit: 0,
+  knee: [ 63.942196, 86.8976648 ],
+  y: [ 0.461609, 0.511 ],
+  error: 0,
+  armErr: 0,
+  minElbow: 24.6433233,
+  maxElbow: 72.6217248,
+  opposed: 0,
+  together: 0,
+  maxHipChange: 0.0024255,
+  lockedPairs: 0,
+  contact: 0,
+  boardBase: 0.0059964,
+  poleMin: 0.0030943,
+  poleMax: 0.1207027
+}
+[
+  {
+    seated: false,
+    error: 0,
+    floor: 0,
+    peak: 548,
+    flex: [ 0.2336103, 2.1430987 ],
+    slip: 0,
+    frames: 1476,
+    paws: [ [Array], [Array], [Array], [Array] ]
+  },
+  {
+    seated: true,
+    error: 0,
+    floor: 0,
+    peak: 52,
+    flex: [ 0.4756451, 2.3031007 ],
+    slip: 0,
+    frames: 2396,
+    paws: [ [Array], [Array], [Array], [Array] ]
+  }
+] { east: false, i: 0, gap: 0.036 } { east: true, i: 3, gap: 0.036 }
+garment cross sections {
+  '小满.L.Knee.Fold': { min: 0.9566358, max: 1, samples: 23226, peak: 106.675935 },
+  '小满.R.Knee.Fold': { min: 0.9560771, max: 1, samples: 23226, peak: 107.368705 },
+  '小满.L.Elbow.Fold': { min: 0.9410305, max: 1, samples: 24332, peak: 102.3467005 },
+  '小满.R.Elbow.Fold': { min: 0.9396208, max: 1, samples: 24332, peak: 117.0763183 },
+  '阿岚.L.Knee.Fold': { min: 0.9566358, max: 1, samples: 18690, peak: 106.675935 },
+  '阿岚.R.Knee.Fold': { min: 0.9560771, max: 1, samples: 18690, peak: 107.368705 },
+  '阿岚.L.Elbow.Fold': { min: 0.952394, max: 1, samples: 19580, peak: 89.8763974 },
+  '阿岚.R.Elbow.Fold': { min: 0.9568754, max: 1, samples: 19580, peak: 89.884042 }
+}
+[
+  {
+    run: false,
+    hz: 30,
+    n: 1404,
+    error: 0,
+    dy: 0.014,
+    highStep: [ 0, 6, 21, 0.6173709 ],
+    lowest: 0.519495,
+    floor: 0
+  },
+  {
+    run: false,
+    hz: 60,
+    n: 2805,
+    error: 0,
+    dy: 0.007,
+    highStep: [ 0, 10, 43, 0.5586854 ],
+    lowest: 0.5239053,
+    floor: 0
+  },
+  {
+    run: false,
+    hz: 144,
+    n: 6733,
+    error: 0,
+    dy: 0.0031816,
+    highStep: [ 9, 139, 154, 0.962857 ],
+    lowest: 0.5196914,
+    floor: 0
+  },
+  {
+    run: true,
+    hz: 30,
+    n: 1404,
+    error: 0,
+    dy: 0.0182816,
+    highStep: [ 0, 15, 21, 0.4779131 ],
+    lowest: 0.5110041,
+    floor: 0
+  },
+  {
+    run: true,
+    hz: 60,
+    n: 2805,
+    error: 0,
+    dy: 0.0155536,
+    highStep: [ 14, 84, 76, 0.4073395 ],
+    lowest: 0.5110011,
+    floor: 0
+  },
+  {
+    run: true,
+    hz: 144,
+    n: 6733,
+    error: 0,
+    dy: 0.0145778,
+    highStep: [ 14, 203, 182, 0.4273479 ],
+    lowest: 0.5110065,
+    floor: 0
+  }
+]
+kitten soles {
+  samples: 1760,
+  lowest: 0.0002,
+  highestPlant: 0.0002,
+  lowestPlant: 0.0002,
+  legs: {
+    'L.ForeFur': [ 0.0002, 0.0002 ],
+    'L.HindFur': [ 0.0002, 0.0002 ],
+    'R.ForeFur': [ 0.0002, 0.0002 ],
+    'R.HindFur': [ 0.0002, 0.0002 ]
+  }
+}

@@ -1,0 +1,1534 @@
+{
+  "time": "2026-12-16T17:53:21.754Z",
+  "sha256": "5db7a4d8e339c54eedfa3234a758623b623843760cb4ae679670b31acd942ae4",
+  "source": "规则走完整个前置旅程，未封存的题名状态。数据库触发器模拟保存失败。",
+  "browsers": [
+    "159.0.4402.55",
+    "159.0.4402.55"
+  ],
+  "versions": [
+    {
+      "label": "写入失败",
+      "revision": 56,
+      "version": 8,
+      "hash": null,
+      "town": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "title": "雪松镇",
+      "balance": 1
+    },
+    {
+      "label": "同座重试",
+      "revision": 57,
+      "version": 8,
+      "hash": "6afe184b9d71d2ea60543f3c00a8c436df649b7aba942bce3b83dc61a10651a8",
+      "night": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "town": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "title": "雪松镇",
+      "balance": 1,
+      "album": [
+        "station",
+        "opening",
+        "snow"
+      ]
+    },
+    {
+      "label": "题签",
+      "revision": 58,
+      "version": 8,
+      "hash": "6afe184b9d71d2ea60543f3c00a8c436df649b7aba942bce3b83dc61a10651a8",
+      "night": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "town": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "title": "锅盖镇",
+      "balance": 1,
+      "album": [
+        "station",
+        "opening",
+        "snow"
+      ]
+    },
+    {
+      "label": "独自换糖霜和种树",
+      "revision": 60,
+      "version": 8,
+      "hash": "6afe184b9d71d2ea60543f3c00a8c436df649b7aba942bce3b83dc61a10651a8",
+      "night": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "town": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            0,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        },
+        {
+          "kind": "fir",
+          "x": 38,
+          "z": 39,
+          "r": 0,
+          "sign": "雪松",
+          "packed": false
+        }
+      ],
+      "title": "锅盖镇",
+      "balance": 1,
+      "album": [
+        "station",
+        "opening",
+        "snow"
+      ]
+    },
+    {
+      "label": "同库重开",
+      "revision": 60,
+      "version": 8,
+      "hash": "6afe184b9d71d2ea60543f3c00a8c436df649b7aba942bce3b83dc61a10651a8",
+      "night": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            1,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        }
+      ],
+      "town": [
+        {
+          "kind": "shop",
+          "x": 32,
+          "z": 39,
+          "r": 0,
+          "sign": "星糖姜饼",
+          "eyes": [
+            0,
+            2
+          ],
+          "packed": false
+        },
+        {
+          "kind": "den",
+          "x": 29.5,
+          "z": 44.5,
+          "r": 0,
+          "sign": "小猫窝",
+          "packed": false
+        },
+        {
+          "kind": "bench",
+          "x": 35,
+          "z": 44.5,
+          "r": 0,
+          "sign": "绿长椅",
+          "packed": false
+        },
+        {
+          "kind": "fir",
+          "x": 38,
+          "z": 39,
+          "r": 0,
+          "sign": "雪松",
+          "packed": false
+        }
+      ],
+      "title": "锅盖镇",
+      "balance": 1,
+      "album": [
+        "station",
+        "opening",
+        "snow"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "globe-card",
+      "hash": "e803d7ecc16d650d704dcbeb9633c2093ed603b312af8864dcb575897ca7e1d4",
+      "w": 1650,
+      "h": 1320,
+      "ink": [
+        "锅盖镇",
+        "两个人的水晶球　·　平安夜",
+        "C H R I S T M A S    E V E",
+        "12  •  24",
+        "C",
+        "E",
+        "D",
+        "A",
+        "R",
+        " ",
+        " ",
+        " ",
+        "R",
+        "A",
+        "I",
+        "L",
+        "W",
+        "A",
+        "Y",
+        "N O Ë L"
+      ],
+      "enabled": false,
+      "fits": true,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "bytes": 3008229
+    },
+    {
+      "id": "named-card",
+      "hash": "56b5c696b6f0d431cbf30402cc2cf221959adc76246a00a665710772027ec18e",
+      "w": 1650,
+      "h": 1320,
+      "ink": [
+        "锅盖镇",
+        "小满  ×  阿岚　·　平安夜",
+        "C H R I S T M A S    E V E",
+        "12  •  24",
+        "C",
+        "E",
+        "D",
+        "A",
+        "R",
+        " ",
+        " ",
+        " ",
+        "R",
+        "A",
+        "I",
+        "L",
+        "W",
+        "A",
+        "Y",
+        "N O Ë L"
+      ],
+      "enabled": true,
+      "fits": true,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "bytes": 3006679
+    },
+    {
+      "id": "photo-card",
+      "hash": "b933b7e96370b7332c4e5e40f7edaa78f1c3dbeded5f7447d35b7074b43e32ae",
+      "w": 1650,
+      "h": 1320,
+      "ink": [
+        "锅盖镇",
+        "两个人的水晶球　·　平安夜",
+        "C H R I S T M A S    E V E",
+        "12  •  24",
+        "C",
+        "E",
+        "D",
+        "A",
+        "R",
+        " ",
+        " ",
+        " ",
+        "R",
+        "A",
+        "I",
+        "L",
+        "W",
+        "A",
+        "Y",
+        "N O Ë L"
+      ],
+      "enabled": false,
+      "fits": true,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "bytes": 2541794
+    },
+    {
+      "id": "portrait-card",
+      "hash": "737faa13b1a81c041824e9ccd20523c7a3db7b75376b134cbb79f3fc272166d9",
+      "w": 1650,
+      "h": 1320,
+      "ink": [
+        "锅盖镇",
+        "两个人的水晶球　·　平安夜",
+        "C H R I S T M A S    E V E",
+        "12  •  24",
+        "C",
+        "E",
+        "D",
+        "A",
+        "R",
+        " ",
+        " ",
+        " ",
+        "R",
+        "A",
+        "I",
+        "L",
+        "W",
+        "A",
+        "Y",
+        "N O Ë L"
+      ],
+      "enabled": false,
+      "fits": true,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "bytes": 2984369
+    }
+  ],
+  "views": [
+    {
+      "w": 360,
+      "h": 660,
+      "fields": [
+        {
+          "id": "seeRail",
+          "x": 18,
+          "y": 87,
+          "width": 76,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "seeBook",
+          "x": 100,
+          "y": 87,
+          "width": 63,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "sound",
+          "x": 301,
+          "y": 12,
+          "width": 46,
+          "height": 46,
+          "hit": true
+        },
+        {
+          "id": "townName",
+          "x": 18,
+          "y": 12,
+          "width": 157.015625,
+          "height": 61.0625,
+          "hit": true
+        },
+        {
+          "id": "keyHotspot",
+          "x": 301.828125,
+          "y": 394.75,
+          "width": 44,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "turn",
+          "x": 25.1953125,
+          "y": 532.609375,
+          "width": 103.1875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "inspect",
+          "x": 128.3828125,
+          "y": 532.609375,
+          "width": 103.203125,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "shake",
+          "x": 231.5859375,
+          "y": 532.609375,
+          "width": 103.1875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "wind",
+          "x": 25.1953125,
+          "y": 580.609375,
+          "width": 103.1875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "makeCard",
+          "x": 128.3828125,
+          "y": 580.609375,
+          "width": 103.203125,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "enterTown",
+          "x": 231.5859375,
+          "y": 580.609375,
+          "width": 103.1875,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "top": 144.9946808510638,
+      "gap": 19.997672872340445,
+      "overflow": 0
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "fields": [
+        {
+          "id": "seeRail",
+          "x": 19.5,
+          "y": 87,
+          "width": 76,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "seeBook",
+          "x": 101.5,
+          "y": 87,
+          "width": 63,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "sound",
+          "x": 331,
+          "y": 12,
+          "width": 46,
+          "height": 46,
+          "hit": true
+        },
+        {
+          "id": "townName",
+          "x": 19.5,
+          "y": 12,
+          "width": 157.015625,
+          "height": 68.34375,
+          "hit": true
+        },
+        {
+          "id": "keyHotspot",
+          "x": 337.265625,
+          "y": 493.9765625,
+          "width": 44,
+          "height": 46.796875,
+          "hit": true
+        },
+        {
+          "id": "turn",
+          "x": 26.546875,
+          "y": 709.25,
+          "width": 112.296875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "inspect",
+          "x": 138.84375,
+          "y": 709.25,
+          "width": 112.296875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "shake",
+          "x": 251.140625,
+          "y": 709.25,
+          "width": 112.296875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "wind",
+          "x": 26.546875,
+          "y": 757.25,
+          "width": 112.296875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "makeCard",
+          "x": 138.84375,
+          "y": 757.25,
+          "width": 112.296875,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "enterTown",
+          "x": 251.140625,
+          "y": 757.25,
+          "width": 112.296875,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "top": 207.00325,
+      "gap": 88.64374999999995,
+      "overflow": 0
+    },
+    {
+      "w": 844,
+      "h": 390,
+      "fields": [
+        {
+          "id": "seeRail",
+          "x": 755,
+          "y": 65,
+          "width": 76,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "seeBook",
+          "x": 761.5,
+          "y": 115,
+          "width": 63,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "sound",
+          "x": 781,
+          "y": 12,
+          "width": 50,
+          "height": 50,
+          "hit": true
+        },
+        {
+          "id": "townName",
+          "x": 13,
+          "y": 12,
+          "width": 157.015625,
+          "height": 60.015625,
+          "hit": true
+        },
+        {
+          "id": "keyHotspot",
+          "x": 533.640625,
+          "y": 242.1171875,
+          "width": 44,
+          "height": 46.796875,
+          "hit": true
+        },
+        {
+          "id": "turn",
+          "x": 184,
+          "y": 332,
+          "width": 66,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "inspect",
+          "x": 253,
+          "y": 332,
+          "width": 79,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "shake",
+          "x": 335,
+          "y": 332,
+          "width": 66,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "wind",
+          "x": 404,
+          "y": 332,
+          "width": 79,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "makeCard",
+          "x": 486,
+          "y": 332,
+          "width": 79,
+          "height": 44,
+          "hit": true
+        },
+        {
+          "id": "enterTown",
+          "x": 568,
+          "y": 332,
+          "width": 92,
+          "height": 44,
+          "hit": true
+        }
+      ],
+      "top": 12.992220744680793,
+      "gap": 12.29288563829789,
+      "overflow": 0
+    },
+    {
+      "w": 1280,
+      "h": 720,
+      "fields": [
+        {
+          "id": "seeRail",
+          "x": 1018,
+          "y": 22,
+          "width": 90,
+          "height": 46,
+          "hit": true
+        },
+        {
+          "id": "seeBook",
+          "x": 1114,
+          "y": 22,
+          "width": 76,
+          "height": 46,
+          "hit": true
+        },
+        {
+          "id": "sound",
+          "x": 1206,
+          "y": 22,
+          "width": 50,
+          "height": 50,
+          "hit": true
+        },
+        {
+          "id": "townName",
+          "x": 24,
+          "y": 22,
+          "width": 180.46875,
+          "height": 69.890625,
+          "hit": true
+        },
+        {
+          "id": "keyHotspot",
+          "x": 848.3828125,
+          "y": 455.6640625,
+          "width": 64.796875,
+          "height": 86.390625,
+          "hit": true
+        },
+        {
+          "id": "turn",
+          "x": 322,
+          "y": 643.125,
+          "width": 91,
+          "height": 48,
+          "hit": true
+        },
+        {
+          "id": "inspect",
+          "x": 416,
+          "y": 643.125,
+          "width": 106,
+          "height": 48,
+          "hit": true
+        },
+        {
+          "id": "shake",
+          "x": 525,
+          "y": 643.125,
+          "width": 91,
+          "height": 48,
+          "hit": true
+        },
+        {
+          "id": "wind",
+          "x": 619,
+          "y": 643.125,
+          "width": 106,
+          "height": 48,
+          "hit": true
+        },
+        {
+          "id": "makeCard",
+          "x": 728,
+          "y": 643.125,
+          "width": 106,
+          "height": 48,
+          "hit": true
+        },
+        {
+          "id": "enterTown",
+          "x": 837,
+          "y": 643.125,
+          "width": 121,
+          "height": 48,
+          "hit": true
+        }
+      ],
+      "top": 43.91588563829785,
+      "gap": 18.44434840425538,
+      "overflow": 0
+    }
+  ],
+  "screens": [
+    "retry",
+    "globe",
+    "proposal",
+    "rotated",
+    "station",
+    "snow",
+    "reduced",
+    "tines",
+    "old-shop",
+    "pot",
+    "preview",
+    "view-360",
+    "view-390",
+    "portrait-print",
+    "view-844",
+    "view-1280",
+    "inside",
+    "icing",
+    "plant",
+    "shop-after",
+    "other-town"
+  ],
+  "steps": [
+    {
+      "name": "首夜已保存",
+      "state": [
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "雪松镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 0,
+          "revision": 57,
+          "reduce": false,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "雪松镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 1,
+          "revision": 57,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "双人一致",
+      "state": [
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 0,
+          "revision": 58,
+          "reduce": false,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 1,
+          "revision": 58,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "各自旋转",
+      "state": [
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": -1.145,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 0,
+          "revision": 58,
+          "reduce": false,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 1.0471975511965976,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 1,
+          "revision": 58,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "同伴上发条",
+      "state": [
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": -1.145,
+          "scene": "station",
+          "shakes": 1,
+          "playing": false,
+          "notes": [
+            {
+              "bell": 0,
+              "seat": 0,
+              "enabled": true,
+              "ms": 1786
+            },
+            {
+              "bell": 2,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2140
+            },
+            {
+              "bell": 3,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2508
+            },
+            {
+              "bell": 2,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3175
+            },
+            {
+              "bell": 1,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3536
+            },
+            {
+              "bell": 0,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3897
+            }
+          ],
+          "age": null,
+          "seat": 0,
+          "revision": 58,
+          "reduce": false,
+          "plucks": 6,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 1.0471975511965976,
+          "scene": "station",
+          "shakes": 1,
+          "playing": false,
+          "notes": [
+            {
+              "bell": 0,
+              "seat": 0,
+              "enabled": false,
+              "ms": 1787
+            },
+            {
+              "bell": 2,
+              "seat": 0,
+              "enabled": false,
+              "ms": 2141
+            },
+            {
+              "bell": 3,
+              "seat": 0,
+              "enabled": false,
+              "ms": 2502
+            },
+            {
+              "bell": 2,
+              "seat": 1,
+              "enabled": false,
+              "ms": 3176
+            },
+            {
+              "bell": 1,
+              "seat": 1,
+              "enabled": false,
+              "ms": 3537
+            },
+            {
+              "bell": 0,
+              "seat": 1,
+              "enabled": false,
+              "ms": 3898
+            }
+          ],
+          "age": null,
+          "seat": 1,
+          "revision": 58,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "一座回镇",
+      "state": [
+        {
+          "saved": true,
+          "town": true,
+          "opened": false,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 2,
+          "playing": false,
+          "notes": [
+            {
+              "bell": 0,
+              "seat": 0,
+              "enabled": true,
+              "ms": 1786
+            },
+            {
+              "bell": 2,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2140
+            },
+            {
+              "bell": 3,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2508
+            },
+            {
+              "bell": 2,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3175
+            },
+            {
+              "bell": 1,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3536
+            },
+            {
+              "bell": 0,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3897
+            }
+          ],
+          "age": null,
+          "seat": 0,
+          "revision": 58,
+          "reduce": false,
+          "plucks": 6,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "town",
+          "title": "锅盖镇",
+          "angle": 2.0943951023931953,
+          "scene": "town",
+          "shakes": 2,
+          "playing": false,
+          "notes": [
+            {
+              "bell": 0,
+              "seat": 0,
+              "enabled": false,
+              "ms": 1787
+            },
+            {
+              "bell": 2,
+              "seat": 0,
+              "enabled": false,
+              "ms": 2141
+            },
+            {
+              "bell": 3,
+              "seat": 0,
+              "enabled": false,
+              "ms": 2502
+            },
+            {
+              "bell": 2,
+              "seat": 1,
+              "enabled": false,
+              "ms": 3176
+            },
+            {
+              "bell": 1,
+              "seat": 1,
+              "enabled": false,
+              "ms": 3537
+            },
+            {
+              "bell": 0,
+              "seat": 1,
+              "enabled": false,
+              "ms": 3898
+            }
+          ],
+          "age": null,
+          "seat": 1,
+          "revision": 58,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "两张原票重看",
+      "state": [
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "shop",
+          "shakes": 2,
+          "playing": false,
+          "notes": [
+            {
+              "bell": 0,
+              "seat": 0,
+              "enabled": true,
+              "ms": 1780
+            },
+            {
+              "bell": 2,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2141
+            },
+            {
+              "bell": 3,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2502
+            },
+            {
+              "bell": 2,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3176
+            },
+            {
+              "bell": 1,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3530
+            },
+            {
+              "bell": 0,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3891
+            }
+          ],
+          "age": null,
+          "seat": 0,
+          "revision": 60,
+          "reduce": false,
+          "plucks": 12,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 1,
+          "revision": 60,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "乙座继承改建",
+      "state": [
+        {
+          "saved": true,
+          "town": false,
+          "opened": true,
+          "offline": false,
+          "other": "town",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "shop",
+          "shakes": 2,
+          "playing": false,
+          "notes": [
+            {
+              "bell": 0,
+              "seat": 0,
+              "enabled": true,
+              "ms": 1780
+            },
+            {
+              "bell": 2,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2141
+            },
+            {
+              "bell": 3,
+              "seat": 0,
+              "enabled": true,
+              "ms": 2502
+            },
+            {
+              "bell": 2,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3176
+            },
+            {
+              "bell": 1,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3530
+            },
+            {
+              "bell": 0,
+              "seat": 1,
+              "enabled": true,
+              "ms": 3891
+            }
+          ],
+          "age": null,
+          "seat": 0,
+          "revision": 60,
+          "reduce": false,
+          "plucks": 12,
+          "layout": 4,
+          "shop": [
+            1,
+            2
+          ]
+        },
+        {
+          "saved": true,
+          "town": true,
+          "opened": false,
+          "offline": false,
+          "other": "globe",
+          "title": "锅盖镇",
+          "angle": 0,
+          "scene": "town",
+          "shakes": 0,
+          "playing": false,
+          "notes": [],
+          "age": null,
+          "seat": 1,
+          "revision": 60,
+          "reduce": true,
+          "plucks": 0,
+          "layout": 6,
+          "shop": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": 0,
+  "clips": [
+    {
+      "ms": 26051,
+      "offset": 3898,
+      "frames": 695,
+      "gap": 57,
+      "name": "a",
+      "sha256": "581fd7b3737ab4af555c177b619754f3f46c7b633fe29d8d79d942536b79bf74",
+      "cues": [
+        8023,
+        8371,
+        8758,
+        9427,
+        9771,
+        10123
+      ]
+    },
+    {
+      "ms": 26095,
+      "offset": 3847,
+      "frames": 679,
+      "gap": 82,
+      "name": "b",
+      "sha256": "d6f86ce608636f19cee964a9f0c22d70816f3bf4f0dcc0f7018bd5158a2f0090",
+      "cues": [
+        8059,
+        8418,
+        8754,
+        9429,
+        9784,
+        10167
+      ]
+    }
+  ],
+  "restartMs": 589
+}

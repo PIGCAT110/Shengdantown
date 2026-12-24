@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16T06:49:05.508Z",
+  "edge": "159.0.4402.55",
+  "sha256": "eecc8a877a6c2c397754f2c75324acf5ab5b90604d6ea28476db4a7d46f20efa",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "photos": 27,
+      "overflow": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "photos": 27,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "photos": 27,
+      "overflow": 0
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "links": 7,
+  "clips": [
+    {
+      "duration": 12.56,
+      "width": 1280,
+      "height": 760
+    },
+    {
+      "duration": 12.56,
+      "width": 1280,
+      "height": 760
+    }
+  ],
+  "samples": [
+    [
+      1.256,
+      1.256
+    ],
+    [
+      6.28,
+      6.28
+    ],
+    [
+      11.304,
+      11.304
+    ]
+  ],
+  "footprint": {
+    "x": 33,
+    "z": 48,
+    "issue": "旅客站在这里，请稍微让一让",
+    "freeAfterWalk": true
+  },
+  "sameProfile": {
+    "seats": [
+      0,
+      1
+    ],
+    "returns": 2,
+    "recovered": 1,
+    "roofDrag": [
+      89,
+      -6
+    ],
+    "afterCancel": 0
+  }
+}

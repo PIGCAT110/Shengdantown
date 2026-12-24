@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雪松镇 · 环镇夜车 | 两局回放</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--brass:#f2cd92;--paper:#fff4da;--muted:#bcd3cd;--border:#365955}
+body{margin:0;background:radial-gradient(ellipse at 24% 0,#1a4240,transparent 52%),#081e22;color:var(--paper);font:15px/1.65 'Microsoft YaHei','PingFang SC',sans-serif}
+main{width:min(1420px,94vw);margin:auto;padding:34px 0 76px}
+header,.control,.sources,nav,.bar,.caption{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.caption{justify-content:space-between}
+.small{color:var(--brass);font:600 12px/1.6 system-ui;letter-spacing:.2em}
+h1,h2{font:700 clamp(29px,3vw,42px)/1.3 'STZhongsong',serif;letter-spacing:.07em;margin:7px 0}
+h2{font-size:24px;margin-top:42px}p{color:var(--muted);margin:6px 0 20px}
+button,a{font:inherit;cursor:pointer;color:inherit}button{background:#103432;border:1px solid #54716a;min-height:44px;border-radius:9px;padding:8px 17px;font-size:14px}
+button:hover,a:hover{color:#fff9e8;border-color:var(--brass)}button:focus-visible,a:focus-visible{outline:3px solid #ffe397;outline-offset:3px}
+button[aria-pressed=true],#play{color:#213b35;background:linear-gradient(#ffe6ad,#e6ba77);border:1px solid #ffedbc;font-weight:bold}
+#screen{display:grid;grid-template-columns:1fr 1fr;gap:11px;align-items:start}#screen.single{grid-template-columns:minmax(0,1fr);max-width:1060px;margin:auto}
+figure{margin:0;position:relative;min-width:0}video{display:block;background:#061116;aspect-ratio:16/9;width:100%;border-radius:15px;border:1px solid #a88c5f;box-shadow:0 14px 30px #0003}
+figcaption{position:absolute;z-index:1;left:13px;top:13px;padding:5px 12px;background:#0a2427db;border:1px solid #ffd29088;color:#ffdda6;border-radius:7px;font-size:13px;pointer-events:none}
+.control{background:#12302d;border:1px solid var(--border);border-radius:12px;padding:10px;margin-top:12px}
+input{flex:1;min-width:100px;accent-color:#e4b265}
+#time{font-variant-numeric:tabular-nums;color:#f5d99e;min-width:93px;text-align:center}#play{min-width:87px}
+nav{margin:14px 0 5px;gap:8px}
+nav button{flex:1;padding:7px 6px;white-space:nowrap;color:#e1efeb}nav small{display:block;color:var(--brass);font-size:11px;letter-spacing:.06em}
+.caption{font-size:14px;color:var(--muted);margin-top:10px}.caption a,.sources a{color:var(--brass)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.compare a,.list a{display:block;text-decoration:none;min-width:0}
+img{display:block;width:100%;border-radius:8px;aspect-ratio:16/9;object-fit:cover;border:1px solid #72908266}
+.compare b{display:block;color:#ffe1aa;font-size:16px;margin-top:8px}.compare span{display:block;color:var(--muted);font-size:14px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:17px 12px;margin:12px 0;font-size:13px}
+.list img{margin-bottom:7px;object-fit:contain;background:#102826}
+details{border-block:1px solid var(--border);padding:17px 0;margin-top:28px}summary{cursor:pointer;font-weight:bold}
+.sources{gap:19px;margin-top:22px}
+@media(max-width:850px){main{width:94vw;padding-top:24px}.bar{margin:9px 0}.bar button{flex:1;padding:8px}header{display:block}#screen,.compare{grid-template-columns:1fr}.compare{gap:22px}
+nav button{min-width:21%}button{padding:6px 11px;font-size:13px}#play{min-width:62px}.control{gap:7px}input{order:-1;flex-basis:100%;height:26px}#time{margin-right:auto;font-size:12px}.caption{font-size:13px}figcaption{font-size:12px;left:9px;top:9px}}
+</style></head><body>
+<main>
+<header><div><div class="small">雪松镇　/　平安夜末班车　·　09</div><h1>环镇夜车</h1></div>
+<div class="bar"><button data-mode="compare" aria-pressed="true">两局对照</button><button data-mode="east">东商街双座</button><button data-mode="west">西花园双座</button></div></header>
+<p id="story">左边看小橘和两条冰痕，右边看店门和滑冰的企鹅。两班车都在树前留出一段夜空。</p>
+<div id="screen"><figure><video preload="auto" playsinline poster="east/enter.jpg"></video><figcaption></figcaption></figure>
+<figure><video preload="auto" playsinline muted poster="west/enter.jpg"></video><figcaption></figcaption></figure></div>
+<div class="control"><button id="play">▶ 播放</button><div id="time">0:00 / 0:00</div><input type="range" min="0" max="100" value="0" step=".05" aria-label="播放进度"><button id="rate">半速</button><button id="sound">静音</button></div>
+<nav aria-label="跳到相同路段"></nav>
+<div class="caption"><span id="note">原速游戏画面与甲座原声。西花园中途重连，双局对照时自动对齐续乘位置。</span><a href="README.md">复测记录 ↗</a></div>
+<h2>同一条轨道，两座不同的小镇</h2>
+<p>点图放大。录像只采集游戏画布和游戏声音，操作界面保留在下方截图中。</p>
+<section class="compare">
+<a href="east/memory1.jpg"><img src="east/memory1.jpg" alt="长椅上只剩小橘"><b>甲座选了在店前拍的合影</b><span>合影里的两位旅客上了车，小橘独自占着绿长椅。</span></a>
+<a href="west/memory1.jpg"><img src="west/memory1.jpg" alt="西花园姜饼店"><b>两人都交给站长选景</b><span>窗外是西花园朝东的姜饼店。看一看这局招牌上的眼睛。</span></a>
+<a href="east/second-mid.jpg"><img src="east/second-mid.jpg" alt="甲乙两道冰痕"><b>乙座想再看那两道弯</b><span>鸣笛以后，冰湖重新描出一红一蓝两条轨迹。</span></a>
+<a href="west/second-mid.jpg"><img src="west/second-mid.jpg" alt="企鹅在冰上滑行"><b>这次没有人留下冰痕</b><span>两只小企鹅绕着湖心滑冰。乙座开启了减少动态和静音。</span></a>
+<a href="east/spark.jpg"><img src="east/spark.jpg" alt="金色猫爪烟花"><b>约好的一朵猫爪</b><span>出发前用最后一张 PASS 预订，烟花绽放时不再扣卡。</span></a>
+<a href="west/spark.jpg"><img src="west/spark.jpg" alt="金色星形烟花"><b>给所有旅客的星星</b><span>保留余卡，也能在广场上空看到一颗星。</span></a>
+</section>
+<h2>两人都惦记着那块招牌</h2>
+<p>第三局先开店再搬家。两人各选了同一张开业照。夜车到新址看店，再给冰湖留一个位置。</p>
+<div class="compare"><a href="pair/first-mid.jpg"><img src="pair/first-mid.jpg" alt="搬店后同选"><b>窗角留旧照，窗外看新店</b></a>
+<a href="pair/back-to-build.jpg"><img src="pair/back-to-build.jpg" alt="回站后打开木箱"><b>途中按 B，回站后再建造</b></a></div>
+<details><summary>翻看检票、上车、指窗、续乘和回站的全部截图</summary><div class="list"></div></details>
+<div class="sources"><a href="east/seat-a.webm">东商街 · 甲</a><a href="east/seat-b.webm">东商街 · 乙</a><a href="west/seat-a.webm">西花园 · 甲</a><a href="west/seat-b.webm">西花园 · 乙</a><a href="media.json">原声与解码检查</a><a href="../../output/雪松镇项目手册.html#progress">项目手册</a></div>
+</main>
+<script src="trips.js"></script>
+<script>
+const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)];
+const [a,b]=all('video'),slider=$('input');
+let mode='compare',selected,run=0,slow=false,quiet=false,ongoing=false;
+const routes={compare:['east/seat-a','west/seat-a'],east:['east/seat-a','east/seat-b'],west:['west/seat-a','west/seat-b']};
+const stories={compare:$('#story').textContent,east:'两人各选一张。甲座轻点车窗，乙座收到提示。冰湖段只鸣一次笛，两边同时响。',west:'两人都没有选照。中途重启本机房间，重新准备后从第 8 秒续乘。右侧乙座使用精简画质、减少动态和静音。'};
+const captions={east:'东商街',west:'西花园',pair:'双窗搬店'};
+function format(t){return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')}
+function position(){
+  if(!a.duration)return;
+  slider.max=a.duration;slider.value=a.currentTime;
+  $('#time').textContent=format(a.currentTime)+' / '+format(a.duration);
+}
+function align(){
+  if(!selected||!b.duration)return;
+  const [x,y]=selected;
+  const i=Math.max(0,x.times.findLastIndex(t=>t<=a.currentTime));
+  const dest=a.currentTime-x.times[i]+y.times[i];
+  if(!b.seeking&&Math.abs(b.currentTime-dest)>.135)b.currentTime=Math.min(b.duration,Math.max(0,dest));
+}
+function frame(){
+  if(!ongoing)return;
+  if(a.ended){pause();return}
+  position();align();run=requestAnimationFrame(frame);
+}
+function pause(){ongoing=false;cancelAnimationFrame(run);a.pause();b.pause();$('#play').textContent='▶ 播放';position()}
+async function start(){
+  if(a.ended)seek(0);
+  try{await Promise.all([a.play(),b.play()]);ongoing=true;$('#play').textContent='暂停';cancelAnimationFrame(run);frame()}
+  catch{pause()}
+}
+function seek(t){a.currentTime=t;position();align()}
+function select(next){
+  pause();mode=next;
+  all('[data-mode]').forEach(o=>o.setAttribute('aria-pressed',o.dataset.mode===mode));
+  $('#story').textContent=stories[mode];selected=routes[mode].map(k=>trips.films[k]);
+  [a,b].forEach((v,i)=>{
+    const key=routes[mode][i],area=key.split('/')[0];
+    v.src=key+'.webm';v.poster=area+'/enter.jpg';v.muted=!!i||quiet;v.playbackRate=slow?.5:1;
+    v.nextElementSibling.textContent=captions[area]+'　·　'+(key.endsWith('a')?'甲座':'乙座');
+  });
+  $('#note').textContent=mode==='compare'?'两局对照时播放东商街甲座的原声。西花园中途重连，对照时自动对齐续乘位置。':'同局两座并排播放，声音取甲座。单独的两路原片在页尾。';
+}
+const parts=[['上车',1,0],['起步',2,0],['指窗',3,2],['选景一',4,0],['选景二',7,0],['鸣笛',7,2.6],['补景',8,0],['烟花',9,.8],['回站',11,0],['下车',12,0]];
+for(const [title,k,add] of parts){
+  const el=document.createElement('button');el.textContent=title;
+  el.onclick=()=>{seek(selected[0].times[k]+add);b.currentTime=selected[1].times[k]+add;start()};$('nav').append(el);
+}
+for(const [area,list] of Object.entries(trips.images))for(const photo of list){
+  const el=document.createElement('a'),img=new Image();el.href=img.src=area+'/'+photo+'.jpg';
+  const name=captions[area]+'　·　'+trips.labels[photo];img.alt=name;el.append(img,name);$('.list').append(el);
+}
+for(const o of all('[data-mode]'))o.onclick=()=>select(o.dataset.mode);
+$('#play').onclick=()=>ongoing?pause():start();
+$('#rate').onclick=()=>{slow=!slow;a.playbackRate=b.playbackRate=slow?.5:1;$('#rate').textContent=slow?'原速':'半速'};
+$('#sound').onclick=()=>{quiet=!quiet;a.muted=quiet;$('#sound').textContent=quiet?'开声':'静音'};
+slider.oninput=()=>seek(+slider.value);a.onloadedmetadata=position;a.onended=pause;
+select(mode);
+</script></body></html>
